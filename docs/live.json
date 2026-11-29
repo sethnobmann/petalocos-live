@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:50:16+00:00",
+ "updated": "2026-11-29T22:00:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -26,7 +26,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 97.0,
-   "week_proj": 123.0,
+   "week_proj": 119.0,
    "season_pts": 1354.0,
    "week_rank": 3,
    "season_rank": 2
@@ -35,7 +35,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 94.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1338.0,
    "week_rank": 4,
    "season_rank": 3
@@ -43,36 +43,36 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 91.0,
-   "week_proj": 110.0,
-   "season_pts": 1203.0,
+   "week_pts": 93.0,
+   "week_proj": 112.0,
+   "season_pts": 1205.0,
    "week_rank": 5,
    "season_rank": 8
+  },
+  {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 77.0,
+   "week_proj": 108.0,
+   "season_pts": 1226.0,
+   "week_rank": 6,
+   "season_rank": 7
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 75.0,
-   "week_proj": 114.0,
+   "week_proj": 113.0,
    "season_pts": 1145.0,
-   "week_rank": 6,
-   "season_rank": 10
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 69.0,
-   "week_proj": 101.0,
-   "season_pts": 1218.0,
    "week_rank": 7,
-   "season_rank": 7
+   "season_rank": 10
   },
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 59.0,
-   "week_proj": 68.0,
-   "season_pts": 1282.0,
+   "week_pts": 61.0,
+   "week_proj": 70.0,
+   "season_pts": 1284.0,
    "week_rank": 8,
    "season_rank": 4
   },
@@ -101,9 +101,9 @@
    "away": "dontmindme",
    "home_manager": "CJ Nelson",
    "away_manager": "Seth Nobmann",
-   "home_pts": 69.0,
+   "home_pts": 77.0,
    "away_pts": 58.0,
-   "home_proj": 101.0,
+   "home_proj": 108.0,
    "away_proj": 76.0
   },
   {
@@ -113,8 +113,8 @@
    "away_manager": "Chris Scerri",
    "home_pts": 94.0,
    "away_pts": 97.0,
-   "home_proj": 115.0,
-   "away_proj": 123.0
+   "home_proj": 114.0,
+   "away_proj": 119.0
   },
   {
    "home": "u got pzzzed",
@@ -132,19 +132,19 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Brian Lovrin",
    "home_pts": 58.0,
-   "away_pts": 59.0,
+   "away_pts": 61.0,
    "home_proj": 90.0,
-   "away_proj": 68.0
+   "away_proj": 70.0
   },
   {
    "home": "FANTASY KING",
    "away": "Miwok Indians",
    "home_manager": "Chris King",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 91.0,
+   "home_pts": 93.0,
    "away_pts": 75.0,
-   "home_proj": 110.0,
-   "away_proj": 114.0
+   "home_proj": 112.0,
+   "away_proj": 113.0
   }
  ],
  "unmapped_teams": [],
@@ -309,7 +309,7 @@
     "WR",
     "DeMario Douglas",
     "NE - WR",
-    "Q2 14:56, 7-7 @ LAC",
+    "Q2 11:56, 14-7 @ LAC",
     0.0,
     null
    ],
@@ -317,7 +317,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q1 3:43, 3-0 vs Sea",
+    "Q1 0:00, 3-0 vs Sea",
     0.0,
     null
    ],
@@ -391,7 +391,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q1 0:59, 0-0 vs Was",
+    "Q2 12:13, 0-0 vs Was",
     2.0,
     null
    ],
@@ -431,7 +431,7 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Q1 0:59, 0-0 vs Was",
+    "Q2 12:13, 0-0 vs Was",
     0.0,
     null
    ],
@@ -447,7 +447,7 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Q1 3:43, 3-0 vs Sea",
+    "Q1 0:00, 3-0 vs Sea",
     0.0,
     null
    ],
@@ -455,7 +455,7 @@
     "K",
     "Eddy Pineiro",
     "SF - K",
-    "Q1 3:43, 3-0 vs Sea",
+    "Q1 0:00, 3-0 vs Sea",
     3.0,
     null
    ],
@@ -463,8 +463,8 @@
     "DEF",
     "Commanders",
     "Was - DEF",
-    "Q1 0:59, 0-0 @ Ari",
-    12.0,
+    "Q2 12:13, 0-0 @ Ari",
+    14.0,
     null
    ]
   ],
@@ -481,7 +481,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q1 3:43, 0-3 @ SF",
+    "Q1 0:00, 0-3 @ SF",
     0.0,
     null
    ],
@@ -611,7 +611,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q1 3:43, 3-0 vs Sea",
+    "Q1 0:00, 3-0 vs Sea",
     1.0,
     null
    ],
@@ -651,7 +651,7 @@
     "W/R/T",
     "Antonio Williams",
     "Was - WR",
-    "Q1 0:59, 0-0 @ Ari",
+    "Q2 12:29, 0-0 @ Ari",
     0.0,
     null
    ],
@@ -693,7 +693,7 @@
     "QB",
     "Jayden Daniels",
     "Was - QB",
-    "Q1 0:59, 0-0 @ Ari",
+    "Q2 12:29, 0-0 @ Ari",
     0.0,
     null
    ],
@@ -839,7 +839,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q1 3:43, 0-3 @ SF",
+    "Q1 0:00, 0-3 @ SF",
     0.0,
     null
    ],
@@ -945,7 +945,7 @@
     "WR",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q1 3:43, 3-0 vs Sea",
+    "Q1 0:00, 3-0 vs Sea",
     0.0,
     null
    ],
@@ -969,7 +969,7 @@
     "W/R/T",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Q1 0:59, 0-0 @ Ari",
+    "Q2 12:29, 0-0 @ Ari",
     0.0,
     null
    ],
@@ -977,7 +977,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q2 14:56, 7-7 vs NE",
+    "Q2 11:56, 7-14 vs NE",
     0.0,
     null
    ],
@@ -1059,7 +1059,7 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Q1 0:49, 0-0 @ Ari",
+    "Q2 12:29, 0-0 @ Ari",
     1.0,
     null
    ],
@@ -1099,8 +1099,8 @@
     "DEF",
     "Patriots",
     "NE - DEF",
-    "Q2 14:51, 7-7 @ LAC",
-    3.0,
+    "Q2 11:56, 14-7 @ LAC",
+    5.0,
     null
    ]
   ],
@@ -1133,7 +1133,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q2 14:51, 7-7 vs NE",
+    "Q2 11:56, 7-14 vs NE",
     10.0,
     null
    ],
@@ -1141,8 +1141,8 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q2 14:51, 7-7 @ LAC",
-    10.0,
+    "Q2 11:56, 14-7 @ LAC",
+    18.0,
     null
    ],
    [
@@ -1173,7 +1173,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q1 3:43, 3-0 vs Sea",
+    "Q1 0:00, 3-0 vs Sea",
     0.0,
     null
    ],
@@ -1189,7 +1189,7 @@
     "W/R/T",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q1 3:43, 0-3 @ SF",
+    "Q1 0:00, 0-3 @ SF",
     0.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-29T21:50:16+00:00"
+ "lineups_updated": "2026-11-29T22:00:09+00:00"
 }
