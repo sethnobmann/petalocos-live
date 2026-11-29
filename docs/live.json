@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:30:08+00:00",
+ "updated": "2026-11-29T19:40:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -8,7 +8,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 149.0,
-   "week_proj": 174.0,
+   "week_proj": 172.0,
    "season_pts": 1482.0,
    "week_rank": 1,
    "season_rank": 1
@@ -17,7 +17,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 99.0,
-   "week_proj": 132.0,
+   "week_proj": 131.0,
    "season_pts": 1250.0,
    "week_rank": 2,
    "season_rank": 6
@@ -35,7 +35,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 66.0,
-   "week_proj": 90.0,
+   "week_proj": 89.0,
    "season_pts": 1272.0,
    "week_rank": 4,
    "season_rank": 4
@@ -52,9 +52,9 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 50.0,
+   "week_pts": 51.0,
    "week_proj": 107.0,
-   "season_pts": 1162.0,
+   "season_pts": 1163.0,
    "week_rank": 6,
    "season_rank": 8
   },
@@ -77,22 +77,22 @@
    "season_rank": 5
   },
   {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 39.0,
+   "week_proj": 84.0,
+   "season_pts": 1188.0,
+   "week_rank": 9,
+   "season_rank": 7
+  },
+  {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 38.0,
    "week_proj": 106.0,
    "season_pts": 1136.0,
-   "week_rank": 9,
+   "week_rank": 10,
    "season_rank": 9
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 38.0,
-   "week_proj": 83.0,
-   "season_pts": 1187.0,
-   "week_rank": 9,
-   "season_rank": 7
   }
  ],
  "matchups": [
@@ -101,10 +101,10 @@
    "away": "dontmindme",
    "home_manager": "CJ Nelson",
    "away_manager": "Seth Nobmann",
-   "home_pts": 38.0,
+   "home_pts": 39.0,
    "away_pts": 66.0,
-   "home_proj": 83.0,
-   "away_proj": 90.0
+   "home_proj": 84.0,
+   "away_proj": 89.0
   },
   {
    "home": "FOTY*",
@@ -123,8 +123,8 @@
    "away_manager": "Rob Scerri",
    "home_pts": 99.0,
    "away_pts": 149.0,
-   "home_proj": 132.0,
-   "away_proj": 174.0
+   "home_proj": 131.0,
+   "away_proj": 172.0
   },
   {
    "home": "Lincoln Hawk",
@@ -141,7 +141,7 @@
    "away": "Miwok Indians",
    "home_manager": "Chris King",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 50.0,
+   "home_pts": 51.0,
    "away_pts": 45.0,
    "home_proj": 107.0,
    "away_proj": 99.0
@@ -155,7 +155,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Half, 9-0 vs NO",
+    "Q3 11:21, 9-0 vs NO",
     11.0,
     null
    ],
@@ -187,7 +187,7 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "Q2 0:12, 6-13 vs Bal",
+    "Half, 6-13 vs Bal",
     1.0,
     null
    ],
@@ -235,7 +235,7 @@
     "W/R/T",
     "Adonai Mitchell",
     "NYJ - WR",
-    "Q2 1:38, 10-3 @ Mia",
+    "Q2 1:10, 17-3 @ Mia",
     11.0,
     null
    ],
@@ -285,7 +285,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Half, 9-0 vs NO",
+    "Q3 11:21, 9-0 vs NO",
     0.0,
     null
    ],
@@ -325,7 +325,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Half, 9-0 vs NO",
+    "Q3 11:21, 9-0 vs NO",
     0.0,
     null
    ],
@@ -357,7 +357,7 @@
     "DEF",
     "Bengals",
     "Cin - DEF",
-    "Half, 9-0 vs NO",
+    "Q3 11:21, 9-0 vs NO",
     13.0,
     null
    ]
@@ -383,7 +383,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q2 0:11, 20-20 vs NYG",
+    "Half, 23-20 vs NYG",
     23.0,
     null
    ],
@@ -399,15 +399,15 @@
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Half, 0-9 @ Cin",
-    0.0,
+    "Q3 10:41, 0-9 @ Cin",
+    1.0,
     null
    ],
    [
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q2 0:12, 13-6 @ Hou",
+    "Half, 13-6 @ Hou",
     0.0,
     null
    ],
@@ -439,7 +439,7 @@
     "W/R/T",
     "Woody Marks",
     "Hou - RB",
-    "Q2 0:12, 6-13 vs Bal",
+    "Half, 6-13 vs Bal",
     0.0,
     null
    ],
@@ -545,7 +545,7 @@
     "W/R/T",
     "Jordyn Tyson",
     "NO - WR",
-    "Half, 0-9 @ Cin",
+    "Q3 10:41, 0-9 @ Cin",
     1.0,
     null
    ],
@@ -553,7 +553,7 @@
     "W/R/T",
     "Xavier Hutchinson",
     "Hou - WR",
-    "Q2 0:12, 6-13 vs Bal",
+    "Half, 6-13 vs Bal",
     0.0,
     null
    ],
@@ -659,7 +659,7 @@
     "W/R/T",
     "Alvin Kamara",
     "NO - RB",
-    "Half, 0-9 @ Cin",
+    "Q3 10:41, 0-9 @ Cin",
     0.0,
     null
    ],
@@ -701,7 +701,7 @@
     "RB",
     "Ollie Gordon II",
     "Mia - RB",
-    "Q2 1:38, 3-10 vs NYJ",
+    "Q2 1:10, 3-17 vs NYJ",
     2.0,
     null
    ],
@@ -717,7 +717,7 @@
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q2 1:38, 10-3 @ Mia",
+    "Q2 1:10, 17-3 @ Mia",
     0.0,
     null
    ],
@@ -733,7 +733,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q2 1:38, 10-3 @ Mia",
+    "Q2 1:10, 17-3 @ Mia",
     2.0,
     null
    ],
@@ -749,7 +749,7 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q2 0:11, 20-20 @ Ind",
+    "Half, 20-23 @ Ind",
     0.0,
     null
    ],
@@ -807,7 +807,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q2 0:12, 13-6 @ Hou",
+    "Half, 13-6 @ Hou",
     1.0,
     null
    ],
@@ -815,7 +815,7 @@
     "RB",
     "Cam Skattebo",
     "NYG - RB",
-    "Q2 0:11, 20-20 @ Ind",
+    "Half, 20-23 @ Ind",
     1.0,
     null
    ],
@@ -831,7 +831,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q2 0:12, 6-13 vs Bal",
+    "Half, 6-13 vs Bal",
     1.0,
     null
    ],
@@ -905,7 +905,7 @@
     "QB",
     "Anthony Richardson Sr.",
     "Ind - QB",
-    "Q2 0:11, 20-20 vs NYG",
+    "Half, 23-20 vs NYG",
     2.0,
     null
    ],
@@ -913,7 +913,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Half, 14-7 vs Atl",
+    "Q3 15:00, 14-7 vs Atl",
     1.0,
     null
    ],
@@ -985,7 +985,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q2 0:12, 6-13 vs Bal",
+    "Half, 6-13 vs Bal",
     8.0,
     null
    ],
@@ -1003,7 +1003,7 @@
     "QB",
     "Geno Smith",
     "NYJ - QB",
-    "Q2 1:38, 10-3 @ Mia",
+    "Q2 0:59, 17-3 @ Mia",
     9.0,
     null
    ],
@@ -1011,7 +1011,7 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q2 0:11, 20-20 @ Ind",
+    "Half, 20-23 @ Ind",
     8.0,
     null
    ],
@@ -1035,7 +1035,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Half, 9-0 vs NO",
+    "Q3 10:01, 9-0 vs NO",
     1.0,
     null
    ],
@@ -1043,7 +1043,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Half, 9-0 vs NO",
+    "Q3 10:01, 9-0 vs NO",
     0.0,
     null
    ],
@@ -1075,7 +1075,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q2 0:11, 20-20 @ Ind",
+    "Half, 20-23 @ Ind",
     3.0,
     null
    ],
@@ -1091,7 +1091,7 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Half, 9-0 vs NO",
+    "Q3 10:01, 9-0 vs NO",
     5.0,
     null
    ],
@@ -1125,7 +1125,7 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q2 1:26, 10-3 @ Mia",
+    "Q2 0:59, 17-3 @ Mia",
     0.0,
     null
    ],
@@ -1149,15 +1149,15 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Half, 0-9 @ Cin",
-    0.0,
+    "Q3 10:01, 0-9 @ Cin",
+    1.0,
     null
    ],
    [
     "WR",
     "Caleb Douglas",
     "Mia - WR",
-    "Q2 1:26, 3-10 vs NYJ",
+    "Q2 0:59, 3-17 vs NYJ",
     0.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-29T19:30:08+00:00"
+ "lineups_updated": "2026-11-29T19:40:10+00:00"
 }
