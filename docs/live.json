@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:20:07+00:00",
+ "updated": "2026-11-29T21:30:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -26,7 +26,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 97.0,
-   "week_proj": 124.0,
+   "week_proj": 120.0,
    "season_pts": 1354.0,
    "week_rank": 3,
    "season_rank": 2
@@ -34,27 +34,27 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 93.0,
-   "week_proj": 116.0,
-   "season_pts": 1337.0,
+   "week_pts": 94.0,
+   "week_proj": 117.0,
+   "season_pts": 1338.0,
    "week_rank": 4,
    "season_rank": 3
   },
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 74.0,
-   "week_proj": 108.0,
-   "season_pts": 1186.0,
+   "week_pts": 84.0,
+   "week_proj": 107.0,
+   "season_pts": 1196.0,
    "week_rank": 5,
    "season_rank": 8
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 70.0,
-   "week_proj": 110.0,
-   "season_pts": 1140.0,
+   "week_pts": 75.0,
+   "week_proj": 114.0,
+   "season_pts": 1145.0,
    "week_rank": 6,
    "season_rank": 10
   },
@@ -62,7 +62,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 65.0,
-   "week_proj": 76.0,
+   "week_proj": 75.0,
    "season_pts": 1288.0,
    "week_rank": 7,
    "season_rank": 4
@@ -71,7 +71,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 58.0,
-   "week_proj": 94.0,
+   "week_proj": 93.0,
    "season_pts": 1156.0,
    "week_rank": 8,
    "season_rank": 9
@@ -111,10 +111,10 @@
    "away": "Maverick",
    "home_manager": "Dave Abramson",
    "away_manager": "Chris Scerri",
-   "home_pts": 93.0,
+   "home_pts": 94.0,
    "away_pts": 97.0,
-   "home_proj": 116.0,
-   "away_proj": 124.0
+   "home_proj": 117.0,
+   "away_proj": 120.0
   },
   {
    "home": "u got pzzzed",
@@ -133,18 +133,18 @@
    "away_manager": "Brian Lovrin",
    "home_pts": 58.0,
    "away_pts": 65.0,
-   "home_proj": 94.0,
-   "away_proj": 76.0
+   "home_proj": 93.0,
+   "away_proj": 75.0
   },
   {
    "home": "FANTASY KING",
    "away": "Miwok Indians",
    "home_manager": "Chris King",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 74.0,
-   "away_pts": 70.0,
-   "home_proj": 108.0,
-   "away_proj": 110.0
+   "home_pts": 84.0,
+   "away_pts": 75.0,
+   "home_proj": 107.0,
+   "away_proj": 114.0
   }
  ],
  "unmapped_teams": [],
@@ -187,9 +187,9 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "OT 4:30, 26-23 vs Bal",
+    "Final W 26-23 vs Bal",
     1.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -235,9 +235,9 @@
     "W/R/T",
     "Adonai Mitchell",
     "NYJ - WR",
-    "Q4 1:45, 23-12 @ Mia",
+    "Final W 23-12 @ Mia",
     11.0,
-    null
+    4.0
    ],
    [
     "K",
@@ -309,7 +309,7 @@
     "WR",
     "DeMario Douglas",
     "NE - WR",
-    "Q1 9:30, 0-0 @ LAC",
+    "Q1 5:22, 0-0 @ LAC",
     0.0,
     null
    ],
@@ -317,9 +317,9 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Sun 1:25 pm vs Sea",
-    null,
-    5.0
+    "Q1 12:08, 0-0 vs Sea",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -391,9 +391,9 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Sun 1:25 pm vs Was",
-    null,
-    5.0
+    "Q1 12:41, 0-0 vs Was",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -431,9 +431,9 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Sun 1:25 pm vs Was",
-    null,
-    7.0
+    "Q1 12:41, 0-0 vs Was",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -447,25 +447,25 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Sun 1:25 pm vs Sea",
-    null,
-    2.0
+    "Q1 12:08, 0-0 vs Sea",
+    0.0,
+    null
    ],
    [
     "K",
     "Eddy Pineiro",
     "SF - K",
-    "Sun 1:25 pm vs Sea",
-    null,
-    8.0
+    "Q1 12:08, 0-0 vs Sea",
+    0.0,
+    null
    ],
    [
     "DEF",
     "Commanders",
     "Was - DEF",
-    "Sun 1:25 pm @ Ari",
-    null,
-    7.0
+    "Q1 12:41, 0-0 @ Ari",
+    10.0,
+    null
    ]
   ],
   "u got pzzzed": [
@@ -481,9 +481,9 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Sun 1:25 pm @ SF",
-    null,
-    13.0
+    "Q1 12:08, 0-0 @ SF",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -611,9 +611,9 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Sun 1:25 pm vs Sea",
-    null,
-    9.0
+    "Q1 12:08, 0-0 vs Sea",
+    1.0,
+    null
    ],
    [
     "WR",
@@ -651,9 +651,9 @@
     "W/R/T",
     "Antonio Williams",
     "Was - WR",
-    "Sun 1:25 pm @ Ari",
-    null,
-    5.0
+    "Q1 12:41, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -693,17 +693,17 @@
     "QB",
     "Jayden Daniels",
     "Was - QB",
-    "Sun 1:25 pm @ Ari",
-    null,
-    19.0
+    "Q1 12:41, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "RB",
     "Ollie Gordon II",
     "Mia - RB",
-    "Q4 1:45, 12-23 vs NYJ",
+    "Final L 12-23 vs NYJ",
     5.0,
-    null
+    7.0
    ],
    [
     "RB",
@@ -717,9 +717,9 @@
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q4 1:45, 23-12 @ Mia",
+    "Final W 23-12 @ Mia",
     3.0,
-    null
+    5.0
    ],
    [
     "WR",
@@ -733,9 +733,9 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q4 1:45, 23-12 @ Mia",
+    "Final W 23-12 @ Mia",
     4.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -839,9 +839,9 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Sun 1:25 pm @ SF",
-    null,
-    13.0
+    "Q1 12:08, 0-0 @ SF",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -945,9 +945,9 @@
     "WR",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Sun 1:25 pm vs Sea",
-    null,
-    3.0
+    "Q1 12:08, 0-0 vs Sea",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -969,15 +969,15 @@
     "W/R/T",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Sun 1:25 pm @ Ari",
-    null,
-    5.0
+    "Q1 12:41, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q1 9:30, 0-0 vs NE",
+    "Q1 4:41, 0-0 vs NE",
     0.0,
     null
    ],
@@ -1003,9 +1003,9 @@
     "QB",
     "Geno Smith",
     "NYJ - QB",
-    "Q4 1:45, 23-12 @ Mia",
+    "Final W 23-12 @ Mia",
     10.0,
-    null
+    15.0
    ],
    [
     "QB",
@@ -1059,9 +1059,9 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Sun 1:25 pm @ Ari",
-    null,
-    6.0
+    "Q1 12:11, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -1099,7 +1099,7 @@
     "DEF",
     "Patriots",
     "NE - DEF",
-    "Q1 9:30, 0-0 @ LAC",
+    "Q1 4:41, 0-0 @ LAC",
     10.0,
     null
    ]
@@ -1125,15 +1125,15 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q4 1:45, 23-12 @ Mia",
+    "Final W 23-12 @ Mia",
     1.0,
-    null
+    7.0
    ],
    [
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q1 9:30, 0-0 vs NE",
+    "Q1 4:41, 0-0 vs NE",
     1.0,
     null
    ],
@@ -1141,7 +1141,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q1 9:30, 0-0 @ LAC",
+    "Q1 4:41, 0-0 @ LAC",
     0.0,
     null
    ],
@@ -1157,9 +1157,9 @@
     "WR",
     "Caleb Douglas",
     "Mia - WR",
-    "Q4 1:45, 12-23 vs NYJ",
+    "Final L 12-23 vs NYJ",
     2.0,
-    null
+    4.0
    ],
    [
     "WR",
@@ -1173,9 +1173,9 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Sun 1:25 pm vs Sea",
-    null,
-    5.0
+    "Q1 12:08, 0-0 vs Sea",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -1189,9 +1189,9 @@
     "W/R/T",
     "Zach Charbonnet",
     "Sea - RB",
-    "Sun 1:25 pm @ SF",
-    null,
-    6.0
+    "Q1 12:08, 0-0 @ SF",
+    0.0,
+    null
    ],
    [
     "K",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-29T21:20:07+00:00"
+ "lineups_updated": "2026-11-29T21:30:11+00:00"
 }
