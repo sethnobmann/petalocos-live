@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:10:07+00:00",
+ "updated": "2026-11-30T03:20:04+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -7,9 +7,9 @@
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 157.0,
+   "week_pts": 158.0,
    "week_proj": 160.0,
-   "season_pts": 1490.0,
+   "season_pts": 1491.0,
    "week_rank": 1,
    "season_rank": 1
   },
@@ -26,7 +26,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 123.0,
-   "week_proj": 129.0,
+   "week_proj": 128.0,
    "season_pts": 1272.0,
    "week_rank": 3,
    "season_rank": 5
@@ -52,9 +52,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 108.0,
+   "week_pts": 109.0,
    "week_proj": 124.0,
-   "season_pts": 1178.0,
+   "season_pts": 1179.0,
    "week_rank": 6,
    "season_rank": 9
   },
@@ -62,7 +62,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 107.0,
-   "week_proj": 114.0,
+   "week_proj": 112.0,
    "season_pts": 1351.0,
    "week_rank": 7,
    "season_rank": 3
@@ -103,7 +103,7 @@
    "away_manager": "Seth Nobmann",
    "home_pts": 123.0,
    "away_pts": 59.0,
-   "home_proj": 129.0,
+   "home_proj": 128.0,
    "away_proj": 71.0
   },
   {
@@ -113,7 +113,7 @@
    "away_manager": "Chris Scerri",
    "home_pts": 107.0,
    "away_pts": 113.0,
-   "home_proj": 114.0,
+   "home_proj": 112.0,
    "away_proj": 127.0
   },
   {
@@ -122,7 +122,7 @@
    "home_manager": "Tony Oliverez",
    "away_manager": "Rob Scerri",
    "home_pts": 117.0,
-   "away_pts": 157.0,
+   "away_pts": 158.0,
    "home_proj": 128.0,
    "away_proj": 160.0
   },
@@ -142,7 +142,7 @@
    "home_manager": "Chris King",
    "away_manager": "Brandon Selvitella",
    "home_pts": 126.0,
-   "away_pts": 108.0,
+   "away_pts": 109.0,
    "home_proj": 131.0,
    "away_proj": 124.0
   }
@@ -219,8 +219,8 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q3 12:37, 10-10 vs LV",
-    0.0,
+    "Q3 7:07, 10-10 vs LV",
+    1.0,
     null
    ],
    [
@@ -603,7 +603,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q3 12:37, 10-10 @ Cle",
+    "Q3 7:07, 10-10 @ Cle",
     2.0,
     null
    ],
@@ -765,7 +765,7 @@
     "W/R/T",
     "Quinshon Judkins",
     "Cle - RB",
-    "Q3 12:37, 10-10 vs LV",
+    "Q3 7:07, 10-10 vs LV",
     1.0,
     null
    ],
@@ -897,7 +897,7 @@
     "QB",
     "Deshaun Watson",
     "Cle - QB",
-    "Q3 12:37, 10-10 vs LV",
+    "Q3 7:07, 10-10 vs LV",
     9.0,
     null
    ],
@@ -953,7 +953,7 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q3 12:37, 10-10 vs LV",
+    "Q3 7:07, 10-10 vs LV",
     3.0,
     null
    ],
@@ -1117,7 +1117,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q3 12:37, 10-10 @ Cle",
+    "Q3 7:07, 10-10 @ Cle",
     7.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-30T03:10:07+00:00"
+ "lineups_updated": "2026-11-30T03:20:04+00:00"
 }
