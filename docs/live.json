@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:50:07+00:00",
+ "updated": "2026-11-30T01:30:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -35,7 +35,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 116.0,
-   "week_proj": 127.0,
+   "week_proj": 126.0,
    "season_pts": 1265.0,
    "week_rank": 4,
    "season_rank": 6
@@ -53,7 +53,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 105.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1349.0,
    "week_rank": 6,
    "season_rank": 3
@@ -62,7 +62,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 97.0,
-   "week_proj": 124.0,
+   "week_proj": 123.0,
    "season_pts": 1167.0,
    "week_rank": 7,
    "season_rank": 9
@@ -103,7 +103,7 @@
    "away_manager": "Seth Nobmann",
    "home_pts": 116.0,
    "away_pts": 59.0,
-   "home_proj": 127.0,
+   "home_proj": 126.0,
    "away_proj": 71.0
   },
   {
@@ -113,7 +113,7 @@
    "away_manager": "Chris Scerri",
    "home_pts": 105.0,
    "away_pts": 113.0,
-   "home_proj": 115.0,
+   "home_proj": 114.0,
    "away_proj": 127.0
   },
   {
@@ -144,7 +144,7 @@
    "home_pts": 126.0,
    "away_pts": 97.0,
    "home_proj": 131.0,
-   "away_proj": 124.0
+   "away_proj": 123.0
   }
  ],
  "unmapped_teams": [],
@@ -219,9 +219,9 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Sun 5:20 pm vs LV",
-    null,
-    5.0
+    "Q1 11:11, 0-0 vs LV",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -603,9 +603,9 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Sun 5:20 pm @ Cle",
-    null,
-    7.0
+    "Q1 11:11, 0-0 @ Cle",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -765,9 +765,9 @@
     "W/R/T",
     "Quinshon Judkins",
     "Cle - RB",
-    "Sun 5:20 pm vs LV",
-    null,
-    8.0
+    "Q1 11:11, 0-0 vs LV",
+    0.0,
+    null
    ],
    [
     "K",
@@ -897,9 +897,9 @@
     "QB",
     "Deshaun Watson",
     "Cle - QB",
-    "Sun 5:20 pm vs LV",
-    null,
-    16.0
+    "Q1 11:11, 0-0 vs LV",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -953,9 +953,9 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Sun 5:20 pm vs LV",
-    null,
-    5.0
+    "Q1 11:11, 0-0 vs LV",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -1117,9 +1117,9 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Sun 5:20 pm @ Cle",
-    null,
-    11.0
+    "Q1 11:11, 0-0 @ Cle",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-30T00:50:07+00:00"
+ "lineups_updated": "2026-11-30T01:30:09+00:00"
 }
