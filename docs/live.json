@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:20:10+00:00",
+ "updated": "2026-11-30T04:30:07+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -219,9 +219,9 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q4 1:10, 13-16 vs LV",
+    "Final L 13-16 vs LV",
     2.0,
-    null
+    5.0
    ],
    [
     "W/R/T",
@@ -603,9 +603,9 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q4 1:06, 16-13 @ Cle",
+    "Final W 16-13 @ Cle",
     5.0,
-    null
+    7.0
    ],
    [
     "RB",
@@ -765,9 +765,9 @@
     "W/R/T",
     "Quinshon Judkins",
     "Cle - RB",
-    "Q4 1:06, 13-16 vs LV",
+    "Final L 13-16 vs LV",
     3.0,
-    null
+    8.0
    ],
    [
     "K",
@@ -897,9 +897,9 @@
     "QB",
     "Deshaun Watson",
     "Cle - QB",
-    "Q4 1:06, 13-16 vs LV",
+    "Final L 13-16 vs LV",
     12.0,
-    null
+    16.0
    ],
    [
     "QB",
@@ -953,9 +953,9 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q4 1:06, 13-16 vs LV",
+    "Final L 13-16 vs LV",
     3.0,
-    null
+    5.0
    ],
    [
     "TE",
@@ -1117,9 +1117,9 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q4 1:06, 16-13 @ Cle",
+    "Final W 16-13 @ Cle",
     9.0,
-    null
+    11.0
    ],
    [
     "RB",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-30T04:20:10+00:00"
+ "lineups_updated": "2026-11-30T04:30:07+00:00"
 }
