@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:50:11+00:00",
+ "updated": "2026-11-30T03:00:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -219,7 +219,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q2 0:04, 10-3 vs LV",
+    "Half, 10-3 vs LV",
     0.0,
     null
    ],
@@ -567,7 +567,7 @@
    ],
    [
     "DEF",
-    "Steelers",
+    "Pittsburgh",
     "Pit - DEF",
     "Final W 27-5 vs Den",
     30.0,
@@ -1097,7 +1097,7 @@
    ],
    [
     "DEF",
-    "Patriots",
+    "New England",
     "NE - DEF",
     "Final W 35-10 @ LAC",
     8.0,
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-30T02:50:11+00:00"
+ "lineups_updated": "2026-11-30T03:00:11+00:00"
 }
