@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:00:11+00:00",
+ "updated": "2026-11-30T03:10:07+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -8,7 +8,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 157.0,
-   "week_proj": 161.0,
+   "week_proj": 160.0,
    "season_pts": 1490.0,
    "week_rank": 1,
    "season_rank": 1
@@ -25,11 +25,11 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 117.0,
-   "week_proj": 123.0,
-   "season_pts": 1266.0,
+   "week_pts": 123.0,
+   "week_proj": 129.0,
+   "season_pts": 1272.0,
    "week_rank": 3,
-   "season_rank": 6
+   "season_rank": 5
   },
   {
    "team": "u got pzzzed",
@@ -37,8 +37,8 @@
    "week_pts": 117.0,
    "week_proj": 128.0,
    "season_pts": 1268.0,
-   "week_rank": 3,
-   "season_rank": 5
+   "week_rank": 4,
+   "season_rank": 6
   },
   {
    "team": "Maverick",
@@ -53,7 +53,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 108.0,
-   "week_proj": 125.0,
+   "week_proj": 124.0,
    "season_pts": 1178.0,
    "week_rank": 6,
    "season_rank": 9
@@ -80,7 +80,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 63.0,
-   "week_proj": 76.0,
+   "week_proj": 75.0,
    "season_pts": 1161.0,
    "week_rank": 9,
    "season_rank": 10
@@ -101,9 +101,9 @@
    "away": "dontmindme",
    "home_manager": "CJ Nelson",
    "away_manager": "Seth Nobmann",
-   "home_pts": 117.0,
+   "home_pts": 123.0,
    "away_pts": 59.0,
-   "home_proj": 123.0,
+   "home_proj": 129.0,
    "away_proj": 71.0
   },
   {
@@ -124,7 +124,7 @@
    "home_pts": 117.0,
    "away_pts": 157.0,
    "home_proj": 128.0,
-   "away_proj": 161.0
+   "away_proj": 160.0
   },
   {
    "home": "Lincoln Hawk",
@@ -133,7 +133,7 @@
    "away_manager": "Brian Lovrin",
    "home_pts": 63.0,
    "away_pts": 66.0,
-   "home_proj": 76.0,
+   "home_proj": 75.0,
    "away_proj": 72.0
   },
   {
@@ -144,7 +144,7 @@
    "home_pts": 126.0,
    "away_pts": 108.0,
    "home_proj": 131.0,
-   "away_proj": 125.0
+   "away_proj": 124.0
   }
  ],
  "unmapped_teams": [],
@@ -219,7 +219,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Half, 10-3 vs LV",
+    "Q3 12:37, 10-10 vs LV",
     0.0,
     null
    ],
@@ -567,7 +567,7 @@
    ],
    [
     "DEF",
-    "Pittsburgh",
+    "Steelers",
     "Pit - DEF",
     "Final W 27-5 vs Den",
     30.0,
@@ -603,7 +603,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Half, 3-10 @ Cle",
+    "Q3 12:37, 10-10 @ Cle",
     2.0,
     null
    ],
@@ -765,7 +765,7 @@
     "W/R/T",
     "Quinshon Judkins",
     "Cle - RB",
-    "Half, 10-3 vs LV",
+    "Q3 12:37, 10-10 vs LV",
     1.0,
     null
    ],
@@ -897,7 +897,7 @@
     "QB",
     "Deshaun Watson",
     "Cle - QB",
-    "Half, 10-3 vs LV",
+    "Q3 12:37, 10-10 vs LV",
     9.0,
     null
    ],
@@ -953,8 +953,8 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Half, 10-3 vs LV",
-    2.0,
+    "Q3 12:37, 10-10 vs LV",
+    3.0,
     null
    ],
    [
@@ -1097,7 +1097,7 @@
    ],
    [
     "DEF",
-    "New England",
+    "Patriots",
     "NE - DEF",
     "Final W 35-10 @ LAC",
     8.0,
@@ -1117,8 +1117,8 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Half, 3-10 @ Cle",
-    1.0,
+    "Q3 12:37, 10-10 @ Cle",
+    7.0,
     null
    ],
    [
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-30T03:00:11+00:00"
+ "lineups_updated": "2026-11-30T03:10:07+00:00"
 }
