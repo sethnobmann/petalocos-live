@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:00:03+00:00",
+ "updated": "2026-11-30T04:10:08+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -26,7 +26,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 125.0,
-   "week_proj": 126.0,
+   "week_proj": 125.0,
    "season_pts": 1274.0,
    "week_rank": 3,
    "season_rank": 5
@@ -50,22 +50,22 @@
    "season_rank": 2
   },
   {
+   "team": "Miwok Indians",
+   "manager": "Brandon Selvitella",
+   "week_pts": 111.0,
+   "week_proj": 117.0,
+   "season_pts": 1181.0,
+   "week_rank": 6,
+   "season_rank": 9
+  },
+  {
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 110.0,
    "week_proj": 113.0,
    "season_pts": 1354.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 3
-  },
-  {
-   "team": "Miwok Indians",
-   "manager": "Brandon Selvitella",
-   "week_pts": 110.0,
-   "week_proj": 117.0,
-   "season_pts": 1180.0,
-   "week_rank": 6,
-   "season_rank": 9
   },
   {
    "team": "Mooseknuckle's",
@@ -80,7 +80,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 65.0,
-   "week_proj": 75.0,
+   "week_proj": 74.0,
    "season_pts": 1163.0,
    "week_rank": 9,
    "season_rank": 10
@@ -103,7 +103,7 @@
    "away_manager": "Seth Nobmann",
    "home_pts": 125.0,
    "away_pts": 59.0,
-   "home_proj": 126.0,
+   "home_proj": 125.0,
    "away_proj": 71.0
   },
   {
@@ -133,7 +133,7 @@
    "away_manager": "Brian Lovrin",
    "home_pts": 65.0,
    "away_pts": 66.0,
-   "home_proj": 75.0,
+   "home_proj": 74.0,
    "away_proj": 72.0
   },
   {
@@ -142,7 +142,7 @@
    "home_manager": "Chris King",
    "away_manager": "Brandon Selvitella",
    "home_pts": 126.0,
-   "away_pts": 110.0,
+   "away_pts": 111.0,
    "home_proj": 131.0,
    "away_proj": 117.0
   }
@@ -219,7 +219,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q4 6:38, 13-16 vs LV",
+    "Q4 2:33, 13-16 vs LV",
     1.0,
     null
    ],
@@ -603,7 +603,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q4 6:38, 16-13 @ Cle",
+    "Q4 2:06, 16-13 @ Cle",
     5.0,
     null
    ],
@@ -765,7 +765,7 @@
     "W/R/T",
     "Quinshon Judkins",
     "Cle - RB",
-    "Q4 6:38, 13-16 vs LV",
+    "Q4 2:06, 13-16 vs LV",
     3.0,
     null
    ],
@@ -897,8 +897,8 @@
     "QB",
     "Deshaun Watson",
     "Cle - QB",
-    "Q4 6:38, 13-16 vs LV",
-    10.0,
+    "Q4 2:06, 13-16 vs LV",
+    12.0,
     null
    ],
    [
@@ -953,7 +953,7 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q4 6:38, 13-16 vs LV",
+    "Q4 2:06, 13-16 vs LV",
     3.0,
     null
    ],
@@ -1117,7 +1117,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q4 6:38, 16-13 @ Cle",
+    "Q4 2:03, 16-13 @ Cle",
     9.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-30T04:00:03+00:00"
+ "lineups_updated": "2026-11-30T04:10:08+00:00"
 }
