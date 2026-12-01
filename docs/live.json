@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:20:11+00:00",
+ "updated": "2026-12-01T01:30:07+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -17,7 +17,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 126.0,
-   "week_proj": 131.0,
+   "week_proj": 130.0,
    "season_pts": 1238.0,
    "week_rank": 2,
    "season_rank": 8
@@ -35,7 +35,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 122.0,
-   "week_proj": 118.0,
+   "week_proj": 119.0,
    "season_pts": 1192.0,
    "week_rank": 4,
    "season_rank": 9
@@ -44,7 +44,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 117.0,
-   "week_proj": 128.0,
+   "week_proj": 127.0,
    "season_pts": 1268.0,
    "week_rank": 5,
    "season_rank": 6
@@ -52,9 +52,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 113.0,
+   "week_pts": 114.0,
    "week_proj": 127.0,
-   "season_pts": 1370.0,
+   "season_pts": 1371.0,
    "week_rank": 6,
    "season_rank": 2
   },
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 59.0,
-   "week_proj": 71.0,
+   "week_proj": 72.0,
    "season_pts": 1265.0,
    "week_rank": 10,
    "season_rank": 7
@@ -104,7 +104,7 @@
    "home_pts": 125.0,
    "away_pts": 59.0,
    "home_proj": 125.0,
-   "away_proj": 71.0
+   "away_proj": 72.0
   },
   {
    "home": "FOTY*",
@@ -112,7 +112,7 @@
    "home_manager": "Dave Abramson",
    "away_manager": "Chris Scerri",
    "home_pts": 110.0,
-   "away_pts": 113.0,
+   "away_pts": 114.0,
    "home_proj": 113.0,
    "away_proj": 127.0
   },
@@ -123,7 +123,7 @@
    "away_manager": "Rob Scerri",
    "home_pts": 117.0,
    "away_pts": 159.0,
-   "home_proj": 128.0,
+   "home_proj": 127.0,
    "away_proj": 159.0
   },
   {
@@ -143,8 +143,8 @@
    "away_manager": "Brandon Selvitella",
    "home_pts": 126.0,
    "away_pts": 122.0,
-   "home_proj": 131.0,
-   "away_proj": 118.0
+   "home_proj": 130.0,
+   "away_proj": 119.0
   }
  ],
  "unmapped_teams": [],
@@ -277,7 +277,7 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q1 13:28, 0-0 @ TB",
+    "Q1 7:25, 0-0 @ TB",
     0.0,
     null
    ],
@@ -341,7 +341,7 @@
     "W/R/T",
     "Kenny Gainwell",
     "TB - RB",
-    "Q1 13:28, 0-0 vs Car",
+    "Q1 7:25, 0-0 vs Car",
     0.0,
     null
    ],
@@ -415,7 +415,7 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Q1 13:28, 0-0 @ TB",
+    "Q1 7:02, 0-0 @ TB",
     0.0,
     null
    ],
@@ -505,7 +505,7 @@
     "RB",
     "Bucky Irving",
     "TB - RB",
-    "Q1 13:28, 0-0 vs Car",
+    "Q1 7:02, 0-0 vs Car",
     0.0,
     null
    ],
@@ -643,7 +643,7 @@
     "TE",
     "Darren Waller",
     "Car - TE",
-    "Q1 13:28, 0-0 @ TB",
+    "Q1 7:02, 0-0 @ TB",
     0.0,
     null
    ],
@@ -773,7 +773,7 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Q1 13:28, 0-0 vs Car",
+    "Q1 7:02, 0-0 vs Car",
     0.0,
     null
    ],
@@ -791,8 +791,8 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Q1 12:50, 0-0 vs Car",
-    0.0,
+    "Q1 7:02, 0-0 vs Car",
+    1.0,
     null
    ],
    [
@@ -993,7 +993,7 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q1 12:50, 0-0 vs Car",
+    "Q1 7:02, 0-0 vs Car",
     10.0,
     null
    ]
@@ -1051,7 +1051,7 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q1 12:50, 0-0 @ TB",
+    "Q1 7:02, 0-0 @ TB",
     0.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-01T01:20:11+00:00"
+ "lineups_updated": "2026-12-01T01:30:07+00:00"
 }
