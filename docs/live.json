@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:40:09+00:00",
+ "updated": "2026-12-01T01:20:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -32,12 +32,21 @@
    "season_rank": 5
   },
   {
+   "team": "Miwok Indians",
+   "manager": "Brandon Selvitella",
+   "week_pts": 122.0,
+   "week_proj": 118.0,
+   "season_pts": 1192.0,
+   "week_rank": 4,
+   "season_rank": 9
+  },
+  {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 117.0,
    "week_proj": 128.0,
    "season_pts": 1268.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 6
   },
   {
@@ -46,17 +55,8 @@
    "week_pts": 113.0,
    "week_proj": 127.0,
    "season_pts": 1370.0,
-   "week_rank": 5,
-   "season_rank": 2
-  },
-  {
-   "team": "Miwok Indians",
-   "manager": "Brandon Selvitella",
-   "week_pts": 112.0,
-   "week_proj": 118.0,
-   "season_pts": 1182.0,
    "week_rank": 6,
-   "season_rank": 9
+   "season_rank": 2
   },
   {
    "team": "FOTY*",
@@ -80,7 +80,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 65.0,
-   "week_proj": 74.0,
+   "week_proj": 73.0,
    "season_pts": 1163.0,
    "week_rank": 9,
    "season_rank": 10
@@ -133,7 +133,7 @@
    "away_manager": "Brian Lovrin",
    "home_pts": 65.0,
    "away_pts": 66.0,
-   "home_proj": 74.0,
+   "home_proj": 73.0,
    "away_proj": 72.0
   },
   {
@@ -142,7 +142,7 @@
    "home_manager": "Chris King",
    "away_manager": "Brandon Selvitella",
    "home_pts": 126.0,
-   "away_pts": 112.0,
+   "away_pts": 122.0,
    "home_proj": 131.0,
    "away_proj": 118.0
   }
@@ -181,7 +181,7 @@
     "KC - RB",
     "Final L 10-13 @ Buf",
     12.0,
-    11.0
+    12.0
    ],
    [
     "RB",
@@ -277,9 +277,9 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Mon 5:15 pm @ TB",
-    null,
-    9.0
+    "Q1 13:28, 0-0 @ TB",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -341,9 +341,9 @@
     "W/R/T",
     "Kenny Gainwell",
     "TB - RB",
-    "Mon 5:15 pm vs Car",
-    null,
-    3.0
+    "Q1 13:28, 0-0 vs Car",
+    0.0,
+    null
    ],
    [
     "K",
@@ -415,9 +415,9 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Mon 5:15 pm @ TB",
-    null,
-    5.0
+    "Q1 13:28, 0-0 @ TB",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -505,9 +505,9 @@
     "RB",
     "Bucky Irving",
     "TB - RB",
-    "Mon 5:15 pm vs Car",
-    null,
-    11.0
+    "Q1 13:28, 0-0 vs Car",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -643,9 +643,9 @@
     "TE",
     "Darren Waller",
     "Car - TE",
-    "Mon 5:15 pm @ TB",
-    null,
-    3.0
+    "Q1 13:28, 0-0 @ TB",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -773,9 +773,9 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Mon 5:15 pm vs Car",
-    null,
-    9.0
+    "Q1 13:28, 0-0 vs Car",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -791,9 +791,9 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Mon 5:15 pm vs Car",
-    null,
-    14.0
+    "Q1 12:50, 0-0 vs Car",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -899,7 +899,7 @@
     "Cle - QB",
     "Final L 13-16 vs LV",
     12.0,
-    16.0
+    0.0
    ],
    [
     "QB",
@@ -993,9 +993,9 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Mon 5:15 pm vs Car",
-    null,
-    6.0
+    "Q1 12:50, 0-0 vs Car",
+    10.0,
+    null
    ]
   ],
   "Mooseknuckle's": [
@@ -1051,9 +1051,9 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Mon 5:15 pm @ TB",
-    null,
-    6.0
+    "Q1 12:50, 0-0 @ TB",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -1069,7 +1069,7 @@
     "Chi - TE",
     "Final W 39-35 @ Det",
     0.0,
-    5.0
+    0.0
    ],
    [
     "W/R/T",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-11-30T04:40:09+00:00"
+ "lineups_updated": "2026-12-01T01:20:11+00:00"
 }
