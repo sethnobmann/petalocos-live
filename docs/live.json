@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:10:08+00:00",
+ "updated": "2026-12-01T04:20:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -34,9 +34,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 125.0,
-   "week_proj": 125.0,
-   "season_pts": 1382.0,
+   "week_pts": 126.0,
+   "week_proj": 126.0,
+   "season_pts": 1383.0,
    "week_rank": 4,
    "season_rank": 2
   },
@@ -46,7 +46,7 @@
    "week_pts": 125.0,
    "week_proj": 125.0,
    "season_pts": 1274.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 7
   },
   {
@@ -71,7 +71,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 99.0,
-   "week_proj": 105.0,
+   "week_proj": 99.0,
    "season_pts": 1305.0,
    "week_rank": 8,
    "season_rank": 4
@@ -104,7 +104,7 @@
    "home_pts": 125.0,
    "away_pts": 99.0,
    "home_proj": 125.0,
-   "away_proj": 105.0
+   "away_proj": 99.0
   },
   {
    "home": "FOTY*",
@@ -112,9 +112,9 @@
    "home_manager": "Dave Abramson",
    "away_manager": "Chris Scerri",
    "home_pts": 110.0,
-   "away_pts": 125.0,
+   "away_pts": 126.0,
    "home_proj": 110.0,
-   "away_proj": 125.0
+   "away_proj": 126.0
   },
   {
    "home": "u got pzzzed",
@@ -277,9 +277,9 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q4 1:54, 38-20 @ TB",
+    "Final W 38-20 @ TB",
     39.0,
-    null
+    9.0
    ],
    [
     "RB",
@@ -341,9 +341,9 @@
     "W/R/T",
     "Kenny Gainwell",
     "TB - RB",
-    "Q4 1:54, 20-38 vs Car",
+    "Final L 20-38 vs Car",
     1.0,
-    null
+    3.0
    ],
    [
     "K",
@@ -415,9 +415,9 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Q4 1:43, 38-20 @ TB",
+    "Final W 38-20 @ TB",
     21.0,
-    null
+    5.0
    ],
    [
     "WR",
@@ -505,9 +505,9 @@
     "RB",
     "Bucky Irving",
     "TB - RB",
-    "Q4 1:54, 20-38 vs Car",
+    "Final L 20-38 vs Car",
     25.0,
-    null
+    11.0
    ],
    [
     "WR",
@@ -643,9 +643,9 @@
     "TE",
     "Darren Waller",
     "Car - TE",
-    "Q4 1:36, 38-20 @ TB",
+    "Final W 38-20 @ TB",
     0.0,
-    null
+    3.0
    ],
    [
     "W/R/T",
@@ -773,9 +773,9 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Q4 1:36, 20-38 vs Car",
+    "Final L 20-38 vs Car",
     2.0,
-    null
+    9.0
    ],
    [
     "DEF",
@@ -791,9 +791,9 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Q4 1:54, 20-38 vs Car",
-    12.0,
-    null
+    "Final L 20-38 vs Car",
+    13.0,
+    14.0
    ],
    [
     "QB",
@@ -993,9 +993,9 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q4 1:36, 20-38 vs Car",
+    "Final L 20-38 vs Car",
     4.0,
-    null
+    6.0
    ]
   ],
   "Mooseknuckle's": [
@@ -1051,9 +1051,9 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q4 1:36, 38-20 @ TB",
+    "Final W 38-20 @ TB",
     3.0,
-    null
+    6.0
    ],
    [
     "WR",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-01T04:10:08+00:00"
+ "lineups_updated": "2026-12-01T04:20:12+00:00"
 }
