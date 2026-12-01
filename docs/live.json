@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:50:08+00:00",
+ "updated": "2026-12-01T03:00:27+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 12,
@@ -23,13 +23,22 @@
    "season_rank": 8
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 132.0,
+   "week_proj": 141.0,
+   "season_pts": 1283.0,
+   "week_rank": 3,
+   "season_rank": 5
+  },
+  {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 125.0,
    "week_proj": 125.0,
    "season_pts": 1274.0,
-   "week_rank": 3,
-   "season_rank": 6
+   "week_rank": 4,
+   "season_rank": 7
   },
   {
    "team": "Maverick",
@@ -37,17 +46,8 @@
    "week_pts": 122.0,
    "week_proj": 129.0,
    "season_pts": 1379.0,
-   "week_rank": 4,
-   "season_rank": 2
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 119.0,
-   "week_proj": 125.0,
-   "season_pts": 1270.0,
    "week_rank": 5,
-   "season_rank": 7
+   "season_rank": 2
   },
   {
    "team": "Miwok Indians",
@@ -74,7 +74,7 @@
    "week_proj": 81.0,
    "season_pts": 1277.0,
    "week_rank": 8,
-   "season_rank": 5
+   "season_rank": 6
   },
   {
    "team": "Mooseknuckle's",
@@ -121,9 +121,9 @@
    "away": "Umbertos",
    "home_manager": "Tony Oliverez",
    "away_manager": "Rob Scerri",
-   "home_pts": 119.0,
+   "home_pts": 132.0,
    "away_pts": 159.0,
-   "home_proj": 125.0,
+   "home_proj": 141.0,
    "away_proj": 159.0
   },
   {
@@ -277,7 +277,7 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Half, 17-7 @ TB",
+    "Q3 14:45, 17-14 @ TB",
     12.0,
     null
    ],
@@ -341,7 +341,7 @@
     "W/R/T",
     "Kenny Gainwell",
     "TB - RB",
-    "Half, 7-17 vs Car",
+    "Q3 14:45, 14-17 vs Car",
     0.0,
     null
    ],
@@ -415,7 +415,7 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Half, 17-7 @ TB",
+    "Q3 14:45, 17-14 @ TB",
     7.0,
     null
    ],
@@ -505,8 +505,8 @@
     "RB",
     "Bucky Irving",
     "TB - RB",
-    "Half, 7-17 vs Car",
-    2.0,
+    "Q3 14:45, 14-17 vs Car",
+    15.0,
     null
    ],
    [
@@ -643,7 +643,7 @@
     "TE",
     "Darren Waller",
     "Car - TE",
-    "Half, 17-7 @ TB",
+    "Q3 14:45, 17-14 @ TB",
     0.0,
     null
    ],
@@ -773,8 +773,8 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Half, 7-17 vs Car",
-    1.0,
+    "Q3 14:45, 14-17 vs Car",
+    2.0,
     null
    ],
    [
@@ -791,7 +791,7 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Half, 7-17 vs Car",
+    "Q3 14:45, 14-17 vs Car",
     9.0,
     null
    ],
@@ -993,7 +993,7 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Half, 7-17 vs Car",
+    "Q3 14:45, 14-17 vs Car",
     2.0,
     null
    ]
@@ -1051,7 +1051,7 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Half, 17-7 @ TB",
+    "Q3 14:45, 17-14 @ TB",
     2.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-01T02:50:08+00:00"
+ "lineups_updated": "2026-12-01T03:00:27+00:00"
 }
