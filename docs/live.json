@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:00:08+00:00",
+ "updated": "2026-12-04T04:10:05+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -25,9 +25,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 10.0,
-   "week_proj": 88.0,
-   "season_pts": 1364.0,
+   "week_pts": 11.0,
+   "week_proj": 89.0,
+   "season_pts": 1365.0,
    "week_rank": 3,
    "season_rank": 3
   },
@@ -37,7 +37,7 @@
    "week_pts": 10.0,
    "week_proj": 80.0,
    "season_pts": 1315.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 4
   },
   {
@@ -132,9 +132,9 @@
    "home_manager": "Brandon Selvitella",
    "away_manager": "Dave Abramson",
    "home_pts": 0.0,
-   "away_pts": 10.0,
+   "away_pts": 11.0,
    "home_proj": 97.0,
-   "away_proj": 88.0
+   "away_proj": 89.0
   },
   {
    "home": "Lincoln Hawk",
@@ -187,9 +187,9 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q4 2:00, 10-17 vs KC",
+    "Final L 10-17 vs KC",
     7.0,
-    null
+    8.0
    ],
    [
     "WR",
@@ -227,9 +227,9 @@
     "W/R/T",
     "Emmett Johnson",
     "KC - RB",
-    "Q4 2:00, 17-10 @ LAR",
+    "Final W 17-10 @ LAR",
     1.0,
-    null
+    4.0
    ],
    [
     "W/R/T",
@@ -243,13 +243,13 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Q4 2:00, 17-10 @ LAR",
+    "Final W 17-10 @ LAR",
     10.0,
-    null
+    8.0
    ],
    [
     "DEF",
-    "Eagles",
+    "Philadelphia",
     "Phi - DEF",
     "Sun 1:05 pm @ Ari",
     null,
@@ -269,9 +269,9 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q4 2:00, 10-17 vs KC",
+    "Final L 10-17 vs KC",
     8.0,
-    null
+    12.0
    ],
    [
     "RB",
@@ -293,9 +293,9 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q4 2:00, 10-17 vs KC",
+    "Final L 10-17 vs KC",
     0.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -325,9 +325,9 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q4 2:00, 17-10 @ LAR",
+    "Final W 17-10 @ LAR",
     2.0,
-    null
+    4.0
    ],
    [
     "W/R/T",
@@ -579,9 +579,9 @@
     "QB",
     "Patrick Mahomes",
     "KC - QB",
-    "Q4 2:00, 17-10 @ LAR",
-    8.0,
-    null
+    "Final W 17-10 @ LAR",
+    9.0,
+    16.0
    ],
    [
     "QB",
@@ -627,9 +627,9 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Q4 2:00, 17-10 @ LAR",
+    "Final W 17-10 @ LAR",
     2.0,
-    null
+    5.0
    ],
    [
     "WR",
@@ -779,7 +779,7 @@
    ],
    [
     "DEF",
-    "Broncos",
+    "Denver",
     "Den - DEF",
     "Sun 1:05 pm vs Mia",
     null,
@@ -871,9 +871,9 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q4 2:00, 10-17 vs KC",
+    "Final L 10-17 vs KC",
     1.0,
-    null
+    4.0
    ],
    [
     "K",
@@ -1083,9 +1083,9 @@
     "W/R/T",
     "Kenneth Walker III",
     "KC - RB",
-    "Q4 2:00, 17-10 @ LAR",
+    "Final W 17-10 @ LAR",
     13.0,
-    null
+    9.0
    ],
    [
     "K",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-04T04:00:08+00:00"
+ "lineups_updated": "2026-12-04T04:10:05+00:00"
 }
