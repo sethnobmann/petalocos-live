@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:50:07+00:00",
+ "updated": "2026-12-04T03:00:18+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -187,8 +187,8 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Half, 7-9 vs KC",
-    1.0,
+    "Q3 14:37, 7-9 vs KC",
+    3.0,
     null
    ],
    [
@@ -227,7 +227,7 @@
     "W/R/T",
     "Emmett Johnson",
     "KC - RB",
-    "Half, 9-7 @ LAR",
+    "Q3 14:37, 9-7 @ LAR",
     1.0,
     null
    ],
@@ -243,7 +243,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Half, 9-7 @ LAR",
+    "Q3 14:37, 9-7 @ LAR",
     10.0,
     null
    ],
@@ -269,7 +269,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Half, 7-9 vs KC",
+    "Q3 14:37, 7-9 vs KC",
     7.0,
     null
    ],
@@ -293,7 +293,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Half, 7-9 vs KC",
+    "Q3 14:37, 7-9 vs KC",
     0.0,
     null
    ],
@@ -325,7 +325,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Half, 9-7 @ LAR",
+    "Q3 14:37, 9-7 @ LAR",
     0.0,
     null
    ],
@@ -579,7 +579,7 @@
     "QB",
     "Patrick Mahomes",
     "KC - QB",
-    "Half, 9-7 @ LAR",
+    "Q3 14:53, 9-7 @ LAR",
     4.0,
     null
    ],
@@ -627,7 +627,7 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Half, 9-7 @ LAR",
+    "Q3 14:53, 9-7 @ LAR",
     2.0,
     null
    ],
@@ -871,7 +871,7 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Half, 7-9 vs KC",
+    "Q3 14:53, 7-9 vs KC",
     1.0,
     null
    ],
@@ -1083,7 +1083,7 @@
     "W/R/T",
     "Kenneth Walker III",
     "KC - RB",
-    "Half, 9-7 @ LAR",
+    "Q3 14:15, 9-7 @ LAR",
     1.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-04T02:50:07+00:00"
+ "lineups_updated": "2026-12-04T03:00:18+00:00"
 }
