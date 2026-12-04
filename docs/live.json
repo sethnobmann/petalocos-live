@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:10:05+00:00",
+ "updated": "2026-12-04T04:20:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -62,7 +62,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
-   "week_proj": 101.0,
+   "week_proj": 103.0,
    "season_pts": 1165.0,
    "week_rank": 6,
    "season_rank": 10
@@ -143,7 +143,7 @@
    "away_manager": "Tony Oliverez",
    "home_pts": 0.0,
    "away_pts": 0.0,
-   "home_proj": 101.0,
+   "home_proj": 103.0,
    "away_proj": 115.0
   }
  ],
@@ -249,7 +249,7 @@
    ],
    [
     "DEF",
-    "Philadelphia",
+    "Eagles",
     "Phi - DEF",
     "Sun 1:05 pm @ Ari",
     null,
@@ -755,19 +755,19 @@
    ],
    [
     "W/R/T",
-    "Braelon Allen",
-    "NYJ - RB",
-    "Bye",
-    null,
-    null
-   ],
-   [
-    "W/R/T",
     "Bijan Robinson",
     "Atl - RB",
     "Sun 10:00 am vs Det",
     null,
     12.0
+   ],
+   [
+    "W/R/T",
+    "Tre' Harris",
+    "LAC - WR",
+    "Sun 10:00 am @ TB",
+    null,
+    2.0
    ],
    [
     "K",
@@ -779,7 +779,7 @@
    ],
    [
     "DEF",
-    "Denver",
+    "Broncos",
     "Den - DEF",
     "Sun 1:05 pm vs Mia",
     null,
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-04T04:10:05+00:00"
+ "lineups_updated": "2026-12-04T04:20:09+00:00"
 }
