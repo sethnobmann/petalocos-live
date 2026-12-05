@@ -1,0 +1,1365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#230C10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Eastside">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png?v=3">
+<link rel="icon" type="image/png" href="icon-192.png?v=3">
+<title>Eastside Petalocos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@300;500;600;700&family=Share+Tech+Mono&display=swap">
+<style>
+/* Layout: phone-first single column (max 520px) under a stadium-lights band, with a native-style tab bar pinned to the bottom.
+   Friday Night Lights look, committed single dark theme: navy field, pylon orange accent, amber scoreboard digits. */
+:root {
+  --bg: #230C10;
+  --card: #381319;
+  --card-2: #2D0F14;
+  --led: #1C090C;
+  --bar: rgba(29, 10, 13, 0.94);
+  --line: rgba(163, 169, 179, 0.16);
+  --text: #F2F2F0;
+  --muted: #A3A9B3;
+  --dim: #6E7787;
+  --orange: #F25C2A;
+  --amber: #FFB454;
+  --silver: #C9D2DE;
+  --silver-glow: rgba(201, 210, 222, 0.22);
+  --glow: rgba(255, 180, 84, 0.3);
+  --win: #4CC38A;
+  --loss: #E8615C;
+  --chart: #612B34;
+  --win-glow: rgba(76, 195, 138, 0.3);
+  --loss-glow: rgba(232, 97, 92, 0.3);
+  --me: rgba(242, 92, 42, 0.08);
+  --orange-soft: rgba(242, 92, 42, 0.16);
+  --orange-edge: rgba(242, 92, 42, 0.45);
+  --key: rgba(45, 15, 20, 0.85);
+  --display: "Oswald", "Arial Narrow", Impact, sans-serif;
+  --body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --mono: "Share Tech Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--bg); }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--body); font-size: 15px; line-height: 1.4;
+  margin: 0; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+}
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.gut { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.col { max-width: 520px; margin: 0 auto; }
+
+/* ---------- stadium band ---------- */
+.band {
+  position: relative; overflow: hidden;
+  background:
+    radial-gradient(70% 150% at 6% -55%, rgba(255, 228, 175, 0.45), transparent 62%),
+    radial-gradient(70% 150% at 94% -55%, rgba(255, 228, 175, 0.4), transparent 62%),
+    linear-gradient(180deg, #491A22 0%, #321016 60%, var(--bg) 100%);
+}
+.band::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 28px);
+  -webkit-mask-image: linear-gradient(180deg, #000 20%, transparent 95%); mask-image: linear-gradient(180deg, #000 20%, transparent 95%);
+}
+.band::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; opacity: 0.75;
+  background: linear-gradient(90deg, transparent, var(--orange) 25%, var(--orange) 75%, transparent);
+}
+.bank {
+  position: absolute; top: calc(8px + env(safe-area-inset-top, 0px)); width: 58px; height: 18px; pointer-events: none;
+  background-image: radial-gradient(circle, #FFF6E3 1.3px, transparent 1.9px); background-size: 7px 7px;
+  filter: drop-shadow(0 0 5px rgba(255, 214, 150, 0.95)); opacity: 0.85;
+}
+.bank.l { left: max(12px, env(safe-area-inset-left, 0px)); }
+.bank.r { right: max(12px, env(safe-area-inset-right, 0px)); }
+.band-in { position: relative; padding-block: calc(38px + env(safe-area-inset-top, 0px)) 22px; }
+/* back button: a real pill so it's easy to spot and hit */
+.back {
+  display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px; padding: 7px 14px 7px 9px; text-decoration: none;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18);
+  font: 13px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text);
+}
+.back svg { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--orange); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.back:active { background: rgba(255, 255, 255, 0.14); }
+.hero { display: flex; align-items: center; gap: 14px; }
+.ht { min-width: 0; }
+.crest { width: 58px; height: 58px; flex: none; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55)); }
+.eyebrow { font: 12px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); }
+h1 {
+  margin: 4px 0 0; font: 700 34px/1 var(--display); letter-spacing: 0.02em; text-transform: uppercase;
+  text-wrap: balance; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+.sub { margin-top: 6px; font-size: 14px; color: var(--muted); }
+
+/* ---------- main ---------- */
+main { padding-block: 18px calc(96px + env(safe-area-inset-bottom, 0px)); }
+.stack { display: flex; flex-direction: column; gap: 14px; }
+.h { margin: 6px 2px -4px; font: 12px var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); }
+/* a new section on a long page: big title over a rule */
+.sech { margin: 18px 2px -2px; padding-top: 20px; border-top: 2px solid var(--orange-edge); }
+.sech b { display: block; font: 600 28px/1 var(--display); letter-spacing: 0.03em; text-transform: uppercase; color: var(--text); }
+.sech span { display: block; margin-top: 6px; font: 12px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); }
+.sech.first { margin-top: 2px; padding-top: 0; border-top: 0; }
+.foot { text-align: center; font: 11px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); margin-top: 6px; }
+
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+.seg .chip { padding-block: 10px; }
+.chip {
+  appearance: none; cursor: pointer; border: 1px solid var(--line); background: var(--card-2); color: var(--muted);
+  font: 600 14px var(--body); padding: 8px 15px; border-radius: 999px;
+}
+.chip[aria-pressed="true"] { background: var(--orange); border-color: var(--orange); color: var(--bg); }
+
+.stepper {
+  /* each arrow's button fills its whole half, right up to the label, so a tap anywhere on that side counts */
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; height: 44px;
+  background: var(--card-2); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+}
+.stepper button { height: 100%; min-width: 0; border: 0; background: none; color: var(--amber); font: 400 24px/1 var(--body); cursor: pointer; display: flex; align-items: center; padding: 0 18px; }
+.stepper button:first-child { justify-content: flex-start; }
+.stepper button:last-child { justify-content: flex-end; }
+.stepper button:not(:disabled):active { background: var(--line); }
+.stepper button:disabled { color: var(--dim); opacity: 0.45; cursor: default; }
+.stepper span { text-align: center; font: 15px var(--mono); letter-spacing: 0.16em; padding: 0 4px; pointer-events: none; }
+
+.list { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.row {
+  display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 12px; align-items: start;
+  padding: 12px 14px; text-decoration: none; border-top: 1px solid var(--line);
+}
+.row:first-child, .mu:first-child, .kv:first-child { border-top: 0; }
+a.row:active { background: rgba(255, 255, 255, 0.035); }
+.mid { min-width: 0; }
+.team { font-weight: 700; font-size: 16px; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mgr { margin-top: 2px; font-size: 13px; color: var(--muted); }
+.note { margin-top: 3px; font: 12px var(--mono); color: var(--dim); }
+.right { text-align: right; }
+.pts {
+  font: 21px/1 var(--mono); color: var(--amber); text-shadow: 0 0 14px var(--glow);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.pts small { margin-left: 3px; font-size: 10px; letter-spacing: 0.08em; color: var(--muted); text-shadow: none; }
+.rec { margin-top: 6px; font: 13px var(--mono); white-space: nowrap; }
+.wl { font: 700 24px/1 var(--display); letter-spacing: 0.02em; }
+.w { color: var(--win); } .l { color: var(--loss); } .e { color: var(--muted); }
+
+.badge {
+  width: 40px; height: 44px; border-radius: 7px; background: var(--card-2); border: 1px solid var(--line);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+/* the place reads as a place: "5th" in thin Oswald, suffix raised small */
+.badge b { font: 300 20px/1 var(--display); letter-spacing: 0.01em; white-space: nowrap; }
+.badge b sup { margin-left: 1px; font-size: 10px; font-weight: 300; letter-spacing: 0.04em; vertical-align: 7px; line-height: 0; }
+.badge.gold { background: var(--orange); border-color: var(--orange); color: #fff; }
+.mv { margin-top: 3px; font: 10px/1 var(--mono); font-style: normal; }
+.mv.up { color: var(--win); } .mv.dn { color: var(--loss); } .mv.st { color: var(--dim); }
+.badge.gold .mv { color: #fff; }
+.pcol { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.pcol .pback { font: 10px/1.1 var(--mono); color: var(--dim); white-space: nowrap; text-align: center; }
+.pcol .pback b { font-weight: 400; color: var(--muted); }
+
+.mu {
+  display: grid; grid-template-columns: minmax(0, 1fr) 34px minmax(0, 1fr); column-gap: 10px;
+  padding: 14px; border-top: 1px solid var(--line);
+}
+.mu-side { display: flex; flex-direction: column; min-width: 0; text-decoration: none; }
+.mu-side.r { align-items: flex-end; text-align: right; }
+a.mu-side:active { opacity: 0.8; }
+.mu-side .team { font-size: 15px; white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; text-wrap: balance; }
+.mu-side.lose .team { color: var(--muted); font-weight: 600; }
+.mu-score { margin-top: auto; padding-top: 10px; font: 26px/1 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.mu-side.win .mu-score { color: var(--amber); text-shadow: 0 0 14px var(--glow); }
+.mu-score.w { color: var(--win); } .mu-score.l { color: var(--loss); }
+.mu-res { margin-top: 5px; font: 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.mu-res.w { color: var(--win); } .mu-res.l { color: var(--loss); }
+.mu-vs {
+  align-self: stretch; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  font: 11px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim);
+}
+.mu-vs::before, .mu-vs::after { content: ""; flex: 1; width: 1px; background: var(--line); }
+/* VS as a coin between the two teams, like the H2H tab icon */
+.mu-vs span {
+  display: grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 50%;
+  border: 1.5px solid var(--orange); background: var(--card-2); color: var(--orange);
+  font: 600 13px/1 var(--display); letter-spacing: 0.04em; text-transform: uppercase;
+}
+
+.champ {
+  display: grid; gap: 14px; padding: 16px; border-radius: 12px; border: 1px solid var(--line);
+  background: linear-gradient(180deg, #4C1B23, var(--card));
+}
+.champ .name { font: 700 28px/1.05 var(--display); text-transform: uppercase; letter-spacing: 0.01em; text-decoration: none; }
+.tag {
+  display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 4px; vertical-align: 1px;
+  font: 11px var(--mono); letter-spacing: 0.08em; color: var(--orange); border: 1px solid rgba(242, 92, 42, 0.55);
+}
+/* award pills on a member's season rows: gold cup = league champ, silver medal = H2H champ */
+.yrline { white-space: normal; }
+.award {
+  display: inline-flex; align-items: center; gap: 3px; margin-left: 7px; padding: 1px 7px 1px 5px; border-radius: 999px;
+  font: 11px var(--mono); letter-spacing: 0.08em; vertical-align: 2px; border: 1px solid;
+}
+.award svg { width: 13px; height: 13px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.award.gold { color: var(--amber); border-color: rgba(255, 180, 84, 0.55); }
+.award.silver { color: var(--silver); border-color: rgba(201, 210, 222, 0.5); }
+.leds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.led { background: var(--led); border: 1px solid var(--line); border-radius: 10px; padding: 10px 10px 9px; min-width: 0; }
+.led b { display: block; font: 400 25px/1.1 var(--mono); color: var(--amber); text-shadow: 0 0 14px var(--glow); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.led span { display: block; margin-top: 3px; font: 10px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+
+.kv { display: flex; justify-content: space-between; gap: 14px; align-items: baseline; padding: 11px 14px; border-top: 1px solid var(--line); }
+.kv dt { font: 11px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); flex: none; }
+.kv dd { margin: 0; text-align: right; font-size: 14px; min-width: 0; }
+dl { margin: 0; }
+
+.ticket { grid-template-columns: 62px minmax(0, 1fr) auto; box-shadow: inset 3px 0 0 var(--orange); }
+.yr { font: 700 26px/1 var(--display); padding-top: 3px; letter-spacing: 0.01em; }
+.ticket .team { font-size: 16px; }
+.ticket .right { border-left: 1px dashed var(--line); padding-left: 12px; align-self: stretch; }
+
+/* champions: trophy case, one trophy per title with the year and winning team under it */
+.hnote { margin: -4px 2px 0; font-size: 13px; color: var(--muted); }
+/* the H2H years nobody has on file: a call for help, one chip per missing year */
+.wanted { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; background: var(--orange-soft); border: 1px solid var(--orange-edge); border-radius: 10px; }
+.wanted-h { display: flex; align-items: center; gap: 6px; font: 600 15px/1.1 var(--display); letter-spacing: 0.04em; text-transform: uppercase; }
+.wanted-h svg { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--silver); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.wanted p { margin: 0; font-size: 13px; color: var(--muted); }
+.wyears { display: flex; flex-wrap: wrap; gap: 5px; }
+.wyears span { padding: 1px 7px; border: 1px dashed var(--silver); border-radius: 999px; font: 12px var(--mono); color: var(--text); }
+.ticket.miss .team { font-weight: 600; color: var(--dim); }
+.row.trow { grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; }
+.row.trow .mgr { overflow-wrap: break-word; }
+.tcase { display: flex; gap: 3px; padding: 0 2px 4px; border-bottom: 2px solid var(--orange-edge); }
+.tro { display: flex; flex-direction: column; align-items: center; gap: 1px; width: 21px; }
+.tro svg { width: 21px; height: 21px; fill: none; stroke: var(--amber); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 4px var(--glow)); }
+.tro b { font: 400 10px var(--mono); color: var(--amber); }
+/* H2H is the second-tier title: a silver medal where championships get the gold cup */
+.tcase.s { border-bottom-color: rgba(201, 210, 222, 0.35); }
+.tcase.s .tro svg { stroke: var(--silver); filter: drop-shadow(0 0 3px var(--silver-glow)); }
+.tcase.s .tro b { color: var(--silver); }
+
+.av {
+  width: 40px; height: 40px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  background: var(--card-2); border: 1.5px solid var(--line); font: 600 15px var(--display); letter-spacing: 0.04em;
+}
+.av.gold { border-color: var(--amber); color: var(--amber); }
+.av.big { width: 58px; height: 58px; font-size: 22px; background: var(--led); }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart .c-bar { fill: var(--chart); } .chart .c-title { fill: var(--amber); } .chart .c-last { fill: var(--loss); }
+.chart .c-grid { stroke: var(--line); stroke-width: 1; } .chart .c-none { fill: var(--dim); }
+.chart text { fill: var(--muted); font-family: var(--mono); font-size: 9px; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 8px; font: 11px var(--mono); color: var(--muted); letter-spacing: 0.06em; }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+
+.recs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.rc { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 13px; text-decoration: none; min-width: 0; }
+.rc .k { font: 10px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.rc .v { margin-top: 4px; font: 700 30px/1.05 var(--display); color: var(--amber); }
+.rc .who { margin-top: 3px; font-weight: 600; font-size: 14px; line-height: 1.2; }
+.rc .ctx { margin-top: 2px; font-size: 12px; color: var(--muted); }
+
+.scroll { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tbl th { padding: 10px 14px; text-align: left; font: 400 10px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.tbl td { padding: 10px 14px; border-top: 1px solid var(--line); white-space: nowrap; }
+.tbl .n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.tbl .n.hot { color: var(--amber); }
+.tbl a { text-decoration: none; font-weight: 600; }
+
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pager a, .pager span {
+  display: block; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--card-2);
+  text-decoration: none; font: 13px var(--mono); letter-spacing: 0.1em; color: var(--amber);
+}
+.pager span { color: var(--dim); }
+.pager .nx { text-align: right; }
+
+/* ---------- you card ---------- */
+.you {
+  display: grid; gap: 14px; padding: 16px 16px 4px; border-radius: 14px; border: 1px solid var(--orange-edge);
+  background: radial-gradient(120% 90% at 100% 0%, var(--orange-soft), transparent 55%), linear-gradient(180deg, #4C1B23, var(--card));
+}
+.you-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+/* your place, top right of the card, in the same thin style as the standings boxes */
+.ybadge { width: 58px; height: 58px; flex: none; border-radius: 12px; border-color: var(--orange-edge); background: rgba(35, 12, 16, 0.55); }
+.ybadge b { font-size: 27px; }
+.ybadge b sup { font-size: 12px; vertical-align: 10px; }
+.ybadge i { margin-top: 3px; font: 9px/1 var(--mono); font-style: normal; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); }
+.ybadge.gold i { color: #fff; }
+.you .name { margin-top: 3px; font: 700 27px/1.05 var(--display); text-transform: uppercase; letter-spacing: 0.01em; overflow-wrap: anywhere; }
+.lede { margin-top: 4px; font-size: 14px; color: var(--muted); }
+.led b small { margin-left: 1px; font-size: 14px; }
+.leds.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* member page: the two title counts lead, big, in their trophy colors */
+.certs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.cert { display: block; min-width: 0; padding: 11px 12px 12px; text-decoration: none; color: inherit; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+a.cert:active { border-color: var(--orange-edge); }
+.cert-k { font: 10px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--orange); }
+.cert-vr { margin-top: 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.cert-v { font: 400 28px/1 var(--mono); color: var(--amber); text-shadow: 0 0 14px var(--glow); white-space: nowrap; }
+.cert-v.bad { color: var(--loss); text-shadow: 0 0 12px rgba(255, 107, 107, 0.3); }
+.cert-vr i { font: 9px/1 var(--mono); font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 5px; border: 1.2px solid var(--amber); color: var(--amber); border-radius: 3px; transform: rotate(-5deg); white-space: nowrap; }
+.cert-vr i.bad { border-color: var(--loss); color: var(--loss); }
+.cert-who { margin-top: 6px; font: 600 15px/1.15 var(--display); text-transform: uppercase; letter-spacing: 0.01em; overflow-wrap: anywhere; }
+.cert-ctx { margin-top: 3px; font: 11px var(--mono); color: var(--muted); letter-spacing: 0.02em; }
+.sheet { padding: 14px 16px 16px; border: 1px solid var(--line); border-radius: 12px;
+  background: repeating-linear-gradient(0deg, transparent 0 27px, rgba(163, 169, 179, 0.07) 27px 28px), var(--card); }
+.sheet .stamp { display: flex; justify-content: space-between; align-items: center; gap: 10px; font: 12px var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); }
+.sheet .stamp i { font-style: normal; padding: 2px 8px; border: 1.5px solid var(--loss); color: var(--loss); border-radius: 4px; transform: rotate(-5deg); white-space: nowrap; }
+.sheet .aka { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; }
+.sheet .aka span { font: 500 19px/1.3 var(--display); color: var(--muted); text-decoration: line-through; text-decoration-color: rgba(255, 107, 107, 0.7); text-decoration-thickness: 2px; overflow-wrap: anywhere; }
+.sheet .aka span small { display: inline-block; margin-left: 4px; font: 11px var(--mono); color: var(--dim); text-decoration: none; }
+.sheet .aka em { font: 14px var(--body); font-style: normal; color: var(--muted); }
+.sheet .cur { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.sheet .cur .k { font: 11px var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); white-space: nowrap; }
+.sheet .cur .v { font: 700 28px/1 var(--display); text-transform: uppercase; letter-spacing: 0.01em; text-align: right; overflow-wrap: anywhere; }
+.tts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.tt { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 14px 10px 12px; text-align: center; border-radius: 12px; border: 1px solid; min-width: 0; }
+.tt.pts { border-color: rgba(255, 180, 84, 0.5); background: radial-gradient(110% 80% at 50% 0%, rgba(255, 180, 84, 0.16), transparent 65%), var(--led); }
+.tt.h2h { border-color: rgba(201, 210, 222, 0.42); background: radial-gradient(110% 80% at 50% 0%, rgba(201, 210, 222, 0.11), transparent 65%), var(--led); }
+.tt svg { width: 28px; height: 28px; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.tt.pts svg { stroke: var(--amber); filter: drop-shadow(0 0 6px var(--glow)); }
+.tt.h2h svg { stroke: var(--silver); filter: drop-shadow(0 0 5px var(--silver-glow)); }
+.tt b { margin-top: 2px; font: 400 46px/1 var(--mono); font-variant-numeric: tabular-nums; }
+.tt.pts b { color: var(--amber); text-shadow: 0 0 18px var(--glow); }
+.tt.h2h b { color: var(--silver); text-shadow: 0 0 16px var(--silver-glow); }
+.tt span { font: 12px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); }
+.tt i { font: 12px var(--mono); font-style: normal; letter-spacing: 0.04em; color: var(--muted); overflow-wrap: anywhere; }
+.leds.four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.leds.four .led { padding: 9px 7px 8px; }
+.leds.four .led b { font-size: 22px; }
+.leds.four .led b small { font-size: 12px; }
+.leds.four .led span { letter-spacing: 0.06em; }
+.led b.w { color: var(--win); text-shadow: 0 0 14px var(--win-glow); }
+.led b.l { color: var(--loss); text-shadow: 0 0 14px var(--loss-glow); }
+.led em { font-style: normal; } .led em.up { color: var(--win); } .led em.dn { color: var(--loss); }
+.you .led { text-align: center; }
+/* the matchup gets its own section under the tiles, split off by an orange rule like the Champions page */
+.yrows { margin: 4px -16px 0; border-top: 2px solid var(--orange-edge); }
+.yrows:empty { display: none; }
+.yrows > :first-child { border-top: 0; }
+.yrow {
+  display: grid; grid-template-columns: 62px minmax(0, 1fr) auto 10px; gap: 10px; align-items: center;
+  width: 100%; padding: 11px 16px; border: 0; border-top: 1px dashed var(--line); background: none;
+  color: inherit; font: inherit; text-align: left; text-decoration: none;
+}
+a.yrow, button.yrow { cursor: pointer; }
+a.yrow:active, button.yrow:active { background: rgba(255, 255, 255, 0.035); }
+.yk { font: 10px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.ym { min-width: 0; font-weight: 600; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ym small { display: block; margin-top: 2px; font-weight: 400; font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+.yv { font: 13px var(--mono); color: var(--muted); white-space: nowrap; }
+.yv.w { color: var(--win); } .yv.l { color: var(--loss); }
+.chev { color: var(--amber); font-size: 18px; line-height: 1; }
+.row.me, .mu.me { background: var(--me); box-shadow: inset 3px 0 0 var(--orange); }
+.foot .out {
+  margin-top: 6px; padding: 6px; border: 0; background: none; cursor: pointer; color: var(--muted);
+  font: inherit; letter-spacing: inherit; text-transform: inherit; text-decoration: underline; text-underline-offset: 3px;
+}
+
+/* starters, laid out like Yahoo's lineup so it reads familiar: slot pill in that position's color,
+   short uppercase name, position · NFL team, the game, and points on the right
+   (gray = projection until the player's game starts, like Yahoo) */
+.lu { --qb: #6AA6FF; --rb: #4FCFA6; --wr: #F4934A; --te: #F07AB6; --flex: #E8EAED; --k: #B896FF; --def: #CDB48A; }
+.row.lrow { grid-template-columns: 38px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 14px; }
+.ppill {
+  width: 38px; height: 52px; display: grid; place-items: center; border-radius: 19px;
+  border: 2px solid var(--pc); color: var(--pc); font: 700 12px/1 var(--body); letter-spacing: 0.02em;
+}
+.pname { font: 600 19px/1.1 var(--display); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pmeta { margin-top: 2px; font-size: 15px; line-height: 1.25; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pmeta b { font-weight: 600; color: var(--pc); }
+.pgame { font-size: 14px; line-height: 1.25; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lpts { font: 600 25px/1 var(--display); color: var(--text); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.lpts.wait { color: var(--dim); }
+.lpts.live { color: var(--amber); }
+.lsub { margin-top: 4px; font: 11px var(--mono); color: var(--dim); text-align: right; white-space: nowrap; }
+.lsub.live { color: var(--amber); }
+/* a player whose game is on: orange edge, soft glow, and a bar for how much of the game is gone */
+.row.lrow.on { box-shadow: inset 3px 0 0 var(--orange); background: linear-gradient(90deg, rgba(242, 92, 42, 0.10), transparent 55%); }
+.gbar { margin-top: 6px; max-width: 150px; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.1); overflow: hidden; }
+.gbar i { display: block; height: 100%; background: var(--orange); }
+.morelink {
+  display: block; padding: 10px 14px; text-align: center; text-decoration: none;
+  font: 12px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--amber);
+}
+.rec.wk { color: var(--text); }
+.rec.wk span { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+/* Home live standings: season total and this week's points a notch bigger */
+.sbig .pts { font-size: 24px; }
+.sbig .rec.wk { margin-top: 7px; font-size: 15px; }
+.sbig .rec.wk span { font-size: 11px; }
+.ylive { padding: 10px 16px 11px; border-top: 1px dashed var(--line); }
+.ylive-h { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 7px; }
+.ylive .mu { padding: 0; border-top: 0; grid-template-columns: minmax(0, 1fr) 34px minmax(0, 1fr); }
+.ylive .mu-side .team { font-size: 14px; }
+.ylive .mgr { margin-top: 1px; font-size: 12px; }
+.ylive .mu-score { padding-top: 6px; font-size: 32px; }
+.ylive .mu-res { margin-top: 4px; font-size: 11px; }
+.ylive .mu-vs { gap: 4px; }
+.ylive .wp { margin-top: 9px; }
+.ylive .wp-bar { height: 6px; }
+.ylive .wp-l { margin-top: 5px; font-size: 10px; }
+.livetag { font-weight: 400; color: var(--loss); }
+.h .asof { color: var(--muted); letter-spacing: 0.08em; }
+.livetag::before {
+  content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%;
+  background: currentColor; vertical-align: 1px; animation: blink 1.4s ease-in-out infinite;
+}
+@keyframes blink { 50% { opacity: 0.25; } }
+.wp { margin-top: 12px; }
+.wp-bar { height: 8px; border-radius: 4px; background: var(--chart); overflow: hidden; }
+.wp-bar i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--orange), var(--amber)); }
+.wp-l { display: flex; justify-content: space-between; gap: 10px; margin-top: 6px; font: 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.wp-l b { font-weight: 400; color: var(--amber); }
+.wp-l span:last-child b { color: var(--text); }
+@media (prefers-reduced-motion: reduce) { .livetag::before { animation: none; } }
+
+/* ---------- pick your name ---------- */
+.gate::after { display: none; }
+.gate-in { position: relative; padding-block: calc(40px + env(safe-area-inset-top, 0px)) 32px; }
+.gate-col { max-width: 420px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.crest.big { width: 72px; height: 72px; margin-bottom: 12px; }
+.gate h1 { font-size: 40px; }
+.gate-ask { margin: 18px 0 12px; font-size: 15px; color: var(--muted); }
+.list.who { width: 100%; text-align: left; }
+.row.whorow {
+  width: 100%; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center;
+  background: none; border: 0; border-top: 1px solid var(--line); color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.row.whorow:first-child { border-top: 0; }
+.row.whorow:active { background: rgba(255, 255, 255, 0.035); }
+
+/* ---------- tab bar ---------- */
+.tabbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--bar);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px));
+}
+.tabbar .col { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.tab {
+  display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 9px 0 8px; text-decoration: none;
+  color: var(--dim); font: 600 10px var(--body); letter-spacing: 0.04em; text-transform: uppercase;
+}
+.row.srow { grid-template-columns: 52px minmax(0, 1fr) auto; align-items: center; }
+
+/* ---------- playoff draw ---------- */
+.bracket { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.9fr); column-gap: 14px; row-gap: 4px; }
+.rh { font: 10px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.rnd { position: relative; display: flex; flex-direction: column; justify-content: space-around; min-width: 0; }
+.rnd.r3 { justify-content: center; }
+.bg { position: relative; margin: 8px 0; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.bg .slot + .slot { border-top: 1px solid var(--line); }
+.bg.fin { border-color: var(--orange-edge); }
+.r1 .bg::after, .r2 .bg::after { content: ""; position: absolute; left: 100%; top: 50%; width: 14px; border-top: 1.5px dashed var(--line); }
+.r2 .bg::after { width: 7px; border-top-style: solid; }
+.r2::after { content: ""; position: absolute; right: -7px; top: 25%; bottom: 25%; border-right: 1.5px solid var(--line); }
+.r3 .bg::before { content: ""; position: absolute; right: 100%; top: 50%; width: 7px; border-top: 1.5px solid var(--line); }
+.slot { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 6px; align-items: center; min-width: 0; padding: 7px 7px; }
+.slot b {
+  width: 18px; height: 18px; display: grid; place-items: center; border-radius: 4px;
+  background: var(--card-2); border: 1px solid var(--line); font: 600 11px var(--display);
+}
+.slot b.gold { background: var(--orange); border-color: var(--orange); color: var(--bg); }
+.slot span { min-width: 0; }
+.slot strong { display: block; font-size: 13px; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.slot small { display: block; font-size: 10px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.slot.tbd em { font-style: normal; font-size: 11px; color: var(--dim); }
+.slot.tbd b { border-style: dashed; background: none; }
+.slot.me { background: var(--me); box-shadow: inset 3px 0 0 var(--orange); }
+.fin-h {
+  display: flex; align-items: center; gap: 5px; padding: 6px 7px; border-bottom: 1px solid var(--line);
+  font: 10px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--amber);
+}
+.fin-h svg { width: 15px; height: 15px; flex: none; fill: none; stroke: var(--silver); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tab svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tab svg text { stroke: none; fill: currentColor; font: 700 8.5px var(--body); letter-spacing: 0.02em; }
+.tab[aria-current="page"] { color: var(--orange); }
+
+@media (max-width: 360px) {
+  h1 { font-size: 29px; }
+  .led b { font-size: 21px; }
+}
+
+/* H2H standings while a week is live: the record if every game goes the way the odds say.
+   Dashed = not final. Three lines that match left to right: team | labels, manager | records, opponent | odds. */
+.badge.proj { border-style: dashed; }
+.badge.proj.gold { background: transparent; color: var(--orange); border-color: var(--orange); }
+.row.hrow { padding-block: 10px; row-gap: 3px; align-items: center; }
+.row.hrow .pcol { grid-row: 1 / span 3; align-self: start; }
+.hrow .c2 { grid-column: 2; min-width: 0; }
+.hrow .mgr { margin-top: 0; }
+.vsl { font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vsl b { font-weight: 600; color: var(--text); }
+.vsl .sc { margin-left: 8px; font: 13px var(--mono); color: var(--dim); }
+/* right side: the record now, then one dashed box (not final) with the projected record and the odds.
+   Fixed widths so every row's box lines up. */
+.hx { grid-column: 3; grid-row: 1 / span 3; align-self: center; display: flex; align-items: center; gap: 8px; }
+.hx-now { width: 38px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.hx-now small, .hx-box small { font: 9px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); }
+.hx-now b, .hx-box b { font: 700 21px/1 var(--display); letter-spacing: 0.02em; white-space: nowrap; }
+.hx-box { box-sizing: border-box; width: 68px; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px 7px; border: 1.5px dashed currentColor; border-radius: 9px; }
+.hx-box em { font: 600 13px/1 var(--display); font-style: normal; letter-spacing: 0.03em; white-space: nowrap; }
+.hx-box em i { margin-left: 3px; font: 9px var(--mono); font-style: normal; letter-spacing: 0.06em; color: var(--dim); }
+
+/* refresh button (admins only for now): at the right of the page title, with how fresh the live scores are under it */
+.rfr {
+  flex: none; margin-left: auto; align-self: center; display: flex; flex-direction: column; align-items: center; gap: 5px;
+  padding: 0; border: 0; background: none; cursor: pointer; color: var(--muted);
+  font: 10px/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap;
+}
+.rfr i { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); }
+.rfr svg { width: 19px; height: 19px; fill: none; stroke: var(--orange); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.rfr:active i { background: rgba(255, 255, 255, 0.16); }
+.rfr.spin svg { animation: rfr 0.8s linear infinite; }
+@keyframes rfr { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .rfr.spin svg { animation-duration: 2s; } }
+/* a short note after a refresh, just above the tab bar */
+.toast {
+  position: fixed; left: 50%; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 30;
+  padding: 9px 15px; border-radius: 999px; background: var(--card); border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); font: 12px var(--mono); letter-spacing: 0.06em; color: var(--text); white-space: nowrap;
+}
+</style>
+
+</head>
+<body>
+<header class="band" id="band"></header>
+<section class="band gate" id="gate" aria-label="Sign in" hidden></section>
+<main class="gut"><div class="col stack" id="main"></div></main>
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+  <div class="col">
+    <a class="tab" href="#home" data-tab="home"><svg viewBox="0 0 24 24"><path d="M12 21v-8M5.5 13h13M5.5 13V3.5M18.5 13V3.5"/></svg>Home</a>
+    <a class="tab" href="#h2h" data-tab="h2h"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><text x="12" y="15" text-anchor="middle">VS</text></svg>H2H</a>
+    <a class="tab" href="#champions" data-tab="champions"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5.5a2.5 2.5 0 0 0 2.6 4M16 6h2.5a2.5 2.5 0 0 1-2.6 4M12 13v4M9 21h6M10 17h4v4h-4z"/></svg>Champions</a>
+    <a class="tab" href="#members" data-tab="members"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2"/><circle cx="17" cy="9" r="2.5"/><path d="M15.6 14.3c2.4-.3 4.3 1.3 4.9 4.4"/></svg>Members</a>
+    <a class="tab" href="#records" data-tab="records"><svg viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7.5h6"/></svg>Records</a>
+  </div>
+</nav>
+
+<script>
+const D = {"seasons":[{"y":2007,"n":10,"champ":{"mgr":"Eddy","team":"CoBoyZ","pts":1884},"run":{"mgr":"Rafael","team":"Da Bears","pts":1836},"last":{"mgr":"Jerre Hernandez","team":"Poor Meee","pts":1295},"nth":1,"margin":48,"avg":1600.0,"h2h":null,"double":false,"rows":[[1,"CoBoyZ","Eddy",1884],[2,"Da Bears","Rafael",1836],[3,"FLAWLESS","Tony Oliverez",1820],[4,"Chuparoba","Rob Scerri",1657],[5,"Ryan","CJ Nelson",1566],[6,"THE FANGULOS","Frank Ciarabellini",1533],[7,"mindthisbitch","Seth Nobmann",1498],[8,"Christ","Chris Scerri",1479],[9,"Lincoln Hawk","Brandon Martinez",1432],[10,"Poor Meee","Jerre Hernandez",1295]]},{"y":2008,"n":10,"champ":{"mgr":"Rob Scerri","team":"Bertobulge","pts":1832},"run":{"mgr":"Chris Scerri","team":"Christ","pts":1661},"last":{"mgr":"Omar","team":"FOOTBALLS DEEP","pts":1224},"nth":1,"margin":171,"avg":1541.9,"h2h":null,"double":false,"rows":[[1,"Bertobulge","Rob Scerri",1832],[2,"Christ","Chris Scerri",1661],[3,"Ryan","CJ Nelson",1659],[4,"FLAWLESS","Tony Oliverez",1579],[5,"Da Bears","Rafael",1551],[6,"FsT1neRR","Eddy",1549],[7,"dontmindme","Seth Nobmann",1532],[8,"THE FANGULOS","Frank Ciarabellini",1528],[9,"I'm_So_HooD","Jerre Hernandez",1304],[10,"FOOTBALLS DEEP","Omar",1224]]},{"y":2009,"n":10,"champ":{"mgr":"CJ Nelson","team":"Ryan","pts":1891},"run":{"mgr":"Omar","team":"Footballs Deep","pts":1802},"last":{"mgr":"Eddy","team":"Fast1ne","pts":1513},"nth":1,"margin":89,"avg":1671.7,"h2h":null,"double":false,"rows":[[1,"Ryan","CJ Nelson",1891],[2,"Footballs Deep","Omar",1802],[3,"FLAWLESS","Tony Oliverez",1770],[4,"Bertobulge","Rob Scerri",1679],[5,"The Filthy Few","Jerre Hernandez",1648],[6,"Christ","Chris Scerri",1622],[7,"III","Seth Nobmann",1617],[8,"Da Bears","Rafael",1607],[9,"THE FANGULOS","Frank Ciarabellini",1568],[10,"Fast1ne","Eddy",1513]]},{"y":2010,"n":10,"champ":{"mgr":"Frank Ciarabellini","team":"AMERICAS TEAM","pts":1811},"run":{"mgr":"Omar","team":"Footballs Deep","pts":1803},"last":{"mgr":"Eddy","team":"Fast1nE","pts":1490},"nth":1,"margin":8,"avg":1676.1,"h2h":null,"double":false,"rows":[[1,"AMERICAS TEAM","Frank Ciarabellini",1811],[2,"Footballs Deep","Omar",1803],[3,"Bertobulge","Rob Scerri",1791],[4,"FLAWLESS","Tony Oliverez",1775],[5,"Christ","Chris Scerri",1766],[6,"The Filthy Few","Jerre Hernandez",1610],[7,"King of Petaluma","Ryan",1584],[8,"dontmindme","Seth Nobmann",1576],[9,"Da Bears","Rafael",1555],[10,"Fast1nE","Eddy",1490]]},{"y":2011,"n":10,"champ":{"mgr":"Eddy","team":"Fast1nE","pts":1930},"run":{"mgr":"Ryan","team":"King of Petaluma","pts":1919},"last":{"mgr":"Jerre Hernandez","team":"The Filthy Few","pts":1438},"nth":2,"margin":11,"avg":1725.6,"h2h":null,"double":false,"rows":[[1,"Fast1nE","Eddy",1930],[2,"King of Petaluma","Ryan",1919],[3,"Bertobulge","Rob Scerri",1915],[4,"AMERICAS TEAM","Frank Ciarabellini",1905],[5,"FLAWLESS","Tony Oliverez",1843],[6,"C-Murder","Chris Scerri",1767],[7,"Footballs Deep","Omar",1548],[8,"theWONderlic13","Seth Nobmann",1527],[9,"Spider707","Speedy",1464],[10,"The Filthy Few","Jerre Hernandez",1438]]},{"y":2012,"n":10,"champ":{"mgr":"Frank Ciarabellini","team":"AMERICAS TEAM","pts":2000},"run":{"mgr":"Jerre Hernandez","team":"I SHOOT ROPES","pts":1973},"last":{"mgr":"Tony Oliverez","team":"FLAWLESS","pts":1580},"nth":2,"margin":27,"avg":1759.6,"h2h":null,"double":false,"rows":[[1,"AMERICAS TEAM","Frank Ciarabellini",2000],[2,"I SHOOT ROPES","Jerre Hernandez",1973],[3,"King of Petaluma","Ryan",1865],[4,"Spider707","Speedy",1756],[5,"C-Murder","Chris Scerri",1734],[6,"Fast1nE","Eddy",1704],[7,"bertobulge","Rob Scerri",1674],[8,"Footballs Deep","Omar",1670],[9,"dontmindme","Seth Nobmann",1640],[10,"FLAWLESS","Tony Oliverez",1580]]},{"y":2013,"n":10,"champ":{"mgr":"Rob Scerri","team":"bertobulge","pts":2111},"run":{"mgr":"Omar","team":"Pryor Offenses","pts":2101},"last":{"mgr":"Seth Nobmann","team":"dontmindme","pts":1555},"nth":2,"margin":10,"avg":1787.5,"h2h":"Rob Scerri","double":true,"rows":[[1,"bertobulge","Rob Scerri",2111],[2,"Pryor Offenses","Omar",2101],[3,"Maverick","Chris Scerri",1817],[4,"AMERICAS TEAM","Frank Ciarabellini",1811],[5,"Spider707","Speedy",1756],[6,"Eyetalian","Danny",1753],[7,"I SHOOT ROPES","Jerre Hernandez",1741],[8,"Fast1nE","Eddy",1638],[9,"FLAWLESS","Tony Oliverez",1592],[10,"dontmindme","Seth Nobmann",1555]]},{"y":2014,"n":10,"champ":{"mgr":"Billy","team":"Mcnastyfast","pts":1942},"run":{"mgr":"Speedy","team":"Spider707","pts":1937},"last":{"mgr":"Danny","team":"Hey Bro","pts":1249},"nth":1,"margin":5,"avg":1747.6,"h2h":"Chris Scerri & Jerre Hernandez","double":false,"rows":[[1,"Mcnastyfast","Billy",1942],[2,"Spider707","Speedy",1937],[3,"King Ding-A-Ling","Jerre Hernandez",1850],[4,"Maverick","Chris Scerri",1850],[5,"bertobulge","Rob Scerri",1805],[6,"AMERICAS TEAM","Frank Ciarabellini",1779],[7,"FootBalls Deep","Omar",1770],[8,"dontmindme","Seth Nobmann",1674],[9,"Fast1nE","Eddy",1620],[10,"Hey Bro","Danny",1249]]},{"y":2015,"n":10,"champ":{"mgr":"Chris Scerri","team":"Maverick","pts":2801},"run":{"mgr":"Omar","team":"FootBalls Deep","pts":2798},"last":{"mgr":"Rob Scerri","team":"bertobulge","pts":2028},"nth":1,"margin":3,"avg":2421.1,"h2h":"Chris Scerri","double":true,"rows":[[1,"Maverick","Chris Scerri",2801],[2,"FootBalls Deep","Omar",2798],[3,"Fast1nE","Eddy",2786],[4,"AMERICAS TEAM","Frank Ciarabellini",2666],[5,"dontmindme","Seth Nobmann",2436],[6,"King Ding-A-Ling","Jerre Hernandez",2288],[7,"Mcnastyfasty","Billy",2146],[8,"Spider707","Speedy",2144],[9,"El Jefe","Danny",2118],[10,"bertobulge","Rob Scerri",2028]]},{"y":2016,"n":10,"champ":{"mgr":"Eddy","team":"Fast1nE","pts":2614},"run":{"mgr":"Jerre Hernandez","team":"King Ding-A-Ling","pts":2460},"last":{"mgr":"Danny","team":"El Jefe","pts":2146},"nth":3,"margin":154,"avg":2364.4,"h2h":"Eddy","double":true,"rows":[[1,"Fast1nE","Eddy",2614],[2,"King Ding-A-Ling","Jerre Hernandez",2460],[3,"dontmindme","Seth Nobmann",2459],[4,"FootBalls Deep","Omar",2389],[5,"bertobulge","Rob Scerri",2367],[6,"America's Team","Frank Ciarabellini",2351],[7,"Maverick","Chris Scerri",2318],[8,"Spider707","Speedy",2311],[9,"Mcnastyfasty","Billy",2229],[10,"El Jefe","Danny",2146]]},{"y":2017,"n":10,"champ":{"mgr":"Frank Ciarabellini","team":"America's Team","pts":2511},"run":{"mgr":"Eddy","team":"Fast1nE","pts":2420},"last":{"mgr":"Billy","team":"Mcnastyfasty","pts":1917},"nth":3,"margin":91,"avg":2192.8,"h2h":"Jerre Hernandez","double":false,"rows":[[1,"America's Team","Frank Ciarabellini",2511],[2,"Fast1nE","Eddy",2420],[3,"King Ding-A-Ling","Jerre Hernandez",2354],[4,"FootBalls Deep","Omar",2273],[5,"Maverick","Chris Scerri",2242],[6,"El Jefe","Danny",2156],[7,"Spider707","Speedy",2095],[8,"bertobulge","Rob Scerri",2017],[9,"dontmindme","Seth Nobmann",1943],[10,"Mcnastyfasty","Billy",1917]]},{"y":2018,"n":10,"champ":{"mgr":"Chris Scerri","team":"Maverick","pts":2828},"run":{"mgr":"Billy","team":"Mcnastyfasty","pts":2786},"last":{"mgr":"Jerre Hernandez","team":"King Ding-A-Ling","pts":2299},"nth":2,"margin":42,"avg":2466.8,"h2h":null,"double":false,"rows":[[1,"Maverick","Chris Scerri",2828],[2,"Mcnastyfasty","Billy",2786],[3,"bertobulge","Rob Scerri",2465],[4,"dontmindme","Seth Nobmann",2436],[5,"Spider707","Speedy",2428],[6,"Fast1nE","Eddy",2395],[7,"FootBalls Deep","Omar",2365],[8,"America's Team","Frank Ciarabellini",2353],[9,"El Jefe","Danny",2313],[10,"King Ding-A-Ling","Jerre Hernandez",2299]]},{"y":2019,"n":10,"champ":{"mgr":"Eddy","team":"Fast1nE","pts":2612},"run":{"mgr":"Rob Scerri","team":"bertobulge","pts":2607},"last":{"mgr":"Billy","team":"Mcnastyfasty","pts":2160},"nth":4,"margin":5,"avg":2397.4,"h2h":null,"double":false,"rows":[[1,"Fast1nE","Eddy",2612],[2,"bertobulge","Rob Scerri",2607],[3,"dontmindme","Seth Nobmann",2578],[4,"America's Team","Frank Ciarabellini",2518],[5,"FootBalls Deep","Omar",2371],[6,"Spider707","Speedy",2370],[7,"Maverick","Chris Scerri",2358],[8,"El Jefe","Danny",2218],[9,"Black Sheep","Jerre Hernandez",2182],[10,"Mcnastyfasty","Billy",2160]]},{"y":2020,"n":10,"champ":{"mgr":"Frank Ciarabellini","team":"America's Team","pts":2713},"run":{"mgr":"Speedy","team":"Spider707","pts":2541},"last":{"mgr":"Seth Nobmann","team":"dontmindme","pts":2087},"nth":4,"margin":172,"avg":2350.5,"h2h":null,"double":false,"rows":[[1,"America's Team","Frank Ciarabellini",2713],[2,"Spider707","Speedy",2541],[3,"bertobulge","Rob Scerri",2523],[4,"Maverick","Chris Scerri",2496],[5,"FootBalls Deep","Omar",2391],[6,"Mcnastyfasty","Billy",2344],[7,"El Jefe","Danny",2187],[8,"Black Sheep","Jerre Hernandez",2126],[9,"Fast1nE","Eddy",2097],[10,"dontmindme","Seth Nobmann",2087]]},{"y":2021,"n":10,"champ":{"mgr":"Chris Scerri","team":"Maverick","pts":2677},"run":{"mgr":"Billy","team":"Mcnastyfasty","pts":2459},"last":{"mgr":"Danny","team":"El Jefe","pts":2175},"nth":3,"margin":218,"avg":2343.9,"h2h":null,"double":false,"rows":[[1,"Maverick","Chris Scerri",2677],[2,"Mcnastyfasty","Billy",2459],[3,"King Ding-A-Ling","Jerre Hernandez",2430],[4,"America's Team","Frank Ciarabellini",2417],[5,"Spider707","Speedy",2359],[6,"bertobulge","Rob Scerri",2297],[7,"dontmindme","Seth Nobmann",2261],[8,"FootBalls Deep","Omar",2184],[9,"Fast1nE","Eddy",2180],[10,"El Jefe","Danny",2175]]},{"y":2022,"n":10,"champ":{"mgr":"Chris Scerri","team":"Maverick","pts":2523},"run":{"mgr":"Seth Nobmann","team":"dontmindme","pts":2381},"last":{"mgr":"Frank Ciarabellini","team":"America's Team","pts":1915},"nth":4,"margin":142,"avg":2272.3,"h2h":null,"double":false,"rows":[[1,"Maverick","Chris Scerri",2523],[2,"dontmindme","Seth Nobmann",2381],[3,"Fast1nE","Eddy",2367],[4,"Spider707","Speedy",2345],[5,"King Ding-A-Ling","Jerre Hernandez",2313],[6,"bertobulge","Rob Scerri",2312],[7,"El Jefe","Danny",2258],[8,"FootBalls Deep","Omar",2184],[9,"Mcnastyfasty","Billy",2125],[10,"America's Team","Frank Ciarabellini",1915]]},{"y":2023,"n":10,"champ":{"mgr":"Seth Nobmann","team":"dontmindme","pts":2513},"run":{"mgr":"Frank Ciarabellini","team":"America's Team","pts":2492},"last":{"mgr":"Rob Scerri","team":"bertobulge","pts":2116},"nth":1,"margin":21,"avg":2361.7,"h2h":null,"double":false,"rows":[[1,"dontmindme","Seth Nobmann",2513],[2,"America's Team","Frank Ciarabellini",2492],[3,"King Ding-A-Ling","Jerre Hernandez",2482],[4,"El Jefe","Danny",2388],[5,"Maverick","Chris Scerri",2387],[6,"Mcnastyfasty","Billy",2353],[7,"Spider707","Speedy",2344],[8,"Fast1nE","Eddy",2285],[9,"FootBalls Deep","Omar",2257],[10,"bertobulge","Rob Scerri",2116]]},{"y":2024,"n":10,"champ":{"mgr":"Speedy","team":"Spider707","pts":2691},"run":{"mgr":"Danny","team":"El Jefe","pts":2574},"last":{"mgr":"Seth Nobmann","team":"dontmindme","pts":2053},"nth":1,"margin":117,"avg":2372.1,"h2h":null,"double":false,"rows":[[1,"Spider707","Speedy",2691],[2,"El Jefe","Danny",2574],[3,"Fast1nE","Eddy",2502],[4,"America's Team","Frank Ciarabellini",2382],[5,"bertobulge","Rob Scerri",2376],[6,"FootBalls Deep","Omar",2372],[7,"Mcnastyfasty","Billy",2343],[8,"King Ding-A-Ling","Jerre Hernandez",2263],[9,"Maverick","Chris Scerri",2165],[10,"dontmindme","Seth Nobmann",2053]]},{"y":2025,"n":10,"champ":{"mgr":"Billy","team":"Mcnastyfasty","pts":2653},"run":{"mgr":"Eddy","team":"Fast1nE","pts":2600},"last":{"mgr":"Danny","team":"El Jefe","pts":1989},"nth":2,"margin":53,"avg":2297.7,"h2h":"Billy","double":true,"rows":[[1,"Mcnastyfasty","Billy",2653],[2,"Fast1nE","Eddy",2600],[3,"Maverick","Chris Scerri",2440],[4,"Spider707","Speedy",2319],[5,"OneOmar","Omar",2264],[6,"dontmindme","Seth Nobmann",2248],[7,"bertobulge","Rob Scerri",2226],[8,"King Ding-A-Ling","Jerre Hernandez",2164],[9,"America's Team","Frank Ciarabellini",2074],[10,"El Jefe","Danny",1989]]}],"members":[{"name":"Eddy","slug":"eddy","short":"Eddy","ini":"ED","active":true,"status":"Active","teams":"CoBoyZ → FsT1neRR → Fast1ne","since":2007,"seasons":19,"titles":[2007,2011,2016,2019],"h2h":[2016],"seconds":2,"top3":9,"lasts":2,"avg":5.2,"career":40186,"best":{"y":2015,"pts":2786,"team":"Fast1nE"},"worst":{"y":2010,"pts":1490,"team":"Fast1nE"},"fin":[[2007,1,10,"CoBoyZ",1884],[2008,6,10,"FsT1neRR",1549],[2009,10,10,"Fast1ne",1513],[2010,10,10,"Fast1nE",1490],[2011,1,10,"Fast1nE",1930],[2012,6,10,"Fast1nE",1704],[2013,8,10,"Fast1nE",1638],[2014,9,10,"Fast1nE",1620],[2015,3,10,"Fast1nE",2786],[2016,1,10,"Fast1nE",2614],[2017,2,10,"Fast1nE",2420],[2018,6,10,"Fast1nE",2395],[2019,1,10,"Fast1nE",2612],[2020,9,10,"Fast1nE",2097],[2021,9,10,"Fast1nE",2180],[2022,3,10,"Fast1nE",2367],[2023,8,10,"Fast1nE",2285],[2024,3,10,"Fast1nE",2502],[2025,2,10,"Fast1nE",2600]],"now":{"team":"Fast1nE","place":10,"pts":1331,"w":3,"l":9,"t":0}},{"name":"Rafael","slug":"rafael","short":"Rafael","ini":"RA","active":false,"status":"Former · 2007–2010","teams":"Da Bears","since":2007,"seasons":4,"titles":[],"h2h":[],"seconds":1,"top3":1,"lasts":0,"avg":6.0,"career":6549,"best":{"y":2007,"pts":1836,"team":"Da Bears"},"worst":{"y":2008,"pts":1551,"team":"Da Bears"},"fin":[[2007,2,10,"Da Bears",1836],[2008,5,10,"Da Bears",1551],[2009,8,10,"Da Bears",1607],[2010,9,10,"Da Bears",1555]],"now":null},{"name":"Tony Oliverez","slug":"tony-oliverez","short":"Tony","ini":"TO","active":false,"status":"Former · 2007–2013","teams":"FLAWLESS","since":2007,"seasons":7,"titles":[],"h2h":[],"seconds":0,"top3":2,"lasts":1,"avg":5.4,"career":11959,"best":{"y":2011,"pts":1843,"team":"FLAWLESS"},"worst":{"y":2008,"pts":1579,"team":"FLAWLESS"},"fin":[[2007,3,10,"FLAWLESS",1820],[2008,4,10,"FLAWLESS",1579],[2009,3,10,"FLAWLESS",1770],[2010,4,10,"FLAWLESS",1775],[2011,5,10,"FLAWLESS",1843],[2012,10,10,"FLAWLESS",1580],[2013,9,10,"FLAWLESS",1592]],"now":null},{"name":"Rob Scerri","slug":"rob-scerri","short":"Rob","ini":"RS","active":true,"status":"Commissioner","teams":"Chuparoba → Bertobulge","since":2007,"seasons":19,"titles":[2008,2013],"h2h":[2013],"seconds":1,"top3":7,"lasts":2,"avg":4.9,"career":39798,"best":{"y":2019,"pts":2607,"team":"bertobulge"},"worst":{"y":2007,"pts":1657,"team":"Chuparoba"},"fin":[[2007,4,10,"Chuparoba",1657],[2008,1,10,"Bertobulge",1832],[2009,4,10,"Bertobulge",1679],[2010,3,10,"Bertobulge",1791],[2011,3,10,"Bertobulge",1915],[2012,7,10,"bertobulge",1674],[2013,1,10,"bertobulge",2111],[2014,5,10,"bertobulge",1805],[2015,10,10,"bertobulge",2028],[2016,5,10,"bertobulge",2367],[2017,8,10,"bertobulge",2017],[2018,3,10,"bertobulge",2465],[2019,2,10,"bertobulge",2607],[2020,3,10,"bertobulge",2523],[2021,6,10,"bertobulge",2297],[2022,6,10,"bertobulge",2312],[2023,10,10,"bertobulge",2116],[2024,5,10,"bertobulge",2376],[2025,7,10,"bertobulge",2226]],"now":{"team":"bertobulge","place":7,"pts":1528,"w":7,"l":5,"t":0}},{"name":"CJ Nelson","slug":"cj-nelson","short":"CJ","ini":"CJ","active":false,"status":"Former · 2007–2009","teams":"Ryan","since":2007,"seasons":3,"titles":[2009],"h2h":[],"seconds":0,"top3":2,"lasts":0,"avg":3.0,"career":5116,"best":{"y":2009,"pts":1891,"team":"Ryan"},"worst":{"y":2007,"pts":1566,"team":"Ryan"},"fin":[[2007,5,10,"Ryan",1566],[2008,3,10,"Ryan",1659],[2009,1,10,"Ryan",1891]],"now":null},{"name":"Frank Ciarabellini","slug":"frank-ciarabellini","short":"Frank","ini":"FC","active":true,"status":"Active","teams":"THE FANGULOS → AMERICAS TEAM → America's Team","since":2007,"seasons":19,"titles":[2010,2012,2017,2020],"h2h":[],"seconds":1,"top3":5,"lasts":1,"avg":4.8,"career":40327,"best":{"y":2020,"pts":2713,"team":"America's Team"},"worst":{"y":2008,"pts":1528,"team":"THE FANGULOS"},"fin":[[2007,6,10,"THE FANGULOS",1533],[2008,8,10,"THE FANGULOS",1528],[2009,9,10,"THE FANGULOS",1568],[2010,1,10,"AMERICAS TEAM",1811],[2011,4,10,"AMERICAS TEAM",1905],[2012,1,10,"AMERICAS TEAM",2000],[2013,4,10,"AMERICAS TEAM",1811],[2014,6,10,"AMERICAS TEAM",1779],[2015,4,10,"AMERICAS TEAM",2666],[2016,6,10,"America's Team",2351],[2017,1,10,"America's Team",2511],[2018,8,10,"America's Team",2353],[2019,4,10,"America's Team",2518],[2020,1,10,"America's Team",2713],[2021,4,10,"America's Team",2417],[2022,10,10,"America's Team",1915],[2023,2,10,"America's Team",2492],[2024,4,10,"America's Team",2382],[2025,9,10,"America's Team",2074]],"now":{"team":"America's Team","place":2,"pts":1687,"w":6,"l":6,"t":0}},{"name":"Seth Nobmann","slug":"seth-nobmann","short":"Seth","ini":"SN","active":true,"status":"Active","teams":"mindthisbitch → dontmindme → III → dontmindme → theWONderlic13 → dontmindme","since":2007,"seasons":19,"titles":[2023],"h2h":[],"seconds":1,"top3":4,"lasts":3,"avg":6.5,"career":38014,"best":{"y":2019,"pts":2578,"team":"dontmindme"},"worst":{"y":2007,"pts":1498,"team":"mindthisbitch"},"fin":[[2007,7,10,"mindthisbitch",1498],[2008,7,10,"dontmindme",1532],[2009,7,10,"III",1617],[2010,8,10,"dontmindme",1576],[2011,8,10,"theWONderlic13",1527],[2012,9,10,"dontmindme",1640],[2013,10,10,"dontmindme",1555],[2014,8,10,"dontmindme",1674],[2015,5,10,"dontmindme",2436],[2016,3,10,"dontmindme",2459],[2017,9,10,"dontmindme",1943],[2018,4,10,"dontmindme",2436],[2019,3,10,"dontmindme",2578],[2020,10,10,"dontmindme",2087],[2021,7,10,"dontmindme",2261],[2022,2,10,"dontmindme",2381],[2023,1,10,"dontmindme",2513],[2024,10,10,"dontmindme",2053],[2025,6,10,"dontmindme",2248]],"now":{"team":"dontmindme","place":4,"pts":1658,"w":8,"l":4,"t":0}},{"name":"Chris Scerri","slug":"chris-scerri","short":"Chris","ini":"CS","active":true,"status":"Active","teams":"Christ → C-Murder → Maverick","since":2007,"seasons":19,"titles":[2015,2018,2021,2022],"h2h":[2014,2015],"seconds":1,"top3":7,"lasts":0,"avg":4.4,"career":40931,"best":{"y":2018,"pts":2828,"team":"Maverick"},"worst":{"y":2007,"pts":1479,"team":"Christ"},"fin":[[2007,8,10,"Christ",1479],[2008,2,10,"Christ",1661],[2009,6,10,"Christ",1622],[2010,5,10,"Christ",1766],[2011,6,10,"C-Murder",1767],[2012,5,10,"C-Murder",1734],[2013,3,10,"Maverick",1817],[2014,4,10,"Maverick",1850],[2015,1,10,"Maverick",2801],[2016,7,10,"Maverick",2318],[2017,5,10,"Maverick",2242],[2018,1,10,"Maverick",2828],[2019,7,10,"Maverick",2358],[2020,4,10,"Maverick",2496],[2021,1,10,"Maverick",2677],[2022,1,10,"Maverick",2523],[2023,5,10,"Maverick",2387],[2024,9,10,"Maverick",2165],[2025,3,10,"Maverick",2440]],"now":{"team":"Maverick","place":8,"pts":1485,"w":4,"l":8,"t":0}},{"name":"Brandon Martinez","slug":"brandon-martinez","short":"Brandon","ini":"BM","active":false,"status":"Former · 2007–2007","teams":"Lincoln Hawk","since":2007,"seasons":1,"titles":[],"h2h":[],"seconds":0,"top3":0,"lasts":0,"avg":9.0,"career":1432,"best":{"y":2007,"pts":1432,"team":"Lincoln Hawk"},"worst":{"y":2007,"pts":1432,"team":"Lincoln Hawk"},"fin":[[2007,9,10,"Lincoln Hawk",1432]],"now":null},{"name":"Jerre Hernandez","slug":"jerre-hernandez","short":"Jerre","ini":"JH","active":true,"status":"Active","teams":"Poor Meee → I'm_So_HooD → The Filthy Few → I SHOOT ROPES → King Ding-A-Ling → Black Sheep → King Ding-A-Ling","since":2007,"seasons":19,"titles":[],"h2h":[2014,2017],"seconds":2,"top3":6,"lasts":3,"avg":6.2,"career":38220,"best":{"y":2023,"pts":2482,"team":"King Ding-A-Ling"},"worst":{"y":2007,"pts":1295,"team":"Poor Meee"},"fin":[[2007,10,10,"Poor Meee",1295],[2008,9,10,"I'm_So_HooD",1304],[2009,5,10,"The Filthy Few",1648],[2010,6,10,"The Filthy Few",1610],[2011,10,10,"The Filthy Few",1438],[2012,2,10,"I SHOOT ROPES",1973],[2013,7,10,"I SHOOT ROPES",1741],[2014,3,10,"King Ding-A-Ling",1850],[2015,6,10,"King Ding-A-Ling",2288],[2016,2,10,"King Ding-A-Ling",2460],[2017,3,10,"King Ding-A-Ling",2354],[2018,10,10,"King Ding-A-Ling",2299],[2019,9,10,"Black Sheep",2182],[2020,8,10,"Black Sheep",2126],[2021,3,10,"King Ding-A-Ling",2430],[2022,5,10,"King Ding-A-Ling",2313],[2023,3,10,"King Ding-A-Ling",2482],[2024,8,10,"King Ding-A-Ling",2263],[2025,8,10,"King Ding-A-Ling",2164]],"now":{"team":"King Ding-A-Ling","place":3,"pts":1662,"w":7,"l":5,"t":0}},{"name":"Omar","slug":"omar","short":"Omar","ini":"OM","active":true,"status":"Active","teams":"FOOTBALLS DEEP → Pryor Offenses → FootBalls Deep → OneOmar","since":2008,"seasons":18,"titles":[],"h2h":[],"seconds":4,"top3":4,"lasts":1,"avg":5.6,"career":37766,"best":{"y":2015,"pts":2798,"team":"FootBalls Deep"},"worst":{"y":2008,"pts":1224,"team":"FOOTBALLS DEEP"},"fin":[[2008,10,10,"FOOTBALLS DEEP",1224],[2009,2,10,"Footballs Deep",1802],[2010,2,10,"Footballs Deep",1803],[2011,7,10,"Footballs Deep",1548],[2012,8,10,"Footballs Deep",1670],[2013,2,10,"Pryor Offenses",2101],[2014,7,10,"FootBalls Deep",1770],[2015,2,10,"FootBalls Deep",2798],[2016,4,10,"FootBalls Deep",2389],[2017,4,10,"FootBalls Deep",2273],[2018,7,10,"FootBalls Deep",2365],[2019,5,10,"FootBalls Deep",2371],[2020,5,10,"FootBalls Deep",2391],[2021,8,10,"FootBalls Deep",2184],[2022,8,10,"FootBalls Deep",2184],[2023,9,10,"FootBalls Deep",2257],[2024,6,10,"FootBalls Deep",2372],[2025,5,10,"OneOmar",2264]],"now":{"team":"OneOmar","place":5,"pts":1584,"w":5,"l":7,"t":0}},{"name":"Ryan","slug":"ryan","short":"Ryan","ini":"RY","active":false,"status":"Former · 2010–2012","teams":"King of Petaluma","since":2010,"seasons":3,"titles":[],"h2h":[],"seconds":1,"top3":2,"lasts":0,"avg":4.0,"career":5368,"best":{"y":2011,"pts":1919,"team":"King of Petaluma"},"worst":{"y":2010,"pts":1584,"team":"King of Petaluma"},"fin":[[2010,7,10,"King of Petaluma",1584],[2011,2,10,"King of Petaluma",1919],[2012,3,10,"King of Petaluma",1865]],"now":null},{"name":"Speedy","slug":"speedy","short":"Speedy","ini":"SP","active":true,"status":"Active","teams":"Spider707","since":2011,"seasons":15,"titles":[2024],"h2h":[],"seconds":2,"top3":3,"lasts":0,"avg":5.1,"career":32860,"best":{"y":2024,"pts":2691,"team":"Spider707"},"worst":{"y":2011,"pts":1464,"team":"Spider707"},"fin":[[2011,9,10,"Spider707",1464],[2012,4,10,"Spider707",1756],[2013,5,10,"Spider707",1756],[2014,2,10,"Spider707",1937],[2015,8,10,"Spider707",2144],[2016,8,10,"Spider707",2311],[2017,7,10,"Spider707",2095],[2018,5,10,"Spider707",2428],[2019,6,10,"Spider707",2370],[2020,2,10,"Spider707",2541],[2021,5,10,"Spider707",2359],[2022,4,10,"Spider707",2345],[2023,7,10,"Spider707",2344],[2024,1,10,"Spider707",2691],[2025,4,10,"Spider707",2319]],"now":{"team":"Spider707","place":9,"pts":1466,"w":8,"l":4,"t":0}},{"name":"Danny","slug":"danny","short":"Danny","ini":"DA","active":true,"status":"Active","teams":"Eyetalian → Hey Bro → El Jefe","since":2013,"seasons":13,"titles":[],"h2h":[],"seconds":1,"top3":1,"lasts":4,"avg":7.5,"career":27524,"best":{"y":2024,"pts":2574,"team":"El Jefe"},"worst":{"y":2014,"pts":1249,"team":"Hey Bro"},"fin":[[2013,6,10,"Eyetalian",1753],[2014,10,10,"Hey Bro",1249],[2015,9,10,"El Jefe",2118],[2016,10,10,"El Jefe",2146],[2017,6,10,"El Jefe",2156],[2018,9,10,"El Jefe",2313],[2019,8,10,"El Jefe",2218],[2020,7,10,"El Jefe",2187],[2021,10,10,"El Jefe",2175],[2022,7,10,"El Jefe",2258],[2023,4,10,"El Jefe",2388],[2024,2,10,"El Jefe",2574],[2025,10,10,"El Jefe",1989]],"now":{"team":"El Jefe","place":6,"pts":1532,"w":5,"l":7,"t":0}},{"name":"Billy","slug":"billy","short":"Billy","ini":"BI","active":true,"status":"Active","teams":"Mcnastyfast → Mcnastyfasty","since":2014,"seasons":12,"titles":[2014,2025],"h2h":[2025],"seconds":2,"top3":4,"lasts":2,"avg":5.8,"career":27457,"best":{"y":2018,"pts":2786,"team":"Mcnastyfasty"},"worst":{"y":2017,"pts":1917,"team":"Mcnastyfasty"},"fin":[[2014,1,10,"Mcnastyfast",1942],[2015,7,10,"Mcnastyfasty",2146],[2016,9,10,"Mcnastyfasty",2229],[2017,10,10,"Mcnastyfasty",1917],[2018,2,10,"Mcnastyfasty",2786],[2019,10,10,"Mcnastyfasty",2160],[2020,6,10,"Mcnastyfasty",2344],[2021,2,10,"Mcnastyfasty",2459],[2022,9,10,"Mcnastyfasty",2125],[2023,6,10,"Mcnastyfasty",2353],[2024,7,10,"Mcnastyfasty",2343],[2025,1,10,"Mcnastyfasty",2653]],"now":{"team":"Mcnastyfasty","place":1,"pts":1794,"w":7,"l":5,"t":0}}],"live":{"through":12,"standings":[{"team":"Mcnastyfasty","mgr":"Billy","short":"Billy","pts":1794,"place":1,"prev":1,"w":7,"l":5,"t":0,"streak":"W1","pf":1794,"pa":1558,"hp":3,"hpp":5,"form":"LLWLW"},{"team":"America's Team","mgr":"Frank Ciarabellini","short":"Frank","pts":1687,"place":2,"prev":3,"w":6,"l":6,"t":0,"streak":"W1","pf":1687,"pa":1614,"hp":6,"hpp":6,"form":"LWLLW"},{"team":"King Ding-A-Ling","mgr":"Jerre Hernandez","short":"Jerre","pts":1662,"place":3,"prev":2,"w":7,"l":5,"t":0,"streak":"L1","pf":1662,"pa":1571,"hp":4,"hpp":1,"form":"WLWWL"},{"team":"dontmindme","mgr":"Seth Nobmann","short":"Seth","pts":1658,"place":4,"prev":4,"w":8,"l":4,"t":0,"streak":"W3","pf":1658,"pa":1506,"hp":1,"hpp":2,"form":"WLWWW"},{"team":"OneOmar","mgr":"Omar","short":"Omar","pts":1584,"place":5,"prev":5,"w":5,"l":7,"t":0,"streak":"L1","pf":1584,"pa":1643,"hp":7,"hpp":7,"form":"WWLWL"},{"team":"El Jefe","mgr":"Danny","short":"Danny","pts":1532,"place":6,"prev":7,"w":5,"l":7,"t":0,"streak":"W1","pf":1532,"pa":1680,"hp":8,"hpp":8,"form":"LWLLW"},{"team":"bertobulge","mgr":"Rob Scerri","short":"Rob","pts":1528,"place":7,"prev":6,"w":7,"l":5,"t":0,"streak":"L2","pf":1528,"pa":1435,"hp":5,"hpp":3,"form":"WLWLL"},{"team":"Maverick","mgr":"Chris Scerri","short":"Chris","pts":1485,"place":8,"prev":9,"w":4,"l":8,"t":0,"streak":"L1","pf":1485,"pa":1549,"hp":9,"hpp":9,"form":"LWLWL"},{"team":"Spider707","mgr":"Speedy","short":"Speedy","pts":1466,"place":9,"prev":8,"w":8,"l":4,"t":0,"streak":"W5","pf":1466,"pa":1477,"hp":2,"hpp":4,"form":"WWWWW"},{"team":"Fast1nE","mgr":"Eddy","short":"Eddy","pts":1331,"place":10,"prev":10,"w":3,"l":9,"t":0,"streak":"L5","pf":1331,"pa":1694,"hp":10,"hpp":10,"form":"LLLLL"}],"weeks":{"1":[["bertobulge","Rob Scerri",100,10,"America's Team",159,"L",100,10],["America's Team","Frank Ciarabellini",159,3,"bertobulge",100,"W",159,3],["dontmindme","Seth Nobmann",169,2,"El Jefe",108,"W",169,2],["El Jefe","Danny",108,9,"dontmindme",169,"L",108,9],["Fast1nE","Eddy",118,8,"Mcnastyfasty",153,"L",118,8],["OneOmar","Omar",186,1,"King Ding-A-Ling",148,"W",186,1],["King Ding-A-Ling","Jerre Hernandez",148,5,"OneOmar",186,"L",148,5],["Maverick","Chris Scerri",137,7,"Spider707",144,"L",137,7],["Mcnastyfasty","Billy",153,4,"Fast1nE",118,"W",153,4],["Spider707","Speedy",144,6,"Maverick",137,"W",144,6]],"2":[["bertobulge","Rob Scerri",155,3,"OneOmar",88,"W",255,7],["America's Team","Frank Ciarabellini",130,5,"Spider707",121,"W",289,4],["dontmindme","Seth Nobmann",184,1,"Mcnastyfasty",138,"W",353,1],["El Jefe","Danny",88,10,"King Ding-A-Ling",162,"L",196,10],["Fast1nE","Eddy",111,7,"Maverick",100,"W",229,9],["OneOmar","Omar",88,9,"bertobulge",155,"L",274,5],["King Ding-A-Ling","Jerre Hernandez",162,2,"El Jefe",88,"W",310,2],["Maverick","Chris Scerri",100,8,"Fast1nE",111,"L",237,8],["Mcnastyfasty","Billy",138,4,"dontmindme",184,"L",291,3],["Spider707","Speedy",121,6,"America's Team",130,"L",265,6]],"3":[["bertobulge","Rob Scerri",157,2,"El Jefe",111,"W",412,5],["America's Team","Frank Ciarabellini",135,6,"Fast1nE",141,"L",424,4],["dontmindme","Seth Nobmann",112,9,"King Ding-A-Ling",156,"L",465,2],["El Jefe","Danny",111,10,"bertobulge",157,"L",307,10],["Fast1nE","Eddy",141,4,"America's Team",135,"W",370,8],["OneOmar","Omar",113,8,"Spider707",136,"L",387,7],["King Ding-A-Ling","Jerre Hernandez",156,3,"dontmindme",112,"W",466,1],["Maverick","Chris Scerri",130,7,"Mcnastyfasty",170,"L",367,9],["Mcnastyfasty","Billy",170,1,"Maverick",130,"W",461,3],["Spider707","Speedy",136,5,"OneOmar",113,"W",401,6]],"4":[["bertobulge","Rob Scerri",156,2,"dontmindme",103,"W",568,3],["America's Team","Frank Ciarabellini",140,4,"Maverick",124,"W",564,6],["dontmindme","Seth Nobmann",103,9,"bertobulge",156,"L",568,4],["El Jefe","Danny",139,5,"Spider707",153,"L",446,10],["Fast1nE","Eddy",85,10,"OneOmar",184,"L",455,9],["OneOmar","Omar",184,1,"Fast1nE",85,"W",571,2],["King Ding-A-Ling","Jerre Hernandez",118,7,"Mcnastyfasty",107,"W",584,1],["Maverick","Chris Scerri",124,6,"America's Team",140,"L",491,8],["Mcnastyfasty","Billy",107,8,"King Ding-A-Ling",118,"L",568,5],["Spider707","Speedy",153,3,"El Jefe",139,"W",554,7]],"5":[["bertobulge","Rob Scerri",158,2,"King Ding-A-Ling",125,"W",726,2],["America's Team","Frank Ciarabellini",138,6,"Mcnastyfasty",229,"L",702,6],["dontmindme","Seth Nobmann",151,3,"Spider707",84,"W",719,3],["El Jefe","Danny",136,7,"Fast1nE",108,"W",582,9],["Fast1nE","Eddy",108,9,"El Jefe",136,"L",563,10],["OneOmar","Omar",140,5,"Maverick",147,"L",711,4],["King Ding-A-Ling","Jerre Hernandez",125,8,"bertobulge",158,"L",709,5],["Maverick","Chris Scerri",147,4,"OneOmar",140,"W",638,7],["Mcnastyfasty","Billy",229,1,"America's Team",138,"W",797,1],["Spider707","Speedy",84,10,"dontmindme",151,"L",638,8]],"6":[["bertobulge","Rob Scerri",108,8,"Mcnastyfasty",126,"L",834,5],["America's Team","Frank Ciarabellini",161,1,"OneOmar",147,"W",863,2],["dontmindme","Seth Nobmann",130,3,"Fast1nE",110,"W",849,4],["El Jefe","Danny",115,5,"Maverick",106,"W",697,9],["Fast1nE","Eddy",110,7,"dontmindme",130,"L",673,10],["OneOmar","Omar",147,2,"America's Team",161,"L",858,3],["King Ding-A-Ling","Jerre Hernandez",111,6,"Spider707",92,"W",820,6],["Maverick","Chris Scerri",106,9,"El Jefe",115,"L",744,7],["Mcnastyfasty","Billy",126,4,"bertobulge",108,"W",923,1],["Spider707","Speedy",92,10,"King Ding-A-Ling",111,"L",730,8]],"7":[["bertobulge","Rob Scerri",124,6,"Spider707",116,"W",958,3],["America's Team","Frank Ciarabellini",125,5,"El Jefe",137,"L",988,2],["dontmindme","Seth Nobmann",87,10,"Maverick",125,"L",936,6],["El Jefe","Danny",137,3,"America's Team",125,"W",834,9],["Fast1nE","Eddy",153,2,"King Ding-A-Ling",119,"W",826,10],["OneOmar","Omar",90,9,"Mcnastyfasty",162,"L",948,4],["King Ding-A-Ling","Jerre Hernandez",119,7,"Fast1nE",153,"L",939,5],["Maverick","Chris Scerri",125,4,"dontmindme",87,"W",869,7],["Mcnastyfasty","Billy",162,1,"OneOmar",90,"W",1085,1],["Spider707","Speedy",116,8,"bertobulge",124,"L",846,8]],"8":[["bertobulge","Rob Scerri",147,4,"Fast1nE",110,"W",1105,3],["America's Team","Frank Ciarabellini",115,9,"dontmindme",116,"L",1103,4],["dontmindme","Seth Nobmann",116,8,"America's Team",115,"W",1052,6],["El Jefe","Danny",162,2,"OneOmar",177,"L",996,8],["Fast1nE","Eddy",110,10,"bertobulge",147,"L",936,10],["OneOmar","Omar",177,1,"El Jefe",162,"W",1125,2],["King Ding-A-Ling","Jerre Hernandez",157,3,"Maverick",128,"W",1096,5],["Maverick","Chris Scerri",128,6,"King Ding-A-Ling",157,"L",997,7],["Mcnastyfasty","Billy",124,7,"Spider707",131,"L",1209,1],["Spider707","Speedy",131,5,"Mcnastyfasty",124,"W",977,9]],"9":[["bertobulge","Rob Scerri",96,10,"Maverick",120,"L",1201,5],["America's Team","Frank Ciarabellini",160,1,"King Ding-A-Ling",148,"W",1263,2],["dontmindme","Seth Nobmann",123,5,"OneOmar",127,"L",1175,6],["El Jefe","Danny",154,2,"Mcnastyfasty",121,"W",1150,7],["Fast1nE","Eddy",112,9,"Spider707",115,"L",1048,10],["OneOmar","Omar",127,4,"dontmindme",123,"W",1252,3],["King Ding-A-Ling","Jerre Hernandez",148,3,"America's Team",160,"L",1244,4],["Maverick","Chris Scerri",120,7,"bertobulge",96,"W",1117,8],["Mcnastyfasty","Billy",121,6,"El Jefe",154,"L",1330,1],["Spider707","Speedy",115,8,"Fast1nE",112,"W",1092,9]],"10":[["bertobulge","Rob Scerri",136,6,"America's Team",134,"W",1337,6],["America's Team","Frank Ciarabellini",134,7,"bertobulge",136,"L",1397,3],["dontmindme","Seth Nobmann",168,2,"El Jefe",136,"W",1343,5],["El Jefe","Danny",136,5,"dontmindme",168,"L",1286,7],["Fast1nE","Eddy",96,10,"Mcnastyfasty",181,"L",1144,10],["OneOmar","Omar",115,8,"King Ding-A-Ling",161,"L",1367,4],["King Ding-A-Ling","Jerre Hernandez",161,3,"OneOmar",115,"W",1405,2],["Maverick","Chris Scerri",114,9,"Spider707",136,"L",1231,8],["Mcnastyfasty","Billy",181,1,"Fast1nE",96,"W",1511,1],["Spider707","Speedy",136,4,"Maverick",114,"W",1228,9]],"11":[["bertobulge","Rob Scerri",92,10,"OneOmar",108,"L",1429,6],["America's Team","Frank Ciarabellini",113,6,"Spider707",127,"L",1510,3],["dontmindme","Seth Nobmann",154,1,"Mcnastyfasty",129,"W",1497,4],["El Jefe","Danny",111,7,"King Ding-A-Ling",135,"L",1397,7],["Fast1nE","Eddy",99,9,"Maverick",117,"L",1243,10],["OneOmar","Omar",108,8,"bertobulge",92,"W",1475,5],["King Ding-A-Ling","Jerre Hernandez",135,2,"El Jefe",111,"W",1540,2],["Maverick","Chris Scerri",117,5,"Fast1nE",99,"W",1348,9],["Mcnastyfasty","Billy",129,3,"dontmindme",154,"L",1640,1],["Spider707","Speedy",127,4,"America's Team",113,"W",1355,8]],"12":[["bertobulge","Rob Scerri",99,9,"El Jefe",135,"L",1528,7],["America's Team","Frank Ciarabellini",177,1,"Fast1nE",88,"W",1687,2],["dontmindme","Seth Nobmann",161,2,"King Ding-A-Ling",122,"W",1658,4],["El Jefe","Danny",135,5,"bertobulge",99,"W",1532,6],["Fast1nE","Eddy",88,10,"America's Team",177,"L",1331,10],["OneOmar","Omar",109,8,"Spider707",111,"L",1584,5],["King Ding-A-Ling","Jerre Hernandez",122,6,"dontmindme",161,"L",1662,3],["Maverick","Chris Scerri",137,4,"Mcnastyfasty",154,"L",1485,8],["Mcnastyfasty","Billy",154,3,"Maverick",137,"W",1794,1],["Spider707","Speedy",111,7,"OneOmar",109,"W",1466,9]]},"games":{"1":[["America's Team",159,"bertobulge",100,"America's Team",59],["El Jefe",108,"dontmindme",169,"dontmindme",61],["Mcnastyfasty",153,"Fast1nE",118,"Mcnastyfasty",35],["King Ding-A-Ling",148,"OneOmar",186,"OneOmar",38],["Spider707",144,"Maverick",137,"Spider707",7]],"2":[["OneOmar",88,"bertobulge",155,"bertobulge",67],["Spider707",121,"America's Team",130,"America's Team",9],["Mcnastyfasty",138,"dontmindme",184,"dontmindme",46],["King Ding-A-Ling",162,"El Jefe",88,"King Ding-A-Ling",74],["Maverick",100,"Fast1nE",111,"Fast1nE",11]],"3":[["El Jefe",111,"bertobulge",157,"bertobulge",46],["Fast1nE",141,"America's Team",135,"Fast1nE",6],["King Ding-A-Ling",156,"dontmindme",112,"King Ding-A-Ling",44],["Spider707",136,"OneOmar",113,"Spider707",23],["Mcnastyfasty",170,"Maverick",130,"Mcnastyfasty",40]],"4":[["dontmindme",103,"bertobulge",156,"bertobulge",53],["Maverick",124,"America's Team",140,"America's Team",16],["Spider707",153,"El Jefe",139,"Spider707",14],["OneOmar",184,"Fast1nE",85,"OneOmar",99],["Mcnastyfasty",107,"King Ding-A-Ling",118,"King Ding-A-Ling",11]],"5":[["King Ding-A-Ling",125,"bertobulge",158,"bertobulge",33],["Mcnastyfasty",229,"America's Team",138,"Mcnastyfasty",91],["Spider707",84,"dontmindme",151,"dontmindme",67],["Fast1nE",108,"El Jefe",136,"El Jefe",28],["Maverick",147,"OneOmar",140,"Maverick",7]],"6":[["Mcnastyfasty",126,"bertobulge",108,"Mcnastyfasty",18],["OneOmar",147,"America's Team",161,"America's Team",14],["Fast1nE",110,"dontmindme",130,"dontmindme",20],["Maverick",106,"El Jefe",115,"El Jefe",9],["Spider707",92,"King Ding-A-Ling",111,"King Ding-A-Ling",19]],"7":[["Spider707",116,"bertobulge",124,"bertobulge",8],["El Jefe",137,"America's Team",125,"El Jefe",12],["Maverick",125,"dontmindme",87,"Maverick",38],["King Ding-A-Ling",119,"Fast1nE",153,"Fast1nE",34],["Mcnastyfasty",162,"OneOmar",90,"Mcnastyfasty",72]],"8":[["Fast1nE",110,"bertobulge",147,"bertobulge",37],["dontmindme",116,"America's Team",115,"dontmindme",1],["OneOmar",177,"El Jefe",162,"OneOmar",15],["Maverick",128,"King Ding-A-Ling",157,"King Ding-A-Ling",29],["Spider707",131,"Mcnastyfasty",124,"Spider707",7]],"9":[["Maverick",120,"bertobulge",96,"Maverick",24],["King Ding-A-Ling",148,"America's Team",160,"America's Team",12],["OneOmar",127,"dontmindme",123,"OneOmar",4],["Mcnastyfasty",121,"El Jefe",154,"El Jefe",33],["Spider707",115,"Fast1nE",112,"Spider707",3]],"10":[["America's Team",134,"bertobulge",136,"bertobulge",2],["El Jefe",136,"dontmindme",168,"dontmindme",32],["Mcnastyfasty",181,"Fast1nE",96,"Mcnastyfasty",85],["King Ding-A-Ling",161,"OneOmar",115,"King Ding-A-Ling",46],["Spider707",136,"Maverick",114,"Spider707",22]],"11":[["OneOmar",108,"bertobulge",92,"OneOmar",16],["Spider707",127,"America's Team",113,"Spider707",14],["Mcnastyfasty",129,"dontmindme",154,"dontmindme",25],["King Ding-A-Ling",135,"El Jefe",111,"King Ding-A-Ling",24],["Maverick",117,"Fast1nE",99,"Maverick",18]],"12":[["El Jefe",135,"bertobulge",99,"El Jefe",36],["Fast1nE",88,"America's Team",177,"America's Team",89],["King Ding-A-Ling",122,"dontmindme",161,"dontmindme",39],["Spider707",111,"OneOmar",109,"Spider707",2],["Mcnastyfasty",154,"Maverick",137,"Mcnastyfasty",17]]},"next":{"week":13,"games":[["dontmindme","bertobulge"],["Maverick","America's Team"],["Spider707","El Jefe"],["OneOmar","Fast1nE"],["Mcnastyfasty","King Ding-A-Ling"]]},"cur":{"week":13,"asOf":"2026-12-05T06:22:50+00:00","lineups":null,"teams":{"America's Team":[19,142],"King Ding-A-Ling":[14,143],"dontmindme":[10,118],"bertobulge":[9,124],"Maverick":[7,141],"El Jefe":[0,97],"Spider707":[0,114],"Fast1nE":[0,98],"OneOmar":[0,120],"Mcnastyfasty":[0,142]},"base":{"Mcnastyfasty":[1794,1],"America's Team":[1687,2],"King Ding-A-Ling":[1662,3],"dontmindme":[1658,4],"OneOmar":[1584,5],"El Jefe":[1532,6],"bertobulge":[1528,7],"Maverick":[1485,8],"Spider707":[1466,9],"Fast1nE":[1331,10]}},"sched":{"14":[["King Ding-A-Ling","bertobulge"],["Mcnastyfasty","America's Team"],["Spider707","dontmindme"],["Fast1nE","El Jefe"],["Maverick","OneOmar"]]}},"records":{"season":[{"k":"Best season","v":"2,828","who":"Chris Scerri","ctx":"Maverick · 2018","href":"season-2018"},{"k":"Worst season","v":"1,224","who":"Omar","ctx":"FOOTBALLS DEEP · 2008","href":"season-2008"},{"k":"Biggest championship margin","v":"218","who":"Chris Scerri","ctx":"over Billy · 2021","href":"season-2021"},{"k":"Closest championship race","v":"3","who":"Chris Scerri","ctx":"over Omar · 2015","href":"season-2015"}],"week":[{"k":"Highest week","v":"274","who":"Omar","ctx":"FootBalls Deep · Wk 15, 2015","href":"season-2015"},{"k":"Lowest week","v":"23","who":"Danny","ctx":"Hey Bro · Wk 10, 2014","href":"season-2014"},{"k":"2026 high so far","v":"229","who":"Billy","ctx":"Mcnastyfasty · Wk 5","href":null},{"k":"2026 low so far","v":"84","who":"Speedy","ctx":"Spider707 · Wk 5","href":null}],"career":[{"k":"Most championships","v":"4","who":"Eddy & Frank Ciarabellini & Chris Scerri","ctx":"tied","href":null},{"k":"Most runner-ups","v":"4","who":"Omar","ctx":"18 seasons","href":"member-omar"},{"k":"Most top-3 finishes","v":"9","who":"Eddy","ctx":"19 seasons","href":"member-eddy"},{"k":"Most last places","v":"4","who":"Danny","ctx":"13 seasons","href":"member-danny"}],"points":[{"name":"Chris Scerri","slug":"chris-scerri","seasons":19,"career":40931,"avg":2154},{"name":"Frank Ciarabellini","slug":"frank-ciarabellini","seasons":19,"career":40327,"avg":2122},{"name":"Eddy","slug":"eddy","seasons":19,"career":40186,"avg":2115},{"name":"Rob Scerri","slug":"rob-scerri","seasons":19,"career":39798,"avg":2095},{"name":"Jerre Hernandez","slug":"jerre-hernandez","seasons":19,"career":38220,"avg":2012},{"name":"Seth Nobmann","slug":"seth-nobmann","seasons":19,"career":38014,"avg":2001},{"name":"Omar","slug":"omar","seasons":18,"career":37766,"avg":2098},{"name":"Speedy","slug":"speedy","seasons":15,"career":32860,"avg":2191},{"name":"Danny","slug":"danny","seasons":13,"career":27524,"avg":2117},{"name":"Billy","slug":"billy","seasons":12,"career":27457,"avg":2288},{"name":"Tony Oliverez","slug":"tony-oliverez","seasons":7,"career":11959,"avg":1708},{"name":"Rafael","slug":"rafael","seasons":4,"career":6549,"avg":1637},{"name":"Ryan","slug":"ryan","seasons":3,"career":5368,"avg":1789},{"name":"CJ Nelson","slug":"cj-nelson","seasons":3,"career":5116,"avg":1705},{"name":"Brandon Martinez","slug":"brandon-martinez","seasons":1,"career":1432,"avg":1432}]}};
+const CREST = "../img/crest-shield.png?v=3";
+const state = { week: null, h2hWeek: null, h2hTab: "std", me: null, champTab: "pts" };
+const ME_KEY = "eastside.me";
+const Y0 = () => D.seasons[0].y, YN = () => D.seasons[D.seasons.length - 1].y;
+const NTH = () => ord(2026 - Y0() + 1);
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = n => Number(n).toLocaleString("en-US");
+const ord = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+const wlc = (w, l) => (w > l ? "w" : w < l ? "l" : "e");
+/* an H2H record, with ties only when there are any: 6-4 or 6-4-1 */
+const recTxt = r => `${r.w}-${r.l}${r.t ? `-${r.t}` : ""}`;
+const memberBySlug = Object.fromEntries(D.members.map(m => [m.slug, m]));
+const memberByName = Object.fromEntries(D.members.map(m => [m.name, m]));
+const live = Object.fromEntries(D.live.standings.map(r => [r.team, r]));
+const mlink = name => (memberByName[name] ? `#member-${memberByName[name].slug}` : null);
+/* on the H2H screens a team opens its team page (this week's lineup); the member page is the fallback */
+const teamHref = (team, mgr) => lineupHref(team) || mlink(mgr);
+
+function moveTag(d) {
+  if (d > 0) return `<i class="mv up">▲${d}</i>`;
+  if (d < 0) return `<i class="mv dn">▼${-d}</i>`;
+  return `<i class="mv st">–</i>`;
+}
+function badge(n, gold, d) {
+  const sfx = typeof n === "number" ? ord(n).slice(String(n).length) : "";
+  return `<div class="badge${gold ? " gold" : ""}"><b>${n}${sfx ? `<sup>${sfx}</sup>` : ""}</b>${d === undefined ? "" : moveTag(d)}</div>`;
+}
+function rowTag(href, mgr, extra) {
+  const c = `row${extra ? " " + extra : ""}${mgr && mgr === state.me ? " me" : ""}`;
+  return href ? `<a class="${c}" href="${href}">` : `<div class="${c}">`;
+}
+function rowEnd(href) { return href ? "</a>" : "</div>"; }
+function led(v, label, cls) { return `<div class="led"><b${cls ? ` class="${cls}"` : ""}>${v}</b><span>${label}</span></div>`; }
+const myRow = () => D.live.standings.find(s => s.mgr === state.me);
+function kv(k, v) { return `<div class="kv"><dt>${k}</dt><dd>${v}</dd></div>`; }
+
+/* who sees admin-only bits like the refresh pill (a convenience, not a lock) */
+const ADMINS = ["Seth Nobmann"];
+const REFRESH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg>';
+const asOfTime = () => {
+  const C = D.live.cur, t = C && new Date(C.asOf);
+  return t && !isNaN(t) ? t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles" }) : "";
+};
+function refreshPill() {
+  if (!ADMINS.includes(state.me)) return "";
+  return `<button class="rfr" data-act="refresh" aria-label="Refresh scores"><i>${REFRESH_SVG}</i>${asOfTime() || "Refresh"}</button>`;
+}
+function toast(msg) {
+  let t = document.getElementById("toast");
+  if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.textContent = msg; t.hidden = false;
+  clearTimeout(toast.timer); toast.timer = setTimeout(() => { t.hidden = true; }, 2800);
+}
+/* refresh: if a newer app is on the server, reload into it; otherwise pull the latest scores right now.
+   Either way say what happened, so a tap never looks like nothing. */
+const BUILD_ID = "20261205074641";
+async function hardRefresh(btn) {
+  if (btn.classList.contains("spin")) return;
+  btn.classList.add("spin");
+  const t0 = Date.now();
+  try {
+    const r = await fetch(`${location.pathname}?v=${Date.now()}`, { cache: "no-store" });
+    const m = r.ok && (await r.text()).match(/const BUILD_ID = "([^"]*)"/);
+    if (m && m[1] !== BUILD_ID) {
+      toast("New version · reloading");
+      try { await fetch(location.pathname, { cache: "reload" }); } catch (e) {}
+      location.reload();
+      return;
+    }
+  } catch (e) {}
+  const moved = await pullLive(true);
+  await new Promise(r => setTimeout(r, Math.max(0, 700 - (Date.now() - t0))));
+  route();
+  const when = asOfTime();
+  toast(moved ? `Updated · scores as of ${when}` : when ? `Up to date · scores as of ${when}` : "Up to date");
+}
+function band({ back, eyebrow, title, sub, avatar }) {
+  return `<div class="bank l"></div><div class="bank r"></div>
+  <div class="band-in gut"><div class="col">
+    ${back ? `<a class="back" href="#${back.href}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>${back.label}</a>` : ""}
+    <div class="hero">${avatar || `<img class="crest" src="${CREST}" alt="Eastside Petalocos crest">`}
+      <div class="ht"><div class="eyebrow">${eyebrow}</div><h1>${title}</h1>${sub ? `<div class="sub">${sub}</div>` : ""}</div>${refreshPill()}
+    </div>
+  </div></div>`;
+}
+
+/* ---------- Home: 2026 season ---------- */
+function homeBody() {
+  const L = D.live, wk = state.week;
+  let h = youCard() + `<div class="stepper">
+      <button data-act="prev" aria-label="Previous week" ${wk === 1 ? "disabled" : ""}>‹</button>
+      <span>${wk ? `WEEK ${wk}` : "SEASON"}</span>
+      <button data-act="next" aria-label="Next week" ${wk === null ? "disabled" : ""}>›</button>
+    </div>`;
+  h += wk ? weekScores(wk) : seasonStandings();
+  const first = state.me ? esc(state.me.split(" ")[0]) : "";
+  h += `<div class="foot">Updated through week ${L.through} · Dec 4<br><button class="out" data-act="signout">Not ${first}? Sign out</button></div>`;
+  return h;
+}
+/* this week's matchup: live score, projection, win chance from the projections */
+function erf(x) {
+  const s = Math.sign(x), a = Math.abs(x), t = 1 / (1 + 0.3275911 * a);
+  return s * (1 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-a * a));
+}
+function winChance(ml, mp, ol, op) {
+  const mr = Math.max(0, mp - ml), or = Math.max(0, op - ol);
+  if (mr + or === 0) return ml > ol ? 1 : ml < ol ? 0 : 0.5;
+  if (mr === 0 && ol > ml) return 0;
+  if (or === 0 && ml > ol) return 1;
+  const z = (Math.max(mp, ml) - Math.max(op, ol)) / Math.sqrt(6 * (mr + or));
+  return 0.5 * (1 + erf(z / Math.SQRT2));
+}
+const pct = p => (p > 0 && p < 0.005 ? "<1%" : p < 1 && p > 0.995 ? ">99%" : Math.round(p * 100) + "%");
+function liveBlock(r, opp, o) {
+  const C = D.live.cur, [ml, mp] = C.teams[r.team], [ol, op] = C.teams[opp];
+  const p = winChance(ml, mp, ol, op), done = mp <= ml && op <= ol;
+  const t = new Date(C.asOf);
+  const asOf = isNaN(t) ? "" : t.toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles" });
+  const side = (team, lv, pj, lead, right) => {
+    const href = lineupHref(team) || (live[team] ? mlink(live[team].mgr) : null);
+    const c = `mu-side${right ? " r" : ""}${lead ? " win" : ""}`;
+    return `${href ? `<a class="${c}" href="${href}">` : `<div class="${c}">`}<div class="team">${esc(team)}</div>
+      <div class="mu-score">${lv}</div><div class="mu-res">proj ${pj}</div>${href ? "</a>" : "</div>"}`;
+  };
+  return `<div class="ylive">
+    <div class="ylive-h"><span class="yk">Week ${C.week} · ${done ? "Final" : '<b class="livetag">Live</b>'}</span><span class="yk">${asOf ? "as of " + asOf : ""}</span></div>
+    <div class="mu">${side(r.team, ml, mp, ml > ol, false)}<div class="mu-vs"><span>vs</span></div>${side(opp, ol, op, ol > ml, true)}</div>
+    <div class="wp"><div class="wp-bar" role="img" aria-label="Your win chance ${pct(p)}"><i style="width:${(p * 100).toFixed(1)}%"></i></div>
+      <div class="wp-l"><span>Your win chance <b>${pct(p)}</b></span><span>${esc(o.short)} <b>${pct(1 - p)}</b></span></div></div>
+  </div>`;
+}
+const asOfText = iso => {
+  const t = new Date(iso);
+  return isNaN(t) ? "" : "as of " + t.toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles" });
+};
+/* a team's starting lineup for the live week: each starter's points and projection */
+const teamSlug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+let LINEUP_AS_OF = D.live.cur ? D.live.cur.asOf : null; /* when the player rows were last refreshed */
+const lineupHref = team => (D.live.cur && D.live.cur.lineups && D.live.cur.lineups[team] ? `#team-${teamSlug(team)}` : null);
+const fmtPts = x => (Number.isInteger(x) ? `${x}` : x.toFixed(1));
+/* Yahoo-style lineup text: "D. PRESCOTT", "Sun 10:00AM v TEN", and a color per position */
+const posColor = p => `var(--${{ QB: "qb", RB: "rb", WR: "wr", TE: "te", K: "k", DEF: "def" }[p] || "flex"})`;
+const shortName = (name, slot) => {
+  const p = name.split(" ");
+  if (slot === "DEF" || p.length < 2) return name.toUpperCase();
+  return `${p[0].includes(".") ? p[0] : p[0][0] + "."} ${p.slice(1).join(" ")}`.toUpperCase();
+};
+const gameText = st => (st || "")
+  .replace(/(\d{1,2}:\d{2}) ?(am|pm)/i, (m, t, ap) => t + ap.toUpperCase())
+  .replace(/ vs /, " v ")
+  .replace(/([v@]) ([A-Za-z]{2,3})$/, (m, s, t) => `${s} ${t.toUpperCase()}`);
+/* a game status like "Q3 1:47, 17-13 @ Was" or "Halftime" means the game is being played */
+const gameOn = st => /^(Q[1-4]|OT|Half|End)/i.test(st || "");
+/* how much of the game is gone, 0-100, from the quarter and clock (OT counts as all of it) */
+function gameDone(st) {
+  if (/^Half/i.test(st)) return 50;
+  const m = (st || "").match(/^Q([1-4]) (\d+):(\d+)/);
+  if (!m) return 100;
+  const left = +m[2] + +m[3] / 60;
+  return Math.max(2, Math.min(100, Math.round(((+m[1] - 1) * 15 + 15 - left) / 60 * 100)));
+}
+function renderLineup(slug, from = "home") {
+  const C = D.live.cur;
+  if (!C || !C.lineups) return null;
+  const team = Object.keys(C.lineups).find(t => teamSlug(t) === slug);
+  if (!team) return null;
+  const r = live[team], rows = C.lineups[team], [lv, pj] = C.teams[team] || [0, 0];
+  const lt = liveTable(), me = lt && lt.find(x => x.team === team);
+  const toPlay = rows.filter(x => x[4] === null).length;
+  const body = `<div class="leds">${led(lv, `Wk ${C.week} pts`)}${led(pj, "Projected")}${led(toPlay, "Yet to play")}</div>
+    <div class="h">Starters · Week ${C.week}${C.asOf !== LINEUP_AS_OF ? ` · players ${asOfText(LINEUP_AS_OF)}` : ""}</div>
+    <div class="list lu">${rows.map(([slot, name, tp, st, pts, proj]) => {
+      const [nfl = "", pp = slot] = tp.split(" - "), ppos = pp.split(",")[0];
+      /* three states: playing now (lit row, gold points, a bar for how much game is left),
+         final (plain white) and not started (gray projection) */
+      const on = gameOn(st), done = pts !== null;
+      const num = done ? fmtPts(pts) : proj === null ? "–" : fmtPts(proj);
+      const cls = on ? " live" : !done ? " wait" : "";
+      return `<div class="row lrow${on ? " on" : ""}">
+        <div class="ppill" style="--pc:${posColor(slot)}">${slot === "W/R/T" ? "WRT" : esc(slot)}</div>
+        <div class="mid"><div class="pname">${esc(shortName(name, slot))}</div>
+          <div class="pmeta" style="--pc:${posColor(ppos)}"><b>${esc(ppos)}</b> • ${esc(nfl.toUpperCase())}</div>
+          <div class="pgame">${esc(gameText(st))}</div>${on ? `<div class="gbar"><i style="width:${gameDone(st)}%"></i></div>` : ""}</div>
+        <div><div class="lpts${cls}">${num}</div><div class="lsub${on ? " live" : ""}">${on ? "live" : done ? "final" : "proj"}</div></div></div>`;
+    }).join("")}</div>
+    ${r ? `<a class="morelink" href="${mlink(r.mgr)}">${esc(r.mgr)}'s league history ›</a>` : ""}`;
+  return {
+    tab: from === "h2h" ? "h2h" : "home",
+    band: band({ back: from === "h2h" ? { href: "h2h", label: "Head to head" } : { href: "home", label: "Home" }, eyebrow: `Week ${C.week} · ${me ? ord(me.live) + " live" : "live"}`, title: esc(team), sub: r ? `${esc(r.mgr)} · ${asOfText(C.asOf)}` : "" }),
+    body,
+  };
+}
+/* live standings: Yahoo's official totals through last week + this week's live points, re-ranked */
+function liveTable() {
+  const C = D.live.cur;
+  if (!C || !C.base || !D.live.next || C.week !== D.live.next.week) return null;
+  const rows = D.live.standings.map(r => {
+    const [base, off] = C.base[r.team] || [r.pts, r.place];
+    const [wk, proj] = C.teams[r.team] || [0, 0];
+    return { ...r, base, off, wk, proj, total: base + wk };
+  }).sort((a, b) => b.total - a.total || a.off - b.off);
+  rows.forEach((r, i) => { r.live = i + 1; });
+  return rows;
+}
+function youCard() {
+  const L = D.live, r = myRow();
+  if (!r) return "";
+  const m = memberByName[state.me], first = esc(state.me.split(" ")[0]);
+  const lt = liveTable(), lv = lt && lt.find(x => x.mgr === state.me);
+  const P = lv ? lv.live : r.place, pts = lv ? lv.total : r.pts;
+  const lead = lt ? lt[0].total : Math.max(...L.standings.map(s => s.pts));
+  const back = pts < lead ? `${lead - pts} back of 1st` : P === 1 ? "Leading the league" : "Tied for 1st";
+  const rec = wlc(r.w, r.l);
+  let rows = "";
+  const g = L.next && L.next.games.find(([a, h]) => a === r.team || h === r.team);
+  if (g) {
+    const away = g[0] === r.team, opp = away ? g[1] : g[0], o = live[opp];
+    rows += L.cur && L.cur.week === L.next.week && L.cur.teams[r.team] && L.cur.teams[opp] ? liveBlock(r, opp, o)
+      : `<a class="yrow" href="#h2h-live"><span class="yk">Week ${L.next.week}</span>
+      <span class="ym">${away ? "at" : "vs"} ${esc(opp)}<small>${esc(o.short)} · H2H ${recTxt(o)}</small></span>
+      <span class="yv">up next</span><span class="chev">›</span></a>`;
+  }
+  return `<section class="you" aria-label="Your season">
+    <div class="you-top"><div class="mid"><div class="eyebrow">${first} · your season</div><div class="name">${esc(r.team)}</div><div class="lede">${back}</div></div>
+      <div class="badge ybadge${P === 1 ? " gold" : ""}"><b>${P}<sup>${ord(P).slice(String(P).length)}</sup></b>${lv ? "<i>live</i>" : ""}</div></div>
+    <div class="leds${lv ? "" : " two"}">${lv ? led(lv.wk, `Week ${L.cur.week}`) : ""}${led(pts, lv ? "Total" : "Points")}${led(`${recTxt(r)}`, lv ? `H2H ${ord(r.hp)}` : `H2H · ${ord(r.hp)}`, rec === "e" ? "" : rec)}</div>
+    <div class="yrows">${rows}</div>
+  </section>`;
+}
+/* standings rows: a clean place box with how far back (points, or H2H wins) under it */
+function placeCol(place, back) {
+  return `<div class="pcol">${badge(place, place === 1)}${back > 0 ? `<div class="pback"><b>${back}</b> back</div>` : ""}</div>`;
+}
+function seasonStandings() {
+  const lt = liveTable();
+  if (lt) {
+    const C = D.live.cur, lead = lt[0].total;
+    return `<div class="h">Live standings · Week ${C.week} · <span class="livetag">Live</span>${asOfTime() ? ` <span class="asof">${asOfTime()}</span>` : ""}</div>
+      <div class="list">${lt.map(r => {
+        const href = lineupHref(r.team) || mlink(r.mgr);
+        return `${rowTag(href, r.mgr)}${placeCol(r.live, lead - r.total)}
+          <div class="mid"><div class="team">${esc(r.team)}</div><div class="mgr">${esc(r.mgr)}</div><div class="note">H2H <span class="${wlc(r.w, r.l)}">${recTxt(r)}</span></div></div>
+          <div class="right sbig"><div class="pts">${r.total}<small>PTS</small></div><div class="rec wk">+${r.wk} <span>wk ${C.week}</span></div></div>${rowEnd(href)}`;
+      }).join("")}</div>`;
+  }
+  const rows = D.live.standings.slice().sort((a, b) => a.place - b.place);
+  const lead = rows[0].pts;
+  return `<div class="list">${rows.map(r => {
+    const href = mlink(r.mgr);
+    return `${rowTag(href, r.mgr)}${placeCol(r.place, lead - r.pts)}
+      <div class="mid"><div class="team">${esc(r.team)}</div><div class="mgr">${esc(r.mgr)}</div></div>
+      <div class="right"><div class="pts">${r.pts}<small>PTS</small></div><div class="rec ${wlc(r.w, r.l)}">H2H ${recTxt(r)}</div></div>${rowEnd(href)}`;
+  }).join("")}</div>`;
+}
+/* while this week is live: each team's record if its game goes the way the odds say (live score + projection),
+   re-sorted by that record, ties to total points */
+function liveH2H() {
+  const L = D.live, C = L.cur;
+  if (!C || !L.next || C.week !== L.next.week) return null;
+  const opp = {};
+  L.next.games.forEach(([a, b]) => { opp[a] = b; opp[b] = a; });
+  const rows = L.standings.map(r => {
+    const o = opp[r.team], me = C.teams[r.team], them = o && C.teams[o];
+    if (!me || !them) return { ...r, pw: r.w, pl: r.l, ppf: r.pf };
+    const p = winChance(me[0], me[1], them[0], them[1]), win = p >= 0.5;
+    return { ...r, opp: o, lv: me[0], ol: them[0], p, win, pw: r.w + (win ? 1 : 0), pl: r.l + (win ? 0 : 1), ppf: r.pf + me[0] };
+  }).sort((a, b) => b.pw + (b.t || 0) / 2 - a.pw - (a.t || 0) / 2 || b.ppf - a.ppf);
+  rows.forEach((r, i) => { r.pp = i + 1; });
+  return rows;
+}
+function liveH2HRows(rows) {
+  const topW = rows[0].pw + (rows[0].t || 0) / 2;
+  return `<p class="hnote">Week ${D.live.cur.week} isn't final. This is the table if every game goes the way it's trending.</p><div class="list">${rows.map(r => {
+    const href = teamHref(r.team, r.mgr), o = r.opp ? live[r.opp] : null, back = topW - r.pw - (r.t || 0) / 2, wc = r.p >= 0.5 ? "w" : "l";
+    const place = `<div class="pcol"><div class="badge proj${r.pp === 1 ? " gold" : ""}"><b>${r.pp}<sup>${ord(r.pp).slice(String(r.pp).length)}</sup></b></div>${back > 0 ? `<div class="pback"><b>${back}</b> back</div>` : ""}</div>`;
+    return `${rowTag(href, r.mgr, "hrow")}${place}
+      <div class="team c2">${esc(r.team)}</div><div class="mgr c2">${esc(r.mgr)}</div>
+      ${o ? `<div class="vsl c2">vs <b>${esc(o.short)}</b><span class="sc">${r.lv}-${r.ol}</span></div>` : ""}
+      <div class="hx"><div class="hx-now"><small>Now</small><b class="${wlc(r.w, r.l)}">${recTxt(r)}</b></div><div class="hx-box ${o ? wc : "e"}"><small>Proj</small><b>${recTxt({ w: r.pw, l: r.pl, t: r.t })}</b>${o ? `<em>${pct(r.p)}<i>win</i></em>` : ""}</div></div>${rowEnd(href)}`;
+  }).join("")}</div>`;
+}
+function seasonH2H() {
+  const lh = liveH2H();
+  if (lh) return liveH2HRows(lh);
+  const rows = D.live.standings.slice().sort((a, b) => a.hp - b.hp);
+  const topW = Math.max(...rows.map(r => r.w + (r.t || 0) / 2));
+  return `<div class="list">${rows.map(r => {
+    const gb = topW - r.w - (r.t || 0) / 2, href = teamHref(r.team, r.mgr);
+    return `${rowTag(href, r.mgr)}${placeCol(r.hp, gb)}
+      <div class="mid"><div class="team">${esc(r.team)}</div><div class="mgr">${esc(r.mgr)}</div><div class="note">PF ${r.pf} · PA ${r.pa}${r.streak ? ` (<span class="${r.streak[0] === "W" ? "w" : r.streak[0] === "L" ? "l" : "e"}">${esc(r.streak)}</span>)` : ""}</div></div>
+      <div class="right"><div class="wl ${wlc(r.w, r.l)}">${recTxt(r)}</div><div class="rec e">${r.pts} PTS</div></div>${rowEnd(href)}`;
+  }).join("")}</div>`;
+}
+function weekScores(wk) {
+  const rows = (D.live.weeks[wk] || []).slice().sort((a, b) => a[3] - b[3]);
+  return `<div class="list">${rows.map(([team, mgr, pts, rank, opp, oppPts, res, seasonPts, place]) => {
+    const href = mlink(mgr);
+    return `${rowTag(href, mgr)}${badge(rank, rank === 1)}
+      <div class="mid"><div class="team">${esc(team)}</div><div class="mgr">${esc(mgr)}</div><div class="note"><span class="${res === "W" ? "w" : "l"}">${res}</span> vs ${esc(opp)} ${oppPts}</div></div>
+      <div class="right"><div class="pts">${pts}<small>PTS</small></div><div class="rec e">${ord(place)} · ${seasonPts}</div></div>${rowEnd(href)}`;
+  }).join("")}</div>`;
+}
+/* one matchup: team + member on each side, numbers underneath */
+function mu(away, home, side) {
+  const mine = (myRow() || {}).team;
+  return `<div class="mu${away === mine || home === mine ? " me" : ""}">${side(away, false)}<div class="mu-vs"><span>vs</span></div>${side(home, true)}</div>`;
+}
+function muSide(team, right, cls, inner, href0) {
+  const t = live[team], href = href0 || (t && teamHref(team, t.mgr)), c = `mu-side${right ? " r" : ""}${cls ? " " + cls : ""}`;
+  return `${href ? `<a class="${c}" href="${href}">` : `<div class="${c}">`}<div class="team">${esc(team)}</div><div class="mgr">${esc(t ? t.short : "")}</div>${inner}${href ? "</a>" : "</div>"}`;
+}
+function weekGames(wk) {
+  const games = D.live.games[wk] || [];
+  return `<div class="list">${games.map(([away, ap, home, hp, winner, margin]) => mu(away, home, (team, right) => {
+    const won = winner === team, tie = !winner, p = team === away ? ap : hp;
+    return muSide(team, right, tie ? "" : won ? "win" : "lose",
+      `<div class="mu-score">${p}</div><div class="mu-res ${tie ? "e" : won ? "w" : "l"}">${tie ? "Tie" : won ? `W by ${margin}` : "L"}</div>`);
+  })).join("")}</div>`;
+}
+/* future weeks: the schedule with each team's record now, its scoring average as the projection,
+   and the odds from those averages (same model the playoff outlook uses) */
+function teamAvgs() {
+  const L = D.live, C = L.cur, avg = {};
+  L.standings.forEach(t => { avg[t.team] = (C && C.base && C.base[t.team] ? C.base[t.team][0] : t.pts) / L.through; });
+  return avg;
+}
+function futureGames(wk) {
+  const avg = teamAvgs(), games = (D.live.sched || {})[wk] || [];
+  const chance = (x, y) => 0.5 * (1 + erf((avg[x] - avg[y]) / 31 / Math.SQRT2));
+  return `<p class="hnote">Projections are each team's scoring average so far.</p><div class="list">${games.map(([away, home]) => mu(away, home, (team, right) => {
+    const opp = team === away ? home : away, p = chance(team, opp), t = live[team] || { w: 0, l: 0 };
+    return muSide(team, right, "",
+      `<div class="mu-score ${wlc(t.w, t.l)}">${recTxt(t)}</div><div class="mu-res">proj ${Math.round(avg[team])} · <span class="${p >= 0.5 ? "w" : "l"}">${pct(p)}</span></div>`);
+  })).join("")}</div>`;
+}
+const futureWeeks = () => {
+  const L = D.live, nx = L.next ? L.next.week : L.through + 1;
+  return Object.keys(L.sched || {}).map(Number).filter(n => n > nx).sort((a, b) => a - b);
+};
+function upNext() {
+  const n = D.live.next, C = D.live.cur, isLive = C && C.week === n.week;
+  const head = isLive ? `This week · Week ${n.week} · <span class="livetag">Live</span>` : `Up next · Week ${n.week}`;
+  return `<div class="h">${head}</div><div class="list">${n.games.map(([away, home]) => mu(away, home, (team, right) => {
+    if (isLive && C.teams[team]) {
+      const opp = team === away ? home : away, [lv, pj] = C.teams[team], [ol, op] = C.teams[opp] || [0, 0];
+      return muSide(team, right, lv > ol ? "win" : "",
+        `<div class="mu-score">${lv}</div><div class="mu-res">proj ${pj} · ${pct(winChance(lv, pj, ol, op))}</div>`, lineupHref(team));
+    }
+    const t = live[team] || { w: 0, l: 0, pts: 0, place: 0 };
+    return muSide(team, right, "",
+      `<div class="mu-score ${wlc(t.w, t.l)}">${recTxt(t)}</div><div class="mu-res">${t.pts} pts · ${ord(t.place)}</div>`);
+  })).join("")}</div>`;
+}
+function renderHome() {
+  return { tab: "home", band: band({ eyebrow: `2026 season · week ${D.live.cur ? D.live.cur.week : D.live.through}`, title: "Eastside Petalocos", sub: `${NTH()} season` }), body: homeBody() };
+}
+
+/* ---------- H2H tab: this week's matchups, H2H standings, your schedule; stepper for past weeks ---------- */
+function mySchedule() {
+  const S = D.live.sched || {}, mine = (myRow() || {}).team;
+  const rows = Object.keys(S).map(Number).sort((a, b) => a - b).map(w => {
+    const g = S[w].find(([a, h]) => a === mine || h === mine);
+    if (!g) return "";
+    const away = g[0] === mine, opp = away ? g[1] : g[0], o = live[opp];
+    if (!o) return "";
+    return `<a class="row srow" href="${teamHref(opp, o.mgr)}"><div class="yk">Week ${w}</div>
+      <div class="mid"><div class="team">${away ? "at" : "vs"} ${esc(opp)}</div><div class="mgr">${esc(o.short)}</div></div>
+      <div class="right"><div class="rec ${wlc(o.w, o.l)}">${recTxt(o)}</div></div></a>`;
+  }).join("");
+  return rows ? `<div class="h">Your schedule</div><div class="list">${rows}</div>` : "";
+}
+/* playoff outlook: expected wins over the games left (live odds this week, scoring averages after that),
+   plus 5,000 simulated finishes for playoff and bye odds. Top 6 by wins make it, ties go to total points. */
+let outlookCache = null;
+function rng(seed) {
+  return () => {
+    seed = (seed + 0x6D2B79F5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function h2hOutlook() {
+  if (outlookCache) return outlookCache;
+  const L = D.live, C = L.cur, T = L.standings;
+  const pts = t => (C && C.base && C.base[t.team] ? C.base[t.team][0] : t.pts);
+  const mu = {}; T.forEach(t => { mu[t.team] = pts(t) / L.through; });
+  const fav = (a, b) => 0.5 * (1 + erf((mu[a] - mu[b]) / 31 / Math.SQRT2));
+  const games = [];
+  if (L.next) L.next.games.forEach(([a, b]) => {
+    const lv = C && C.week === L.next.week && C.teams[a] && C.teams[b];
+    games.push([a, b, lv ? winChance(C.teams[a][0], C.teams[a][1], C.teams[b][0], C.teams[b][1]) : fav(a, b)]);
+  });
+  Object.keys(L.sched || {}).forEach(w => L.sched[w].forEach(([a, b]) => games.push([a, b, fav(a, b)])));
+  const left = {}, exp = {}, pf = {}, made = {}, bye = {}, first = {};
+  T.forEach(t => { left[t.team] = 0; exp[t.team] = t.w; made[t.team] = 0; bye[t.team] = 0; first[t.team] = 0; });  // exp: wins only; a tie counts half in the sort
+  games.forEach(([a, b, p]) => { left[a]++; left[b]++; exp[a] += p; exp[b] += 1 - p; });
+  const liveWk = C && L.next && C.week === L.next.week;
+  T.forEach(t => {
+    const wkProj = liveWk && C.teams[t.team] ? C.teams[t.team][1] : null;
+    pf[t.team] = pts(t) + (wkProj === null ? mu[t.team] * left[t.team] : wkProj + mu[t.team] * (left[t.team] - 1));
+  });
+  const N = 5000, rand = rng(20261109), teams = T.map(t => t.team);
+  for (let i = 0; i < N; i++) {
+    const w = {}; T.forEach(t => { w[t.team] = t.w + (t.t || 0) / 2; });
+    for (const [a, b, p] of games) w[rand() < p ? a : b]++;
+    const order = teams.slice().sort((x, y) => w[y] - w[x] || pf[y] - pf[x]);
+    for (let k = 0; k < 6; k++) made[order[k]]++;
+    bye[order[0]]++; bye[order[1]]++; first[order[0]]++;
+  }
+  const rows = T.map(t => {
+    const n = t.w + t.l + left[t.team], pw = Math.round(exp[t.team]);
+    return { ...t, pw, pl: n - pw, exp: exp[t.team], pf: pf[t.team], made: made[t.team] / N, bye: bye[t.team] / N, first: first[t.team] / N };
+  }).sort((a, b) => b.pw + (b.t || 0) / 2 - a.pw - (a.t || 0) / 2 || b.pf - a.pf);
+  rows.forEach((r, i) => { r.seed = i + 1; });
+  return (outlookCache = rows);
+}
+const odds = p => (p >= 0.995 ? ">99%" : p <= 0.005 ? "<1%" : Math.round(p * 100) + "%");
+function slot(r, alt) {
+  if (!r) return `<div class="slot tbd"><b></b><span><em>${alt}</em></span></div>`;
+  return `<div class="slot${r.mgr === state.me ? " me" : ""}"><b${r.seed <= 2 ? ' class="gold"' : ""}>${r.seed}</b>
+    <span><strong>${esc(r.short)}</strong><small>${esc(r.team)}</small></span></div>`;
+}
+function bracket(seeds) {
+  const s = n => seeds[n - 1], game = (a, b) => `<div class="bg">${a}${b}</div>`;
+  return `<div class="bracket">
+    <div class="rh">Wk 15</div><div class="rh">Wk 16 · Semis</div><div class="rh">Wk 17 · Final</div>
+    <div class="rnd r1">${game(slot(s(3)), slot(s(6)))}${game(slot(s(4)), slot(s(5)))}</div>
+    <div class="rnd r2">${game(slot(s(1)), slot(null, "Low seed left"))}${game(slot(s(2)), slot(null, "Other winner"))}</div>
+    <div class="rnd r3"><div class="bg fin"><div class="fin-h">${MEDAL}H2H champ</div>${slot(null, "Semi winner")}${slot(null, "Semi winner")}</div></div>
+  </div>`;
+}
+function raceRows(rows) {
+  return rows.map(r => {
+    const href = teamHref(r.team, r.mgr);
+    return `${rowTag(href, r.mgr)}${badge(r.seed, r.seed === 1)}
+      <div class="mid"><div class="team">${esc(r.team)}</div><div class="mgr">${esc(r.mgr)}</div>
+        <div class="note">Now ${recTxt(r)} · proj ${recTxt({ w: r.pw, l: r.pl, t: r.t })}</div></div>
+      <div class="right"><div class="pts">${odds(r.first)}<small>TITLE</small></div></div>${rowEnd(href)}`;
+  }).join("");
+}
+function seedRows(rows) {
+  return rows.map(r => {
+    const href = teamHref(r.team, r.mgr);
+    return `${rowTag(href, r.mgr)}${badge(r.seed, r.seed <= 2)}
+      <div class="mid"><div class="team">${esc(r.team)}${r.seed <= 2 ? '<span class="tag">BYE</span>' : ""}</div><div class="mgr">${esc(r.mgr)}</div>
+        <div class="note">Now ${recTxt(r)} · proj ${recTxt({ w: r.pw, l: r.pl, t: r.t })}${r.seed <= 3 ? ` · bye ${odds(r.bye)}` : ""}</div></div>
+      <div class="right"><div class="pts">${odds(r.made)}<small>IN</small></div></div>${rowEnd(href)}`;
+  }).join("");
+}
+function h2hBody() {
+  const L = D.live, tab = state.h2hTab, wk = state.h2hWeek;
+  const chip = (v, label) => `<button class="chip" data-act="htab" data-v="${v}" aria-pressed="${tab === v}">${label}</button>`;
+  let h = `<div class="seg" role="group" aria-label="Head to head">${chip("std", "Standings")}${chip("live", "Live")}${chip("po", "Playoffs")}</div>`;
+  if (tab === "std") return h + `<div class="h">H2H standings${liveH2H() ? ' · If it holds · <span class="livetag">Live</span>' : ""}</div>${seasonH2H()}${mySchedule()}`;
+  if (tab === "live") {
+    const isLive = L.cur && L.next && L.cur.week === L.next.week;
+    const fut = futureWeeks(), ahead = wk !== null && wk > L.through;
+    const canNext = wk === null ? fut.length > 0 : !ahead || wk < fut[fut.length - 1];
+    h += `<div class="stepper">
+      <button data-act="hprev" aria-label="Previous week" ${wk === 1 ? "disabled" : ""}>‹</button>
+      <span>${wk ? `WEEK ${wk}${ahead ? " · AHEAD" : ""}` : L.next ? `WEEK ${L.next.week}${isLive ? " · LIVE" : ""}` : "SEASON"}</span>
+      <button data-act="hnext" aria-label="Next week" ${canNext ? "" : "disabled"}>›</button>
+    </div>`;
+    return h + (wk === null ? (L.next ? upNext() : "") : ahead ? futureGames(wk) : weekGames(wk));
+  }
+  const seeds = h2hOutlook();
+  return h + `<div class="h">Projected draw</div>${bracket(seeds)}
+    <p class="hnote">Top 6 make it. Seeds 1 and 2 get the week 15 bye.<br>Week 16 re-seeds: #1 plays the lowest seed left.</p>
+    <div class="h">Projected seeds</div><div class="list">${seedRows(seeds.slice(0, 6))}</div>
+    <div class="h">Outside looking in</div><div class="list">${seedRows(seeds.slice(6))}</div>`;
+}
+function renderH2H() {
+  const L = D.live, weeks = Math.max(L.through, ...Object.keys(L.sched || {}).map(Number));
+  return { tab: "h2h", band: band({ eyebrow: `2026 season · week ${L.cur ? L.cur.week : L.through}`, title: "Head to head", sub: `${weeks}-week schedule` }), body: h2hBody() };
+}
+
+/* ---------- Champions ---------- */
+const CUP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5.5a2.5 2.5 0 0 0 2.6 4M16 6h2.5a2.5 2.5 0 0 1-2.6 4M12 13v4M9 21h6M10 17h4v4h-4z"/></svg>';
+const MEDAL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3l3.5 6.5L15.5 3"/><circle cx="12" cy="15" r="5.5"/><circle cx="12" cy="15" r="2.3"/></svg>';
+function tallyData(kind) {
+  const yrs = m => (kind === "pts" ? m.titles : m.h2h);
+  const list = D.members.filter(m => yrs(m).length).map(m => ({ m, ys: yrs(m) }))
+    .sort((a, b) => b.ys.length - a.ys.length || Math.max(...b.ys) - Math.max(...a.ys));
+  const zero = kind === "pts" ? D.members.filter(m => m.active && !m.titles.length) : [];
+  return { list, zero };
+}
+const titleWord = (n, kind) => `${n} ${kind === "pts" ? "championship" : "H2H title"}${n === 1 ? "" : "s"}`;
+/* trophy case: grouped by title count; name and current team on the left, one trophy per title on a shelf at the right */
+const curTeam = m => (m.now ? m.now.team : (m.fin[m.fin.length - 1] || [])[3] || "");
+const shelf = (ys, kind) => `<div class="tcase${kind === "h2h" ? " s" : ""}">${ys.map(y =>
+  `<span class="tro" title="${y}">${kind === "h2h" ? MEDAL : CUP}<b>’${String(y).slice(2)}</b></span>`).join("")}</div>`;
+function trophyCase({ list, zero }, kind) {
+  const groups = [];
+  list.forEach(x => { const g = groups.find(g => g.n === x.ys.length); g ? g.items.push(x) : groups.push({ n: x.ys.length, items: [x] }); });
+  const left = m => `<div class="av">${m.ini}</div><div class="mid"><div class="team">${esc(m.name)}</div><div class="mgr">${esc(curTeam(m))}</div></div>`;
+  let h = groups.map(g => `<div class="h">${titleWord(g.n, kind)}</div><div class="list">${g.items.map(({ m, ys }) =>
+    `${rowTag(`#member-${m.slug}`, m.name, "trow")}${left(m)}${shelf(ys, kind)}</a>`).join("")}</div>`).join("");
+  return h;
+}
+function seasonsPts() {
+  return `<div class="list">${D.seasons.slice().reverse().map(s =>
+    `<a class="row ticket" href="#season-${s.y}"><div class="yr">${s.y}</div>
+      <div class="mid"><div class="team">${esc(s.champ.mgr)}</div><div class="mgr">${esc(s.champ.team)}</div><div class="mgr">${ord(s.nth)} championship${s.double ? '<span class="tag">+H2H</span>' : ""}</div></div>
+      <div class="right"><div class="pts">${fmt(s.champ.pts)}<small>PTS</small></div><div class="note">by ${s.margin}</div></div></a>`).join("")}</div>`;
+}
+function seasonsH2H() {
+  const n = {};
+  const rows = D.seasons.filter(s => s.y >= 2004).map(s => {
+    if (!s.h2h) return { s };
+    n[s.h2h] = (n[s.h2h] || 0) + 1;
+    return { s, nth: n[s.h2h], row: s.rows.find(r => r[2] === s.h2h) };
+  }).reverse();
+  return `<div class="list">${rows.map(({ s, nth, row }) => s.h2h
+    ? `<a class="row ticket" href="#season-${s.y}"><div class="yr">${s.y}</div>
+        <div class="mid"><div class="team">${esc(s.h2h)}</div>${row ? `<div class="mgr">${esc(row[1])}</div>` : ""}<div class="mgr">${ord(nth)} H2H title${s.double ? '<span class="tag">+CHAMP</span>' : ""}</div></div>
+        <div class="right"><div class="pts">${row ? ord(row[0]) : ""}</div><div class="note">in points</div></div></a>`
+    : `<a class="row ticket miss" href="#season-${s.y}"><div class="yr">${s.y}</div><div class="mid"><div class="team">Not on file yet</div></div><div class="right"></div></a>`
+  ).join("")}</div>`;
+}
+function yearRuns(ys) {
+  const out = [];
+  ys.forEach(y => { const l = out[out.length - 1]; if (l && y === l[1] + 1) l[1] = y; else out.push([y, y]); });
+  return out.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ");
+}
+function renderChampions() {
+  const kind = state.champTab;
+  const chip = (v, label) => `<button class="chip" data-act="ctab" data-v="${v}" aria-pressed="${kind === v}">${label}</button>`;
+  const missing = D.seasons.filter(s => s.y >= Y0() && !s.h2h).map(s => s.y);
+  let body = `<div class="seg" role="group" aria-label="Title type">${chip("pts", "Championships")}${chip("h2h", "Head to head")}</div>`;
+  if (kind === "h2h" && missing.length) body += `<div class="wanted">
+    <div class="wanted-h">${MEDAL}Help find the winners</div>
+    <p>H2H started in ${Y0()}, but these ${missing.length} champs aren't on file. Know who won?</p>
+    <div class="wyears">${missing.map(y => `<span>${y}</span>`).join("")}</div></div>`;
+  body += trophyCase(tallyData(kind), kind);
+  body += `<div class="sech"><b>By season</b><span>${kind === "pts" ? `Every champion since ${D.seasons[0].y}` : `Every H2H champ since ${Y0()}`}</span></div>${kind === "pts" ? seasonsPts() : seasonsH2H()}`;
+  return { tab: "champions", band: band({ eyebrow: `Championships + H2H · ${D.seasons.length} seasons`, title: "Champions", sub: "League championships and head-to-head titles" }), body };
+}
+
+function renderSeason(y) {
+  const i = D.seasons.findIndex(s => s.y === y);
+  if (i < 0) return null;
+  const s = D.seasons[i], prev = D.seasons[i - 1], next = D.seasons[i + 1];
+  const champHref = mlink(s.champ.mgr);
+  const who = p => `${esc(p.mgr)} · ${fmt(p.pts)}`;
+  const body = `<div class="champ">
+      <div class="eyebrow">${y} champion</div>
+      <div><a class="name" href="${champHref}">${esc(s.champ.mgr)}</a><div class="mgr">${esc(s.champ.team)} · ${ord(s.nth)} championship${s.double ? '<span class="tag">+H2H</span>' : ""}</div></div>
+      <div class="leds">${led(fmt(s.champ.pts), "Points")}${led(s.margin, "Margin")}${led(fmt(Math.round(s.avg)), "League avg")}</div>
+    </div>
+    <div class="h">Season stats</div>
+    <dl class="list">${kv("Runner-up", who(s.run))}${kv("Last place", who(s.last))}${kv("H2H champ", s.h2h ? esc(s.h2h) : '<span class="e">Not on file yet</span>')}${kv("Teams", s.n)}</dl>
+    <div class="h">Final standings</div>
+    <div class="list">${s.rows.map(([f, team, mgr, pts]) => {
+      const href = mlink(mgr);
+      return `${rowTag(href, mgr)}${badge(f, f === 1)}
+        <div class="mid"><div class="team">${esc(team)}</div><div class="mgr">${mgr === "?" ? "Owner ?" : esc(mgr)}</div></div>
+        <div class="right"><div class="pts">${fmt(pts)}<small>PTS</small></div><div class="note">${f === 1 ? "champion" : s.champ.pts - pts + " back"}</div></div>${rowEnd(href)}`;
+    }).join("")}</div>
+    <div class="pager">${prev ? `<a href="#season-${prev.y}">‹ ${prev.y}</a>` : `<span>‹ ${Y0()} was year one</span>`}${next ? `<a class="nx" href="#season-${next.y}">${next.y} ›</a>` : `<a class="nx" href="#home">2026 ›</a>`}</div>`;
+  return { tab: "champions", band: band({ back: { href: "champions", label: "Champions" }, eyebrow: "Champion · Stats · Standings", title: `${y} season`, sub: `${esc(s.champ.team)} on top` }), body };
+}
+
+/* ---------- Members ---------- */
+function memberRow(m) {
+  return `<a class="row" href="#member-${m.slug}"><div class="av gold">${m.ini}</div>
+    <div class="mid"><div class="team">${esc(m.name)}</div><div class="mgr">Since ${m.since} · ${m.seasons} seasons</div><div class="note">Avg finish ${m.avg.toFixed(1)} · ${m.top3} top-3</div></div>
+    <div class="right"><div class="pts">${m.titles.length}<small>CHAMPS</small></div><div class="rec e">${m.h2h.length} H2H</div></div></a>`;
+}
+function renderMembers() {
+  const sort = (a, b) => b.titles.length - a.titles.length || a.avg - b.avg;
+  const active = D.members.filter(m => m.active).sort(sort);
+  const former = D.members.filter(m => !m.active).sort(sort);
+  const body = `<div class="h">Active · ${active.length}</div><div class="list">${active.map(memberRow).join("")}</div>
+    <div class="h">Former</div><div class="list">${former.map(memberRow).join("")}</div>`;
+  return { tab: "members", band: band({ eyebrow: `All-time · ${Y0()}–${YN()}`, title: "Members" }), body };
+}
+
+function finishChart(m) {
+  const W = 336, H = 150, pl = 28, pr = 4, pt = 8, pb = 20;
+  const years = []; for (let y = Y0(); y <= YN(); y++) years.push(y);
+  const cw = (W - pl - pr) / years.length, ih = H - pt - pb, base = pt + ih;
+  const byY = Object.fromEntries(m.fin.map(f => [f[0], f]));
+  let g = "";
+  [[1, "1st"], [5, "5th"], [10, "10th"]].forEach(([f, label]) => {
+    const yv = base - ((10 + 1 - f) / 10) * ih;
+    g += `<line class="c-grid" x1="${pl}" x2="${W - pr}" y1="${yv}" y2="${yv}"/><text x="${pl - 5}" y="${yv + 3}" text-anchor="end">${label}</text>`;
+  });
+  years.forEach((y, i) => {
+    const x = pl + i * cw + 1.5, w = cw - 3, f = byY[y];
+    if (f) {
+      const [, fin, n] = f, h = ((n + 1 - fin) / n) * ih;
+      const cls = fin === 1 ? "c-title" : fin === n ? "c-last" : "c-bar";
+      g += `<rect class="${cls}" x="${x.toFixed(1)}" y="${(base - h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="1.5"><title>${y}: ${ord(fin)} of ${n}</title></rect>`;
+    } else {
+      g += `<rect class="c-none" x="${x.toFixed(1)}" y="${base - 1.5}" width="${w.toFixed(1)}" height="1.5"/>`;
+    }
+    if ((y - Y0()) % 4 === 0 || y === YN())
+      g += `<text x="${(x + w / 2).toFixed(1)}" y="${H - 6}" text-anchor="middle">'${String(y).slice(2)}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Finish by year, ${m.name}">${g}</svg>`;
+}
+/* team names as a rap sheet: old names crossed out, the current one stamped big */
+const NAME_FIX = { "U like that Pussy": "U like that…" };
+function aliasSheet(m) {
+  const runs = [];
+  m.fin.forEach(([y, , , t]) => {
+    const name = NAME_FIX[t] || t, key = name.toLowerCase(), last = runs[runs.length - 1];
+    last && last.key === key ? last.ys.push(y) : runs.push({ key, name, ys: [y] });
+  });
+  const span = ys => (ys.length === 1 ? `’${String(ys[0]).slice(2)}` : `’${String(ys[0]).slice(2)}–’${String(ys[ys.length - 1]).slice(2)}`);
+  const cur = runs[runs.length - 1], names = new Set(runs.map(r => r.key)).size;
+  const olds = runs.slice(0, -1).filter(r => r.key !== cur.key);
+  const aka = [];
+  olds.forEach(r => { const g = aka.find(x => x.key === r.key); g ? g.spans.push(span(r.ys)) : aka.push({ ...r, spans: [span(r.ys)] }); });
+  return `<div class="sheet">
+    <div class="stamp"><span>Known aliases</span><i>${names} name${names === 1 ? "" : "s"}</i></div>
+    <div class="aka">${aka.length ? aka.map(r => `<span>${esc(r.name)}<small>${r.spans.join(", ")}</small></span>`).join("") : '<em>Clean record. Never changed it.</em>'}</div>
+    <div class="cur"><span class="k">${m.active ? "Goes by" : "Last seen as"}</span><span class="v">${esc(cur.name)}</span></div>
+  </div>`;
+}
+function renderMember(slug) {
+  const m = memberBySlug[slug];
+  if (!m) return null;
+  const last = m.fin[m.fin.length - 1];
+  const team = m.now ? m.now.team : last[3];
+  const avatar = `<div class="av big gold">${m.ini}</div>`;
+  let body = "";
+  if (m.now) body += `<dl class="list">${kv("2026 so far", `<b>${ord(m.now.place)}</b> · ${m.now.pts} pts · H2H <span class="${wlc(m.now.w, m.now.l)}">${recTxt(m.now)}</span>`)}</dl>`;
+  const tt = (ys, label, kind) => `<div class="tt ${kind}">${kind === "h2h" ? MEDAL : CUP}<b>${ys.length}</b><span>${label}</span>
+      <i>${ys.length ? ys.map(y => `’${String(y).slice(2)}`).join(" ") : "–"}</i></div>`;
+  body += `<div class="tts">${tt(m.titles, "Championships", "pts")}${tt(m.h2h, "H2H titles", "h2h")}</div>
+    <div class="leds two">${led(m.avg.toFixed(1), "Avg finish")}${led(m.top3, "Top 3")}${led(m.lasts, "Last place")}${led(fmt(m.career), "Career pts")}</div>
+    <div class="h">Finish by year</div>
+    <div class="card chart">${finishChart(m)}<div class="legend"><span><i style="background:var(--amber)"></i>Championship</span><span><i style="background:var(--loss)"></i>Last place</span><span><i style="background:var(--chart)"></i>Everything else</span></div></div>
+    <div class="recs">
+      <a class="rc" href="#season-${m.best.y}"><div class="k">Best season</div><div class="v">${fmt(m.best.pts)}</div><div class="who">${m.best.y}</div><div class="ctx">${esc(m.best.team)}</div></a>
+      <a class="rc" href="#season-${m.worst.y}"><div class="k">Worst season</div><div class="v">${fmt(m.worst.pts)}</div><div class="who">${m.worst.y}</div><div class="ctx">${esc(m.worst.team)}</div></a>
+    </div>
+    ${aliasSheet(m)}
+    <div class="h">Season by season</div>
+    <div class="list">${m.fin.slice().reverse().map(([y, f, n, t, pts]) =>
+      `<a class="row" href="#season-${y}">${badge(f, f === 1)}<div class="mid"><div class="team yrline">${y}${f === 1 ? `<span class="award gold">${CUP}CHAMP</span>` : ""}${m.h2h.includes(y) ? `<span class="award silver">${MEDAL}H2H</span>` : ""}</div><div class="mgr">${esc(t)}${f === n ? " · last" : ""}</div></div><div class="right"><div class="pts">${fmt(pts)}<small>PTS</small></div></div></a>`
+    ).join("")}</div>`;
+  return { tab: "members", band: band({ back: { href: "members", label: "Members" }, avatar, eyebrow: `Member since ${m.since}`, title: esc(m.name), sub: esc(team) }), body };
+}
+
+/* ---------- Records ---------- */
+/* records as certificates: lined paper, a tilted stamp, the holder big, the number glowing; bad ones in red */
+const REC_STAMP = {
+  "Best season": ["Still stands"], "Worst season": ["Yikes", 1], "Biggest championship margin": ["Blowout"],
+  "Closest championship race": ["Photo finish"], "Highest week": ["Still stands"], "Lowest week": ["Ouch", 1],
+  "2026 high so far": ["This year"], "2026 low so far": ["This year", 1], "Most championships": ["Dynasty"],
+  "Most runner-ups": ["Bridesmaid"], "Most top-3 finishes": ["Contender"], "Most last places": ["Repeat offender", 1],
+};
+function recCards(list) {
+  return `<div class="certs">${list.map(r => {
+    const [stamp, bad] = REC_STAMP[r.k] || ["Record"];
+    const open = r.href ? `<a class="cert" href="#${r.href}">` : `<div class="cert">`;
+    return `${open}<div class="cert-k">${r.k}</div>
+      <div class="cert-vr"><span class="cert-v${bad ? " bad" : ""}">${r.v}</span><i${bad ? ' class="bad"' : ""}>${stamp}</i></div>
+      <div class="cert-who">${esc(r.who)}</div><div class="cert-ctx">${esc(r.ctx)}</div>${r.href ? "</a>" : "</div>"}`;
+  }).join("")}</div>`;
+}
+function renderRecords() {
+  const R = D.records;
+  const head = (t, sub, first) => `<div class="sech${first ? " first" : ""}"><b>${t}</b><span>${sub}</span></div>`;
+  const body = `${head("Single season", `Full seasons since ${Y0()}`, true)}${recCards(R.season)}
+    ${head("Single week", `Weekly marks since ${Y0()}`)}${recCards(R.week)}
+    ${head("Career", `All-time, since ${Y0()}`)}${recCards(R.career)}`;
+  return { tab: "records", band: band({ eyebrow: `Weekly marks from ${Y0()}`, title: "Records", sub: "Tap a card for the season or the man" }), body };
+}
+
+/* ---------- pick your name: first visit only, then the phone remembers ---------- */
+const players = () => D.live.standings.map(r => r.mgr);
+function renderGate() {
+  const people = D.live.standings.slice().sort((a, b) => a.mgr.localeCompare(b.mgr));
+  return `<div class="bank l"></div><div class="bank r"></div>
+  <div class="gate-in gut"><div class="gate-col">
+    <img class="crest big" src="${CREST}" alt="">
+    <div class="eyebrow">${NTH()} season · since ${Y0()}</div>
+    <h1>Eastside Petalocos</h1>
+    <p class="gate-ask">Who are you?</p>
+    <div class="list who">${people.map(r => {
+      const m = memberByName[r.mgr];
+      return `<button class="row whorow" data-pick="${esc(r.mgr)}"><div class="av">${m ? m.ini : ""}</div>
+        <div class="mid"><div class="team">${esc(r.mgr)}</div><div class="mgr">${esc(r.team)}</div></div><span class="chev">›</span></button>`;
+    }).join("")}</div>
+  </div></div>`;
+}
+function setMe(name) {
+  state.me = name;
+  try { if (name) localStorage.setItem(ME_KEY, name); else localStorage.removeItem(ME_KEY); } catch (e) {}
+  show();
+}
+function show() {
+  const gated = !state.me;
+  document.getElementById("gate").hidden = !gated;
+  document.getElementById("band").hidden = gated;
+  document.querySelector("main").hidden = gated;
+  document.getElementById("tabbar").hidden = gated;
+  if (gated) { pin = ""; document.getElementById("gate").innerHTML = renderGate(); window.scrollTo(0, 0); }
+  else route();
+}
+
+/* ---------- router ---------- */
+let lastHash = null;
+let lastTab = "home"; /* a team page goes back to the tab you opened it from */
+function route() {
+  const h = location.hash.slice(1) || "home";
+  let v = null;
+  if (h.startsWith("season-")) v = renderSeason(Number(h.slice(7)));
+  else if (h.startsWith("member-")) v = renderMember(h.slice(7));
+  else if (h.startsWith("team-")) v = renderLineup(h.slice(5), lastTab);
+  else if (h === "h2h") v = renderH2H();
+  else if (h === "h2h-live") { state.h2hTab = "live"; state.h2hWeek = null; v = renderH2H(); }  // Home's "up next" row
+  else if (h === "champions") v = renderChampions();
+  else if (h === "members") v = renderMembers();
+  else if (h === "records") v = renderRecords();
+  if (!v) v = renderHome();
+  if (!h.startsWith("team-")) lastTab = v.tab;
+  document.getElementById("band").innerHTML = v.band;
+  document.getElementById("main").innerHTML = v.body;
+  document.querySelectorAll(".tab").forEach(t => {
+    if (t.dataset.tab === v.tab) t.setAttribute("aria-current", "page");
+    else t.removeAttribute("aria-current");
+  });
+  if (lastHash !== null && lastHash !== h) window.scrollTo(0, 0);
+  lastHash = h;
+}
+document.addEventListener("click", e => {
+  const pk = e.target.closest("[data-pick]");
+  if (pk) { setMe(pk.dataset.pick); return; }
+  const b = e.target.closest("[data-act]");
+  if (!b) return;
+  const a = b.dataset.act, last = D.live.through;
+  if (a === "signout") { state.week = null; setMe(null); return; }
+  if (a === "refresh") { hardRefresh(b); return; }
+  if (a === "ctab") {
+    state.champTab = b.dataset.v;
+    document.getElementById("main").innerHTML = renderChampions().body;
+    return;
+  }
+  if (a === "htab") {
+    state.h2hTab = b.dataset.v; state.h2hWeek = null;
+    document.getElementById("main").innerHTML = h2hBody();
+    return;
+  }
+  if (a === "hprev" || a === "hnext") {
+    const w = state.h2hWeek;
+    /* back from this week goes to last week's results; forward goes into the schedule ahead */
+    const fut = futureWeeks(), nx = D.live.next ? D.live.next.week : last + 1;
+    if (a === "hprev") state.h2hWeek = w === null ? last : w > nx ? (w - 1 === nx ? null : w - 1) : Math.max(1, w - 1);
+    else state.h2hWeek = w === null ? (fut.length ? fut[0] : null) : w < last ? w + 1 : w <= nx ? null : Math.min(fut[fut.length - 1], w + 1);
+    document.getElementById("main").innerHTML = h2hBody();
+    return;
+  }
+  if (a === "prev") state.week = state.week === null ? last : Math.max(1, state.week - 1);
+  if (a === "next") state.week = state.week === null || state.week >= last ? null : state.week + 1;
+  if (a === "goweek") state.week = Number(b.dataset.v);
+  document.getElementById("main").innerHTML = homeBody();
+});
+window.addEventListener("hashchange", () => { if (state.me) route(); });
+
+/* live feed: the Mac mini scraper pushes ../live.json to GitHub Pages during games. Pull it on open,
+   every 2 minutes while the app is on screen, and whenever it comes back to the foreground.
+   In the claude.ai preview the fetch is blocked, so this quietly does nothing there. */
+let pulling = false;
+async function pullLive(force) {
+  const C = D.live.cur;
+  if (pulling || !C || !C.teams || (document.hidden && !force)) return false;
+  pulling = true;
+  try {
+    const r = await fetch(`../live.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) return;
+    const j = await r.json();
+    if (j.week !== C.week || !Array.isArray(j.teams) || !(new Date(j.updated) > new Date(C.asOf))) return false;
+    for (const t of j.teams) {
+      if (!C.teams[t.team] || typeof t.week_pts !== "number") continue;
+      const proj = typeof t.week_proj === "number" ? t.week_proj : t.week_pts;
+      C.teams[t.team] = [Math.round(t.week_pts), Math.round(Math.max(proj, t.week_pts))];
+    }
+    if (j.lineups && typeof j.lineups === "object" && Object.keys(j.lineups).length) {
+      C.lineups = j.lineups; /* the Mac mini also sends each team's starters, so the team page stays live */
+      LINEUP_AS_OF = j.updated;
+    }
+    C.asOf = j.updated;
+    if (state.me) route();
+    return true;
+  } catch (e) {
+  } finally {
+    pulling = false;
+  }
+}
+setInterval(pullLive, 120000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) pullLive(); });
+
+(function boot() {
+  let saved = null;
+  try { saved = localStorage.getItem(ME_KEY); } catch (e) {}
+  if (saved && players().includes(saved)) state.me = saved;
+  show();
+  pullLive();
+})();
+</script>
+</body>
+</html>

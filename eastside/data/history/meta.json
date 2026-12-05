@@ -1,0 +1,103 @@
+{
+ "h2h": {
+  "2013": "Rob Scerri",
+  "2014": "Chris Scerri & Jerre Hernandez",
+  "2015": "Chris Scerri",
+  "2016": "Eddy",
+  "2017": "Jerre Hernandez",
+  "2025": "Billy"
+ },
+ "managers": {
+  "Eddy": {
+   "handle": "Fast1ne707",
+   "teams": "CoBoyZ → FsT1neRR → Fast1ne",
+   "status": "Active"
+  },
+  "Rafael": {
+   "handle": "Rafael",
+   "teams": "Da Bears",
+   "status": "Former · 2007–2010"
+  },
+  "Tony Oliverez": {
+   "handle": "",
+   "teams": "FLAWLESS",
+   "status": "Former · 2007–2013"
+  },
+  "Rob Scerri": {
+   "handle": "Rob",
+   "teams": "Chuparoba → Bertobulge",
+   "status": "Commissioner"
+  },
+  "CJ Nelson": {
+   "handle": "CJ",
+   "teams": "Ryan",
+   "status": "Former · 2007–2009"
+  },
+  "Frank Ciarabellini": {
+   "handle": "FRANK CIARABELLINI",
+   "teams": "THE FANGULOS → AMERICAS TEAM → America's Team",
+   "status": "Active"
+  },
+  "Seth Nobmann": {
+   "handle": "Seffonz",
+   "teams": "mindthisbitch → dontmindme → III → dontmindme → theWONderlic13 → dontmindme",
+   "status": "Active"
+  },
+  "Chris Scerri": {
+   "handle": "Chris",
+   "teams": "Christ → C-Murder → Maverick",
+   "status": "Active"
+  },
+  "Brandon Martinez": {
+   "handle": "Brandon Martinez",
+   "teams": "Lincoln Hawk",
+   "status": "Former · 2007–2007"
+  },
+  "Jerre Hernandez": {
+   "handle": "Jerre",
+   "teams": "Poor Meee → I'm_So_HooD → The Filthy Few → I SHOOT ROPES → King Ding-A-Ling → Black Sheep → King Ding-A-Ling",
+   "status": "Active"
+  },
+  "Omar": {
+   "handle": "ONEOMAR",
+   "teams": "FOOTBALLS DEEP → Pryor Offenses → FootBalls Deep → OneOmar",
+   "status": "Active"
+  },
+  "Ryan": {
+   "handle": "Ryan",
+   "teams": "King of Petaluma",
+   "status": "Former · 2010–2012"
+  },
+  "Speedy": {
+   "handle": "Speedy",
+   "teams": "Spider707",
+   "status": "Active"
+  },
+  "Danny": {
+   "handle": "Danny",
+   "teams": "Eyetalian → Hey Bro → El Jefe",
+   "status": "Active"
+  },
+  "Billy": {
+   "handle": "Word2yourmutha",
+   "teams": "Mcnastyfast → Mcnastyfasty",
+   "status": "Active"
+  }
+ },
+ "weekRecords": {
+  "high": {
+   "value": 274,
+   "who": "Omar",
+   "team": "FootBalls Deep",
+   "season": 2015,
+   "week": 15
+  },
+  "low": {
+   "value": 23,
+   "who": "Danny",
+   "team": "Hey Bro",
+   "season": 2014,
+   "week": 10
+  }
+ }
+}

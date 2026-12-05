@@ -1,0 +1,154 @@
+{
+ "updated": "2026-12-05T06:22:50+00:00",
+ "league": "Eastside Petalocos",
+ "season": "2026",
+ "week": 13,
+ "teams": [
+  {
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 19.0,
+   "week_proj": 142.0,
+   "season_pts": 1706.0,
+   "week_rank": 1,
+   "season_rank": 2
+  },
+  {
+   "team": "King Ding-A-Ling",
+   "manager": "Jerre Hernandez",
+   "week_pts": 14.0,
+   "week_proj": 143.0,
+   "season_pts": 1676.0,
+   "week_rank": 2,
+   "season_rank": 3
+  },
+  {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 10.0,
+   "week_proj": 118.0,
+   "season_pts": 1668.0,
+   "week_rank": 3,
+   "season_rank": 4
+  },
+  {
+   "team": "bertobulge",
+   "manager": "Rob Scerri",
+   "week_pts": 9.0,
+   "week_proj": 124.0,
+   "season_pts": 1537.0,
+   "week_rank": 4,
+   "season_rank": 6
+  },
+  {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 7.0,
+   "week_proj": 141.0,
+   "season_pts": 1492.0,
+   "week_rank": 5,
+   "season_rank": 8
+  },
+  {
+   "team": "El Jefe",
+   "manager": "Danny",
+   "week_pts": 0.0,
+   "week_proj": 97.0,
+   "season_pts": 1532.0,
+   "week_rank": 6,
+   "season_rank": 7
+  },
+  {
+   "team": "Spider707",
+   "manager": "Speedy",
+   "week_pts": 0.0,
+   "week_proj": 114.0,
+   "season_pts": 1466.0,
+   "week_rank": 7,
+   "season_rank": 9
+  },
+  {
+   "team": "Fast1nE",
+   "manager": "Eddy",
+   "week_pts": 0.0,
+   "week_proj": 98.0,
+   "season_pts": 1331.0,
+   "week_rank": 8,
+   "season_rank": 10
+  },
+  {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 0.0,
+   "week_proj": 120.0,
+   "season_pts": 1584.0,
+   "week_rank": 9,
+   "season_rank": 5
+  },
+  {
+   "team": "Mcnastyfasty",
+   "manager": "Billy",
+   "week_pts": 0.0,
+   "week_proj": 142.0,
+   "season_pts": 1794.0,
+   "week_rank": 10,
+   "season_rank": 1
+  }
+ ],
+ "matchups": [
+  {
+   "home": "bertobulge",
+   "away": "dontmindme",
+   "home_manager": "Rob Scerri",
+   "away_manager": "Seth Nobmann",
+   "home_pts": 9.0,
+   "away_pts": 10.0,
+   "home_proj": 124.0,
+   "away_proj": 118.0
+  },
+  {
+   "home": "America's Team",
+   "away": "Maverick",
+   "home_manager": "Frank Ciarabellini",
+   "away_manager": "Chris Scerri",
+   "home_pts": 19.0,
+   "away_pts": 7.0,
+   "home_proj": 142.0,
+   "away_proj": 141.0
+  },
+  {
+   "home": "El Jefe",
+   "away": "Spider707",
+   "home_manager": "Danny",
+   "away_manager": "Speedy",
+   "home_pts": 0.0,
+   "away_pts": 0.0,
+   "home_proj": 97.0,
+   "away_proj": 114.0
+  },
+  {
+   "home": "Fast1nE",
+   "away": "OneOmar",
+   "home_manager": "Eddy",
+   "away_manager": "Omar",
+   "home_pts": 0.0,
+   "away_pts": 0.0,
+   "home_proj": 98.0,
+   "away_proj": 120.0
+  },
+  {
+   "home": "King Ding-A-Ling",
+   "away": "Mcnastyfasty",
+   "home_manager": "Jerre Hernandez",
+   "away_manager": "Billy",
+   "home_pts": 14.0,
+   "away_pts": 0.0,
+   "home_proj": 143.0,
+   "away_proj": 142.0
+  }
+ ],
+ "unmapped_teams": [],
+ "source": "yahoo site",
+ "lineups": null,
+ "lineups_updated": null
+}
