@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:30:23+00:00",
+ "updated": "2026-12-06T22:40:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -35,7 +35,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 77.0,
-   "week_proj": 89.0,
+   "week_proj": 87.0,
    "season_pts": 1369.0,
    "week_rank": 4,
    "season_rank": 5
@@ -44,7 +44,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 65.0,
-   "week_proj": 108.0,
+   "week_proj": 107.0,
    "season_pts": 1339.0,
    "week_rank": 5,
    "season_rank": 7
@@ -59,22 +59,22 @@
    "season_rank": 1
   },
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 58.0,
+   "week_proj": 96.0,
+   "season_pts": 1441.0,
+   "week_rank": 7,
+   "season_rank": 3
+  },
+  {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 58.0,
-   "week_proj": 128.0,
+   "week_proj": 122.0,
    "season_pts": 1351.0,
    "week_rank": 7,
    "season_rank": 6
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 57.0,
-   "week_proj": 95.0,
-   "season_pts": 1440.0,
-   "week_rank": 8,
-   "season_rank": 3
   },
   {
    "team": "Lincoln Hawk",
@@ -111,10 +111,10 @@
    "away": "SHOW ME THE $$$$",
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
-   "home_pts": 57.0,
+   "home_pts": 58.0,
    "away_pts": 65.0,
-   "home_proj": 95.0,
-   "away_proj": 108.0
+   "home_proj": 96.0,
+   "away_proj": 107.0
   },
   {
    "home": "Mooseknuckle's",
@@ -123,7 +123,7 @@
    "away_manager": "Chris King",
    "home_pts": 77.0,
    "away_pts": 129.0,
-   "home_proj": 89.0,
+   "home_proj": 87.0,
    "away_proj": 147.0
   },
   {
@@ -144,7 +144,7 @@
    "home_pts": 48.0,
    "away_pts": 58.0,
    "home_proj": 63.0,
-   "away_proj": 128.0
+   "away_proj": 122.0
   }
  ],
  "unmapped_teams": [],
@@ -171,7 +171,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q2 5:14, 7-14 @ NE",
+    "Q2 2:14, 7-17 @ NE",
     0.0,
     null
    ],
@@ -277,7 +277,7 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q2 5:53, 0-17 @ Min",
+    "Q2 3:06, 0-17 @ Min",
     1.0,
     null
    ],
@@ -407,7 +407,7 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Q2 5:53, 0-17 @ Min",
+    "Q2 2:39, 0-17 @ Min",
     0.0,
     null
    ],
@@ -439,7 +439,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q2 5:14, 7-14 @ NE",
+    "Q2 2:09, 7-17 @ NE",
     11.0,
     null
    ],
@@ -521,7 +521,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q2 5:53, 17-0 vs Car",
+    "Q2 2:39, 17-0 vs Car",
     20.0,
     null
    ],
@@ -675,7 +675,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q2 5:32, 17-0 vs Car",
+    "Q2 2:39, 17-0 vs Car",
     11.0,
     null
    ]
@@ -725,7 +725,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q2 5:14, 7-14 @ NE",
+    "Q2 2:09, 7-17 @ NE",
     0.0,
     null
    ],
@@ -741,7 +741,7 @@
     "WR",
     "Romeo Doubs",
     "NE - WR",
-    "Q2 5:14, 14-7 vs Buf",
+    "Q2 2:09, 17-7 vs Buf",
     1.0,
     null
    ],
@@ -815,7 +815,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q2 5:53, 17-0 vs Car",
+    "Q2 2:39, 17-0 vs Car",
     8.0,
     null
    ],
@@ -855,8 +855,8 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q2 5:53, 17-0 vs Car",
-    0.0,
+    "Q2 2:39, 17-0 vs Car",
+    1.0,
     null
    ],
    [
@@ -913,7 +913,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q2 5:53, 17-0 vs Car",
+    "Q2 2:39, 17-0 vs Car",
     1.0,
     null
    ],
@@ -1051,7 +1051,7 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q2 5:53, 0-17 @ Min",
+    "Q2 2:39, 0-17 @ Min",
     0.0,
     null
    ],
@@ -1109,7 +1109,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q2 5:14, 7-14 @ NE",
+    "Q2 2:06, 7-20 @ NE",
     9.0,
     null
    ],
@@ -1133,7 +1133,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q2 5:14, 14-7 vs Buf",
+    "Q2 2:06, 20-7 vs Buf",
     1.0,
     null
    ],
@@ -1197,7 +1197,7 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Q2 5:14, 7-14 @ NE",
+    "Q2 2:06, 7-20 @ NE",
     1.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-06T22:30:23+00:00"
+ "lineups_updated": "2026-12-06T22:40:13+00:00"
 }
