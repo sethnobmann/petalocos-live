@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:40:13+00:00",
+ "updated": "2026-12-06T22:50:08+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -7,18 +7,18 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 129.0,
-   "week_proj": 147.0,
-   "season_pts": 1388.0,
+   "week_pts": 130.0,
+   "week_proj": 149.0,
+   "season_pts": 1389.0,
    "week_rank": 1,
    "season_rank": 4
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 104.0,
-   "week_proj": 122.0,
-   "season_pts": 1290.0,
+   "week_pts": 105.0,
+   "week_proj": 121.0,
+   "season_pts": 1291.0,
    "week_rank": 2,
    "season_rank": 9
   },
@@ -41,38 +41,38 @@
    "season_rank": 5
   },
   {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 65.0,
-   "week_proj": 107.0,
-   "season_pts": 1339.0,
-   "week_rank": 5,
-   "season_rank": 7
-  },
-  {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 65.0,
-   "week_proj": 92.0,
-   "season_pts": 1557.0,
+   "week_pts": 66.0,
+   "week_proj": 91.0,
+   "season_pts": 1558.0,
    "week_rank": 5,
    "season_rank": 1
   },
   {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 65.0,
+   "week_proj": 106.0,
+   "season_pts": 1339.0,
+   "week_rank": 6,
+   "season_rank": 7
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 58.0,
+   "week_pts": 59.0,
    "week_proj": 96.0,
-   "season_pts": 1441.0,
+   "season_pts": 1442.0,
    "week_rank": 7,
    "season_rank": 3
   },
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 58.0,
-   "week_proj": 122.0,
-   "season_pts": 1351.0,
+   "week_pts": 59.0,
+   "week_proj": 127.0,
+   "season_pts": 1352.0,
    "week_rank": 7,
    "season_rank": 6
   },
@@ -102,19 +102,19 @@
    "home_manager": "Seth Nobmann",
    "away_manager": "Rob Scerri",
    "home_pts": 31.0,
-   "away_pts": 65.0,
+   "away_pts": 66.0,
    "home_proj": 54.0,
-   "away_proj": 92.0
+   "away_proj": 91.0
   },
   {
    "home": "Maverick",
    "away": "SHOW ME THE $$$$",
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
-   "home_pts": 58.0,
+   "home_pts": 59.0,
    "away_pts": 65.0,
    "home_proj": 96.0,
-   "away_proj": 107.0
+   "away_proj": 106.0
   },
   {
    "home": "Mooseknuckle's",
@@ -122,18 +122,18 @@
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris King",
    "home_pts": 77.0,
-   "away_pts": 129.0,
+   "away_pts": 130.0,
    "home_proj": 87.0,
-   "away_proj": 147.0
+   "away_proj": 149.0
   },
   {
    "home": "Miwok Indians",
    "away": "FOTY*",
    "home_manager": "Brandon Selvitella",
    "away_manager": "Dave Abramson",
-   "home_pts": 104.0,
+   "home_pts": 105.0,
    "away_pts": 97.0,
-   "home_proj": 122.0,
+   "home_proj": 121.0,
    "away_proj": 114.0
   },
   {
@@ -142,9 +142,9 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
    "home_pts": 48.0,
-   "away_pts": 58.0,
+   "away_pts": 59.0,
    "home_proj": 63.0,
-   "away_proj": 122.0
+   "away_proj": 127.0
   }
  ],
  "unmapped_teams": [],
@@ -171,8 +171,8 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q2 2:14, 7-17 @ NE",
-    0.0,
+    "Q2 0:46, 7-20 @ NE",
+    1.0,
     null
    ],
    [
@@ -211,7 +211,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Half, 28-17 @ Ari",
+    "Q3 12:08, 28-17 @ Ari",
     9.0,
     null
    ],
@@ -251,7 +251,7 @@
     "DEF",
     "Eagles",
     "Phi - DEF",
-    "Half, 28-17 @ Ari",
+    "Q3 12:08, 28-17 @ Ari",
     14.0,
     null
    ]
@@ -277,7 +277,7 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q2 3:06, 0-17 @ Min",
+    "Q2 0:03, 0-17 @ Min",
     1.0,
     null
    ],
@@ -383,7 +383,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Half, 17-28 vs Phi",
+    "Q3 12:08, 17-28 vs Phi",
     12.0,
     null
    ],
@@ -407,7 +407,7 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Q2 2:39, 0-17 @ Min",
+    "Q2 0:03, 0-17 @ Min",
     0.0,
     null
    ],
@@ -423,7 +423,7 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Half, 28-17 @ Ari",
+    "Q3 12:08, 28-17 @ Ari",
     0.0,
     null
    ],
@@ -431,7 +431,7 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Half, 17-28 vs Phi",
+    "Q3 12:08, 17-28 vs Phi",
     10.0,
     null
    ],
@@ -439,8 +439,8 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q2 2:09, 7-17 @ NE",
-    11.0,
+    "Q2 0:46, 7-20 @ NE",
+    12.0,
     null
    ],
    [
@@ -473,7 +473,7 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Half, 20-3 vs Mia",
+    "Q3 13:14, 20-3 vs Mia",
     9.0,
     null
    ],
@@ -521,15 +521,15 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q2 2:39, 17-0 vs Car",
-    20.0,
+    "Q2 0:03, 17-0 vs Car",
+    21.0,
     null
    ],
    [
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Half, 20-3 vs Mia",
+    "Q3 13:14, 20-3 vs Mia",
     2.0,
     null
    ],
@@ -651,7 +651,7 @@
     "W/R/T",
     "Pat Bryant",
     "Den - WR",
-    "Half, 20-3 vs Mia",
+    "Q3 13:14, 20-3 vs Mia",
     15.0,
     null
    ],
@@ -675,7 +675,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q2 2:39, 17-0 vs Car",
+    "Q2 0:03, 17-0 vs Car",
     11.0,
     null
    ]
@@ -701,7 +701,7 @@
     "RB",
     "Ollie Gordon II",
     "Mia - RB",
-    "Half, 3-20 @ Den",
+    "Q3 13:14, 3-20 @ Den",
     1.0,
     null
    ],
@@ -709,7 +709,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Half, 20-3 vs Mia",
+    "Q3 13:14, 20-3 vs Mia",
     2.0,
     null
    ],
@@ -725,7 +725,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q2 2:09, 7-17 @ NE",
+    "Q2 0:46, 7-20 @ NE",
     0.0,
     null
    ],
@@ -741,7 +741,7 @@
     "WR",
     "Romeo Doubs",
     "NE - WR",
-    "Q2 2:09, 17-7 vs Buf",
+    "Q2 0:46, 20-7 vs Buf",
     1.0,
     null
    ],
@@ -781,7 +781,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Half, 20-3 vs Mia",
+    "Q3 13:14, 20-3 vs Mia",
     6.0,
     null
    ]
@@ -815,7 +815,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q2 2:39, 17-0 vs Car",
+    "Q2 0:03, 17-0 vs Car",
     8.0,
     null
    ],
@@ -855,8 +855,8 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q2 2:39, 17-0 vs Car",
-    1.0,
+    "Q2 0:03, 17-0 vs Car",
+    2.0,
     null
    ],
    [
@@ -913,7 +913,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q2 2:39, 17-0 vs Car",
+    "Q2 0:03, 17-0 vs Car",
     1.0,
     null
    ],
@@ -969,8 +969,8 @@
     "W/R/T",
     "Saquon Barkley",
     "Phi - RB",
-    "Half, 28-17 @ Ari",
-    19.0,
+    "Q3 12:08, 28-17 @ Ari",
+    20.0,
     null
    ],
    [
@@ -1011,7 +1011,7 @@
     "QB",
     "Joe Milton",
     "Phi - QB",
-    "Half, 28-17 @ Ari",
+    "Q3 11:29, 28-17 @ Ari",
     7.0,
     null
    ],
@@ -1051,7 +1051,7 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q2 2:39, 0-17 @ Min",
+    "Q2 0:03, 0-17 @ Min",
     0.0,
     null
    ],
@@ -1109,7 +1109,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q2 2:06, 7-20 @ NE",
+    "Q2 0:46, 7-20 @ NE",
     9.0,
     null
    ],
@@ -1133,7 +1133,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q2 2:06, 20-7 vs Buf",
+    "Q2 0:46, 20-7 vs Buf",
     1.0,
     null
    ],
@@ -1197,7 +1197,7 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Q2 2:06, 7-20 @ NE",
+    "Q2 0:46, 7-20 @ NE",
     1.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-06T22:40:13+00:00"
+ "lineups_updated": "2026-12-06T22:50:08+00:00"
 }
