@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:00:06+00:00",
+ "updated": "2026-12-06T21:10:15+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -7,9 +7,9 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 90.0,
+   "week_pts": 96.0,
    "week_proj": 126.0,
-   "season_pts": 1349.0,
+   "season_pts": 1355.0,
    "week_rank": 1,
    "season_rank": 5
   },
@@ -23,56 +23,56 @@
    "season_rank": 9
   },
   {
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 71.0,
+   "week_proj": 99.0,
+   "season_pts": 1425.0,
+   "week_rank": 3,
+   "season_rank": 3
+  },
+  {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 70.0,
-   "week_proj": 94.0,
+   "week_proj": 93.0,
    "season_pts": 1362.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 4
   },
   {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
-   "week_pts": 63.0,
-   "week_proj": 94.0,
-   "season_pts": 1417.0,
-   "week_rank": 4,
-   "season_rank": 3
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 54.0,
+   "week_proj": 114.0,
+   "season_pts": 1328.0,
+   "week_rank": 5,
+   "season_rank": 7
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 52.0,
+   "week_proj": 85.0,
+   "season_pts": 1544.0,
+   "week_rank": 6,
+   "season_rank": 1
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 49.0,
-   "week_proj": 92.0,
+   "week_proj": 90.0,
    "season_pts": 1432.0,
-   "week_rank": 5,
+   "week_rank": 7,
    "season_rank": 2
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 42.0,
-   "week_proj": 104.0,
-   "season_pts": 1316.0,
-   "week_rank": 6,
-   "season_rank": 8
-  },
-  {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 42.0,
-   "week_proj": 87.0,
-   "season_pts": 1534.0,
-   "week_rank": 6,
-   "season_rank": 1
   },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 38.0,
+   "week_pts": 48.0,
    "week_proj": 78.0,
-   "season_pts": 1203.0,
+   "season_pts": 1213.0,
    "week_rank": 8,
    "season_rank": 10
   },
@@ -89,10 +89,10 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 27.0,
-   "week_proj": 108.0,
+   "week_proj": 105.0,
    "season_pts": 1320.0,
    "week_rank": 10,
-   "season_rank": 7
+   "season_rank": 8
   }
  ],
  "matchups": [
@@ -102,9 +102,9 @@
    "home_manager": "Seth Nobmann",
    "away_manager": "Rob Scerri",
    "home_pts": 30.0,
-   "away_pts": 42.0,
+   "away_pts": 52.0,
    "home_proj": 57.0,
-   "away_proj": 87.0
+   "away_proj": 85.0
   },
   {
    "home": "Maverick",
@@ -112,9 +112,9 @@
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
    "home_pts": 49.0,
-   "away_pts": 42.0,
-   "home_proj": 92.0,
-   "away_proj": 104.0
+   "away_pts": 54.0,
+   "home_proj": 90.0,
+   "away_proj": 114.0
   },
   {
    "home": "Mooseknuckle's",
@@ -122,8 +122,8 @@
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris King",
    "home_pts": 70.0,
-   "away_pts": 90.0,
-   "home_proj": 94.0,
+   "away_pts": 96.0,
+   "home_proj": 93.0,
    "away_proj": 126.0
   },
   {
@@ -132,19 +132,19 @@
    "home_manager": "Brandon Selvitella",
    "away_manager": "Dave Abramson",
    "home_pts": 84.0,
-   "away_pts": 63.0,
+   "away_pts": 71.0,
    "home_proj": 105.0,
-   "away_proj": 94.0
+   "away_proj": 99.0
   },
   {
    "home": "Lincoln Hawk",
    "away": "u got pzzzed",
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
-   "home_pts": 38.0,
+   "home_pts": 48.0,
    "away_pts": 27.0,
    "home_proj": 78.0,
-   "away_proj": 108.0
+   "away_proj": 105.0
   }
  ],
  "unmapped_teams": [],
@@ -155,7 +155,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q4 5:59, 10-24 @ Cle",
+    "Q4 4:55, 10-24 @ Cle",
     6.0,
     null
    ],
@@ -163,7 +163,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q4 3:06, 20-9 @ Atl",
+    "Q4 2:00, 20-12 @ Atl",
     11.0,
     null
    ],
@@ -203,7 +203,7 @@
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q4 4:09, 9-20 @ Chi",
+    "Q4 2:00, 9-27 @ Chi",
     4.0,
     null
    ],
@@ -211,15 +211,15 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Sun 1:05 pm @ Ari",
-    null,
-    8.0
+    "Q1 11:44, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q4 5:59, 24-10 vs Cin",
+    "Q4 4:55, 24-10 vs Cin",
     3.0,
     null
    ],
@@ -251,9 +251,9 @@
     "DEF",
     "Eagles",
     "Phi - DEF",
-    "Sun 1:05 pm @ Ari",
-    null,
-    7.0
+    "Q1 11:44, 0-0 @ Ari",
+    10.0,
+    null
    ]
   ],
   "dontmindme": [
@@ -285,7 +285,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q4 5:59, 10-24 @ Cle",
+    "Q4 4:55, 10-24 @ Cle",
     2.0,
     null
    ],
@@ -301,7 +301,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q4 3:06, 20-9 @ Atl",
+    "Q4 2:00, 20-12 @ Atl",
     1.0,
     null
    ],
@@ -309,9 +309,9 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q4 2:40, 33-23 @ NYG",
+    "Final W 33-23 @ NYG",
     2.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -333,7 +333,7 @@
     "W/R/T",
     "Mike Gesicki",
     "Cin - TE",
-    "Q4 5:59, 10-24 @ Cle",
+    "Q4 4:55, 10-24 @ Cle",
     0.0,
     null
    ],
@@ -341,7 +341,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 3:09, 30-20 @ NO",
+    "Q4 0:36, 33-20 @ NO",
     3.0,
     null
    ],
@@ -349,7 +349,7 @@
     "K",
     "Jake Bates",
     "Det - K",
-    "Q4 3:06, 20-9 @ Atl",
+    "Q4 2:00, 20-12 @ Atl",
     8.0,
     null
    ],
@@ -357,7 +357,7 @@
     "DEF",
     "Bengals",
     "Cin - DEF",
-    "Q4 5:59, 10-24 @ Cle",
+    "Q4 4:55, 10-24 @ Cle",
     4.0,
     null
    ]
@@ -367,7 +367,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 3:09, 30-20 @ NO",
+    "Q4 0:36, 33-20 @ NO",
     24.0,
     null
    ],
@@ -375,23 +375,23 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q4 2:28, 33-23 @ NYG",
-    29.0,
-    null
+    "Final W 33-23 @ NYG",
+    30.0,
+    18.0
    ],
    [
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Sun 1:05 pm vs Phi",
-    null,
-    7.0
+    "Q1 11:44, 0-0 vs Phi",
+    0.0,
+    null
    ],
    [
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Q4 3:09, 20-30 vs GB",
+    "Q4 0:36, 20-33 vs GB",
     7.0,
     null
    ],
@@ -415,7 +415,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 3:09, 30-20 @ NO",
+    "Q4 0:36, 33-20 @ NO",
     15.0,
     null
    ],
@@ -423,17 +423,17 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Sun 1:05 pm @ Ari",
-    null,
-    3.0
+    "Q1 11:44, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Sun 1:05 pm vs Phi",
-    null,
-    6.0
+    "Q1 11:44, 0-0 vs Phi",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -447,16 +447,16 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Q4 2:28, 33-23 @ NYG",
-    0.0,
-    null
+    "Final W 33-23 @ NYG",
+    1.0,
+    3.0
    ],
    [
     "K",
     "Trey Smack",
     "GB - K",
-    "Q4 3:09, 30-20 @ NO",
-    14.0,
+    "Q4 0:36, 33-20 @ NO",
+    18.0,
     null
    ],
    [
@@ -473,9 +473,9 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Sun 1:05 pm vs Mia",
-    null,
-    15.0
+    "Q1 12:09, 0-0 vs Mia",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -489,7 +489,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q4 3:06, 20-9 @ Atl",
+    "Q4 2:00, 20-12 @ Atl",
     13.0,
     null
    ],
@@ -529,9 +529,9 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Sun 1:05 pm vs Mia",
-    null,
-    5.0
+    "Q1 12:09, 0-0 vs Mia",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -545,7 +545,7 @@
     "W/R/T",
     "Jordyn Tyson",
     "NO - WR",
-    "Q4 3:09, 20-30 vs GB",
+    "Q4 0:36, 20-33 vs GB",
     1.0,
     null
    ],
@@ -587,8 +587,8 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 3:29, 20-9 vs Jax",
-    15.0,
+    "Q4 2:00, 27-9 vs Jax",
+    22.0,
     null
    ],
    [
@@ -603,23 +603,23 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q4 2:40, 33-23 @ NYG",
+    "Final W 33-23 @ NYG",
     14.0,
-    null
+    12.0
    ],
    [
     "RB",
     "Devin Singletary",
     "NYG - RB",
-    "Q4 2:40, 23-33 vs SF",
+    "Final L 23-33 vs SF",
     9.0,
-    null
+    6.0
    ],
    [
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 3:29, 20-9 vs Jax",
+    "Q4 2:00, 27-9 vs Jax",
     1.0,
     null
    ],
@@ -635,7 +635,7 @@
     "WR",
     "Drake London",
     "Atl - WR",
-    "Q4 3:06, 9-20 vs Det",
+    "Q4 2:00, 12-20 vs Det",
     12.0,
     null
    ],
@@ -643,7 +643,7 @@
     "TE",
     "Kyle Pitts Sr.",
     "Atl - TE",
-    "Q4 3:06, 9-20 vs Det",
+    "Q4 2:00, 12-20 vs Det",
     2.0,
     null
    ],
@@ -651,15 +651,15 @@
     "W/R/T",
     "Pat Bryant",
     "Den - WR",
-    "Sun 1:05 pm vs Mia",
-    null,
-    3.0
+    "Q1 12:09, 0-0 vs Mia",
+    0.0,
+    null
    ],
    [
     "W/R/T",
     "Josh Cameron",
     "Jax - WR",
-    "Q4 3:29, 9-20 @ Chi",
+    "Q4 2:00, 9-27 @ Chi",
     0.0,
     null
    ],
@@ -685,7 +685,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q4 3:29, 9-20 @ Chi",
+    "Q4 2:00, 9-27 @ Chi",
     12.0,
     null
    ],
@@ -701,23 +701,23 @@
     "RB",
     "Ollie Gordon II",
     "Mia - RB",
-    "Sun 1:05 pm @ Den",
-    null,
-    5.0
+    "Q1 12:09, 0-0 @ Den",
+    0.0,
+    null
    ],
    [
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Sun 1:05 pm vs Mia",
-    null,
-    11.0
+    "Q1 12:09, 0-0 vs Mia",
+    0.0,
+    null
    ],
    [
     "RB",
     "Quinshon Judkins",
     "Cle - RB",
-    "Q4 5:59, 24-10 vs Cin",
+    "Q4 4:55, 24-10 vs Cin",
     3.0,
     null
    ],
@@ -749,15 +749,15 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q4 2:28, 23-33 vs SF",
+    "Final L 23-33 vs SF",
     10.0,
-    null
+    5.0
    ],
    [
     "W/R/T",
     "Bijan Robinson",
     "Atl - RB",
-    "Q4 3:06, 9-20 vs Det",
+    "Q4 2:00, 12-20 vs Det",
     3.0,
     null
    ],
@@ -781,9 +781,9 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Sun 1:05 pm vs Mia",
-    null,
-    9.0
+    "Q1 12:09, 0-0 vs Mia",
+    10.0,
+    null
    ]
   ],
   "Maverick": [
@@ -807,9 +807,9 @@
     "RB",
     "Cam Skattebo",
     "NYG - RB",
-    "Q4 2:28, 23-33 vs SF",
+    "Final L 23-33 vs SF",
     0.0,
-    null
+    0.0
    ],
    [
     "RB",
@@ -823,7 +823,7 @@
     "RB",
     "Chris Rodriguez Jr.",
     "Jax - RB",
-    "Q4 3:29, 9-20 @ Chi",
+    "Q4 2:00, 9-27 @ Chi",
     0.0,
     null
    ],
@@ -847,9 +847,9 @@
     "WR",
     "Malachi Fields",
     "NYG - WR",
-    "Q4 2:28, 23-33 vs SF",
+    "Final L 23-33 vs SF",
     1.0,
-    null
+    4.0
    ],
    [
     "TE",
@@ -879,7 +879,7 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Q4 3:29, 9-20 @ Chi",
+    "Q4 2:00, 9-27 @ Chi",
     3.0,
     null
    ],
@@ -905,7 +905,7 @@
     "QB",
     "Shedeur Sanders",
     "Cle - QB",
-    "Q4 5:59, 24-10 vs Cin",
+    "Q4 4:08, 24-10 vs Cin",
     19.0,
     null
    ],
@@ -921,7 +921,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 3:29, 20-9 vs Jax",
+    "Q4 1:54, 27-9 vs Jax",
     1.0,
     null
    ],
@@ -937,7 +937,7 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q4 3:06, 20-9 @ Atl",
+    "Q4 2:00, 20-12 @ Atl",
     3.0,
     null
    ],
@@ -945,7 +945,7 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q4 5:59, 24-10 vs Cin",
+    "Q4 4:08, 24-10 vs Cin",
     12.0,
     null
    ],
@@ -961,7 +961,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q4 3:06, 20-9 @ Atl",
+    "Q4 2:00, 20-12 @ Atl",
     1.0,
     null
    ],
@@ -969,15 +969,15 @@
     "W/R/T",
     "Saquon Barkley",
     "Phi - RB",
-    "Sun 1:05 pm @ Ari",
-    null,
-    6.0
+    "Q1 11:44, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "W/R/T",
     "Tucker Kraft",
     "GB - TE",
-    "Q4 3:09, 30-20 @ NO",
+    "Q4 0:35, 33-20 @ NO",
     0.0,
     null
    ],
@@ -1003,17 +1003,17 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q4 2:29, 23-33 vs SF",
+    "Final L 23-33 vs SF",
     16.0,
-    null
+    13.0
    ],
    [
     "QB",
     "Joe Milton",
     "Phi - QB",
-    "Sun 1:05 pm @ Ari",
-    null,
-    15.0
+    "Q1 11:44, 0-0 @ Ari",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -1027,7 +1027,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 3:29, 20-9 vs Jax",
+    "Q4 1:54, 27-9 vs Jax",
     2.0,
     null
    ],
@@ -1035,7 +1035,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q4 5:59, 10-24 @ Cle",
+    "Q4 4:08, 10-24 @ Cle",
     8.0,
     null
    ],
@@ -1043,7 +1043,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q4 5:59, 10-24 @ Cle",
+    "Q4 4:08, 10-24 @ Cle",
     13.0,
     null
    ],
@@ -1075,9 +1075,9 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q4 2:29, 23-33 vs SF",
+    "Final L 23-33 vs SF",
     1.0,
-    null
+    6.0
    ],
    [
     "W/R/T",
@@ -1091,15 +1091,15 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q4 5:59, 10-24 @ Cle",
+    "Q4 4:08, 10-24 @ Cle",
     4.0,
     null
    ],
    [
     "DEF",
-    "Detroit",
+    "Lions",
     "Det - DEF",
-    "Q4 3:00, 20-9 @ Atl",
+    "Q4 2:00, 20-12 @ Atl",
     5.0,
     null
    ]
@@ -1117,7 +1117,7 @@
     "QB",
     "Michael Penix Jr.",
     "Atl - QB",
-    "Q4 3:00, 9-20 vs Det",
+    "Q4 2:00, 12-20 vs Det",
     0.0,
     null
    ],
@@ -1149,7 +1149,7 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Q4 3:09, 20-30 vs GB",
+    "Q4 0:35, 20-33 vs GB",
     0.0,
     null
    ],
@@ -1157,7 +1157,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q4 3:09, 30-20 @ NO",
+    "Q4 0:35, 33-20 @ NO",
     16.0,
     null
    ],
@@ -1165,17 +1165,17 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 3:21, 20-9 vs Jax",
-    12.0,
+    "Q4 1:54, 27-9 vs Jax",
+    24.0,
     null
    ],
    [
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q4 2:29, 33-23 @ NYG",
+    "Final W 33-23 @ NYG",
     10.0,
-    null
+    6.0
    ],
    [
     "W/R/T",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-06T21:00:06+00:00"
+ "lineups_updated": "2026-12-06T21:10:15+00:00"
 }
