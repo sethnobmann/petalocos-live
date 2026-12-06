@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:30:17+00:00",
+ "updated": "2026-12-06T19:40:15+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -7,27 +7,27 @@
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 52.0,
-   "week_proj": 109.0,
-   "season_pts": 1344.0,
+   "week_pts": 55.0,
+   "week_proj": 111.0,
+   "season_pts": 1347.0,
    "week_rank": 1,
    "season_rank": 4
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 44.0,
+   "week_pts": 45.0,
    "week_proj": 99.0,
-   "season_pts": 1230.0,
+   "season_pts": 1231.0,
    "week_rank": 2,
    "season_rank": 9
   },
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 38.0,
-   "week_proj": 97.0,
-   "season_pts": 1392.0,
+   "week_pts": 40.0,
+   "week_proj": 96.0,
+   "season_pts": 1394.0,
    "week_rank": 3,
    "season_rank": 3
   },
@@ -52,18 +52,18 @@
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 31.0,
-   "week_proj": 97.0,
-   "season_pts": 1523.0,
+   "week_pts": 32.0,
+   "week_proj": 96.0,
+   "season_pts": 1524.0,
    "week_rank": 6,
    "season_rank": 1
   },
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 28.0,
+   "week_pts": 29.0,
    "week_proj": 108.0,
-   "season_pts": 1302.0,
+   "season_pts": 1303.0,
    "week_rank": 7,
    "season_rank": 7
   },
@@ -80,7 +80,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 18.0,
-   "week_proj": 64.0,
+   "week_proj": 63.0,
    "season_pts": 1323.0,
    "week_rank": 9,
    "season_rank": 5
@@ -89,7 +89,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 13.0,
-   "week_proj": 111.0,
+   "week_proj": 110.0,
    "season_pts": 1306.0,
    "week_rank": 10,
    "season_rank": 6
@@ -102,9 +102,9 @@
    "home_manager": "Seth Nobmann",
    "away_manager": "Rob Scerri",
    "home_pts": 18.0,
-   "away_pts": 31.0,
-   "home_proj": 64.0,
-   "away_proj": 97.0
+   "away_pts": 32.0,
+   "home_proj": 63.0,
+   "away_proj": 96.0
   },
   {
    "home": "Maverick",
@@ -112,7 +112,7 @@
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
    "home_pts": 35.0,
-   "away_pts": 28.0,
+   "away_pts": 29.0,
    "home_proj": 108.0,
    "away_proj": 108.0
   },
@@ -121,9 +121,9 @@
    "away": "FANTASY KING",
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris King",
-   "home_pts": 52.0,
+   "home_pts": 55.0,
    "away_pts": 37.0,
-   "home_proj": 109.0,
+   "home_proj": 111.0,
    "away_proj": 94.0
   },
   {
@@ -131,10 +131,10 @@
    "away": "FOTY*",
    "home_manager": "Brandon Selvitella",
    "away_manager": "Dave Abramson",
-   "home_pts": 44.0,
-   "away_pts": 38.0,
+   "home_pts": 45.0,
+   "away_pts": 40.0,
    "home_proj": 99.0,
-   "away_proj": 97.0
+   "away_proj": 96.0
   },
   {
    "home": "Lincoln Hawk",
@@ -144,7 +144,7 @@
    "home_pts": 22.0,
    "away_pts": 13.0,
    "home_proj": 92.0,
-   "away_proj": 111.0
+   "away_proj": 110.0
   }
  ],
  "unmapped_teams": [],
@@ -155,7 +155,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q2 0:44, 7-14 @ Cle",
+    "Q2 0:05, 10-14 @ Cle",
     4.0,
     null
    ],
@@ -163,8 +163,8 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q2 0:40, 7-2 @ Atl",
-    7.0,
+    "Half, 7-2 @ Atl",
+    8.0,
     null
    ],
    [
@@ -203,7 +203,7 @@
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q2 0:28, 9-7 @ Chi",
+    "Half, 9-10 @ Chi",
     2.0,
     null
    ],
@@ -219,7 +219,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q2 0:44, 14-7 vs Cin",
+    "Q2 0:05, 14-10 vs Cin",
     0.0,
     null
    ],
@@ -285,7 +285,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q2 0:44, 7-14 @ Cle",
+    "Q2 0:05, 10-14 @ Cle",
     1.0,
     null
    ],
@@ -301,7 +301,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q2 0:41, 7-2 @ Atl",
+    "Half, 7-2 @ Atl",
     0.0,
     null
    ],
@@ -309,7 +309,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q2 0:03, 20-16 @ NYG",
+    "Half, 20-16 @ NYG",
     1.0,
     null
    ],
@@ -333,7 +333,7 @@
     "W/R/T",
     "Mike Gesicki",
     "Cin - TE",
-    "Q2 0:44, 7-14 @ Cle",
+    "Q2 0:05, 10-14 @ Cle",
     0.0,
     null
    ],
@@ -349,7 +349,7 @@
     "K",
     "Jake Bates",
     "Det - K",
-    "Q2 0:41, 7-2 @ Atl",
+    "Half, 7-2 @ Atl",
     1.0,
     null
    ],
@@ -357,7 +357,7 @@
     "DEF",
     "Bengals",
     "Cin - DEF",
-    "Q2 0:44, 7-14 @ Cle",
+    "Q2 0:05, 10-14 @ Cle",
     4.0,
     null
    ]
@@ -489,7 +489,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q2 0:41, 7-2 @ Atl",
+    "Half, 7-2 @ Atl",
     2.0,
     null
    ],
@@ -587,8 +587,8 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q2 0:28, 7-9 vs Jax",
-    7.0,
+    "Half, 10-9 vs Jax",
+    8.0,
     null
    ],
    [
@@ -619,7 +619,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q2 0:28, 7-9 vs Jax",
+    "Half, 10-9 vs Jax",
     0.0,
     null
    ],
@@ -635,7 +635,7 @@
     "WR",
     "Drake London",
     "Atl - WR",
-    "Q2 0:34, 2-7 vs Det",
+    "Half, 2-7 vs Det",
     1.0,
     null
    ],
@@ -643,7 +643,7 @@
     "TE",
     "Kyle Pitts Sr.",
     "Atl - TE",
-    "Q2 0:34, 2-7 vs Det",
+    "Half, 2-7 vs Det",
     2.0,
     null
    ],
@@ -659,7 +659,7 @@
     "W/R/T",
     "Josh Cameron",
     "Jax - WR",
-    "Q2 0:28, 9-7 @ Chi",
+    "Half, 9-10 @ Chi",
     0.0,
     null
    ],
@@ -685,7 +685,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q2 0:28, 9-7 @ Chi",
+    "Half, 9-10 @ Chi",
     11.0,
     null
    ],
@@ -717,7 +717,7 @@
     "RB",
     "Quinshon Judkins",
     "Cle - RB",
-    "Q2 0:37, 14-7 vs Cin",
+    "Q2 0:05, 14-10 vs Cin",
     0.0,
     null
    ],
@@ -757,7 +757,7 @@
     "W/R/T",
     "Bijan Robinson",
     "Atl - RB",
-    "Q2 0:34, 2-7 vs Det",
+    "Half, 2-7 vs Det",
     0.0,
     null
    ],
@@ -823,7 +823,7 @@
     "RB",
     "Chris Rodriguez Jr.",
     "Jax - RB",
-    "Q2 0:28, 9-7 @ Chi",
+    "Half, 9-10 @ Chi",
     0.0,
     null
    ],
@@ -879,7 +879,7 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Q2 0:28, 9-7 @ Chi",
+    "Half, 9-10 @ Chi",
     3.0,
     null
    ],
@@ -897,7 +897,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Half, 13-3 vs Was",
+    "Q3 15:00, 13-3 vs Was",
     10.0,
     null
    ],
@@ -905,7 +905,7 @@
     "QB",
     "Shedeur Sanders",
     "Cle - QB",
-    "Q2 0:37, 14-7 vs Cin",
+    "Half, 14-10 vs Cin",
     10.0,
     null
    ],
@@ -921,7 +921,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q2 0:28, 7-9 vs Jax",
+    "Half, 10-9 vs Jax",
     0.0,
     null
    ],
@@ -929,7 +929,7 @@
     "RB",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Half, 3-13 @ Ten",
+    "Q3 15:00, 3-13 @ Ten",
     0.0,
     null
    ],
@@ -937,15 +937,15 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q2 0:34, 7-2 @ Atl",
-    0.0,
+    "Half, 7-2 @ Atl",
+    1.0,
     null
    ],
    [
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q2 0:37, 14-7 vs Cin",
+    "Half, 14-10 vs Cin",
     11.0,
     null
    ],
@@ -961,7 +961,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q2 0:34, 7-2 @ Atl",
+    "Half, 7-2 @ Atl",
     1.0,
     null
    ],
@@ -977,7 +977,7 @@
     "W/R/T",
     "Tucker Kraft",
     "GB - TE",
-    "Half, 10-10 @ NO",
+    "Q3 15:00, 10-10 @ NO",
     0.0,
     null
    ],
@@ -1019,7 +1019,7 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Half, 13-3 vs Was",
+    "Q3 15:00, 13-3 vs Was",
     2.0,
     null
    ],
@@ -1027,7 +1027,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q2 0:28, 7-9 vs Jax",
+    "Half, 10-9 vs Jax",
     0.0,
     null
    ],
@@ -1035,7 +1035,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q2 0:37, 7-14 @ Cle",
+    "Half, 10-14 @ Cle",
     8.0,
     null
    ],
@@ -1043,7 +1043,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q2 0:37, 7-14 @ Cle",
+    "Half, 10-14 @ Cle",
     8.0,
     null
    ],
@@ -1059,7 +1059,7 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Half, 3-13 @ Ten",
+    "Q3 15:00, 3-13 @ Ten",
     0.0,
     null
    ],
@@ -1067,7 +1067,7 @@
     "TE",
     "Chig Okonkwo",
     "Was - TE",
-    "Half, 3-13 @ Ten",
+    "Q3 15:00, 3-13 @ Ten",
     0.0,
     null
    ],
@@ -1091,15 +1091,15 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q2 0:37, 7-14 @ Cle",
-    1.0,
+    "Half, 10-14 @ Cle",
+    4.0,
     null
    ],
    [
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q2 0:34, 7-2 @ Atl",
+    "Half, 7-2 @ Atl",
     11.0,
     null
    ]
@@ -1117,7 +1117,7 @@
     "QB",
     "Michael Penix Jr.",
     "Atl - QB",
-    "Q2 0:34, 2-7 vs Det",
+    "Half, 2-7 vs Det",
     0.0,
     null
    ],
@@ -1149,7 +1149,7 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Half, 10-10 vs GB",
+    "Q3 15:00, 10-10 vs GB",
     0.0,
     null
    ],
@@ -1157,7 +1157,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Half, 10-10 @ NO",
+    "Q3 15:00, 10-10 @ NO",
     8.0,
     null
    ],
@@ -1165,8 +1165,8 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q2 0:28, 7-9 vs Jax",
-    10.0,
+    "Half, 10-9 vs Jax",
+    11.0,
     null
    ],
    [
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-06T19:30:17+00:00"
+ "lineups_updated": "2026-12-06T19:40:15+00:00"
 }
