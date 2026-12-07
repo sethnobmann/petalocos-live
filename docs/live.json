@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:30:09+00:00",
+ "updated": "2026-12-07T02:40:06+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -16,9 +16,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 118.0,
-   "week_proj": 122.0,
-   "season_pts": 1304.0,
+   "week_pts": 121.0,
+   "week_proj": 125.0,
+   "season_pts": 1307.0,
    "week_rank": 2,
    "season_rank": 9
   },
@@ -43,9 +43,9 @@
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 92.0,
-   "week_proj": 126.0,
-   "season_pts": 1385.0,
+   "week_pts": 87.0,
+   "week_proj": 121.0,
+   "season_pts": 1380.0,
    "week_rank": 5,
    "season_rank": 6
   },
@@ -71,7 +71,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 72.0,
-   "week_proj": 90.0,
+   "week_proj": 91.0,
    "season_pts": 1455.0,
    "week_rank": 8,
    "season_rank": 2
@@ -88,9 +88,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 35.0,
+   "week_pts": 36.0,
    "week_proj": 52.0,
-   "season_pts": 1340.0,
+   "season_pts": 1341.0,
    "week_rank": 10,
    "season_rank": 8
   }
@@ -101,7 +101,7 @@
    "away": "Umbertos",
    "home_manager": "Seth Nobmann",
    "away_manager": "Rob Scerri",
-   "home_pts": 35.0,
+   "home_pts": 36.0,
    "away_pts": 83.0,
    "home_proj": 52.0,
    "away_proj": 96.0
@@ -113,7 +113,7 @@
    "away_manager": "CJ Nelson",
    "home_pts": 72.0,
    "away_pts": 85.0,
-   "home_proj": 90.0,
+   "home_proj": 91.0,
    "away_proj": 104.0
   },
   {
@@ -131,9 +131,9 @@
    "away": "FOTY*",
    "home_manager": "Brandon Selvitella",
    "away_manager": "Dave Abramson",
-   "home_pts": 118.0,
+   "home_pts": 121.0,
    "away_pts": 97.0,
-   "home_proj": 122.0,
+   "home_proj": 125.0,
    "away_proj": 114.0
   },
   {
@@ -142,9 +142,9 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
    "home_pts": 57.0,
-   "away_pts": 92.0,
+   "away_pts": 87.0,
    "home_proj": 59.0,
-   "away_proj": 126.0
+   "away_proj": 121.0
   }
  ],
  "unmapped_teams": [],
@@ -179,7 +179,7 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "Q2 1:16, 0-0 @ Pit",
+    "Q2 0:16, 3-0 @ Pit",
     0.0,
     null
    ],
@@ -235,7 +235,7 @@
     "W/R/T",
     "Marvin Harrison Jr.",
     "Hou - WR",
-    "Q2 1:16, 0-0 @ Pit",
+    "Q2 0:16, 3-0 @ Pit",
     2.0,
     null
    ],
@@ -317,8 +317,8 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q2 1:16, 0-0 vs Hou",
-    1.0,
+    "Q2 0:16, 0-3 vs Hou",
+    2.0,
     null
    ],
    [
@@ -399,7 +399,7 @@
     "RB",
     "Woody Marks",
     "Hou - RB",
-    "Q2 1:16, 0-0 @ Pit",
+    "Q2 0:16, 3-0 @ Pit",
     1.0,
     null
    ],
@@ -497,7 +497,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q2 1:16, 0-0 vs Hou",
+    "Q2 0:08, 0-3 vs Hou",
     0.0,
     null
    ],
@@ -537,7 +537,7 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Q2 1:16, 0-0 vs Hou",
+    "Q2 0:08, 0-3 vs Hou",
     0.0,
     null
    ],
@@ -561,7 +561,7 @@
     "K",
     "Chris Boswell",
     "Pit - K",
-    "Q2 1:16, 0-0 vs Hou",
+    "Q2 0:08, 0-3 vs Hou",
     0.0,
     null
    ],
@@ -569,8 +569,8 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q2 1:16, 0-0 vs Hou",
-    12.0,
+    "Q2 0:08, 0-3 vs Hou",
+    7.0,
     null
    ]
   ],
@@ -733,7 +733,7 @@
     "WR",
     "Tank Dell",
     "Hou - WR",
-    "Q2 1:16, 0-0 @ Pit",
+    "Q2 0:08, 3-0 @ Pit",
     0.0,
     null
    ],
@@ -831,7 +831,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q2 1:12, 0-0 @ Pit",
+    "Q2 0:08, 3-0 @ Pit",
     0.0,
     null
    ],
@@ -887,7 +887,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q2 1:12, 0-0 @ Pit",
+    "Q2 0:08, 3-0 @ Pit",
     10.0,
     null
    ]
@@ -985,8 +985,8 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q2 1:12, 0-0 @ Pit",
-    0.0,
+    "Q2 0:08, 3-0 @ Pit",
+    3.0,
     null
    ],
    [
@@ -1181,7 +1181,7 @@
     "W/R/T",
     "Rico Dowdle",
     "Pit - RB",
-    "Q2 1:12, 0-0 vs Hou",
+    "Q2 0:08, 0-3 vs Hou",
     0.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T02:30:09+00:00"
+ "lineups_updated": "2026-12-07T02:40:06+00:00"
 }
