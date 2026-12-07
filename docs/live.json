@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:00:17+00:00",
+ "updated": "2026-12-07T04:10:24+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -25,9 +25,9 @@
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 100.0,
-   "week_proj": 126.0,
-   "season_pts": 1393.0,
+   "week_pts": 103.0,
+   "week_proj": 129.0,
+   "season_pts": 1396.0,
    "week_rank": 3,
    "season_rank": 5
   },
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 36.0,
-   "week_proj": 51.0,
+   "week_proj": 50.0,
    "season_pts": 1341.0,
    "week_rank": 10,
    "season_rank": 8
@@ -103,7 +103,7 @@
    "away_manager": "Rob Scerri",
    "home_pts": 36.0,
    "away_pts": 84.0,
-   "home_proj": 51.0,
+   "home_proj": 50.0,
    "away_proj": 92.0
   },
   {
@@ -142,9 +142,9 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
    "home_pts": 58.0,
-   "away_pts": 100.0,
+   "away_pts": 103.0,
    "home_proj": 58.0,
-   "away_proj": 126.0
+   "away_proj": 129.0
   }
  ],
  "unmapped_teams": [],
@@ -179,9 +179,9 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "Q4 2:00, 10-10 @ Pit",
+    "Final L 10-13 @ Pit",
     1.0,
-    null
+    6.0
    ],
    [
     "RB",
@@ -235,9 +235,9 @@
     "W/R/T",
     "Marvin Harrison Jr.",
     "Hou - WR",
-    "Q4 2:00, 10-10 @ Pit",
+    "Final L 10-13 @ Pit",
     2.0,
-    null
+    3.0
    ],
    [
     "K",
@@ -317,9 +317,9 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q4 2:00, 10-10 vs Hou",
+    "Final W 13-10 vs Hou",
     2.0,
-    null
+    4.0
    ],
    [
     "TE",
@@ -399,9 +399,9 @@
     "RB",
     "Woody Marks",
     "Hou - RB",
-    "Q4 2:00, 10-10 @ Pit",
+    "Final L 10-13 @ Pit",
     2.0,
-    null
+    3.0
    ],
    [
     "WR",
@@ -497,9 +497,9 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q4 2:00, 10-10 vs Hou",
+    "Final W 13-10 vs Hou",
     4.0,
-    null
+    7.0
    ],
    [
     "RB",
@@ -537,9 +537,9 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Q4 2:00, 10-10 vs Hou",
+    "Final W 13-10 vs Hou",
     9.0,
-    null
+    3.0
    ],
    [
     "W/R/T",
@@ -561,17 +561,17 @@
     "K",
     "Chris Boswell",
     "Pit - K",
-    "Q4 2:00, 10-10 vs Hou",
-    4.0,
-    null
+    "Final W 13-10 vs Hou",
+    7.0,
+    8.0
    ],
    [
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q4 2:00, 10-10 vs Hou",
+    "Final W 13-10 vs Hou",
     3.0,
-    null
+    6.0
    ]
   ],
   "FOTY*": [
@@ -733,9 +733,9 @@
     "WR",
     "Tank Dell",
     "Hou - WR",
-    "Q4 2:00, 10-10 @ Pit",
+    "Final L 10-13 @ Pit",
     1.0,
-    null
+    3.0
    ],
    [
     "WR",
@@ -831,9 +831,9 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q4 2:00, 10-10 @ Pit",
+    "Final L 10-13 @ Pit",
     0.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -887,9 +887,9 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q4 2:00, 10-10 @ Pit",
+    "Final L 10-13 @ Pit",
     2.0,
-    null
+    7.0
    ]
   ],
   "Miwok Indians": [
@@ -985,9 +985,9 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q4 2:00, 10-10 @ Pit",
+    "Final L 10-13 @ Pit",
     4.0,
-    null
+    8.0
    ],
    [
     "DEF",
@@ -1181,9 +1181,9 @@
     "W/R/T",
     "Rico Dowdle",
     "Pit - RB",
-    "Q4 2:00, 10-10 vs Hou",
+    "Final W 13-10 vs Hou",
     0.0,
-    null
+    0.0
    ],
    [
     "W/R/T",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T04:00:17+00:00"
+ "lineups_updated": "2026-12-07T04:10:24+00:00"
 }
