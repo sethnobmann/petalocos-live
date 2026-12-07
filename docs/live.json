@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:40:06+00:00",
+ "updated": "2026-12-07T02:50:06+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -38,14 +38,14 @@
    "week_proj": 114.0,
    "season_pts": 1451.0,
    "week_rank": 4,
-   "season_rank": 3
+   "season_rank": 2
   },
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 87.0,
-   "week_proj": 121.0,
-   "season_pts": 1380.0,
+   "week_pts": 96.0,
+   "week_proj": 131.0,
+   "season_pts": 1389.0,
    "week_rank": 5,
    "season_rank": 6
   },
@@ -70,11 +70,11 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 72.0,
-   "week_proj": 91.0,
-   "season_pts": 1455.0,
+   "week_pts": 62.0,
+   "week_proj": 81.0,
+   "season_pts": 1445.0,
    "week_rank": 8,
-   "season_rank": 2
+   "season_rank": 3
   },
   {
    "team": "Lincoln Hawk",
@@ -111,9 +111,9 @@
    "away": "SHOW ME THE $$$$",
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
-   "home_pts": 72.0,
+   "home_pts": 62.0,
    "away_pts": 85.0,
-   "home_proj": 91.0,
+   "home_proj": 81.0,
    "away_proj": 104.0
   },
   {
@@ -142,9 +142,9 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
    "home_pts": 57.0,
-   "away_pts": 87.0,
+   "away_pts": 96.0,
    "home_proj": 59.0,
-   "away_proj": 121.0
+   "away_proj": 131.0
   }
  ],
  "unmapped_teams": [],
@@ -179,7 +179,7 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "Q2 0:16, 3-0 @ Pit",
+    "Half, 3-7 @ Pit",
     0.0,
     null
    ],
@@ -235,7 +235,7 @@
     "W/R/T",
     "Marvin Harrison Jr.",
     "Hou - WR",
-    "Q2 0:16, 3-0 @ Pit",
+    "Half, 3-7 @ Pit",
     2.0,
     null
    ],
@@ -317,7 +317,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q2 0:16, 0-3 vs Hou",
+    "Half, 7-3 vs Hou",
     2.0,
     null
    ],
@@ -399,7 +399,7 @@
     "RB",
     "Woody Marks",
     "Hou - RB",
-    "Q2 0:16, 3-0 @ Pit",
+    "Half, 3-7 @ Pit",
     1.0,
     null
    ],
@@ -497,7 +497,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q2 0:08, 0-3 vs Hou",
+    "Half, 7-3 vs Hou",
     0.0,
     null
    ],
@@ -537,8 +537,8 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Q2 0:08, 0-3 vs Hou",
-    0.0,
+    "Half, 7-3 vs Hou",
+    8.0,
     null
    ],
    [
@@ -561,15 +561,15 @@
     "K",
     "Chris Boswell",
     "Pit - K",
-    "Q2 0:08, 0-3 vs Hou",
-    0.0,
+    "Half, 7-3 vs Hou",
+    1.0,
     null
    ],
    [
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q2 0:08, 0-3 vs Hou",
+    "Half, 7-3 vs Hou",
     7.0,
     null
    ]
@@ -733,7 +733,7 @@
     "WR",
     "Tank Dell",
     "Hou - WR",
-    "Q2 0:08, 3-0 @ Pit",
+    "Half, 3-7 @ Pit",
     0.0,
     null
    ],
@@ -831,7 +831,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q2 0:08, 3-0 @ Pit",
+    "Half, 3-7 @ Pit",
     0.0,
     null
    ],
@@ -887,8 +887,8 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q2 0:08, 3-0 @ Pit",
-    10.0,
+    "Half, 3-7 @ Pit",
+    0.0,
     null
    ]
   ],
@@ -985,7 +985,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q2 0:08, 3-0 @ Pit",
+    "Half, 3-7 @ Pit",
     3.0,
     null
    ],
@@ -1181,7 +1181,7 @@
     "W/R/T",
     "Rico Dowdle",
     "Pit - RB",
-    "Q2 0:08, 0-3 vs Hou",
+    "Half, 7-3 vs Hou",
     0.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T02:40:06+00:00"
+ "lineups_updated": "2026-12-07T02:50:06+00:00"
 }
