@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:50:06+00:00",
+ "updated": "2026-12-07T03:00:04+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -179,7 +179,7 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "Half, 3-7 @ Pit",
+    "Q3 14:23, 3-7 @ Pit",
     0.0,
     null
    ],
@@ -235,7 +235,7 @@
     "W/R/T",
     "Marvin Harrison Jr.",
     "Hou - WR",
-    "Half, 3-7 @ Pit",
+    "Q3 14:23, 3-7 @ Pit",
     2.0,
     null
    ],
@@ -317,7 +317,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Half, 7-3 vs Hou",
+    "Q3 14:23, 7-3 vs Hou",
     2.0,
     null
    ],
@@ -399,7 +399,7 @@
     "RB",
     "Woody Marks",
     "Hou - RB",
-    "Half, 3-7 @ Pit",
+    "Q3 14:23, 3-7 @ Pit",
     1.0,
     null
    ],
@@ -497,7 +497,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Half, 7-3 vs Hou",
+    "Q3 14:23, 7-3 vs Hou",
     0.0,
     null
    ],
@@ -537,7 +537,7 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Half, 7-3 vs Hou",
+    "Q3 14:23, 7-3 vs Hou",
     8.0,
     null
    ],
@@ -561,7 +561,7 @@
     "K",
     "Chris Boswell",
     "Pit - K",
-    "Half, 7-3 vs Hou",
+    "Q3 14:23, 7-3 vs Hou",
     1.0,
     null
    ],
@@ -569,7 +569,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Half, 7-3 vs Hou",
+    "Q3 14:23, 7-3 vs Hou",
     7.0,
     null
    ]
@@ -733,7 +733,7 @@
     "WR",
     "Tank Dell",
     "Hou - WR",
-    "Half, 3-7 @ Pit",
+    "Q3 14:00, 3-7 @ Pit",
     0.0,
     null
    ],
@@ -831,7 +831,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Half, 3-7 @ Pit",
+    "Q3 14:00, 3-7 @ Pit",
     0.0,
     null
    ],
@@ -887,7 +887,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Half, 3-7 @ Pit",
+    "Q3 14:00, 3-7 @ Pit",
     0.0,
     null
    ]
@@ -985,7 +985,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Half, 3-7 @ Pit",
+    "Q3 14:00, 3-7 @ Pit",
     3.0,
     null
    ],
@@ -1181,7 +1181,7 @@
     "W/R/T",
     "Rico Dowdle",
     "Pit - RB",
-    "Half, 7-3 vs Hou",
+    "Q3 14:00, 7-3 vs Hou",
     0.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T02:50:06+00:00"
+ "lineups_updated": "2026-12-07T03:00:04+00:00"
 }
