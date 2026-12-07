@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:30:25+00:00",
+ "updated": "2026-12-07T00:40:24+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -62,7 +62,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 80.0,
-   "week_proj": 131.0,
+   "week_proj": 130.0,
    "season_pts": 1373.0,
    "week_rank": 7,
    "season_rank": 6
@@ -144,7 +144,7 @@
    "home_pts": 57.0,
    "away_pts": 80.0,
    "home_proj": 60.0,
-   "away_proj": 131.0
+   "away_proj": 130.0
   }
  ],
  "unmapped_teams": [],
@@ -171,9 +171,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 0:33, 24-26 @ NE",
+    "Final L 24-26 @ NE",
     10.0,
-    null
+    11.0
    ],
    [
     "RB",
@@ -277,9 +277,9 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q4 2:00, 17-30 @ Min",
+    "Final L 17-30 @ Min",
     4.0,
-    null
+    9.0
    ],
    [
     "RB",
@@ -407,9 +407,9 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Q4 2:00, 17-30 @ Min",
+    "Final L 17-30 @ Min",
     0.0,
-    null
+    6.0
    ],
    [
     "WR",
@@ -521,9 +521,9 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q4 1:18, 30-17 vs Car",
+    "Final W 30-17 vs Car",
     28.0,
-    null
+    9.0
    ],
    [
     "WR",
@@ -675,9 +675,9 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q4 1:18, 30-17 vs Car",
+    "Final W 30-17 vs Car",
     3.0,
-    null
+    8.0
    ]
   ],
   "Lincoln Hawk": [
@@ -815,9 +815,9 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q4 1:18, 30-17 vs Car",
+    "Final W 30-17 vs Car",
     10.0,
-    null
+    6.0
    ],
    [
     "RB",
@@ -855,9 +855,9 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q4 1:18, 30-17 vs Car",
+    "Final W 30-17 vs Car",
     3.0,
-    null
+    5.0
    ],
    [
     "W/R/T",
@@ -913,9 +913,9 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q4 1:18, 30-17 vs Car",
+    "Final W 30-17 vs Car",
     11.0,
-    null
+    6.0
    ],
    [
     "RB",
@@ -1051,9 +1051,9 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q4 1:18, 17-30 @ Min",
+    "Final L 17-30 @ Min",
     14.0,
-    null
+    6.0
    ],
    [
     "WR",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T00:30:25+00:00"
+ "lineups_updated": "2026-12-07T00:40:24+00:00"
 }
