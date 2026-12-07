@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:40:16+00:00",
+ "updated": "2026-12-07T03:50:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -29,15 +29,15 @@
    "week_proj": 99.0,
    "season_pts": 1391.0,
    "week_rank": 3,
-   "season_rank": 5
+   "season_rank": 6
   },
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 98.0,
-   "week_proj": 125.0,
-   "season_pts": 1391.0,
-   "week_rank": 4,
+   "week_pts": 99.0,
+   "week_proj": 126.0,
+   "season_pts": 1392.0,
+   "week_rank": 3,
    "season_rank": 5
   },
   {
@@ -62,7 +62,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 84.0,
-   "week_proj": 93.0,
+   "week_proj": 92.0,
    "season_pts": 1576.0,
    "week_rank": 7,
    "season_rank": 1
@@ -70,9 +70,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 62.0,
-   "week_proj": 80.0,
-   "season_pts": 1445.0,
+   "week_pts": 64.0,
+   "week_proj": 81.0,
+   "season_pts": 1447.0,
    "week_rank": 8,
    "season_rank": 3
   },
@@ -104,16 +104,16 @@
    "home_pts": 36.0,
    "away_pts": 84.0,
    "home_proj": 51.0,
-   "away_proj": 93.0
+   "away_proj": 92.0
   },
   {
    "home": "Maverick",
    "away": "SHOW ME THE $$$$",
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
-   "home_pts": 62.0,
+   "home_pts": 64.0,
    "away_pts": 85.0,
-   "home_proj": 80.0,
+   "home_proj": 81.0,
    "away_proj": 103.0
   },
   {
@@ -142,9 +142,9 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
    "home_pts": 58.0,
-   "away_pts": 98.0,
+   "away_pts": 99.0,
    "home_proj": 58.0,
-   "away_proj": 125.0
+   "away_proj": 126.0
   }
  ],
  "unmapped_teams": [],
@@ -179,7 +179,7 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "Q4 8:04, 10-10 @ Pit",
+    "Q4 4:38, 10-10 @ Pit",
     1.0,
     null
    ],
@@ -235,7 +235,7 @@
     "W/R/T",
     "Marvin Harrison Jr.",
     "Hou - WR",
-    "Q4 8:04, 10-10 @ Pit",
+    "Q4 4:38, 10-10 @ Pit",
     2.0,
     null
    ],
@@ -317,7 +317,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q4 8:04, 10-10 vs Hou",
+    "Q4 4:38, 10-10 vs Hou",
     2.0,
     null
    ],
@@ -399,7 +399,7 @@
     "RB",
     "Woody Marks",
     "Hou - RB",
-    "Q4 8:04, 10-10 @ Pit",
+    "Q4 4:38, 10-10 @ Pit",
     2.0,
     null
    ],
@@ -497,7 +497,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q4 8:04, 10-10 vs Hou",
+    "Q4 4:38, 10-10 vs Hou",
     3.0,
     null
    ],
@@ -537,8 +537,8 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Q4 8:04, 10-10 vs Hou",
-    8.0,
+    "Q4 4:38, 10-10 vs Hou",
+    9.0,
     null
    ],
    [
@@ -561,7 +561,7 @@
     "K",
     "Chris Boswell",
     "Pit - K",
-    "Q4 8:04, 10-10 vs Hou",
+    "Q4 4:38, 10-10 vs Hou",
     4.0,
     null
    ],
@@ -569,7 +569,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q4 8:04, 10-10 vs Hou",
+    "Q4 4:38, 10-10 vs Hou",
     3.0,
     null
    ]
@@ -733,7 +733,7 @@
     "WR",
     "Tank Dell",
     "Hou - WR",
-    "Q4 8:04, 10-10 @ Pit",
+    "Q4 4:38, 10-10 @ Pit",
     1.0,
     null
    ],
@@ -831,7 +831,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q4 8:04, 10-10 @ Pit",
+    "Q4 4:38, 10-10 @ Pit",
     0.0,
     null
    ],
@@ -887,8 +887,8 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q4 8:04, 10-10 @ Pit",
-    0.0,
+    "Q4 4:38, 10-10 @ Pit",
+    2.0,
     null
    ]
   ],
@@ -985,7 +985,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q4 8:04, 10-10 @ Pit",
+    "Q4 4:38, 10-10 @ Pit",
     4.0,
     null
    ],
@@ -1181,7 +1181,7 @@
     "W/R/T",
     "Rico Dowdle",
     "Pit - RB",
-    "Q4 8:04, 10-10 vs Hou",
+    "Q4 4:38, 10-10 vs Hou",
     0.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T03:40:16+00:00"
+ "lineups_updated": "2026-12-07T03:50:12+00:00"
 }
