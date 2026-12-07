@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:20:25+00:00",
+ "updated": "2026-12-07T00:30:25+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -34,18 +34,18 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 95.0,
-   "week_proj": 112.0,
-   "season_pts": 1449.0,
+   "week_pts": 97.0,
+   "week_proj": 114.0,
+   "season_pts": 1451.0,
    "week_rank": 4,
    "season_rank": 2
   },
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 83.0,
-   "week_proj": 106.0,
-   "season_pts": 1357.0,
+   "week_pts": 85.0,
+   "week_proj": 107.0,
+   "season_pts": 1359.0,
    "week_rank": 5,
    "season_rank": 7
   },
@@ -61,10 +61,10 @@
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 81.0,
+   "week_pts": 80.0,
    "week_proj": 131.0,
-   "season_pts": 1374.0,
-   "week_rank": 6,
+   "season_pts": 1373.0,
+   "week_rank": 7,
    "season_rank": 6
   },
   {
@@ -88,9 +88,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 33.0,
-   "week_proj": 51.0,
-   "season_pts": 1338.0,
+   "week_pts": 34.0,
+   "week_proj": 52.0,
+   "season_pts": 1339.0,
    "week_rank": 10,
    "season_rank": 8
   }
@@ -101,9 +101,9 @@
    "away": "Umbertos",
    "home_manager": "Seth Nobmann",
    "away_manager": "Rob Scerri",
-   "home_pts": 33.0,
+   "home_pts": 34.0,
    "away_pts": 81.0,
-   "home_proj": 51.0,
+   "home_proj": 52.0,
    "away_proj": 98.0
   },
   {
@@ -112,9 +112,9 @@
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
    "home_pts": 62.0,
-   "away_pts": 83.0,
+   "away_pts": 85.0,
    "home_proj": 92.0,
-   "away_proj": 106.0
+   "away_proj": 107.0
   },
   {
    "home": "Mooseknuckle's",
@@ -132,9 +132,9 @@
    "home_manager": "Brandon Selvitella",
    "away_manager": "Dave Abramson",
    "home_pts": 118.0,
-   "away_pts": 95.0,
+   "away_pts": 97.0,
    "home_proj": 126.0,
-   "away_proj": 112.0
+   "away_proj": 114.0
   },
   {
    "home": "Lincoln Hawk",
@@ -142,7 +142,7 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
    "home_pts": 57.0,
-   "away_pts": 81.0,
+   "away_pts": 80.0,
    "home_proj": 60.0,
    "away_proj": 131.0
   }
@@ -171,7 +171,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 2:16, 24-26 @ NE",
+    "Q4 0:33, 24-26 @ NE",
     10.0,
     null
    ],
@@ -277,8 +277,8 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q4 4:08, 17-30 @ Min",
-    3.0,
+    "Q4 2:00, 17-30 @ Min",
+    4.0,
     null
    ],
    [
@@ -407,7 +407,7 @@
     "WR",
     "Jalen Coker",
     "Car - WR",
-    "Q4 4:08, 17-30 @ Min",
+    "Q4 2:00, 17-30 @ Min",
     0.0,
     null
    ],
@@ -439,9 +439,9 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 2:16, 24-26 @ NE",
+    "Final L 24-26 @ NE",
     12.0,
-    null
+    4.0
    ],
    [
     "W/R/T",
@@ -521,8 +521,8 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q4 4:08, 30-17 vs Car",
-    29.0,
+    "Q4 1:18, 30-17 vs Car",
+    28.0,
     null
    ],
    [
@@ -675,8 +675,8 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q4 4:08, 30-17 vs Car",
-    1.0,
+    "Q4 1:18, 30-17 vs Car",
+    3.0,
     null
    ]
   ],
@@ -725,9 +725,9 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 2:00, 24-26 @ NE",
+    "Final L 24-26 @ NE",
     1.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -741,9 +741,9 @@
     "WR",
     "Romeo Doubs",
     "NE - WR",
-    "Q4 2:00, 26-24 vs Buf",
+    "Final W 26-24 vs Buf",
     1.0,
-    null
+    2.0
    ],
    [
     "TE",
@@ -815,7 +815,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q4 4:08, 30-17 vs Car",
+    "Q4 1:18, 30-17 vs Car",
     10.0,
     null
    ],
@@ -855,7 +855,7 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q4 4:08, 30-17 vs Car",
+    "Q4 1:18, 30-17 vs Car",
     3.0,
     null
    ],
@@ -913,7 +913,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q4 4:08, 30-17 vs Car",
+    "Q4 1:18, 30-17 vs Car",
     11.0,
     null
    ],
@@ -1051,7 +1051,7 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q4 4:08, 17-30 @ Min",
+    "Q4 1:18, 17-30 @ Min",
     14.0,
     null
    ],
@@ -1109,9 +1109,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 2:00, 24-26 @ NE",
+    "Final L 24-26 @ NE",
     19.0,
-    null
+    20.0
    ],
    [
     "QB",
@@ -1133,9 +1133,9 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q4 2:00, 26-24 vs Buf",
-    3.0,
-    null
+    "Final W 26-24 vs Buf",
+    5.0,
+    9.0
    ],
    [
     "RB",
@@ -1197,9 +1197,9 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Q4 2:00, 24-26 @ NE",
+    "Final L 24-26 @ NE",
     7.0,
-    null
+    9.0
    ],
    [
     "DEF",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T00:20:25+00:00"
+ "lineups_updated": "2026-12-07T00:30:25+00:00"
 }
