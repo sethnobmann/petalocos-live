@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:50:13+00:00",
+ "updated": "2026-12-07T01:30:05+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -38,7 +38,16 @@
    "week_proj": 114.0,
    "season_pts": 1451.0,
    "week_rank": 4,
-   "season_rank": 2
+   "season_rank": 3
+  },
+  {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 90.0,
+   "week_proj": 129.0,
+   "season_pts": 1383.0,
+   "week_rank": 5,
+   "season_rank": 6
   },
   {
    "team": "SHOW ME THE $$$$",
@@ -46,35 +55,26 @@
    "week_pts": 85.0,
    "week_proj": 107.0,
    "season_pts": 1359.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 7
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 81.0,
-   "week_proj": 98.0,
+   "week_proj": 95.0,
    "season_pts": 1573.0,
-   "week_rank": 6,
-   "season_rank": 1
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 80.0,
-   "week_proj": 130.0,
-   "season_pts": 1373.0,
    "week_rank": 7,
-   "season_rank": 6
+   "season_rank": 1
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 62.0,
-   "week_proj": 92.0,
-   "season_pts": 1445.0,
+   "week_pts": 72.0,
+   "week_proj": 91.0,
+   "season_pts": 1455.0,
    "week_rank": 8,
-   "season_rank": 3
+   "season_rank": 2
   },
   {
    "team": "Lincoln Hawk",
@@ -104,16 +104,16 @@
    "home_pts": 34.0,
    "away_pts": 81.0,
    "home_proj": 52.0,
-   "away_proj": 98.0
+   "away_proj": 95.0
   },
   {
    "home": "Maverick",
    "away": "SHOW ME THE $$$$",
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
-   "home_pts": 62.0,
+   "home_pts": 72.0,
    "away_pts": 85.0,
-   "home_proj": 92.0,
+   "home_proj": 91.0,
    "away_proj": 107.0
   },
   {
@@ -142,9 +142,9 @@
    "home_manager": "Brandon Martinez",
    "away_manager": "Tony Oliverez",
    "home_pts": 57.0,
-   "away_pts": 80.0,
+   "away_pts": 90.0,
    "home_proj": 60.0,
-   "away_proj": 130.0
+   "away_proj": 129.0
   }
  ],
  "unmapped_teams": [],
@@ -179,9 +179,9 @@
     "RB",
     "David Montgomery",
     "Hou - RB",
-    "Sun 5:20 pm @ Pit",
-    null,
-    6.0
+    "Q1 11:01, 0-0 @ Pit",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -235,9 +235,9 @@
     "W/R/T",
     "Marvin Harrison Jr.",
     "Hou - WR",
-    "Sun 5:20 pm @ Pit",
-    null,
-    3.0
+    "Q1 11:01, 0-0 @ Pit",
+    0.0,
+    null
    ],
    [
     "K",
@@ -317,9 +317,9 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Sun 5:20 pm vs Hou",
-    null,
-    4.0
+    "Q1 10:54, 0-0 vs Hou",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -399,9 +399,9 @@
     "RB",
     "Woody Marks",
     "Hou - RB",
-    "Sun 5:20 pm @ Pit",
-    null,
-    3.0
+    "Q1 10:54, 0-0 @ Pit",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -497,9 +497,9 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Sun 5:20 pm vs Hou",
-    null,
-    7.0
+    "Q1 10:54, 0-0 vs Hou",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -537,9 +537,9 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Sun 5:20 pm vs Hou",
-    null,
-    3.0
+    "Q1 10:54, 0-0 vs Hou",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -561,17 +561,17 @@
     "K",
     "Chris Boswell",
     "Pit - K",
-    "Sun 5:20 pm vs Hou",
-    null,
-    8.0
+    "Q1 10:54, 0-0 vs Hou",
+    0.0,
+    null
    ],
    [
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Sun 5:20 pm vs Hou",
-    null,
-    6.0
+    "Q1 10:54, 0-0 vs Hou",
+    10.0,
+    null
    ]
   ],
   "FOTY*": [
@@ -733,9 +733,9 @@
     "WR",
     "Tank Dell",
     "Hou - WR",
-    "Sun 5:20 pm @ Pit",
-    null,
-    3.0
+    "Q1 10:54, 0-0 @ Pit",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -831,9 +831,9 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Sun 5:20 pm @ Pit",
-    null,
-    7.0
+    "Q1 10:54, 0-0 @ Pit",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -887,9 +887,9 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Sun 5:20 pm @ Pit",
-    null,
-    7.0
+    "Q1 10:54, 0-0 @ Pit",
+    10.0,
+    null
    ]
   ],
   "Miwok Indians": [
@@ -985,9 +985,9 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Sun 5:20 pm @ Pit",
-    null,
-    8.0
+    "Q1 10:54, 0-0 @ Pit",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -1181,9 +1181,9 @@
     "W/R/T",
     "Rico Dowdle",
     "Pit - RB",
-    "Sun 5:20 pm vs Hou",
-    null,
-    4.0
+    "Q1 10:54, 0-0 vs Hou",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-07T00:50:13+00:00"
+ "lineups_updated": "2026-12-07T01:30:05+00:00"
 }
