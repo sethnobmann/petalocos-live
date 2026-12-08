@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:00:14+00:00",
+ "updated": "2026-12-08T04:10:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -62,7 +62,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 96.0,
-   "week_proj": 99.0,
+   "week_proj": 96.0,
    "season_pts": 1588.0,
    "week_rank": 7,
    "season_rank": 1
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 46.0,
-   "week_proj": 47.0,
+   "week_proj": 46.0,
    "season_pts": 1351.0,
    "week_rank": 10,
    "season_rank": 8
@@ -103,8 +103,8 @@
    "away_manager": "Rob Scerri",
    "home_pts": 46.0,
    "away_pts": 96.0,
-   "home_proj": 47.0,
-   "away_proj": 99.0
+   "home_proj": 46.0,
+   "away_proj": 96.0
   },
   {
    "home": "Maverick",
@@ -195,9 +195,9 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q4 2:00, 10-36 @ Sea",
+    "Final L 10-36 @ Sea",
     12.0,
-    null
+    8.0
    ],
    [
     "WR",
@@ -261,9 +261,9 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q4 2:00, 10-36 @ Sea",
+    "Final L 10-36 @ Sea",
     10.0,
-    null
+    14.0
    ],
    [
     "QB",
@@ -481,9 +481,9 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 2:00, 36-10 vs Dal",
+    "Final W 36-10 vs Dal",
     2.0,
-    null
+    17.0
    ],
    [
     "RB",
@@ -513,9 +513,9 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q4 2:00, 10-36 @ Sea",
+    "Final L 10-36 @ Sea",
     1.0,
-    null
+    6.0
    ],
    [
     "WR",
@@ -553,9 +553,9 @@
     "W/R/T",
     "Cooper Kupp",
     "Sea - WR",
-    "Q4 2:00, 36-10 vs Dal",
+    "Final W 36-10 vs Dal",
     0.0,
-    null
+    3.0
    ],
    [
     "K",
@@ -595,9 +595,9 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q4 2:00, 10-36 @ Sea",
+    "Final L 10-36 @ Sea",
     1.0,
-    null
+    9.0
    ],
    [
     "RB",
@@ -667,9 +667,9 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q4 2:00, 10-36 @ Sea",
+    "Final L 10-36 @ Sea",
     4.0,
-    null
+    8.0
    ],
    [
     "DEF",
@@ -839,9 +839,9 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 2:00, 36-10 vs Dal",
+    "Final W 36-10 vs Dal",
     1.0,
-    null
+    15.0
    ],
    [
     "WR",
@@ -885,7 +885,7 @@
    ],
    [
     "DEF",
-    "Houston",
+    "Texans",
     "Hou - DEF",
     "Final L 10-13 @ Pit",
     2.0,
@@ -1141,9 +1141,9 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q4 2:00, 36-10 vs Dal",
+    "Final W 36-10 vs Dal",
     23.0,
-    null
+    10.0
    ],
    [
     "WR",
@@ -1203,13 +1203,13 @@
    ],
    [
     "DEF",
-    "Seattle",
+    "Seahawks",
     "Sea - DEF",
-    "Q4 2:00, 36-10 vs Dal",
+    "Final W 36-10 vs Dal",
     8.0,
-    null
+    7.0
    ]
   ]
  },
- "lineups_updated": "2026-12-08T04:00:14+00:00"
+ "lineups_updated": "2026-12-08T04:10:10+00:00"
 }
