@@ -1,1215 +1,152 @@
 {
- "updated": "2026-12-08T04:40:09+00:00",
+ "updated": "2026-12-08T14:00:07+00:00",
  "league": "Petalocos",
  "season": "2026",
- "week": 13,
+ "week": 14,
  "teams": [
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 139.0,
-   "week_proj": 139.0,
+   "week_pts": 0.0,
+   "week_proj": 95.0,
    "season_pts": 1398.0,
    "week_rank": 1,
    "season_rank": 5
   },
   {
-   "team": "Miwok Indians",
-   "manager": "Brandon Selvitella",
-   "week_pts": 122.0,
-   "week_proj": 122.0,
-   "season_pts": 1308.0,
-   "week_rank": 2,
-   "season_rank": 9
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 116.0,
-   "week_proj": 116.0,
-   "season_pts": 1390.0,
-   "week_rank": 3,
-   "season_rank": 7
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 106.0,
-   "week_proj": 106.0,
-   "season_pts": 1399.0,
-   "week_rank": 4,
-   "season_rank": 4
-  },
-  {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 102.0,
-   "week_proj": 102.0,
+   "week_pts": 0.0,
+   "week_proj": 79.0,
    "season_pts": 1456.0,
-   "week_rank": 5,
+   "week_rank": 1,
    "season_rank": 2
-  },
-  {
-   "team": "Mooseknuckle's",
-   "manager": "Brian Lovrin",
-   "week_pts": 99.0,
-   "week_proj": 99.0,
-   "season_pts": 1391.0,
-   "week_rank": 6,
-   "season_rank": 6
-  },
-  {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 96.0,
-   "week_proj": 96.0,
-   "season_pts": 1588.0,
-   "week_rank": 7,
-   "season_rank": 1
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 65.0,
-   "week_proj": 65.0,
-   "season_pts": 1448.0,
-   "week_rank": 8,
-   "season_rank": 3
   },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 58.0,
-   "week_proj": 58.0,
+   "week_pts": 0.0,
+   "week_proj": 96.0,
    "season_pts": 1223.0,
-   "week_rank": 9,
+   "week_rank": 1,
    "season_rank": 10
+  },
+  {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 0.0,
+   "week_proj": 108.0,
+   "season_pts": 1448.0,
+   "week_rank": 1,
+   "season_rank": 3
+  },
+  {
+   "team": "Miwok Indians",
+   "manager": "Brandon Selvitella",
+   "week_pts": 0.0,
+   "week_proj": 104.0,
+   "season_pts": 1308.0,
+   "week_rank": 1,
+   "season_rank": 9
+  },
+  {
+   "team": "Mooseknuckle's",
+   "manager": "Brian Lovrin",
+   "week_pts": 0.0,
+   "week_proj": 97.0,
+   "season_pts": 1391.0,
+   "week_rank": 1,
+   "season_rank": 6
+  },
+  {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 0.0,
+   "week_proj": 91.0,
+   "season_pts": 1390.0,
+   "week_rank": 1,
+   "season_rank": 7
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 0.0,
+   "week_proj": 98.0,
+   "season_pts": 1588.0,
+   "week_rank": 1,
+   "season_rank": 1
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 46.0,
-   "week_proj": 46.0,
+   "week_pts": 0.0,
+   "week_proj": 89.0,
    "season_pts": 1351.0,
-   "week_rank": 10,
+   "week_rank": 1,
    "season_rank": 8
+  },
+  {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 0.0,
+   "week_proj": 92.0,
+   "season_pts": 1399.0,
+   "week_rank": 1,
+   "season_rank": 4
   }
  ],
  "matchups": [
   {
    "home": "dontmindme",
-   "away": "Umbertos",
+   "away": "FANTASY KING",
    "home_manager": "Seth Nobmann",
-   "away_manager": "Rob Scerri",
-   "home_pts": 46.0,
-   "away_pts": 96.0,
-   "home_proj": 46.0,
+   "away_manager": "Chris King",
+   "home_pts": 0.0,
+   "away_pts": 0.0,
+   "home_proj": 89.0,
+   "away_proj": 95.0
+  },
+  {
+   "home": "Umbertos",
+   "away": "FOTY*",
+   "home_manager": "Rob Scerri",
+   "away_manager": "Dave Abramson",
+   "home_pts": 0.0,
+   "away_pts": 0.0,
+   "home_proj": 98.0,
+   "away_proj": 79.0
+  },
+  {
+   "home": "SHOW ME THE $$$$",
+   "away": "Lincoln Hawk",
+   "home_manager": "CJ Nelson",
+   "away_manager": "Brandon Martinez",
+   "home_pts": 0.0,
+   "away_pts": 0.0,
+   "home_proj": 91.0,
    "away_proj": 96.0
   },
   {
-   "home": "Maverick",
-   "away": "SHOW ME THE $$$$",
-   "home_manager": "Chris Scerri",
-   "away_manager": "CJ Nelson",
-   "home_pts": 65.0,
-   "away_pts": 116.0,
-   "home_proj": 65.0,
-   "away_proj": 116.0
-  },
-  {
    "home": "Mooseknuckle's",
-   "away": "FANTASY KING",
+   "away": "Maverick",
    "home_manager": "Brian Lovrin",
-   "away_manager": "Chris King",
-   "home_pts": 99.0,
-   "away_pts": 139.0,
-   "home_proj": 99.0,
-   "away_proj": 139.0
+   "away_manager": "Chris Scerri",
+   "home_pts": 0.0,
+   "away_pts": 0.0,
+   "home_proj": 97.0,
+   "away_proj": 108.0
   },
   {
-   "home": "Miwok Indians",
-   "away": "FOTY*",
-   "home_manager": "Brandon Selvitella",
-   "away_manager": "Dave Abramson",
-   "home_pts": 122.0,
-   "away_pts": 102.0,
-   "home_proj": 122.0,
-   "away_proj": 102.0
-  },
-  {
-   "home": "Lincoln Hawk",
-   "away": "u got pzzzed",
-   "home_manager": "Brandon Martinez",
-   "away_manager": "Tony Oliverez",
-   "home_pts": 58.0,
-   "away_pts": 106.0,
-   "home_proj": 58.0,
-   "away_proj": 106.0
+   "home": "u got pzzzed",
+   "away": "Miwok Indians",
+   "home_manager": "Tony Oliverez",
+   "away_manager": "Brandon Selvitella",
+   "home_pts": 0.0,
+   "away_pts": 0.0,
+   "home_proj": 92.0,
+   "away_proj": 104.0
   }
  ],
  "unmapped_teams": [],
- "source": "yahoo site",
- "lineups": {
-  "Umbertos": [
-   [
-    "QB",
-    "Joe Burrow",
-    "Cin - QB",
-    "Final L 10-27 @ Cle",
-    6.0,
-    17.0
-   ],
-   [
-    "QB",
-    "Jared Goff",
-    "Det - QB",
-    "Final W 20-12 @ Atl",
-    11.0,
-    18.0
-   ],
-   [
-    "RB",
-    "James Cook III",
-    "Buf - RB",
-    "Final L 24-26 @ NE",
-    10.0,
-    11.0
-   ],
-   [
-    "RB",
-    "David Montgomery",
-    "Hou - RB",
-    "Final L 10-13 @ Pit",
-    1.0,
-    6.0
-   ],
-   [
-    "RB",
-    "Blake Corum",
-    "LAR - RB",
-    "Final L 10-17 vs KC",
-    7.0,
-    8.0
-   ],
-   [
-    "WR",
-    "CeeDee Lamb",
-    "Dal - WR",
-    "Final L 10-36 @ Sea",
-    12.0,
-    8.0
-   ],
-   [
-    "WR",
-    "Jakobi Meyers",
-    "Jax - WR",
-    "Final L 9-27 @ Chi",
-    4.0,
-    6.0
-   ],
-   [
-    "WR",
-    "DeVonta Smith",
-    "Phi - WR",
-    "Final L 38-39 @ Ari",
-    11.0,
-    8.0
-   ],
-   [
-    "TE",
-    "Harold Fannin Jr.",
-    "Cle - TE",
-    "Final W 27-10 vs Cin",
-    3.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Emmett Johnson",
-    "KC - RB",
-    "Final W 17-10 @ LAR",
-    1.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Marvin Harrison Jr.",
-    "Hou - WR",
-    "Final L 10-13 @ Pit",
-    2.0,
-    3.0
-   ],
-   [
-    "K",
-    "Justin Tucker",
-    "KC - K",
-    "Final W 17-10 @ LAR",
-    10.0,
-    8.0
-   ],
-   [
-    "DEF",
-    "Eagles",
-    "Phi - DEF",
-    "Final L 38-39 @ Ari",
-    18.0,
-    7.0
-   ]
-  ],
-  "dontmindme": [
-   [
-    "QB",
-    "Dak Prescott",
-    "Dal - QB",
-    "Final L 10-36 @ Sea",
-    10.0,
-    14.0
-   ],
-   [
-    "QB",
-    "Matthew Stafford",
-    "LAR - QB",
-    "Final L 10-17 vs KC",
-    8.0,
-    12.0
-   ],
-   [
-    "RB",
-    "Chuba Hubbard",
-    "Car - RB",
-    "Final L 17-30 @ Min",
-    4.0,
-    9.0
-   ],
-   [
-    "RB",
-    "Chase Brown",
-    "Cin - RB",
-    "Final L 10-27 @ Cle",
-    2.0,
-    6.0
-   ],
-   [
-    "RB",
-    "Kyren Williams",
-    "LAR - RB",
-    "Final L 10-17 vs KC",
-    0.0,
-    7.0
-   ],
-   [
-    "WR",
-    "Jameson Williams",
-    "Det - WR",
-    "Final W 20-12 @ Atl",
-    1.0,
-    7.0
-   ],
-   [
-    "WR",
-    "Mike Evans",
-    "SF - WR",
-    "Final W 33-23 @ NYG",
-    2.0,
-    7.0
-   ],
-   [
-    "WR",
-    "DK Metcalf",
-    "Pit - WR",
-    "Final W 13-10 vs Hou",
-    2.0,
-    4.0
-   ],
-   [
-    "TE",
-    "Travis Kelce",
-    "KC - TE",
-    "Final W 17-10 @ LAR",
-    2.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Mike Gesicki",
-    "Cin - TE",
-    "Final L 10-27 @ Cle",
-    0.0,
-    3.0
-   ],
-   [
-    "W/R/T",
-    "Josh Jacobs",
-    "GB - RB",
-    "Final W 33-20 @ NO",
-    3.0,
-    9.0
-   ],
-   [
-    "K",
-    "Jake Bates",
-    "Det - K",
-    "Final W 20-12 @ Atl",
-    8.0,
-    9.0
-   ],
-   [
-    "DEF",
-    "Bengals",
-    "Cin - DEF",
-    "Final L 10-27 @ Cle",
-    4.0,
-    8.0
-   ]
-  ],
-  "FANTASY KING": [
-   [
-    "QB",
-    "Jordan Love",
-    "GB - QB",
-    "Final W 33-20 @ NO",
-    24.0,
-    18.0
-   ],
-   [
-    "QB",
-    "Brock Purdy",
-    "SF - QB",
-    "Final W 33-23 @ NYG",
-    30.0,
-    18.0
-   ],
-   [
-    "RB",
-    "Tyler Allgeier",
-    "Ari - RB",
-    "Final W 39-38 vs Phi",
-    17.0,
-    7.0
-   ],
-   [
-    "RB",
-    "Travis Etienne Jr.",
-    "NO - RB",
-    "Final L 20-33 vs GB",
-    7.0,
-    5.0
-   ],
-   [
-    "RB",
-    "Woody Marks",
-    "Hou - RB",
-    "Final L 10-13 @ Pit",
-    2.0,
-    3.0
-   ],
-   [
-    "WR",
-    "Jalen Coker",
-    "Car - WR",
-    "Final L 17-30 @ Min",
-    0.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Christian Watson",
-    "GB - WR",
-    "Final W 33-20 @ NO",
-    15.0,
-    9.0
-   ],
-   [
-    "WR",
-    "Makai Lemon",
-    "Phi - WR",
-    "Final L 38-39 @ Ari",
-    1.0,
-    3.0
-   ],
-   [
-    "TE",
-    "Trey McBride",
-    "Ari - TE",
-    "Final W 39-38 vs Phi",
-    11.0,
-    6.0
-   ],
-   [
-    "W/R/T",
-    "Khalil Shakir",
-    "Buf - WR",
-    "Final L 24-26 @ NE",
-    12.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Kaelon Black",
-    "SF - RB",
-    "Final W 33-23 @ NYG",
-    1.0,
-    3.0
-   ],
-   [
-    "K",
-    "Trey Smack",
-    "GB - K",
-    "Final W 33-20 @ NO",
-    18.0,
-    9.0
-   ],
-   [
-    "DEF",
-    "Commanders",
-    "Was - DEF",
-    "Final L 20-27 @ Ten",
-    1.0,
-    6.0
-   ]
-  ],
-  "u got pzzzed": [
-   [
-    "QB",
-    "Bo Nix",
-    "Den - QB",
-    "Final W 41-10 vs Mia",
-    23.0,
-    15.0
-   ],
-   [
-    "QB",
-    "Sam Darnold",
-    "Sea - QB",
-    "Final W 36-10 vs Dal",
-    2.0,
-    17.0
-   ],
-   [
-    "RB",
-    "Jahmyr Gibbs",
-    "Det - RB",
-    "Final W 20-12 @ Atl",
-    13.0,
-    19.0
-   ],
-   [
-    "RB",
-    "Jaylen Warren",
-    "Pit - RB",
-    "Final W 13-10 vs Hou",
-    4.0,
-    7.0
-   ],
-   [
-    "RB",
-    "Bucky Irving",
-    "TB - RB",
-    "Final W 20-12 vs LAC",
-    13.0,
-    16.0
-   ],
-   [
-    "WR",
-    "George Pickens",
-    "Dal - WR",
-    "Final L 10-36 @ Sea",
-    1.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Justin Jefferson",
-    "Min - WR",
-    "Final W 30-17 vs Car",
-    28.0,
-    9.0
-   ],
-   [
-    "WR",
-    "Jaylen Waddle",
-    "Den - WR",
-    "Final W 41-10 vs Mia",
-    2.0,
-    5.0
-   ],
-   [
-    "TE",
-    "Pat Freiermuth",
-    "Pit - TE",
-    "Final W 13-10 vs Hou",
-    9.0,
-    3.0
-   ],
-   [
-    "W/R/T",
-    "Jordyn Tyson",
-    "NO - WR",
-    "Final L 20-33 vs GB",
-    1.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Cooper Kupp",
-    "Sea - WR",
-    "Final W 36-10 vs Dal",
-    0.0,
-    3.0
-   ],
-   [
-    "K",
-    "Chris Boswell",
-    "Pit - K",
-    "Final W 13-10 vs Hou",
-    7.0,
-    8.0
-   ],
-   [
-    "DEF",
-    "Steelers",
-    "Pit - DEF",
-    "Final W 13-10 vs Hou",
-    3.0,
-    6.0
-   ]
-  ],
-  "FOTY*": [
-   [
-    "QB",
-    "Patrick Mahomes",
-    "KC - QB",
-    "Final W 17-10 @ LAR",
-    9.0,
-    16.0
-   ],
-   [
-    "QB",
-    "Caleb Williams",
-    "Chi - QB",
-    "Final W 27-9 vs Jax",
-    22.0,
-    15.0
-   ],
-   [
-    "RB",
-    "Javonte Williams",
-    "Dal - RB",
-    "Final L 10-36 @ Sea",
-    1.0,
-    9.0
-   ],
-   [
-    "RB",
-    "Christian McCaffrey",
-    "SF - RB",
-    "Final W 33-23 @ NYG",
-    14.0,
-    12.0
-   ],
-   [
-    "RB",
-    "Devin Singletary",
-    "NYG - RB",
-    "Final L 23-33 vs SF",
-    9.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Luther Burden III",
-    "Chi - WR",
-    "Final W 27-9 vs Jax",
-    1.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Rashee Rice",
-    "KC - WR",
-    "Final W 17-10 @ LAR",
-    2.0,
-    5.0
-   ],
-   [
-    "WR",
-    "Drake London",
-    "Atl - WR",
-    "Final L 12-20 vs Det",
-    12.0,
-    7.0
-   ],
-   [
-    "TE",
-    "Kyle Pitts Sr.",
-    "Atl - TE",
-    "Final L 12-20 vs Det",
-    2.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Pat Bryant",
-    "Den - WR",
-    "Final W 41-10 vs Mia",
-    23.0,
-    3.0
-   ],
-   [
-    "W/R/T",
-    "Josh Cameron",
-    "Jax - WR",
-    "Final L 9-27 @ Chi",
-    0.0,
-    4.0
-   ],
-   [
-    "K",
-    "Brandon Aubrey",
-    "Dal - K",
-    "Final L 10-36 @ Sea",
-    4.0,
-    8.0
-   ],
-   [
-    "DEF",
-    "Vikings",
-    "Min - DEF",
-    "Final W 30-17 vs Car",
-    3.0,
-    8.0
-   ]
-  ],
-  "Lincoln Hawk": [
-   [
-    "QB",
-    "Trevor Lawrence",
-    "Jax - QB",
-    "Final L 9-27 @ Chi",
-    12.0,
-    14.0
-   ],
-   [
-    "QB",
-    "Jayden Daniels",
-    "Was - QB",
-    "Final L 20-27 @ Ten",
-    0.0,
-    16.0
-   ],
-   [
-    "RB",
-    "Ollie Gordon II",
-    "Mia - RB",
-    "Final L 10-41 @ Den",
-    1.0,
-    5.0
-   ],
-   [
-    "RB",
-    "Jonah Coleman",
-    "Den - RB",
-    "Final W 41-10 vs Mia",
-    12.0,
-    11.0
-   ],
-   [
-    "RB",
-    "Quinshon Judkins",
-    "Cle - RB",
-    "Final W 27-10 vs Cin",
-    3.0,
-    5.0
-   ],
-   [
-    "WR",
-    "DJ Moore",
-    "Buf - WR",
-    "Final L 24-26 @ NE",
-    1.0,
-    7.0
-   ],
-   [
-    "WR",
-    "Tank Dell",
-    "Hou - WR",
-    "Final L 10-13 @ Pit",
-    1.0,
-    3.0
-   ],
-   [
-    "WR",
-    "Romeo Doubs",
-    "NE - WR",
-    "Final W 26-24 vs Buf",
-    1.0,
-    2.0
-   ],
-   [
-    "TE",
-    "Isaiah Likely",
-    "NYG - TE",
-    "Final L 23-33 vs SF",
-    10.0,
-    5.0
-   ],
-   [
-    "W/R/T",
-    "Bijan Robinson",
-    "Atl - RB",
-    "Final L 12-20 vs Det",
-    3.0,
-    15.0
-   ],
-   [
-    "W/R/T",
-    "Tre' Harris",
-    "LAC - WR",
-    "Final L 12-20 @ TB",
-    0.0,
-    2.0
-   ],
-   [
-    "K",
-    "Chase McLaughlin",
-    "TB - K",
-    "Final W 20-12 vs LAC",
-    10.0,
-    9.0
-   ],
-   [
-    "DEF",
-    "Denver",
-    "Den - DEF",
-    "Final W 41-10 vs Mia",
-    4.0,
-    9.0
-   ]
-  ],
-  "Maverick": [
-   [
-    "QB",
-    "Baker Mayfield",
-    "TB - QB",
-    "Final W 20-12 vs LAC",
-    19.0,
-    16.0
-   ],
-   [
-    "QB",
-    "Justin Herbert",
-    "LAC - QB",
-    "Final L 12-20 @ TB",
-    3.0,
-    12.0
-   ],
-   [
-    "RB",
-    "Cam Skattebo",
-    "NYG - RB",
-    "Final L 23-33 vs SF",
-    0.0,
-    0.0
-   ],
-   [
-    "RB",
-    "Jordan Mason",
-    "Min - RB",
-    "Final W 30-17 vs Car",
-    10.0,
-    6.0
-   ],
-   [
-    "RB",
-    "Chris Rodriguez Jr.",
-    "Jax - RB",
-    "Final L 9-27 @ Chi",
-    0.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Nico Collins",
-    "Hou - WR",
-    "Final L 10-13 @ Pit",
-    0.0,
-    7.0
-   ],
-   [
-    "WR",
-    "Jaxon Smith-Njigba",
-    "Sea - WR",
-    "Final W 36-10 vs Dal",
-    1.0,
-    15.0
-   ],
-   [
-    "WR",
-    "Malachi Fields",
-    "NYG - WR",
-    "Final L 23-33 vs SF",
-    1.0,
-    4.0
-   ],
-   [
-    "TE",
-    "T.J. Hockenson",
-    "Min - TE",
-    "Final W 30-17 vs Car",
-    3.0,
-    5.0
-   ],
-   [
-    "W/R/T",
-    "Carnell Tate",
-    "Ten - WR",
-    "Final W 27-20 vs Was",
-    22.0,
-    6.0
-   ],
-   [
-    "W/R/T",
-    "Konata Mumpfield",
-    "LAR - WR",
-    "Final L 10-17 vs KC",
-    1.0,
-    4.0
-   ],
-   [
-    "K",
-    "Cam Little",
-    "Jax - K",
-    "Final L 9-27 @ Chi",
-    3.0,
-    8.0
-   ],
-   [
-    "DEF",
-    "Texans",
-    "Hou - DEF",
-    "Final L 10-13 @ Pit",
-    2.0,
-    7.0
-   ]
-  ],
-  "Miwok Indians": [
-   [
-    "QB",
-    "Cam Ward",
-    "Ten - QB",
-    "Final W 27-20 vs Was",
-    25.0,
-    14.0
-   ],
-   [
-    "QB",
-    "Shedeur Sanders",
-    "Cle - QB",
-    "Final W 27-10 vs Cin",
-    19.0,
-    11.0
-   ],
-   [
-    "RB",
-    "Aaron Jones Sr.",
-    "Min - RB",
-    "Final W 30-17 vs Car",
-    11.0,
-    6.0
-   ],
-   [
-    "RB",
-    "D'Andre Swift",
-    "Chi - RB",
-    "Final W 27-9 vs Jax",
-    1.0,
-    8.0
-   ],
-   [
-    "RB",
-    "Jacory Croskey-Merritt",
-    "Was - RB",
-    "Final L 20-27 @ Ten",
-    10.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Amon-Ra St. Brown",
-    "Det - WR",
-    "Final W 20-12 @ Atl",
-    3.0,
-    10.0
-   ],
-   [
-    "WR",
-    "KC Concepcion Jr.",
-    "Cle - WR",
-    "Final W 27-10 vs Cin",
-    12.0,
-    4.0
-   ],
-   [
-    "WR",
-    "Ladd McConkey",
-    "LAC - WR",
-    "Final L 12-20 @ TB",
-    7.0,
-    5.0
-   ],
-   [
-    "TE",
-    "Sam LaPorta",
-    "Det - TE",
-    "Final W 20-12 @ Atl",
-    1.0,
-    5.0
-   ],
-   [
-    "W/R/T",
-    "Saquon Barkley",
-    "Phi - RB",
-    "Final L 38-39 @ Ari",
-    23.0,
-    6.0
-   ],
-   [
-    "W/R/T",
-    "Tucker Kraft",
-    "GB - TE",
-    "Final W 33-20 @ NO",
-    0.0,
-    5.0
-   ],
-   [
-    "K",
-    "Ka'imi Fairbairn",
-    "Hou - K",
-    "Final L 10-13 @ Pit",
-    4.0,
-    8.0
-   ],
-   [
-    "DEF",
-    "Buccaneers",
-    "TB - DEF",
-    "Final W 20-12 vs LAC",
-    6.0,
-    7.0
-   ]
-  ],
-  "Mooseknuckle's": [
-   [
-    "QB",
-    "J.J. McCarthy",
-    "NYG - QB",
-    "Final L 23-33 vs SF",
-    16.0,
-    13.0
-   ],
-   [
-    "QB",
-    "Joe Milton",
-    "Phi - QB",
-    "Final L 38-39 @ Ari",
-    15.0,
-    15.0
-   ],
-   [
-    "RB",
-    "Tony Pollard",
-    "Ten - RB",
-    "Final W 27-20 vs Was",
-    7.0,
-    8.0
-   ],
-   [
-    "RB",
-    "Kyle Monangai",
-    "Chi - RB",
-    "Final W 27-9 vs Jax",
-    2.0,
-    4.0
-   ],
-   [
-    "RB",
-    "Samaje Perine",
-    "Cin - RB",
-    "Final L 10-27 @ Cle",
-    8.0,
-    4.0
-   ],
-   [
-    "WR",
-    "Ja'Marr Chase",
-    "Cin - WR",
-    "Final L 10-27 @ Cle",
-    13.0,
-    9.0
-   ],
-   [
-    "WR",
-    "Tetairoa McMillan",
-    "Car - WR",
-    "Final L 17-30 @ Min",
-    14.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Stefon Diggs",
-    "Was - WR",
-    "Final L 20-27 @ Ten",
-    1.0,
-    6.0
-   ],
-   [
-    "TE",
-    "Chig Okonkwo",
-    "Was - TE",
-    "Final L 20-27 @ Ten",
-    0.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Malik Nabers",
-    "NYG - WR",
-    "Final L 23-33 vs SF",
-    1.0,
-    6.0
-   ],
-   [
-    "W/R/T",
-    "Kenneth Walker III",
-    "KC - RB",
-    "Final W 17-10 @ LAR",
-    13.0,
-    9.0
-   ],
-   [
-    "K",
-    "Evan McPherson",
-    "Cin - K",
-    "Final L 10-27 @ Cle",
-    4.0,
-    8.0
-   ],
-   [
-    "DEF",
-    "Lions",
-    "Det - DEF",
-    "Final W 20-12 @ Atl",
-    5.0,
-    7.0
-   ]
-  ],
-  "SHOW ME THE $$$$": [
-   [
-    "QB",
-    "Josh Allen",
-    "Buf - QB",
-    "Final L 24-26 @ NE",
-    19.0,
-    20.0
-   ],
-   [
-    "QB",
-    "Michael Penix Jr.",
-    "Atl - QB",
-    "Final L 12-20 vs Det",
-    0.0,
-    0.0
-   ],
-   [
-    "RB",
-    "Omarion Hampton",
-    "LAC - RB",
-    "Final L 12-20 @ TB",
-    2.0,
-    7.0
-   ],
-   [
-    "RB",
-    "Rhamondre Stevenson",
-    "NE - RB",
-    "Final W 26-24 vs Buf",
-    5.0,
-    9.0
-   ],
-   [
-    "RB",
-    "Zach Charbonnet",
-    "Sea - RB",
-    "Final W 36-10 vs Dal",
-    23.0,
-    10.0
-   ],
-   [
-    "WR",
-    "Chris Olave",
-    "NO - WR",
-    "Final L 20-33 vs GB",
-    0.0,
-    6.0
-   ],
-   [
-    "WR",
-    "Matthew Golden",
-    "GB - WR",
-    "Final W 33-20 @ NO",
-    16.0,
-    8.0
-   ],
-   [
-    "WR",
-    "Rome Odunze",
-    "Chi - WR",
-    "Final W 27-9 vs Jax",
-    24.0,
-    6.0
-   ],
-   [
-    "TE",
-    "George Kittle",
-    "SF - TE",
-    "Final W 33-23 @ NYG",
-    10.0,
-    6.0
-   ],
-   [
-    "W/R/T",
-    "Rico Dowdle",
-    "Pit - RB",
-    "Final W 13-10 vs Hou",
-    0.0,
-    4.0
-   ],
-   [
-    "W/R/T",
-    "Emeka Egbuka",
-    "TB - WR",
-    "Final W 20-12 vs LAC",
-    2.0,
-    5.0
-   ],
-   [
-    "K",
-    "Tyler Bass",
-    "Buf - K",
-    "Final L 24-26 @ NE",
-    7.0,
-    9.0
-   ],
-   [
-    "DEF",
-    "Seahawks",
-    "Sea - DEF",
-    "Final W 36-10 vs Dal",
-    8.0,
-    7.0
-   ]
-  ]
- },
- "lineups_updated": "2026-12-08T04:40:09+00:00"
+ "source": "yahoo site"
 }
