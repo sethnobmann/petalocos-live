@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:40:13+00:00",
+ "updated": "2026-12-08T02:50:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -26,7 +26,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 109.0,
-   "week_proj": 114.0,
+   "week_proj": 115.0,
    "season_pts": 1383.0,
    "week_rank": 3,
    "season_rank": 7
@@ -44,7 +44,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 102.0,
-   "week_proj": 111.0,
+   "week_proj": 110.0,
    "season_pts": 1456.0,
    "week_rank": 5,
    "season_rank": 2
@@ -114,7 +114,7 @@
    "home_pts": 64.0,
    "away_pts": 109.0,
    "home_proj": 71.0,
-   "away_proj": 114.0
+   "away_proj": 115.0
   },
   {
    "home": "Mooseknuckle's",
@@ -134,7 +134,7 @@
    "home_pts": 122.0,
    "away_pts": 102.0,
    "home_proj": 122.0,
-   "away_proj": 111.0
+   "away_proj": 110.0
   },
   {
    "home": "Lincoln Hawk",
@@ -195,7 +195,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q2 0:57, 10-27 @ Sea",
+    "Half, 10-30 @ Sea",
     12.0,
     null
    ],
@@ -261,7 +261,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q2 0:57, 10-27 @ Sea",
+    "Half, 10-30 @ Sea",
     8.0,
     null
    ],
@@ -481,7 +481,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q2 0:57, 27-10 vs Dal",
+    "Half, 30-10 vs Dal",
     2.0,
     null
    ],
@@ -513,7 +513,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q2 0:57, 10-27 @ Sea",
+    "Half, 10-30 @ Sea",
     0.0,
     null
    ],
@@ -553,7 +553,7 @@
     "W/R/T",
     "Cooper Kupp",
     "Sea - WR",
-    "Q2 0:57, 27-10 vs Dal",
+    "Half, 30-10 vs Dal",
     0.0,
     null
    ],
@@ -595,7 +595,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q2 0:57, 10-27 @ Sea",
+    "Half, 10-30 @ Sea",
     1.0,
     null
    ],
@@ -667,7 +667,7 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q2 0:57, 10-27 @ Sea",
+    "Half, 10-30 @ Sea",
     4.0,
     null
    ],
@@ -839,7 +839,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q2 0:57, 27-10 vs Dal",
+    "Half, 30-10 vs Dal",
     0.0,
     null
    ],
@@ -1141,7 +1141,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q2 0:49, 27-10 vs Dal",
+    "Half, 30-10 vs Dal",
     21.0,
     null
    ],
@@ -1205,11 +1205,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q2 0:49, 27-10 vs Dal",
+    "Half, 30-10 vs Dal",
     3.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-08T02:40:13+00:00"
+ "lineups_updated": "2026-12-08T02:50:09+00:00"
 }
