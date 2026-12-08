@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:30:19+00:00",
+ "updated": "2026-12-08T01:40:05+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -26,10 +26,19 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 103.0,
-   "week_proj": 128.0,
+   "week_proj": 126.0,
    "season_pts": 1396.0,
    "week_rank": 3,
    "season_rank": 5
+  },
+  {
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 99.0,
+   "week_proj": 113.0,
+   "season_pts": 1453.0,
+   "week_rank": 4,
+   "season_rank": 2
   },
   {
    "team": "Mooseknuckle's",
@@ -41,20 +50,11 @@
    "season_rank": 6
   },
   {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
-   "week_pts": 98.0,
-   "week_proj": 113.0,
-   "season_pts": 1452.0,
-   "week_rank": 5,
-   "season_rank": 2
-  },
-  {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 95.0,
-   "week_proj": 105.0,
-   "season_pts": 1587.0,
+   "week_pts": 96.0,
+   "week_proj": 109.0,
+   "season_pts": 1588.0,
    "week_rank": 6,
    "season_rank": 1
   },
@@ -62,7 +62,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 93.0,
-   "week_proj": 100.0,
+   "week_proj": 99.0,
    "season_pts": 1367.0,
    "week_rank": 7,
    "season_rank": 7
@@ -71,7 +71,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 64.0,
-   "week_proj": 79.0,
+   "week_proj": 77.0,
    "season_pts": 1447.0,
    "week_rank": 8,
    "season_rank": 3
@@ -88,9 +88,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 43.0,
-   "week_proj": 57.0,
-   "season_pts": 1348.0,
+   "week_pts": 44.0,
+   "week_proj": 56.0,
+   "season_pts": 1349.0,
    "week_rank": 10,
    "season_rank": 8
   }
@@ -101,10 +101,10 @@
    "away": "Umbertos",
    "home_manager": "Seth Nobmann",
    "away_manager": "Rob Scerri",
-   "home_pts": 43.0,
-   "away_pts": 95.0,
-   "home_proj": 57.0,
-   "away_proj": 105.0
+   "home_pts": 44.0,
+   "away_pts": 96.0,
+   "home_proj": 56.0,
+   "away_proj": 109.0
   },
   {
    "home": "Maverick",
@@ -113,8 +113,8 @@
    "away_manager": "CJ Nelson",
    "home_pts": 64.0,
    "away_pts": 93.0,
-   "home_proj": 79.0,
-   "away_proj": 100.0
+   "home_proj": 77.0,
+   "away_proj": 99.0
   },
   {
    "home": "Mooseknuckle's",
@@ -132,7 +132,7 @@
    "home_manager": "Brandon Selvitella",
    "away_manager": "Dave Abramson",
    "home_pts": 122.0,
-   "away_pts": 98.0,
+   "away_pts": 99.0,
    "home_proj": 122.0,
    "away_proj": 113.0
   },
@@ -144,7 +144,7 @@
    "home_pts": 58.0,
    "away_pts": 103.0,
    "home_proj": 58.0,
-   "away_proj": 128.0
+   "away_proj": 126.0
   }
  ],
  "unmapped_teams": [],
@@ -195,8 +195,8 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q1 10:28, 7-7 @ Sea",
-    11.0,
+    "Q1 4:58, 7-7 @ Sea",
+    12.0,
     null
    ],
    [
@@ -261,8 +261,8 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q1 10:28, 7-7 @ Sea",
-    7.0,
+    "Q1 4:58, 7-7 @ Sea",
+    8.0,
     null
    ],
    [
@@ -481,7 +481,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q1 10:28, 7-7 vs Dal",
+    "Q1 4:55, 7-10 vs Dal",
     0.0,
     null
    ],
@@ -513,7 +513,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q1 10:28, 7-7 @ Sea",
+    "Q1 4:55, 10-7 @ Sea",
     0.0,
     null
    ],
@@ -553,7 +553,7 @@
     "W/R/T",
     "Cooper Kupp",
     "Sea - WR",
-    "Q1 10:28, 7-7 vs Dal",
+    "Q1 4:55, 7-10 vs Dal",
     0.0,
     null
    ],
@@ -595,8 +595,8 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q1 10:28, 7-7 @ Sea",
-    0.0,
+    "Q1 4:55, 10-7 @ Sea",
+    1.0,
     null
    ],
    [
@@ -667,8 +667,8 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q1 10:28, 7-7 @ Sea",
-    1.0,
+    "Q1 4:55, 10-7 @ Sea",
+    4.0,
     null
    ],
    [
@@ -839,7 +839,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q1 10:28, 7-7 vs Dal",
+    "Q1 4:55, 7-10 vs Dal",
     0.0,
     null
    ],
@@ -1141,7 +1141,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q1 10:28, 7-7 vs Dal",
+    "Q1 4:55, 7-10 vs Dal",
     8.0,
     null
    ],
@@ -1205,11 +1205,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q1 10:28, 7-7 vs Dal",
+    "Q1 4:55, 7-10 vs Dal",
     0.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-08T01:30:19+00:00"
+ "lineups_updated": "2026-12-08T01:40:05+00:00"
 }
