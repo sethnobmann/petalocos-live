@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:30:13+00:00",
+ "updated": "2026-12-08T03:40:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 13,
@@ -25,9 +25,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 111.0,
-   "week_proj": 114.0,
-   "season_pts": 1385.0,
+   "week_pts": 114.0,
+   "week_proj": 116.0,
+   "season_pts": 1388.0,
    "week_rank": 3,
    "season_rank": 7
   },
@@ -35,7 +35,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 106.0,
-   "week_proj": 111.0,
+   "week_proj": 109.0,
    "season_pts": 1399.0,
    "week_rank": 4,
    "season_rank": 4
@@ -44,7 +44,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 102.0,
-   "week_proj": 105.0,
+   "week_proj": 104.0,
    "season_pts": 1456.0,
    "week_rank": 5,
    "season_rank": 2
@@ -71,7 +71,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 65.0,
-   "week_proj": 69.0,
+   "week_proj": 67.0,
    "season_pts": 1448.0,
    "week_rank": 8,
    "season_rank": 3
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 46.0,
-   "week_proj": 49.0,
+   "week_proj": 48.0,
    "season_pts": 1351.0,
    "week_rank": 10,
    "season_rank": 8
@@ -103,7 +103,7 @@
    "away_manager": "Rob Scerri",
    "home_pts": 46.0,
    "away_pts": 96.0,
-   "home_proj": 49.0,
+   "home_proj": 48.0,
    "away_proj": 100.0
   },
   {
@@ -112,9 +112,9 @@
    "home_manager": "Chris Scerri",
    "away_manager": "CJ Nelson",
    "home_pts": 65.0,
-   "away_pts": 111.0,
-   "home_proj": 69.0,
-   "away_proj": 114.0
+   "away_pts": 114.0,
+   "home_proj": 67.0,
+   "away_proj": 116.0
   },
   {
    "home": "Mooseknuckle's",
@@ -134,7 +134,7 @@
    "home_pts": 122.0,
    "away_pts": 102.0,
    "home_proj": 122.0,
-   "away_proj": 105.0
+   "away_proj": 104.0
   },
   {
    "home": "Lincoln Hawk",
@@ -144,7 +144,7 @@
    "home_pts": 58.0,
    "away_pts": 106.0,
    "home_proj": 58.0,
-   "away_proj": 111.0
+   "away_proj": 109.0
   }
  ],
  "unmapped_teams": [],
@@ -195,7 +195,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q4 13:25, 10-30 @ Sea",
+    "Q4 8:17, 10-33 @ Sea",
     12.0,
     null
    ],
@@ -261,7 +261,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q4 13:25, 10-30 @ Sea",
+    "Q4 8:17, 10-33 @ Sea",
     10.0,
     null
    ],
@@ -481,7 +481,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 13:25, 30-10 vs Dal",
+    "Q4 8:17, 33-10 vs Dal",
     2.0,
     null
    ],
@@ -513,7 +513,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q4 13:25, 10-30 @ Sea",
+    "Q4 8:17, 10-33 @ Sea",
     1.0,
     null
    ],
@@ -553,7 +553,7 @@
     "W/R/T",
     "Cooper Kupp",
     "Sea - WR",
-    "Q4 13:25, 30-10 vs Dal",
+    "Q4 8:17, 33-10 vs Dal",
     0.0,
     null
    ],
@@ -595,7 +595,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q4 13:25, 10-30 @ Sea",
+    "Q4 8:17, 10-33 @ Sea",
     1.0,
     null
    ],
@@ -667,7 +667,7 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q4 13:25, 10-30 @ Sea",
+    "Q4 8:17, 10-33 @ Sea",
     4.0,
     null
    ],
@@ -839,7 +839,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 13:25, 30-10 vs Dal",
+    "Q4 8:17, 33-10 vs Dal",
     1.0,
     null
    ],
@@ -1141,8 +1141,8 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q4 13:25, 30-10 vs Dal",
-    20.0,
+    "Q4 8:17, 33-10 vs Dal",
+    23.0,
     null
    ],
    [
@@ -1205,11 +1205,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 13:25, 30-10 vs Dal",
+    "Q4 8:17, 33-10 vs Dal",
     6.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-08T03:30:13+00:00"
+ "lineups_updated": "2026-12-08T03:40:14+00:00"
 }
