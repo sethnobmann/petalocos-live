@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CREST = os.path.join(ROOT, "..", "docs", "eastside", "img", "crest-shield.png")
 OUT = os.path.join(ROOT, "..", "docs", "eastside", "app")
 CREST_H = 0.71
-BG = (255, 255, 255)
+BG = (0x23, 0x0C, 0x10)  # app maroon
 
 crest = Image.open(CREST).convert("RGBA")
 crest = crest.crop(crest.getbbox())
