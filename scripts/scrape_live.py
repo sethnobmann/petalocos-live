@@ -8,9 +8,9 @@ Runs from launchd every 10 minutes and decides for itself whether to do anything
   - while ESPN's public NFL scoreboard shows a game in progress, and for 30 minutes after
     the last one ends: every run (so Thanksgiving, Saturday and early London games count too)
   - if ESPN can't be reached: the usual windows (Thu night, all Sunday, Mon night)
-  - otherwise 6am-11pm: one quiet look an hour, which commits only if Yahoo's numbers moved
+  - otherwise only Tuesday ~9pm: one quiet look, which commits only if Yahoo's numbers moved
 tmp/state.json keeps the last ESPN check ("nfl") so you can see why it ran or didn't.
-While games are on it also loads the 10 team pages and adds each team's starters
+Once per game day (first run after games start) it also loads the 10 team pages and adds each team's starters
 (points, projections, game status) to docs/live.json as "lineups", so the app's team
 page shows players live (scripts/lineups.py does the parsing; --no-lineups skips it).
 When the last NFL game of the week ends (ESPN shows every game final) it locks the week's
@@ -108,7 +108,8 @@ def should_run(now, state, games=None):
     elif in_window(now):  # ESPN unreachable: fall back to the usual kickoff windows
         state["nfl"] = f"{now:%m-%d %H:%M} ESPN unreachable, using fixed windows"
         return "window"
-    if 6 <= now.hour <= 22 and now.minute < 10:
+    # no games on: one quiet look a week, Tuesday ~9pm, which also catches stat corrections
+    if now.weekday() == 1 and now.hour == 21 and now.minute < 10:
         return "hourly probe"
     return None
 
@@ -459,12 +460,25 @@ def main():
         state["final_week"] = week
 
     out = build(week, live, note)
-    if why != "hourly probe" and not no_lineups:
+    # team pages are the part that keeps Chrome busy: load them once per game day, on the first
+    # run after that day's games have started (or when forced)
+    today = f"{now:%Y-%m-%d}"
+    want_lineups = force or (why == "game on" and state.get("lineups_day") != today)
+    if want_lineups and not no_lineups:
+        state["lineups_day"] = today
         try:  # players are a bonus: if a team page won't load or parse, the totals still go out
             out["lineups"] = fetch_lineups(week, league_html, set(live))
             out["lineups_updated"] = out["updated"]
         except Exception as e:
             log(f"lineups skipped: {e}")
+    else:  # keep the day's player snapshot on the board between loads
+        try:
+            with open(LIVE) as f:
+                prev = json.load(f)
+            if prev.get("week") == week and prev.get("lineups"):
+                out["lineups"], out["lineups_updated"] = prev["lineups"], prev.get("lineups_updated")
+        except Exception:
+            pass
     sig = [week] + [[t["team"], t["week_pts"]] for t in out["teams"]]  # lists, so it matches after a trip through JSON
     moved = sig != state.get("sig")
     if moved:
