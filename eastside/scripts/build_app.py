@@ -49,7 +49,7 @@ rows = [
 ]
 s26 = {r["Manager"]: r for r in rd(f"{REPO}/data/season_2026.csv")}
 short = {m: r["Short"] for m, r in s26.items()}
-short.update({"Tony Oliverez": "Tony", "CJ Nelson": "CJ", "Brandon Martinez": "Brandon"})
+short.update({"Tony Oliverez": "Tony", "Brandon Martinez": "Brandon"})
 
 by_year = defaultdict(list)
 for r in rows:
