@@ -186,9 +186,31 @@ def parse_league(html):
                 totals[team] = num(r[pi])
                 if ci is not None:
                     change[team] = num(r[ci])
+        elif "Team" in head and "PF" in head and "W-L-T" in head:  # head-to-head display
+            ti, pi = head.index("Team"), head.index("PF")
+            for r in t[1:]:
+                if len(r) > pi:
+                    totals[r[ti].replace("\x00", "").strip()] = num(r[pi])
+    if not live:
+        live = parse_matchups(html, week)
     if len(live) != 10:
         raise ValueError(f"expected 10 teams in the Week Rank table, got {len(live)}")
     return week, live, totals, change
+
+
+def parse_matchups(html, week):
+    """The league switches Yahoo's display between points and head-to-head. In H2H mode the
+    home page has no Week Rank table, so read each team's live points and projection off the
+    "Week N Matchups" list instead: {team: (points, projection)}."""
+    out = {}
+    pat = rf"<li class='Linkable[^']*'[^>]*data-target='/f1/340717/matchup\?week={week}&[^']*'>(.*?)</li>"
+    for li in re.findall(pat, html, re.S):
+        names = [re.sub(r"<[^>]+>", "", n).strip() for n in re.findall(r'class="F-link"[^>]*>(.*?)</a>', li, re.S)]
+        nums = re.findall(r"<div class='Fz-lg[^']*'>\s*([\d.,-]+)\s*</div>\s*<div class='F-shade[^']*'>\s*([\d.,-]+)\s*</div>", li)
+        if len(names) == 2 and len(nums) == 2:
+            for name, (pts, proj) in zip(names, nums):
+                out[name.replace("&#39;", "'").replace("&amp;", "&")] = (num(pts) or 0.0, num(proj))
+    return out
 
 
 # ---------- data ----------
