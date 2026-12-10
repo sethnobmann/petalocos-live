@@ -10,7 +10,7 @@ Runs from launchd every 10 minutes and decides for itself whether to do anything
   - if ESPN can't be reached: the usual windows (Thu night, all Sunday, Mon night)
   - otherwise only Tuesday ~9pm: one quiet look, which commits only if Yahoo's numbers moved
 tmp/state.json keeps the last ESPN check ("nfl") so you can see why it ran or didn't.
-Once per game day (first run after games start) it also loads the 10 team pages and adds each team's starters
+Once per game day (after that day's last game) it also loads the 10 team pages and adds each team's starters
 (points, projections, game status) to docs/live.json as "lineups", so the app's team
 page shows players live (scripts/lineups.py does the parsing; --no-lineups skips it).
 When the last NFL game of the week ends (ESPN shows every game final) it locks the week's
@@ -91,6 +91,8 @@ def should_run(now, state, games=None):
         nfl_week, games = got
         state["nfl_week"] = nfl_week
         on = sum(1 for _, st in games if st == "in")
+        todays = [st for ko, st in games if ko.astimezone().date() == now.date()]
+        state["day_done"] = bool(todays) and all(st == "post" for st in todays)
         state["nfl"] = f"{now:%m-%d %H:%M} {on} on, {sum(1 for _, st in games if st == 'pre')} to come"
         if on:
             state["game_on"] = now.timestamp()
@@ -460,10 +462,11 @@ def main():
         state["final_week"] = week
 
     out = build(week, live, note)
-    # team pages are the part that keeps Chrome busy: load them once per game day, on the first
-    # run after that day's games have started (or when forced)
+    # team pages are the part that keeps Chrome busy: load them once per game day, after that
+    # day's last game is final (so the board shows final player points), or when forced
     today = f"{now:%Y-%m-%d}"
-    want_lineups = force or (why == "game on" and state.get("lineups_day") != today)
+    want_lineups = force or (why in ("wrap-up", "week over") and state.get("day_done")
+                             and state.get("lineups_day") != today)
     if want_lineups and not no_lineups:
         state["lineups_day"] = today
         try:  # players are a bonus: if a team page won't load or parse, the totals still go out
