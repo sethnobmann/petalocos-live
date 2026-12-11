@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:25:16+00:00",
+ "updated": "2026-12-11T01:35:08+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -17,7 +17,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 2.0,
-   "week_proj": 117.0,
+   "week_proj": 115.0,
    "season_pts": 1678.0,
    "week_rank": 2,
    "season_rank": 6
@@ -35,7 +35,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 1.0,
-   "week_proj": 135.0,
+   "week_proj": 134.0,
    "season_pts": 1614.0,
    "week_rank": 3,
    "season_rank": 9
@@ -44,7 +44,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 1.0,
-   "week_proj": 116.0,
+   "week_proj": 114.0,
    "season_pts": 1622.0,
    "week_rank": 3,
    "season_rank": 7
@@ -103,7 +103,7 @@
    "away_manager": "Jerre Hernandez",
    "home_pts": 1.0,
    "away_pts": 10.0,
-   "home_proj": 116.0,
+   "home_proj": 114.0,
    "away_proj": 135.0
   },
   {
@@ -133,7 +133,7 @@
    "away_manager": "Eddy",
    "home_pts": 2.0,
    "away_pts": 0.0,
-   "home_proj": 117.0,
+   "home_proj": 115.0,
    "away_proj": 109.0
   },
   {
@@ -144,7 +144,7 @@
    "home_pts": 0.0,
    "away_pts": 1.0,
    "home_proj": 118.0,
-   "away_proj": 135.0
+   "away_proj": 134.0
   }
  ],
  "unmapped_teams": [],
