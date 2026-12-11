@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:30:12+00:00",
+ "updated": "2026-12-11T01:40:30+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -8,7 +8,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 10.0,
-   "week_proj": 100.0,
+   "week_proj": 99.0,
    "season_pts": 1466.0,
    "week_rank": 1,
    "season_rank": 2
@@ -17,10 +17,19 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 1.0,
-   "week_proj": 107.0,
+   "week_proj": 106.0,
    "season_pts": 1589.0,
    "week_rank": 2,
    "season_rank": 1
+  },
+  {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 1.0,
+   "week_proj": 103.0,
+   "season_pts": 1400.0,
+   "week_rank": 2,
+   "season_rank": 4
   },
   {
    "team": "FANTASY KING",
@@ -28,16 +37,16 @@
    "week_pts": 0.0,
    "week_proj": 101.0,
    "season_pts": 1398.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 5
   },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
-   "week_proj": 99.0,
+   "week_proj": 98.0,
    "season_pts": 1223.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 10
   },
   {
@@ -46,7 +55,7 @@
    "week_pts": 0.0,
    "week_proj": 104.0,
    "season_pts": 1448.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 3
   },
   {
@@ -55,7 +64,7 @@
    "week_pts": 0.0,
    "week_proj": 101.0,
    "season_pts": 1308.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 9
   },
   {
@@ -64,35 +73,26 @@
    "week_pts": 0.0,
    "week_proj": 107.0,
    "season_pts": 1391.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 6
   },
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 0.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1390.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 7
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 0.0,
-   "week_proj": 94.0,
+   "week_proj": 93.0,
    "season_pts": 1351.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 8
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 0.0,
-   "week_proj": 104.0,
-   "season_pts": 1399.0,
-   "week_rank": 3,
-   "season_rank": 4
   }
  ],
  "matchups": [
@@ -103,7 +103,7 @@
    "away_manager": "Chris King",
    "home_pts": 0.0,
    "away_pts": 0.0,
-   "home_proj": 94.0,
+   "home_proj": 93.0,
    "away_proj": 101.0
   },
   {
@@ -113,8 +113,8 @@
    "away_manager": "Dave Abramson",
    "home_pts": 1.0,
    "away_pts": 10.0,
-   "home_proj": 107.0,
-   "away_proj": 100.0
+   "home_proj": 106.0,
+   "away_proj": 99.0
   },
   {
    "home": "SHOW ME THE $$$$",
@@ -123,8 +123,8 @@
    "away_manager": "Brandon Martinez",
    "home_pts": 0.0,
    "away_pts": 0.0,
-   "home_proj": 115.0,
-   "away_proj": 99.0
+   "home_proj": 114.0,
+   "away_proj": 98.0
   },
   {
    "home": "Mooseknuckle's",
@@ -141,9 +141,9 @@
    "away": "Miwok Indians",
    "home_manager": "Tony Oliverez",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 0.0,
+   "home_pts": 1.0,
    "away_pts": 0.0,
-   "home_proj": 104.0,
+   "home_proj": 103.0,
    "away_proj": 101.0
   }
  ],
