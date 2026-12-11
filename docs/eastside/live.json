@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:55:16+00:00",
+ "updated": "2026-12-11T02:05:07+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -8,26 +8,35 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 10.0,
-   "week_proj": 135.0,
+   "week_proj": 136.0,
    "season_pts": 1791.0,
    "week_rank": 1,
    "season_rank": 3
   },
   {
+   "team": "bertobulge",
+   "manager": "Rob Scerri",
+   "week_pts": 5.0,
+   "week_proj": 112.0,
+   "season_pts": 1626.0,
+   "week_rank": 2,
+   "season_rank": 7
+  },
+  {
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 4.0,
-   "week_proj": 114.0,
+   "week_proj": 112.0,
    "season_pts": 1680.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 6
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 3.0,
+   "week_pts": 4.0,
    "week_proj": 134.0,
-   "season_pts": 1616.0,
+   "season_pts": 1617.0,
    "week_rank": 3,
    "season_rank": 9
   },
@@ -35,19 +44,10 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 2.0,
-   "week_proj": 140.0,
+   "week_proj": 138.0,
    "season_pts": 1813.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 2
-  },
-  {
-   "team": "bertobulge",
-   "manager": "Rob Scerri",
-   "week_pts": 2.0,
-   "week_proj": 113.0,
-   "season_pts": 1623.0,
-   "week_rank": 4,
-   "season_rank": 7
   },
   {
    "team": "Fast1nE",
@@ -101,10 +101,10 @@
    "away": "King Ding-A-Ling",
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
-   "home_pts": 2.0,
+   "home_pts": 5.0,
    "away_pts": 10.0,
-   "home_proj": 113.0,
-   "away_proj": 135.0
+   "home_proj": 112.0,
+   "away_proj": 136.0
   },
   {
    "home": "America's Team",
@@ -113,7 +113,7 @@
    "away_manager": "Billy",
    "home_pts": 2.0,
    "away_pts": 0.0,
-   "home_proj": 140.0,
+   "home_proj": 138.0,
    "away_proj": 140.0
   },
   {
@@ -133,7 +133,7 @@
    "away_manager": "Eddy",
    "home_pts": 4.0,
    "away_pts": 0.0,
-   "home_proj": 114.0,
+   "home_proj": 112.0,
    "away_proj": 109.0
   },
   {
@@ -142,7 +142,7 @@
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
    "home_pts": 0.0,
-   "away_pts": 3.0,
+   "away_pts": 4.0,
    "home_proj": 118.0,
    "away_proj": 134.0
   }
