@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:55:10+00:00",
+ "updated": "2026-12-11T04:05:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -8,7 +8,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 15.0,
-   "week_proj": 117.0,
+   "week_proj": 115.0,
    "season_pts": 1691.0,
    "week_rank": 1,
    "season_rank": 5
@@ -17,7 +17,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 13.0,
-   "week_proj": 106.0,
+   "week_proj": 105.0,
    "season_pts": 1634.0,
    "week_rank": 2,
    "season_rank": 7
@@ -44,7 +44,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 7.0,
-   "week_proj": 139.0,
+   "week_proj": 138.0,
    "season_pts": 1818.0,
    "week_rank": 5,
    "season_rank": 2
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 0.0,
-   "week_proj": 124.0,
+   "week_proj": 125.0,
    "season_pts": 1731.0,
    "week_rank": 7,
    "season_rank": 4
@@ -103,7 +103,7 @@
    "away_manager": "Jerre Hernandez",
    "home_pts": 13.0,
    "away_pts": 4.0,
-   "home_proj": 106.0,
+   "home_proj": 105.0,
    "away_proj": 131.0
   },
   {
@@ -113,7 +113,7 @@
    "away_manager": "Billy",
    "home_pts": 7.0,
    "away_pts": 0.0,
-   "home_proj": 139.0,
+   "home_proj": 138.0,
    "away_proj": 140.0
   },
   {
@@ -123,7 +123,7 @@
    "away_manager": "Speedy",
    "home_pts": 0.0,
    "away_pts": 10.0,
-   "home_proj": 124.0,
+   "home_proj": 125.0,
    "away_proj": 119.0
   },
   {
@@ -133,7 +133,7 @@
    "away_manager": "Eddy",
    "home_pts": 15.0,
    "away_pts": 0.0,
-   "home_proj": 117.0,
+   "home_proj": 115.0,
    "away_proj": 109.0
   },
   {
