@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:15:11+00:00",
+ "updated": "2026-12-11T04:25:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -52,10 +52,10 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 5.0,
-   "week_proj": 132.0,
-   "season_pts": 1786.0,
-   "week_rank": 6,
+   "week_pts": 7.0,
+   "week_proj": 134.0,
+   "season_pts": 1788.0,
+   "week_rank": 5,
    "season_rank": 3
   },
   {
@@ -102,9 +102,9 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
    "home_pts": 15.0,
-   "away_pts": 5.0,
+   "away_pts": 7.0,
    "home_proj": 105.0,
-   "away_proj": 132.0
+   "away_proj": 134.0
   },
   {
    "home": "America's Team",
@@ -155,8 +155,8 @@
     "QB",
     "Kirk Cousins",
     "Min - QB",
-    "Thu 5:15 pm @ NE",
-    null,
+    "Final W 10-9 @ NE",
+    5.0,
     15.0
    ],
    [
@@ -171,8 +171,8 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Thu 5:15 pm @ NE",
-    null,
+    "Final W 10-9 @ NE",
+    5.0,
     7.0
    ],
    [
@@ -197,14 +197,14 @@
     "Sea - WR",
     "Sun 1:25 pm vs NYG",
     null,
-    18.0
+    17.0
    ],
    [
     "WR",
     "DeMario Douglas",
     "NE - WR",
-    "Thu 5:15 pm vs Min",
-    null,
+    "Final L 9-10 vs Min",
+    5.0,
     6.0
    ],
    [
@@ -255,7 +255,7 @@
     "Was - QB",
     "Sun 10:00 am vs Hou",
     null,
-    15.0
+    16.0
    ],
    [
     "QB",
@@ -287,7 +287,7 @@
     "Jax - RB",
     "Mon 5:15 pm vs Pit",
     null,
-    8.0
+    6.0
    ],
    [
     "WR",
@@ -317,8 +317,8 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Thu 5:15 pm @ NE",
-    null,
+    "Final W 10-9 @ NE",
+    7.0,
     9.0
    ],
    [
@@ -357,11 +357,11 @@
    ],
    [
     "QB",
-    "Dak Prescott",
-    "Dal - QB",
-    "Bye",
+    "Joe Milton",
+    "Phi - QB",
+    "Sun 10:00 am vs Ind",
     null,
-    null
+    16.0
    ],
    [
     "RB",
@@ -385,7 +385,7 @@
     "Chi - RB",
     "Sun 10:00 am @ Mia",
     null,
-    11.0
+    12.0
    ],
    [
     "WR",
@@ -447,19 +447,19 @@
   "El Jefe": [
    [
     "QB",
-    "Baker Mayfield",
-    "TB - QB",
-    "Sun 10:00 am @ Bal",
-    null,
-    13.0
-   ],
-   [
-    "QB",
     "Brock Purdy",
     "SF - QB",
     "Sun 1:25 pm vs LAR",
     null,
     18.0
+   ],
+   [
+    "QB",
+    "Bryce Young",
+    "Car - QB",
+    "Sun 10:00 am vs NO",
+    null,
+    17.0
    ],
    [
     "RB",
@@ -481,8 +481,8 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Thu 5:15 pm vs Min",
-    null,
+    "Final L 9-10 vs Min",
+    5.0,
     12.0
    ],
    [
@@ -513,25 +513,25 @@
     "TE",
     "Hunter Henry",
     "NE - TE",
-    "Thu 5:15 pm vs Min",
-    null,
+    "Final L 9-10 vs Min",
+    5.0,
     6.0
    ],
    [
     "W/R/T",
     "Jordan Addison",
     "Min - WR",
-    "Thu 5:15 pm @ NE",
-    null,
+    "Final W 10-9 @ NE",
+    7.0,
     7.0
    ],
    [
     "W/R/T",
-    "AJ Barner",
-    "Sea - TE",
-    "Sun 1:25 pm vs NYG",
+    "Breece Hall",
+    "NYJ - RB",
+    "Sun 10:00 am vs Den",
     null,
-    6.0
+    9.0
    ],
    [
     "DEF",
@@ -565,7 +565,7 @@
     "Mia - RB",
     "Sun 10:00 am vs Chi",
     null,
-    7.0
+    6.0
    ],
    [
     "RB",
@@ -577,11 +577,11 @@
    ],
    [
     "RB",
-    "Keaton Mitchell",
-    "LAC - RB",
-    "Sun 1:05 pm @ LV",
+    "Ashton Jeanty",
+    "LV - RB",
+    "Sun 1:05 pm vs LAC",
     null,
-    4.0
+    12.0
    ],
    [
     "WR",
@@ -601,11 +601,11 @@
    ],
    [
     "WR",
-    "Michael Pittman Jr.",
-    "Pit - WR",
-    "Mon 5:15 pm @ Jax",
+    "Garrett Wilson",
+    "NYJ - WR",
+    "Sun 10:00 am vs Den",
     null,
-    4.0
+    11.0
    ],
    [
     "TE",
@@ -625,15 +625,15 @@
    ],
    [
     "W/R/T",
-    "MarShawn Lloyd",
-    "GB - RB",
-    "Sun 5:20 pm vs Buf",
+    "Xavier Worthy",
+    "KC - WR",
+    "Sun 10:00 am @ Cin",
     null,
-    0.0
+    5.0
    ],
    [
     "DEF",
-    "Steelers",
+    "Pittsburgh",
     "Pit - DEF",
     "Mon 5:15 pm @ Jax",
     null,
@@ -731,7 +731,7 @@
    ],
    [
     "DEF",
-    "Buccaneers",
+    "Tampa Bay",
     "TB - DEF",
     "Sun 10:00 am @ Bal",
     null,
@@ -753,7 +753,7 @@
     "Ten - QB",
     "Sun 10:00 am @ Det",
     null,
-    16.0
+    15.0
    ],
    [
     "RB",
@@ -785,7 +785,7 @@
     "Chi - WR",
     "Sun 10:00 am @ Mia",
     null,
-    12.0
+    11.0
    ],
    [
     "WR",
@@ -831,8 +831,8 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Thu 5:15 pm @ NE",
-    null,
+    "Final W 10-9 @ NE",
+    7.0,
     8.0
    ]
   ],
@@ -843,7 +843,7 @@
     "Chi - QB",
     "Sun 10:00 am @ Mia",
     null,
-    18.0
+    17.0
    ],
    [
     "QB",
@@ -881,8 +881,8 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Thu 5:15 pm @ NE",
-    null,
+    "Final W 10-9 @ NE",
+    11.0,
     15.0
    ],
    [
@@ -1061,8 +1061,8 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Thu 5:15 pm @ NE",
-    null,
+    "Final W 10-9 @ NE",
+    10.0,
     7.0
    ],
    [
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-10T16:47:47+00:00"
+ "lineups_updated": "2026-12-11T04:25:12+00:00"
 }
