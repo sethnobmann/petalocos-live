@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:20:05+00:00",
+ "updated": "2026-12-11T02:30:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,9 +7,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 5.0,
-   "week_proj": 94.0,
-   "season_pts": 1461.0,
+   "week_pts": 7.0,
+   "week_proj": 95.0,
+   "season_pts": 1463.0,
    "week_rank": 1,
    "season_rank": 2
   },
@@ -23,10 +23,19 @@
    "season_rank": 10
   },
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 1.0,
+   "week_proj": 102.0,
+   "season_pts": 1449.0,
+   "week_rank": 2,
+   "season_rank": 3
+  },
+  {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 1.0,
-   "week_proj": 102.0,
+   "week_proj": 101.0,
    "season_pts": 1309.0,
    "week_rank": 2,
    "season_rank": 9
@@ -35,7 +44,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 1.0,
-   "week_proj": 112.0,
+   "week_proj": 111.0,
    "season_pts": 1391.0,
    "week_rank": 2,
    "season_rank": 6
@@ -73,17 +82,8 @@
    "week_pts": 0.0,
    "week_proj": 101.0,
    "season_pts": 1398.0,
-   "week_rank": 8,
+   "week_rank": 9,
    "season_rank": 5
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 0.0,
-   "week_proj": 101.0,
-   "season_pts": 1448.0,
-   "week_rank": 8,
-   "season_rank": 3
   },
   {
    "team": "Mooseknuckle's",
@@ -91,7 +91,7 @@
    "week_pts": 0.0,
    "week_proj": 107.0,
    "season_pts": 1391.0,
-   "week_rank": 8,
+   "week_rank": 9,
    "season_rank": 6
   }
  ],
@@ -112,9 +112,9 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Dave Abramson",
    "home_pts": 1.0,
-   "away_pts": 5.0,
+   "away_pts": 7.0,
    "home_proj": 106.0,
-   "away_proj": 94.0
+   "away_proj": 95.0
   },
   {
    "home": "SHOW ME THE $$$$",
@@ -123,7 +123,7 @@
    "away_manager": "Brandon Martinez",
    "home_pts": 1.0,
    "away_pts": 1.0,
-   "home_proj": 112.0,
+   "home_proj": 111.0,
    "away_proj": 99.0
   },
   {
@@ -132,9 +132,9 @@
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris Scerri",
    "home_pts": 0.0,
-   "away_pts": 0.0,
+   "away_pts": 1.0,
    "home_proj": 107.0,
-   "away_proj": 101.0
+   "away_proj": 102.0
   },
   {
    "home": "u got pzzzed",
@@ -144,7 +144,7 @@
    "home_pts": 1.0,
    "away_pts": 1.0,
    "home_proj": 102.0,
-   "away_proj": 102.0
+   "away_proj": 101.0
   }
  ],
  "unmapped_teams": [],
