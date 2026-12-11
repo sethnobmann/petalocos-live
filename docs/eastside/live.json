@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-11T03:15:12+00:00",
+ "updated": "2026-12-11T03:25:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
  "teams": [
   {
+   "team": "bertobulge",
+   "manager": "Rob Scerri",
+   "week_pts": 10.0,
+   "week_proj": 108.0,
+   "season_pts": 1631.0,
+   "week_rank": 1,
+   "season_rank": 7
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 9.0,
-   "week_proj": 134.0,
+   "week_proj": 133.0,
    "season_pts": 1622.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 9
   },
   {
@@ -19,17 +28,8 @@
    "week_pts": 9.0,
    "week_proj": 119.0,
    "season_pts": 1630.0,
-   "week_rank": 1,
-   "season_rank": 7
-  },
-  {
-   "team": "bertobulge",
-   "manager": "Rob Scerri",
-   "week_pts": 9.0,
-   "week_proj": 110.0,
-   "season_pts": 1630.0,
-   "week_rank": 1,
-   "season_rank": 7
+   "week_rank": 2,
+   "season_rank": 8
   },
   {
    "team": "King Ding-A-Ling",
@@ -53,7 +53,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 7.0,
-   "week_proj": 116.0,
+   "week_proj": 112.0,
    "season_pts": 1683.0,
    "week_rank": 5,
    "season_rank": 5
@@ -101,9 +101,9 @@
    "away": "King Ding-A-Ling",
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
-   "home_pts": 9.0,
+   "home_pts": 10.0,
    "away_pts": 8.0,
-   "home_proj": 110.0,
+   "home_proj": 108.0,
    "away_proj": 134.0
   },
   {
@@ -133,7 +133,7 @@
    "away_manager": "Eddy",
    "home_pts": 7.0,
    "away_pts": 0.0,
-   "home_proj": 116.0,
+   "home_proj": 112.0,
    "away_proj": 109.0
   },
   {
@@ -144,7 +144,7 @@
    "home_pts": 0.0,
    "away_pts": 9.0,
    "home_proj": 118.0,
-   "away_proj": 134.0
+   "away_proj": 133.0
   }
  ],
  "unmapped_teams": [],
