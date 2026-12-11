@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:45:12+00:00",
+ "updated": "2026-12-11T01:55:16+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -16,9 +16,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 3.0,
-   "week_proj": 115.0,
-   "season_pts": 1679.0,
+   "week_pts": 4.0,
+   "week_proj": 114.0,
+   "season_pts": 1680.0,
    "week_rank": 2,
    "season_rank": 6
   },
@@ -28,7 +28,7 @@
    "week_pts": 3.0,
    "week_proj": 134.0,
    "season_pts": 1616.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 9
   },
   {
@@ -44,7 +44,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 2.0,
-   "week_proj": 114.0,
+   "week_proj": 113.0,
    "season_pts": 1623.0,
    "week_rank": 4,
    "season_rank": 7
@@ -103,7 +103,7 @@
    "away_manager": "Jerre Hernandez",
    "home_pts": 2.0,
    "away_pts": 10.0,
-   "home_proj": 114.0,
+   "home_proj": 113.0,
    "away_proj": 135.0
   },
   {
@@ -131,9 +131,9 @@
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 3.0,
+   "home_pts": 4.0,
    "away_pts": 0.0,
-   "home_proj": 115.0,
+   "home_proj": 114.0,
    "away_proj": 109.0
   },
   {
