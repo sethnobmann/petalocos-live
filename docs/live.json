@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:30:11+00:00",
+ "updated": "2026-12-11T03:40:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -8,7 +8,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 11.0,
-   "week_proj": 110.0,
+   "week_proj": 109.0,
    "season_pts": 1459.0,
    "week_rank": 1,
    "season_rank": 3
@@ -17,7 +17,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 9.0,
-   "week_proj": 95.0,
+   "week_proj": 96.0,
    "season_pts": 1465.0,
    "week_rank": 2,
    "season_rank": 2
@@ -35,7 +35,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 2.0,
-   "week_proj": 101.0,
+   "week_proj": 100.0,
    "season_pts": 1310.0,
    "week_rank": 4,
    "season_rank": 9
@@ -114,7 +114,7 @@
    "home_pts": 2.0,
    "away_pts": 9.0,
    "home_proj": 104.0,
-   "away_proj": 95.0
+   "away_proj": 96.0
   },
   {
    "home": "SHOW ME THE $$$$",
@@ -134,7 +134,7 @@
    "home_pts": 0.0,
    "away_pts": 11.0,
    "home_proj": 107.0,
-   "away_proj": 110.0
+   "away_proj": 109.0
   },
   {
    "home": "u got pzzzed",
@@ -144,7 +144,7 @@
    "home_pts": 4.0,
    "away_pts": 2.0,
    "home_proj": 104.0,
-   "away_proj": 101.0
+   "away_proj": 100.0
   }
  ],
  "unmapped_teams": [],
