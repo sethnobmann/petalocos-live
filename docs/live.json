@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-11T04:00:11+00:00",
+ "updated": "2026-12-11T04:10:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
  "teams": [
   {
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 11.0,
+   "week_proj": 96.0,
+   "season_pts": 1467.0,
+   "week_rank": 1,
+   "season_rank": 2
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 11.0,
-   "week_proj": 107.0,
+   "week_proj": 106.0,
    "season_pts": 1459.0,
    "week_rank": 1,
    "season_rank": 3
-  },
-  {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
-   "week_pts": 10.0,
-   "week_proj": 96.0,
-   "season_pts": 1466.0,
-   "week_rank": 2,
-   "season_rank": 2
   },
   {
    "team": "u got pzzzed",
@@ -112,7 +112,7 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Dave Abramson",
    "home_pts": 3.0,
-   "away_pts": 10.0,
+   "away_pts": 11.0,
    "home_proj": 105.0,
    "away_proj": 96.0
   },
@@ -134,7 +134,7 @@
    "home_pts": 0.0,
    "away_pts": 11.0,
    "home_proj": 107.0,
-   "away_proj": 107.0
+   "away_proj": 106.0
   },
   {
    "home": "u got pzzzed",
