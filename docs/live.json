@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:40:10+00:00",
+ "updated": "2026-12-11T02:50:30+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -53,7 +53,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 1.0,
-   "week_proj": 106.0,
+   "week_proj": 105.0,
    "season_pts": 1589.0,
    "week_rank": 2,
    "season_rank": 1
@@ -113,7 +113,7 @@
    "away_manager": "Dave Abramson",
    "home_pts": 1.0,
    "away_pts": 7.0,
-   "home_proj": 106.0,
+   "home_proj": 105.0,
    "away_proj": 95.0
   },
   {
