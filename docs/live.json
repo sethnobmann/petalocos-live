@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:40:30+00:00",
+ "updated": "2026-12-11T01:50:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -53,7 +53,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 0.0,
-   "week_proj": 104.0,
+   "week_proj": 103.0,
    "season_pts": 1448.0,
    "week_rank": 4,
    "season_rank": 3
@@ -80,7 +80,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 0.0,
-   "week_proj": 114.0,
+   "week_proj": 113.0,
    "season_pts": 1390.0,
    "week_rank": 4,
    "season_rank": 7
@@ -123,7 +123,7 @@
    "away_manager": "Brandon Martinez",
    "home_pts": 0.0,
    "away_pts": 0.0,
-   "home_proj": 114.0,
+   "home_proj": 113.0,
    "away_proj": 98.0
   },
   {
@@ -134,7 +134,7 @@
    "home_pts": 0.0,
    "away_pts": 0.0,
    "home_proj": 107.0,
-   "away_proj": 104.0
+   "away_proj": 103.0
   },
   {
    "home": "u got pzzzed",
