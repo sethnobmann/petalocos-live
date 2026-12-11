@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:10:12+00:00",
+ "updated": "2026-12-11T03:20:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -8,7 +8,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 11.0,
-   "week_proj": 109.0,
+   "week_proj": 110.0,
    "season_pts": 1459.0,
    "week_rank": 1,
    "season_rank": 3
@@ -26,10 +26,19 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 4.0,
-   "week_proj": 105.0,
+   "week_proj": 104.0,
    "season_pts": 1403.0,
    "week_rank": 3,
    "season_rank": 4
+  },
+  {
+   "team": "Miwok Indians",
+   "manager": "Brandon Selvitella",
+   "week_pts": 2.0,
+   "week_proj": 100.0,
+   "season_pts": 1310.0,
+   "week_rank": 4,
+   "season_rank": 9
   },
   {
    "team": "Umbertos",
@@ -46,34 +55,25 @@
    "week_pts": 1.0,
    "week_proj": 99.0,
    "season_pts": 1224.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 10
-  },
-  {
-   "team": "Miwok Indians",
-   "manager": "Brandon Selvitella",
-   "week_pts": 1.0,
-   "week_proj": 100.0,
-   "season_pts": 1309.0,
-   "week_rank": 5,
-   "season_rank": 9
   },
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 1.0,
-   "week_proj": 111.0,
+   "week_proj": 110.0,
    "season_pts": 1391.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 6
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 1.0,
-   "week_proj": 90.0,
+   "week_proj": 89.0,
    "season_pts": 1352.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 8
   },
   {
@@ -103,7 +103,7 @@
    "away_manager": "Chris King",
    "home_pts": 1.0,
    "away_pts": 0.0,
-   "home_proj": 90.0,
+   "home_proj": 89.0,
    "away_proj": 101.0
   },
   {
@@ -123,7 +123,7 @@
    "away_manager": "Brandon Martinez",
    "home_pts": 1.0,
    "away_pts": 1.0,
-   "home_proj": 111.0,
+   "home_proj": 110.0,
    "away_proj": 99.0
   },
   {
@@ -134,7 +134,7 @@
    "home_pts": 0.0,
    "away_pts": 11.0,
    "home_proj": 107.0,
-   "away_proj": 109.0
+   "away_proj": 110.0
   },
   {
    "home": "u got pzzzed",
@@ -142,8 +142,8 @@
    "home_manager": "Tony Oliverez",
    "away_manager": "Brandon Selvitella",
    "home_pts": 4.0,
-   "away_pts": 1.0,
-   "home_proj": 105.0,
+   "away_pts": 2.0,
+   "home_proj": 104.0,
    "away_proj": 100.0
   }
  ],
