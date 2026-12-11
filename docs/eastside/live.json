@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:05:09+00:00",
+ "updated": "2026-12-11T04:15:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,18 +7,18 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 15.0,
-   "week_proj": 115.0,
-   "season_pts": 1691.0,
+   "week_pts": 17.0,
+   "week_proj": 116.0,
+   "season_pts": 1693.0,
    "week_rank": 1,
    "season_rank": 5
   },
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 13.0,
+   "week_pts": 15.0,
    "week_proj": 105.0,
-   "season_pts": 1634.0,
+   "season_pts": 1636.0,
    "week_rank": 2,
    "season_rank": 7
   },
@@ -26,7 +26,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 11.0,
-   "week_proj": 132.0,
+   "week_proj": 131.0,
    "season_pts": 1624.0,
    "week_rank": 3,
    "season_rank": 9
@@ -35,7 +35,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 10.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1631.0,
    "week_rank": 4,
    "season_rank": 8
@@ -52,9 +52,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 4.0,
-   "week_proj": 131.0,
-   "season_pts": 1785.0,
+   "week_pts": 5.0,
+   "week_proj": 132.0,
+   "season_pts": 1786.0,
    "week_rank": 6,
    "season_rank": 3
   },
@@ -101,10 +101,10 @@
    "away": "King Ding-A-Ling",
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
-   "home_pts": 13.0,
-   "away_pts": 4.0,
+   "home_pts": 15.0,
+   "away_pts": 5.0,
    "home_proj": 105.0,
-   "away_proj": 131.0
+   "away_proj": 132.0
   },
   {
    "home": "America's Team",
@@ -124,16 +124,16 @@
    "home_pts": 0.0,
    "away_pts": 10.0,
    "home_proj": 125.0,
-   "away_proj": 119.0
+   "away_proj": 118.0
   },
   {
    "home": "El Jefe",
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 15.0,
+   "home_pts": 17.0,
    "away_pts": 0.0,
-   "home_proj": 115.0,
+   "home_proj": 116.0,
    "away_proj": 109.0
   },
   {
@@ -144,7 +144,7 @@
    "home_pts": 0.0,
    "away_pts": 11.0,
    "home_proj": 118.0,
-   "away_proj": 132.0
+   "away_proj": 131.0
   }
  ],
  "unmapped_teams": [],
