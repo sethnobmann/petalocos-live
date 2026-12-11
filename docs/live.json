@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:20:10+00:00",
+ "updated": "2026-12-11T03:30:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -17,7 +17,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 9.0,
-   "week_proj": 96.0,
+   "week_proj": 95.0,
    "season_pts": 1465.0,
    "week_rank": 2,
    "season_rank": 2
@@ -35,7 +35,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 2.0,
-   "week_proj": 100.0,
+   "week_proj": 101.0,
    "season_pts": 1310.0,
    "week_rank": 4,
    "season_rank": 9
@@ -44,7 +44,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 2.0,
-   "week_proj": 106.0,
+   "week_proj": 104.0,
    "season_pts": 1590.0,
    "week_rank": 4,
    "season_rank": 1
@@ -53,7 +53,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 1.0,
-   "week_proj": 99.0,
+   "week_proj": 98.0,
    "season_pts": 1224.0,
    "week_rank": 6,
    "season_rank": 10
@@ -71,7 +71,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 1.0,
-   "week_proj": 89.0,
+   "week_proj": 88.0,
    "season_pts": 1352.0,
    "week_rank": 6,
    "season_rank": 8
@@ -103,7 +103,7 @@
    "away_manager": "Chris King",
    "home_pts": 1.0,
    "away_pts": 0.0,
-   "home_proj": 89.0,
+   "home_proj": 88.0,
    "away_proj": 101.0
   },
   {
@@ -113,8 +113,8 @@
    "away_manager": "Dave Abramson",
    "home_pts": 2.0,
    "away_pts": 9.0,
-   "home_proj": 106.0,
-   "away_proj": 96.0
+   "home_proj": 104.0,
+   "away_proj": 95.0
   },
   {
    "home": "SHOW ME THE $$$$",
@@ -124,7 +124,7 @@
    "home_pts": 1.0,
    "away_pts": 1.0,
    "home_proj": 110.0,
-   "away_proj": 99.0
+   "away_proj": 98.0
   },
   {
    "home": "Mooseknuckle's",
@@ -144,7 +144,7 @@
    "home_pts": 4.0,
    "away_pts": 2.0,
    "home_proj": 104.0,
-   "away_proj": 100.0
+   "away_proj": 101.0
   }
  ],
  "unmapped_teams": [],
