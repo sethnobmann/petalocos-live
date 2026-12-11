@@ -1,26 +1,44 @@
 {
- "updated": "2026-12-11T03:00:10+00:00",
+ "updated": "2026-12-11T03:10:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
  "teams": [
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 11.0,
+   "week_proj": 109.0,
+   "season_pts": 1459.0,
+   "week_rank": 1,
+   "season_rank": 3
+  },
+  {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 7.0,
-   "week_proj": 95.0,
-   "season_pts": 1463.0,
-   "week_rank": 1,
+   "week_pts": 9.0,
+   "week_proj": 96.0,
+   "season_pts": 1465.0,
+   "week_rank": 2,
    "season_rank": 2
   },
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 3.0,
+   "week_pts": 4.0,
    "week_proj": 105.0,
-   "season_pts": 1402.0,
-   "week_rank": 2,
+   "season_pts": 1403.0,
+   "week_rank": 3,
    "season_rank": 4
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 2.0,
+   "week_proj": 106.0,
+   "season_pts": 1590.0,
+   "week_rank": 4,
+   "season_rank": 1
   },
   {
    "team": "Lincoln Hawk",
@@ -28,17 +46,8 @@
    "week_pts": 1.0,
    "week_proj": 99.0,
    "season_pts": 1224.0,
-   "week_rank": 3,
+   "week_rank": 5,
    "season_rank": 10
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 1.0,
-   "week_proj": 100.0,
-   "season_pts": 1449.0,
-   "week_rank": 3,
-   "season_rank": 3
   },
   {
    "team": "Miwok Indians",
@@ -46,7 +55,7 @@
    "week_pts": 1.0,
    "week_proj": 100.0,
    "season_pts": 1309.0,
-   "week_rank": 3,
+   "week_rank": 5,
    "season_rank": 9
   },
   {
@@ -55,17 +64,8 @@
    "week_pts": 1.0,
    "week_proj": 111.0,
    "season_pts": 1391.0,
-   "week_rank": 3,
+   "week_rank": 5,
    "season_rank": 6
-  },
-  {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 1.0,
-   "week_proj": 105.0,
-   "season_pts": 1589.0,
-   "week_rank": 3,
-   "season_rank": 1
   },
   {
    "team": "dontmindme",
@@ -73,7 +73,7 @@
    "week_pts": 1.0,
    "week_proj": 90.0,
    "season_pts": 1352.0,
-   "week_rank": 3,
+   "week_rank": 5,
    "season_rank": 8
   },
   {
@@ -111,10 +111,10 @@
    "away": "FOTY*",
    "home_manager": "Rob Scerri",
    "away_manager": "Dave Abramson",
-   "home_pts": 1.0,
-   "away_pts": 7.0,
-   "home_proj": 105.0,
-   "away_proj": 95.0
+   "home_pts": 2.0,
+   "away_pts": 9.0,
+   "home_proj": 106.0,
+   "away_proj": 96.0
   },
   {
    "home": "SHOW ME THE $$$$",
@@ -132,16 +132,16 @@
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris Scerri",
    "home_pts": 0.0,
-   "away_pts": 1.0,
+   "away_pts": 11.0,
    "home_proj": 107.0,
-   "away_proj": 100.0
+   "away_proj": 109.0
   },
   {
    "home": "u got pzzzed",
    "away": "Miwok Indians",
    "home_manager": "Tony Oliverez",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 3.0,
+   "home_pts": 4.0,
    "away_pts": 1.0,
    "home_proj": 105.0,
    "away_proj": 100.0
