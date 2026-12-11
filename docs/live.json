@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:10:11+00:00",
+ "updated": "2026-12-11T04:20:05+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,9 +7,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 11.0,
-   "week_proj": 96.0,
-   "season_pts": 1467.0,
+   "week_pts": 13.0,
+   "week_proj": 98.0,
+   "season_pts": 1469.0,
    "week_rank": 1,
    "season_rank": 2
   },
@@ -19,7 +19,7 @@
    "week_pts": 11.0,
    "week_proj": 106.0,
    "season_pts": 1459.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 3
   },
   {
@@ -41,31 +41,31 @@
    "season_rank": 1
   },
   {
-   "team": "Miwok Indians",
-   "manager": "Brandon Selvitella",
-   "week_pts": 2.0,
-   "week_proj": 100.0,
-   "season_pts": 1310.0,
-   "week_rank": 5,
-   "season_rank": 9
-  },
-  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 2.0,
+   "week_pts": 3.0,
    "week_proj": 87.0,
-   "season_pts": 1353.0,
-   "week_rank": 5,
+   "season_pts": 1354.0,
+   "week_rank": 4,
    "season_rank": 8
   },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 1.0,
+   "week_pts": 2.0,
    "week_proj": 98.0,
-   "season_pts": 1224.0,
-   "week_rank": 7,
+   "season_pts": 1225.0,
+   "week_rank": 6,
    "season_rank": 10
+  },
+  {
+   "team": "Miwok Indians",
+   "manager": "Brandon Selvitella",
+   "week_pts": 2.0,
+   "week_proj": 100.0,
+   "season_pts": 1310.0,
+   "week_rank": 6,
+   "season_rank": 9
   },
   {
    "team": "SHOW ME THE $$$$",
@@ -73,7 +73,7 @@
    "week_pts": 1.0,
    "week_proj": 108.0,
    "season_pts": 1391.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 6
   },
   {
@@ -101,7 +101,7 @@
    "away": "FANTASY KING",
    "home_manager": "Seth Nobmann",
    "away_manager": "Chris King",
-   "home_pts": 2.0,
+   "home_pts": 3.0,
    "away_pts": 0.0,
    "home_proj": 87.0,
    "away_proj": 101.0
@@ -112,9 +112,9 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Dave Abramson",
    "home_pts": 3.0,
-   "away_pts": 11.0,
+   "away_pts": 13.0,
    "home_proj": 105.0,
-   "away_proj": 96.0
+   "away_proj": 98.0
   },
   {
    "home": "SHOW ME THE $$$$",
@@ -122,7 +122,7 @@
    "home_manager": "CJ Nelson",
    "away_manager": "Brandon Martinez",
    "home_pts": 1.0,
-   "away_pts": 1.0,
+   "away_pts": 2.0,
    "home_proj": 108.0,
    "away_proj": 98.0
   },
