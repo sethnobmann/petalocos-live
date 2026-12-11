@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:25:17+00:00",
+ "updated": "2026-12-11T02:35:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,11 +7,20 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 7.0,
-   "week_proj": 113.0,
-   "season_pts": 1628.0,
+   "week_pts": 8.0,
+   "week_proj": 112.0,
+   "season_pts": 1629.0,
    "week_rank": 1,
    "season_rank": 7
+  },
+  {
+   "team": "King Ding-A-Ling",
+   "manager": "Jerre Hernandez",
+   "week_pts": 7.0,
+   "week_proj": 133.0,
+   "season_pts": 1788.0,
+   "week_rank": 2,
+   "season_rank": 3
   },
   {
    "team": "El Jefe",
@@ -19,17 +28,17 @@
    "week_pts": 5.0,
    "week_proj": 111.0,
    "season_pts": 1681.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 6
   },
   {
-   "team": "King Ding-A-Ling",
-   "manager": "Jerre Hernandez",
-   "week_pts": 5.0,
-   "week_proj": 131.0,
-   "season_pts": 1786.0,
-   "week_rank": 2,
-   "season_rank": 3
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 4.0,
+   "week_proj": 140.0,
+   "season_pts": 1815.0,
+   "week_rank": 4,
+   "season_rank": 2
   },
   {
    "team": "Maverick",
@@ -39,15 +48,6 @@
    "season_pts": 1617.0,
    "week_rank": 4,
    "season_rank": 9
-  },
-  {
-   "team": "America's Team",
-   "manager": "Frank Ciarabellini",
-   "week_pts": 2.0,
-   "week_proj": 138.0,
-   "season_pts": 1813.0,
-   "week_rank": 5,
-   "season_rank": 2
   },
   {
    "team": "Fast1nE",
@@ -101,19 +101,19 @@
    "away": "King Ding-A-Ling",
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
-   "home_pts": 7.0,
-   "away_pts": 5.0,
-   "home_proj": 113.0,
-   "away_proj": 131.0
+   "home_pts": 8.0,
+   "away_pts": 7.0,
+   "home_proj": 112.0,
+   "away_proj": 133.0
   },
   {
    "home": "America's Team",
    "away": "Mcnastyfasty",
    "home_manager": "Frank Ciarabellini",
    "away_manager": "Billy",
-   "home_pts": 2.0,
+   "home_pts": 4.0,
    "away_pts": 0.0,
-   "home_proj": 138.0,
+   "home_proj": 140.0,
    "away_proj": 140.0
   },
   {
