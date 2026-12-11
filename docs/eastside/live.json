@@ -1,53 +1,44 @@
 {
- "updated": "2026-12-11T03:45:11+00:00",
+ "updated": "2026-12-11T03:55:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
  "teams": [
   {
+   "team": "El Jefe",
+   "manager": "Danny",
+   "week_pts": 15.0,
+   "week_proj": 117.0,
+   "season_pts": 1691.0,
+   "week_rank": 1,
+   "season_rank": 5
+  },
+  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 12.0,
-   "week_proj": 107.0,
-   "season_pts": 1633.0,
-   "week_rank": 1,
+   "week_pts": 13.0,
+   "week_proj": 106.0,
+   "season_pts": 1634.0,
+   "week_rank": 2,
    "season_rank": 7
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 11.0,
-   "week_proj": 133.0,
+   "week_proj": 132.0,
    "season_pts": 1624.0,
-   "week_rank": 2,
-   "season_rank": 9
-  },
-  {
-   "team": "El Jefe",
-   "manager": "Danny",
-   "week_pts": 10.0,
-   "week_proj": 113.0,
-   "season_pts": 1686.0,
    "week_rank": 3,
-   "season_rank": 5
+   "season_rank": 9
   },
   {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 10.0,
-   "week_proj": 120.0,
+   "week_proj": 119.0,
    "season_pts": 1631.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 8
-  },
-  {
-   "team": "King Ding-A-Ling",
-   "manager": "Jerre Hernandez",
-   "week_pts": 8.0,
-   "week_proj": 135.0,
-   "season_pts": 1789.0,
-   "week_rank": 5,
-   "season_rank": 3
   },
   {
    "team": "America's Team",
@@ -55,8 +46,17 @@
    "week_pts": 7.0,
    "week_proj": 139.0,
    "season_pts": 1818.0,
-   "week_rank": 6,
+   "week_rank": 5,
    "season_rank": 2
+  },
+  {
+   "team": "King Ding-A-Ling",
+   "manager": "Jerre Hernandez",
+   "week_pts": 4.0,
+   "week_proj": 131.0,
+   "season_pts": 1785.0,
+   "week_rank": 6,
+   "season_rank": 3
   },
   {
    "team": "Fast1nE",
@@ -101,10 +101,10 @@
    "away": "King Ding-A-Ling",
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
-   "home_pts": 12.0,
-   "away_pts": 8.0,
-   "home_proj": 107.0,
-   "away_proj": 135.0
+   "home_pts": 13.0,
+   "away_pts": 4.0,
+   "home_proj": 106.0,
+   "away_proj": 131.0
   },
   {
    "home": "America's Team",
@@ -124,16 +124,16 @@
    "home_pts": 0.0,
    "away_pts": 10.0,
    "home_proj": 124.0,
-   "away_proj": 120.0
+   "away_proj": 119.0
   },
   {
    "home": "El Jefe",
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 10.0,
+   "home_pts": 15.0,
    "away_pts": 0.0,
-   "home_proj": 113.0,
+   "home_proj": 117.0,
    "away_proj": 109.0
   },
   {
@@ -144,7 +144,7 @@
    "home_pts": 0.0,
    "away_pts": 11.0,
    "home_proj": 118.0,
-   "away_proj": 133.0
+   "away_proj": 132.0
   }
  ],
  "unmapped_teams": [],
