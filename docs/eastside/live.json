@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-11T03:25:11+00:00",
+ "updated": "2026-12-11T03:35:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
  "teams": [
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 10.0,
+   "week_proj": 134.0,
+   "season_pts": 1623.0,
+   "week_rank": 1,
+   "season_rank": 9
+  },
+  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 10.0,
-   "week_proj": 108.0,
+   "week_proj": 107.0,
    "season_pts": 1631.0,
    "week_rank": 1,
    "season_rank": 7
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 9.0,
-   "week_proj": 133.0,
-   "season_pts": 1622.0,
-   "week_rank": 2,
-   "season_rank": 9
   },
   {
    "team": "Spider707",
@@ -28,8 +28,17 @@
    "week_pts": 9.0,
    "week_proj": 119.0,
    "season_pts": 1630.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 8
+  },
+  {
+   "team": "El Jefe",
+   "manager": "Danny",
+   "week_pts": 8.0,
+   "week_proj": 112.0,
+   "season_pts": 1684.0,
+   "week_rank": 4,
+   "season_rank": 5
   },
   {
    "team": "King Ding-A-Ling",
@@ -46,17 +55,8 @@
    "week_pts": 7.0,
    "week_proj": 141.0,
    "season_pts": 1818.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 2
-  },
-  {
-   "team": "El Jefe",
-   "manager": "Danny",
-   "week_pts": 7.0,
-   "week_proj": 112.0,
-   "season_pts": 1683.0,
-   "week_rank": 5,
-   "season_rank": 5
   },
   {
    "team": "Fast1nE",
@@ -103,7 +103,7 @@
    "away_manager": "Jerre Hernandez",
    "home_pts": 10.0,
    "away_pts": 8.0,
-   "home_proj": 108.0,
+   "home_proj": 107.0,
    "away_proj": 134.0
   },
   {
@@ -131,7 +131,7 @@
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 7.0,
+   "home_pts": 8.0,
    "away_pts": 0.0,
    "home_proj": 112.0,
    "away_proj": 109.0
@@ -142,9 +142,9 @@
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
    "home_pts": 0.0,
-   "away_pts": 9.0,
+   "away_pts": 10.0,
    "home_proj": 118.0,
-   "away_proj": 133.0
+   "away_proj": 134.0
   }
  ],
  "unmapped_teams": [],
