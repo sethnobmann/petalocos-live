@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:45:10+00:00",
+ "updated": "2026-12-13T18:55:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,91 +7,91 @@
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 37.0,
-   "week_proj": 129.0,
-   "season_pts": 1978.0,
+   "week_pts": 61.0,
+   "week_proj": 148.0,
+   "season_pts": 2002.0,
    "week_rank": 1,
    "season_rank": 1
+  },
+  {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 41.0,
+   "week_proj": 141.0,
+   "season_pts": 1723.0,
+   "week_rank": 2,
+   "season_rank": 5
+  },
+  {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 37.0,
+   "week_proj": 118.0,
+   "season_pts": 1768.0,
+   "week_rank": 3,
+   "season_rank": 4
   },
   {
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 35.0,
-   "week_proj": 111.0,
+   "week_proj": 105.0,
    "season_pts": 1711.0,
-   "week_rank": 2,
-   "season_rank": 5
+   "week_rank": 4,
+   "season_rank": 6
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 34.0,
+   "week_pts": 35.0,
    "week_proj": 137.0,
-   "season_pts": 1647.0,
-   "week_rank": 3,
-   "season_rank": 7
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 27.0,
-   "week_proj": 114.0,
-   "season_pts": 1758.0,
+   "season_pts": 1648.0,
    "week_rank": 4,
-   "season_rank": 4
+   "season_rank": 8
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 26.0,
-   "week_proj": 122.0,
-   "season_pts": 1837.0,
-   "week_rank": 5,
+   "week_pts": 33.0,
+   "week_proj": 125.0,
+   "season_pts": 1844.0,
+   "week_rank": 6,
    "season_rank": 2
   },
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 26.0,
-   "week_proj": 123.0,
-   "season_pts": 1647.0,
-   "week_rank": 5,
+   "week_pts": 29.0,
+   "week_proj": 121.0,
+   "season_pts": 1650.0,
+   "week_rank": 7,
    "season_rank": 7
   },
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 21.0,
-   "week_proj": 107.0,
+   "week_proj": 103.0,
    "season_pts": 1642.0,
-   "week_rank": 7,
-   "season_rank": 9
-  },
-  {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 19.0,
-   "week_proj": 126.0,
-   "season_pts": 1701.0,
    "week_rank": 8,
-   "season_rank": 6
+   "season_rank": 9
   },
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 15.0,
-   "week_proj": 106.0,
-   "season_pts": 1450.0,
+   "week_pts": 20.0,
+   "week_proj": 105.0,
+   "season_pts": 1455.0,
    "week_rank": 9,
    "season_rank": 10
   },
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 15.0,
-   "week_proj": 129.0,
-   "season_pts": 1796.0,
-   "week_rank": 9,
+   "week_pts": 17.0,
+   "week_proj": 123.0,
+   "season_pts": 1798.0,
+   "week_rank": 10,
    "season_rank": 3
   }
  ],
@@ -102,29 +102,29 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
    "home_pts": 21.0,
-   "away_pts": 15.0,
-   "home_proj": 107.0,
-   "away_proj": 129.0
+   "away_pts": 17.0,
+   "home_proj": 103.0,
+   "away_proj": 123.0
   },
   {
    "home": "America's Team",
    "away": "Mcnastyfasty",
    "home_manager": "Frank Ciarabellini",
    "away_manager": "Billy",
-   "home_pts": 26.0,
-   "away_pts": 37.0,
-   "home_proj": 122.0,
-   "away_proj": 129.0
+   "home_pts": 33.0,
+   "away_pts": 61.0,
+   "home_proj": 125.0,
+   "away_proj": 148.0
   },
   {
    "home": "dontmindme",
    "away": "Spider707",
    "home_manager": "Seth Nobmann",
    "away_manager": "Speedy",
-   "home_pts": 27.0,
-   "away_pts": 26.0,
-   "home_proj": 114.0,
-   "away_proj": 123.0
+   "home_pts": 37.0,
+   "away_pts": 29.0,
+   "home_proj": 118.0,
+   "away_proj": 121.0
   },
   {
    "home": "El Jefe",
@@ -132,18 +132,18 @@
    "home_manager": "Danny",
    "away_manager": "Eddy",
    "home_pts": 35.0,
-   "away_pts": 15.0,
-   "home_proj": 111.0,
-   "away_proj": 106.0
+   "away_pts": 20.0,
+   "home_proj": 105.0,
+   "away_proj": 105.0
   },
   {
    "home": "OneOmar",
    "away": "Maverick",
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
-   "home_pts": 19.0,
-   "away_pts": 34.0,
-   "home_proj": 126.0,
+   "home_pts": 41.0,
+   "away_pts": 35.0,
+   "home_proj": 141.0,
    "away_proj": 137.0
   }
  ],
