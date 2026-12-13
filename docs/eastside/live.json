@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:45:11+00:00",
+ "updated": "2026-12-13T22:55:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -16,9 +16,9 @@
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 132.0,
-   "week_proj": 166.0,
-   "season_pts": 1814.0,
+   "week_pts": 135.0,
+   "week_proj": 168.0,
+   "season_pts": 1817.0,
    "week_rank": 2,
    "season_rank": 4
   },
@@ -35,7 +35,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 111.0,
-   "week_proj": 151.0,
+   "week_proj": 148.0,
    "season_pts": 1732.0,
    "week_rank": 4,
    "season_rank": 7
@@ -52,9 +52,9 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 82.0,
-   "week_proj": 107.0,
-   "season_pts": 1517.0,
+   "week_pts": 87.0,
+   "week_proj": 111.0,
+   "season_pts": 1522.0,
    "week_rank": 6,
    "season_rank": 10
   },
@@ -62,7 +62,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 70.0,
-   "week_proj": 92.0,
+   "week_proj": 91.0,
    "season_pts": 1801.0,
    "week_rank": 7,
    "season_rank": 5
@@ -89,7 +89,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 48.0,
-   "week_proj": 67.0,
+   "week_proj": 66.0,
    "season_pts": 1669.0,
    "week_rank": 10,
    "season_rank": 9
@@ -103,7 +103,7 @@
    "away_manager": "Jerre Hernandez",
    "home_pts": 48.0,
    "away_pts": 123.0,
-   "home_proj": 67.0,
+   "home_proj": 66.0,
    "away_proj": 161.0
   },
   {
@@ -123,8 +123,8 @@
    "away_manager": "Speedy",
    "home_pts": 70.0,
    "away_pts": 111.0,
-   "home_proj": 92.0,
-   "away_proj": 151.0
+   "home_proj": 91.0,
+   "away_proj": 148.0
   },
   {
    "home": "El Jefe",
@@ -132,18 +132,18 @@
    "home_manager": "Danny",
    "away_manager": "Eddy",
    "home_pts": 108.0,
-   "away_pts": 82.0,
+   "away_pts": 87.0,
    "home_proj": 130.0,
-   "away_proj": 107.0
+   "away_proj": 111.0
   },
   {
    "home": "OneOmar",
    "away": "Maverick",
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
-   "home_pts": 132.0,
+   "home_pts": 135.0,
    "away_pts": 68.0,
-   "home_proj": 166.0,
+   "home_proj": 168.0,
    "away_proj": 129.0
   }
  ],
@@ -195,7 +195,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q2 1:04, 17-7 vs NYG",
+    "Half, 17-10 vs NYG",
     1.0,
     null
    ],
@@ -243,7 +243,7 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q2 1:04, 17-7 vs NYG",
+    "Half, 17-10 vs NYG",
     4.0,
     null
    ]
@@ -431,7 +431,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q3 14:53, 6-21 vs LAC",
+    "Q3 9:53, 9-21 vs LAC",
     0.0,
     null
    ],
@@ -547,8 +547,8 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q2 1:04, 7-17 @ Sea",
-    7.0,
+    "Half, 10-17 @ Sea",
+    9.0,
     null
    ],
    [
@@ -571,15 +571,15 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q3 14:53, 6-21 vs LAC",
-    4.0,
+    "Q3 9:53, 9-21 vs LAC",
+    6.0,
     null
    ],
    [
     "RB",
     "Keaton Mitchell",
     "LAC - RB",
-    "Q3 14:53, 21-6 @ LV",
+    "Q3 9:53, 21-9 @ LV",
     0.0,
     null
    ],
@@ -717,8 +717,8 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q2 1:04, 7-17 @ Sea",
-    4.0,
+    "Half, 10-17 @ Sea",
+    7.0,
     null
    ],
    [
@@ -775,7 +775,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q3 14:53, 21-6 @ LV",
+    "Q3 9:12, 21-9 @ LV",
     2.0,
     null
    ],
@@ -849,7 +849,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q2 0:59, 17-7 vs NYG",
+    "Half, 17-10 vs NYG",
     13.0,
     null
    ],
@@ -927,7 +927,7 @@
    ],
    [
     "DEF",
-    "Texans",
+    "Houston",
     "Hou - DEF",
     "Final L 19-22 @ Was",
     5.0,
@@ -955,7 +955,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q2 0:59, 17-7 vs NYG",
+    "Half, 17-10 vs NYG",
     11.0,
     null
    ],
@@ -1003,7 +1003,7 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q2 0:59, 7-17 @ Sea",
+    "Half, 10-17 @ Sea",
     14.0,
     null
    ],
@@ -1019,7 +1019,7 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q2 0:59, 7-17 @ Sea",
+    "Half, 10-17 @ Sea",
     2.0,
     null
    ],
@@ -1037,7 +1037,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q3 14:13, 21-6 @ LV",
+    "Q3 9:12, 21-9 @ LV",
     25.0,
     null
    ],
@@ -1069,7 +1069,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q2 0:59, 17-7 vs NYG",
+    "Half, 17-10 vs NYG",
     0.0,
     null
    ],
@@ -1109,8 +1109,8 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q3 14:13, 21-6 @ LV",
-    11.0,
+    "Q3 9:12, 21-9 @ LV",
+    12.0,
     null
    ],
    [
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-13T22:45:11+00:00"
+ "lineups_updated": "2026-12-13T22:55:12+00:00"
 }
