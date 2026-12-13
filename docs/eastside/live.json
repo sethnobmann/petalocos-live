@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:45:13+00:00",
+ "updated": "2026-12-13T21:55:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,18 +7,18 @@
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 138.0,
-   "week_proj": 163.0,
-   "season_pts": 2079.0,
+   "week_pts": 150.0,
+   "week_proj": 172.0,
+   "season_pts": 2091.0,
    "week_rank": 1,
    "season_rank": 1
   },
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 129.0,
+   "week_pts": 130.0,
    "week_proj": 166.0,
-   "season_pts": 1811.0,
+   "season_pts": 1812.0,
    "week_rank": 2,
    "season_rank": 4
   },
@@ -32,22 +32,31 @@
    "season_rank": 2
   },
   {
+   "team": "El Jefe",
+   "manager": "Danny",
+   "week_pts": 97.0,
+   "week_proj": 128.0,
+   "season_pts": 1773.0,
+   "week_rank": 4,
+   "season_rank": 6
+  },
+  {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 96.0,
-   "week_proj": 149.0,
+   "week_proj": 146.0,
    "season_pts": 1717.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 7
   },
   {
-   "team": "El Jefe",
-   "manager": "Danny",
-   "week_pts": 87.0,
-   "week_proj": 118.0,
-   "season_pts": 1763.0,
-   "week_rank": 5,
-   "season_rank": 6
+   "team": "Fast1nE",
+   "manager": "Eddy",
+   "week_pts": 79.0,
+   "week_proj": 112.0,
+   "season_pts": 1514.0,
+   "week_rank": 6,
+   "season_rank": 10
   },
   {
    "team": "dontmindme",
@@ -55,44 +64,35 @@
    "week_pts": 69.0,
    "week_proj": 95.0,
    "season_pts": 1800.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 5
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 65.0,
-   "week_proj": 97.0,
+   "week_proj": 96.0,
    "season_pts": 1876.0,
-   "week_rank": 7,
-   "season_rank": 3
-  },
-  {
-   "team": "Fast1nE",
-   "manager": "Eddy",
-   "week_pts": 64.0,
-   "week_proj": 100.0,
-   "season_pts": 1499.0,
    "week_rank": 8,
-   "season_rank": 10
+   "season_rank": 3
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 59.0,
-   "week_proj": 127.0,
+   "week_proj": 126.0,
    "season_pts": 1672.0,
    "week_rank": 9,
-   "season_rank": 9
+   "season_rank": 8
   },
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 54.0,
-   "week_proj": 86.0,
-   "season_pts": 1675.0,
+   "week_pts": 44.0,
+   "week_proj": 73.0,
+   "season_pts": 1665.0,
    "week_rank": 10,
-   "season_rank": 8
+   "season_rank": 9
   }
  ],
  "matchups": [
@@ -101,9 +101,9 @@
    "away": "King Ding-A-Ling",
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
-   "home_pts": 54.0,
+   "home_pts": 44.0,
    "away_pts": 122.0,
-   "home_proj": 86.0,
+   "home_proj": 73.0,
    "away_proj": 163.0
   },
   {
@@ -112,9 +112,9 @@
    "home_manager": "Frank Ciarabellini",
    "away_manager": "Billy",
    "home_pts": 65.0,
-   "away_pts": 138.0,
-   "home_proj": 97.0,
-   "away_proj": 163.0
+   "away_pts": 150.0,
+   "home_proj": 96.0,
+   "away_proj": 172.0
   },
   {
    "home": "dontmindme",
@@ -124,27 +124,27 @@
    "home_pts": 69.0,
    "away_pts": 96.0,
    "home_proj": 95.0,
-   "away_proj": 149.0
+   "away_proj": 146.0
   },
   {
    "home": "El Jefe",
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 87.0,
-   "away_pts": 64.0,
-   "home_proj": 118.0,
-   "away_proj": 100.0
+   "home_pts": 97.0,
+   "away_pts": 79.0,
+   "home_proj": 128.0,
+   "away_proj": 112.0
   },
   {
    "home": "OneOmar",
    "away": "Maverick",
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
-   "home_pts": 129.0,
+   "home_pts": 130.0,
    "away_pts": 59.0,
    "home_proj": 166.0,
-   "away_proj": 127.0
+   "away_proj": 126.0
   }
  ],
  "unmapped_teams": [],
@@ -163,7 +163,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q1 7:34, 3-0 @ SF",
+    "Q1 3:31, 3-7 @ SF",
     0.0,
     null
    ],
@@ -179,7 +179,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q1 7:34, 3-0 @ SF",
+    "Q1 3:31, 3-7 @ SF",
     0.0,
     null
    ],
@@ -195,7 +195,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q1 6:06, 7-0 vs NYG",
+    "Q1 1:36, 7-7 vs NYG",
     0.0,
     null
    ],
@@ -243,8 +243,8 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q1 6:06, 7-0 vs NYG",
-    13.0,
+    "Q1 1:36, 7-7 vs NYG",
+    3.0,
     null
    ]
   ],
@@ -325,7 +325,7 @@
     "W/R/T",
     "Mike Evans",
     "SF - WR",
-    "Q1 7:34, 0-3 vs LAR",
+    "Q1 2:47, 7-3 vs LAR",
     0.0,
     null
    ],
@@ -407,7 +407,7 @@
     "WR",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q1 6:54, 3-0 @ SF",
+    "Q1 2:47, 3-7 @ SF",
     0.0,
     null
    ],
@@ -431,7 +431,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q2 14:18, 3-14 vs LAC",
+    "Q2 11:29, 6-14 vs LAC",
     0.0,
     null
    ],
@@ -449,8 +449,8 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q1 6:54, 0-3 vs LAR",
-    0.0,
+    "Q1 2:47, 7-3 vs LAR",
+    7.0,
     null
    ],
    [
@@ -529,8 +529,8 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q1 6:54, 0-3 vs LAR",
-    1.0,
+    "Q1 2:47, 7-3 vs LAR",
+    4.0,
     null
    ],
    [
@@ -547,8 +547,8 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q1 6:29, 0-7 @ Sea",
-    0.0,
+    "Q1 1:36, 7-7 @ Sea",
+    6.0,
     null
    ],
    [
@@ -571,7 +571,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q2 14:18, 3-14 vs LAC",
+    "Q2 11:29, 6-14 vs LAC",
     1.0,
     null
    ],
@@ -579,7 +579,7 @@
     "RB",
     "Keaton Mitchell",
     "LAC - RB",
-    "Q2 14:18, 14-3 @ LV",
+    "Q2 11:29, 14-6 @ LV",
     0.0,
     null
    ],
@@ -611,8 +611,8 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q1 6:54, 0-3 vs LAR",
-    0.0,
+    "Q1 2:47, 7-3 vs LAR",
+    9.0,
     null
    ],
    [
@@ -717,8 +717,8 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q1 6:29, 0-7 @ Sea",
-    1.0,
+    "Q1 1:36, 7-7 @ Sea",
+    2.0,
     null
    ],
    [
@@ -775,7 +775,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q2 14:18, 14-3 @ LV",
+    "Q2 11:29, 14-6 @ LV",
     1.0,
     null
    ],
@@ -849,7 +849,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q1 6:29, 7-0 vs NYG",
+    "Q1 1:36, 7-7 vs NYG",
     6.0,
     null
    ],
@@ -873,7 +873,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q1 6:54, 3-0 @ SF",
+    "Q1 2:47, 3-7 @ SF",
     3.0,
     null
    ],
@@ -955,7 +955,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q1 6:29, 7-0 vs NYG",
+    "Q1 1:36, 7-7 vs NYG",
     9.0,
     null
    ],
@@ -1003,8 +1003,8 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q1 6:29, 0-7 @ Sea",
-    1.0,
+    "Q1 1:36, 7-7 @ Sea",
+    12.0,
     null
    ],
    [
@@ -1019,8 +1019,8 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q1 6:29, 0-7 @ Sea",
-    0.0,
+    "Q1 1:36, 7-7 @ Sea",
+    1.0,
     null
    ],
    [
@@ -1037,7 +1037,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q2 14:18, 14-3 @ LV",
+    "Q2 11:29, 14-6 @ LV",
     14.0,
     null
    ],
@@ -1053,7 +1053,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q1 6:54, 0-3 vs LAR",
+    "Q1 2:47, 7-3 vs LAR",
     0.0,
     null
    ],
@@ -1069,7 +1069,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q1 5:45, 7-0 vs NYG",
+    "Q1 1:36, 7-7 vs NYG",
     0.0,
     null
    ],
@@ -1109,7 +1109,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q2 14:18, 14-3 @ LV",
+    "Q2 11:29, 14-6 @ LV",
     11.0,
     null
    ],
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-13T21:45:13+00:00"
+ "lineups_updated": "2026-12-13T21:55:12+00:00"
 }
