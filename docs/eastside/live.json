@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:15:15+00:00",
+ "updated": "2026-12-13T19:25:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -8,7 +8,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 66.0,
-   "week_proj": 147.0,
+   "week_proj": 138.0,
    "season_pts": 2007.0,
    "week_rank": 1,
    "season_rank": 1
@@ -16,9 +16,9 @@
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 45.0,
-   "week_proj": 137.0,
-   "season_pts": 1727.0,
+   "week_pts": 51.0,
+   "week_proj": 138.0,
+   "season_pts": 1733.0,
    "week_rank": 2,
    "season_rank": 5
   },
@@ -26,73 +26,73 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 42.0,
-   "week_proj": 106.0,
+   "week_proj": 104.0,
    "season_pts": 1718.0,
    "week_rank": 3,
    "season_rank": 6
   },
   {
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 40.0,
+   "week_proj": 121.0,
+   "season_pts": 1851.0,
+   "week_rank": 4,
+   "season_rank": 2
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 39.0,
-   "week_proj": 135.0,
+   "week_proj": 132.0,
    "season_pts": 1652.0,
-   "week_rank": 4,
-   "season_rank": 8
-  },
-  {
-   "team": "America's Team",
-   "manager": "Frank Ciarabellini",
-   "week_pts": 38.0,
-   "week_proj": 120.0,
-   "season_pts": 1849.0,
    "week_rank": 5,
-   "season_rank": 2
+   "season_rank": 8
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 34.0,
+   "week_pts": 38.0,
    "week_proj": 109.0,
-   "season_pts": 1765.0,
+   "season_pts": 1769.0,
    "week_rank": 6,
    "season_rank": 4
   },
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 33.0,
-   "week_proj": 128.0,
-   "season_pts": 1814.0,
+   "week_pts": 35.0,
+   "week_proj": 127.0,
+   "season_pts": 1816.0,
    "week_rank": 7,
    "season_rank": 3
   },
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 32.0,
-   "week_proj": 119.0,
-   "season_pts": 1653.0,
+   "week_pts": 33.0,
+   "week_proj": 120.0,
+   "season_pts": 1654.0,
    "week_rank": 8,
    "season_rank": 7
   },
   {
-   "team": "Fast1nE",
-   "manager": "Eddy",
-   "week_pts": 22.0,
-   "week_proj": 100.0,
-   "season_pts": 1457.0,
-   "week_rank": 9,
-   "season_rank": 10
-  },
-  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 21.0,
-   "week_proj": 96.0,
-   "season_pts": 1642.0,
+   "week_pts": 31.0,
+   "week_proj": 102.0,
+   "season_pts": 1652.0,
+   "week_rank": 9,
+   "season_rank": 8
+  },
+  {
+   "team": "Fast1nE",
+   "manager": "Eddy",
+   "week_pts": 24.0,
+   "week_proj": 100.0,
+   "season_pts": 1459.0,
    "week_rank": 10,
-   "season_rank": 9
+   "season_rank": 10
   }
  ],
  "matchups": [
@@ -101,30 +101,30 @@
    "away": "King Ding-A-Ling",
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
-   "home_pts": 21.0,
-   "away_pts": 33.0,
-   "home_proj": 96.0,
-   "away_proj": 128.0
+   "home_pts": 31.0,
+   "away_pts": 35.0,
+   "home_proj": 102.0,
+   "away_proj": 127.0
   },
   {
    "home": "America's Team",
    "away": "Mcnastyfasty",
    "home_manager": "Frank Ciarabellini",
    "away_manager": "Billy",
-   "home_pts": 38.0,
+   "home_pts": 40.0,
    "away_pts": 66.0,
-   "home_proj": 120.0,
-   "away_proj": 147.0
+   "home_proj": 121.0,
+   "away_proj": 138.0
   },
   {
    "home": "dontmindme",
    "away": "Spider707",
    "home_manager": "Seth Nobmann",
    "away_manager": "Speedy",
-   "home_pts": 34.0,
-   "away_pts": 32.0,
+   "home_pts": 38.0,
+   "away_pts": 33.0,
    "home_proj": 109.0,
-   "away_proj": 119.0
+   "away_proj": 120.0
   },
   {
    "home": "El Jefe",
@@ -132,8 +132,8 @@
    "home_manager": "Danny",
    "away_manager": "Eddy",
    "home_pts": 42.0,
-   "away_pts": 22.0,
-   "home_proj": 106.0,
+   "away_pts": 24.0,
+   "home_proj": 104.0,
    "away_proj": 100.0
   },
   {
@@ -141,10 +141,10 @@
    "away": "Maverick",
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
-   "home_pts": 45.0,
+   "home_pts": 51.0,
    "away_pts": 39.0,
-   "home_proj": 137.0,
-   "away_proj": 135.0
+   "home_proj": 138.0,
+   "away_proj": 132.0
   }
  ],
  "unmapped_teams": [],
