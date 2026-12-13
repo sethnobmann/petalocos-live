@@ -5,7 +5,13 @@ name: publish site
 on:
   push:
     branches: [main]
-    paths: ["docs/**", ".github/workflows/pages.yml"]
+    # live.json pushes (every few minutes during games) don't need a deploy: the apps read
+    # live.json straight from the repo. Deploy only when the apps themselves change.
+    paths:
+      - "docs/**"
+      - "!docs/live.json"
+      - "!docs/eastside/live.json"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:

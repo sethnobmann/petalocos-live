@@ -1329,7 +1329,10 @@ async function pullLive(force) {
   if (pulling || !C || !C.teams || (document.hidden && !force)) return false;
   pulling = true;
   try {
-    const r = await fetch(`../live.json?t=${Date.now()}`, { cache: "no-store" });
+    // Straight from the repo, so a live update shows up without waiting on a GitHub Pages deploy.
+    // Falls back to the Pages copy if GitHub's raw file server is unreachable.
+    let r = await fetch(`https://raw.githubusercontent.com/sethnobmann/petalocos-live/main/docs/eastside/live.json?t=${Date.now()}`, { cache: "no-store" }).catch(() => null);
+    if (!r || !r.ok) r = await fetch(`../live.json?t=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) return;
     const j = await r.json();
     if (j.week !== C.week || !Array.isArray(j.teams) || !(new Date(j.updated) > new Date(C.asOf))) return false;
