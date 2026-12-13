@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:15:14+00:00",
+ "updated": "2026-12-13T21:25:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -35,7 +35,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 88.0,
-   "week_proj": 148.0,
+   "week_proj": 146.0,
    "season_pts": 1709.0,
    "week_rank": 4,
    "season_rank": 7
@@ -52,9 +52,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 67.0,
-   "week_proj": 96.0,
-   "season_pts": 1798.0,
+   "week_pts": 69.0,
+   "week_proj": 98.0,
+   "season_pts": 1800.0,
    "week_rank": 6,
    "season_rank": 5
   },
@@ -70,9 +70,9 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 62.0,
+   "week_pts": 63.0,
    "week_proj": 102.0,
-   "season_pts": 1497.0,
+   "season_pts": 1498.0,
    "week_rank": 8,
    "season_rank": 10
   },
@@ -89,7 +89,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 41.0,
-   "week_proj": 89.0,
+   "week_proj": 79.0,
    "season_pts": 1662.0,
    "week_rank": 10,
    "season_rank": 9
@@ -103,7 +103,7 @@
    "away_manager": "Jerre Hernandez",
    "home_pts": 41.0,
    "away_pts": 122.0,
-   "home_proj": 89.0,
+   "home_proj": 79.0,
    "away_proj": 164.0
   },
   {
@@ -121,10 +121,10 @@
    "away": "Spider707",
    "home_manager": "Seth Nobmann",
    "away_manager": "Speedy",
-   "home_pts": 67.0,
+   "home_pts": 69.0,
    "away_pts": 88.0,
-   "home_proj": 96.0,
-   "away_proj": 148.0
+   "home_proj": 98.0,
+   "away_proj": 146.0
   },
   {
    "home": "El Jefe",
@@ -132,7 +132,7 @@
    "home_manager": "Danny",
    "away_manager": "Eddy",
    "home_pts": 86.0,
-   "away_pts": 62.0,
+   "away_pts": 63.0,
    "home_proj": 121.0,
    "away_proj": 102.0
   },
@@ -163,9 +163,9 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Sun 1:25 pm @ SF",
-    null,
-    13.0
+    "Q1 15:00, 0-0 @ SF",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -179,25 +179,25 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Sun 1:25 pm @ SF",
-    null,
-    9.0
+    "Q1 15:00, 0-0 @ SF",
+    0.0,
+    null
    ],
    [
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q4 1:07, 32-27 vs TB",
+    "Final L 32-33 vs TB",
     9.0,
-    null
+    12.0
    ],
    [
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Sun 1:25 pm vs NYG",
-    null,
-    18.0
+    "Q1 15:00, 0-0 vs NYG",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -211,9 +211,9 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q4 0:47, 21-15 @ NYJ",
+    "Final W 24-22 @ NYJ",
     6.0,
-    null
+    8.0
    ],
    [
     "TE",
@@ -235,17 +235,17 @@
     "W/R/T",
     "Mark Andrews",
     "Bal - TE",
-    "Q4 1:07, 32-27 vs TB",
+    "Final L 32-33 vs TB",
     2.0,
-    null
+    7.0
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Sun 1:25 pm vs NYG",
-    null,
-    8.0
+    "Q1 15:00, 0-0 vs NYG",
+    0.0,
+    null
    ]
   ],
   "America's Team": [
@@ -325,9 +325,9 @@
     "W/R/T",
     "Mike Evans",
     "SF - WR",
-    "Sun 1:25 pm vs LAR",
-    null,
-    11.0
+    "Q1 15:00, 0-0 vs LAR",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -399,17 +399,17 @@
     "WR",
     "Emeka Egbuka",
     "TB - WR",
-    "Q4 1:07, 27-32 @ Bal",
-    4.0,
-    null
+    "Final W 33-32 @ Bal",
+    6.0,
+    9.0
    ],
    [
     "WR",
     "Konata Mumpfield",
     "LAR - WR",
-    "Sun 1:25 pm @ SF",
-    null,
-    8.0
+    "Q1 15:00, 0-0 @ SF",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -431,7 +431,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q1 8:45, 0-7 vs LAC",
+    "Q1 4:12, 0-7 vs LAC",
     0.0,
     null
    ],
@@ -449,9 +449,9 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Sun 1:25 pm vs LAR",
-    null,
-    18.0
+    "Q1 15:00, 0-0 vs LAR",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -529,17 +529,17 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Sun 1:25 pm vs LAR",
-    null,
-    7.0
+    "Q1 15:00, 0-0 vs LAR",
+    0.0,
+    null
    ],
    [
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q4 0:42, 21-15 @ NYJ",
+    "Final W 24-22 @ NYJ",
     1.0,
-    null
+    7.0
    ]
   ],
   "Fast1nE": [
@@ -547,17 +547,17 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Sun 1:25 pm @ Sea",
-    null,
-    10.0
+    "Q1 15:00, 0-0 @ Sea",
+    0.0,
+    null
    ],
    [
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q4 0:42, 21-15 @ NYJ",
-    13.0,
-    null
+    "Final W 24-22 @ NYJ",
+    14.0,
+    14.0
    ],
    [
     "RB",
@@ -571,7 +571,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q1 8:45, 0-7 vs LAC",
+    "Q1 4:12, 0-7 vs LAC",
     0.0,
     null
    ],
@@ -579,7 +579,7 @@
     "RB",
     "Keaton Mitchell",
     "LAC - RB",
-    "Q1 8:45, 7-0 @ LV",
+    "Q1 4:12, 7-0 @ LV",
     0.0,
     null
    ],
@@ -603,17 +603,17 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q4 0:42, 15-21 vs Den",
+    "Final L 22-24 vs Den",
     7.0,
-    null
+    11.0
    ],
    [
     "TE",
     "George Kittle",
     "SF - TE",
-    "Sun 1:25 pm vs LAR",
-    null,
-    10.0
+    "Q1 15:00, 0-0 vs LAR",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -717,9 +717,9 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Sun 1:25 pm @ Sea",
-    null,
-    10.0
+    "Q1 15:00, 0-0 @ Sea",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -733,9 +733,9 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q4 1:07, 27-32 @ Bal",
+    "Final W 33-32 @ Bal",
     15.0,
-    null
+    6.0
    ]
   ],
   "King Ding-A-Ling": [
@@ -759,9 +759,9 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q4 0:47, 21-15 @ NYJ",
+    "Final W 24-22 @ NYJ",
     10.0,
-    null
+    10.0
    ],
    [
     "RB",
@@ -775,7 +775,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q1 8:45, 7-0 @ LV",
+    "Q1 4:12, 7-0 @ LV",
     1.0,
     null
    ],
@@ -849,9 +849,9 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Sun 1:25 pm vs NYG",
-    null,
-    14.0
+    "Q1 15:00, 0-0 vs NYG",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -865,17 +865,17 @@
     "RB",
     "Bucky Irving",
     "TB - RB",
-    "Q4 1:07, 27-32 @ Bal",
+    "Final W 33-32 @ Bal",
     6.0,
-    null
+    15.0
    ],
    [
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Sun 1:25 pm @ SF",
-    null,
-    12.0
+    "Q1 15:00, 0-0 @ SF",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -955,17 +955,17 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Sun 1:25 pm vs NYG",
-    null,
-    11.0
+    "Q1 15:00, 0-0 vs NYG",
+    0.0,
+    null
    ],
    [
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q4 0:47, 15-21 vs Den",
+    "Final L 22-24 vs Den",
     4.0,
-    null
+    6.0
    ],
    [
     "RB",
@@ -1003,9 +1003,9 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Sun 1:25 pm @ Sea",
-    null,
-    10.0
+    "Q1 15:00, 0-0 @ Sea",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -1019,9 +1019,9 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Sun 1:25 pm @ Sea",
-    null,
-    6.0
+    "Q1 15:00, 0-0 @ Sea",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -1037,7 +1037,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q1 8:45, 7-0 @ LV",
+    "Q1 4:12, 7-0 @ LV",
     6.0,
     null
    ],
@@ -1053,9 +1053,9 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Sun 1:25 pm vs LAR",
-    null,
-    15.0
+    "Q1 15:00, 0-0 vs LAR",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -1069,25 +1069,25 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Sun 1:25 pm vs NYG",
-    null,
-    4.0
+    "Q1 15:00, 0-0 vs NYG",
+    0.0,
+    null
    ],
    [
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q4 0:47, 21-15 @ NYJ",
+    "Final W 24-22 @ NYJ",
     15.0,
-    null
+    8.0
    ],
    [
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q4 1:07, 32-27 vs TB",
+    "Final L 32-33 vs TB",
     17.0,
-    null
+    13.0
    ],
    [
     "WR",
@@ -1109,7 +1109,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q1 8:45, 7-0 @ LV",
+    "Q1 4:12, 7-0 @ LV",
     11.0,
     null
    ],
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-13T21:15:14+00:00"
+ "lineups_updated": "2026-12-13T21:25:13+00:00"
 }
