@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:20:17+00:00",
+ "updated": "2026-12-13T19:30:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,81 +7,81 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 48.0,
+   "week_pts": 50.0,
    "week_proj": 106.0,
-   "season_pts": 1504.0,
+   "season_pts": 1506.0,
    "week_rank": 1,
    "season_rank": 2
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 41.0,
-   "week_proj": 121.0,
-   "season_pts": 1489.0,
+   "week_pts": 48.0,
+   "week_proj": 127.0,
+   "season_pts": 1496.0,
    "week_rank": 2,
    "season_rank": 3
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 40.0,
-   "week_proj": 93.0,
-   "season_pts": 1348.0,
+   "week_pts": 47.0,
+   "week_proj": 98.0,
+   "season_pts": 1355.0,
    "week_rank": 3,
    "season_rank": 9
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 37.0,
-   "week_proj": 104.0,
-   "season_pts": 1625.0,
+   "week_pts": 40.0,
+   "week_proj": 102.0,
+   "season_pts": 1628.0,
    "week_rank": 4,
    "season_rank": 1
+  },
+  {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 37.0,
+   "week_proj": 107.0,
+   "season_pts": 1388.0,
+   "week_rank": 5,
+   "season_rank": 8
   },
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 36.0,
-   "week_proj": 99.0,
+   "week_proj": 94.0,
    "season_pts": 1435.0,
-   "week_rank": 5,
-   "season_rank": 4
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 31.0,
-   "week_proj": 102.0,
-   "season_pts": 1382.0,
    "week_rank": 6,
-   "season_rank": 8
+   "season_rank": 4
   },
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 29.0,
-   "week_proj": 84.0,
-   "season_pts": 1420.0,
+   "week_pts": 32.0,
+   "week_proj": 85.0,
+   "season_pts": 1423.0,
    "week_rank": 7,
    "season_rank": 5
   },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 23.0,
-   "week_proj": 93.0,
-   "season_pts": 1246.0,
+   "week_pts": 26.0,
+   "week_proj": 94.0,
+   "season_pts": 1249.0,
    "week_rank": 8,
    "season_rank": 10
   },
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 11.0,
-   "week_proj": 89.0,
-   "season_pts": 1409.0,
+   "week_pts": 12.0,
+   "week_proj": 91.0,
+   "season_pts": 1410.0,
    "week_rank": 9,
    "season_rank": 6
   },
@@ -89,7 +89,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 6.0,
-   "week_proj": 92.0,
+   "week_proj": 91.0,
    "season_pts": 1396.0,
    "week_rank": 10,
    "season_rank": 7
@@ -101,19 +101,19 @@
    "away": "FANTASY KING",
    "home_manager": "Seth Nobmann",
    "away_manager": "Chris King",
-   "home_pts": 31.0,
-   "away_pts": 11.0,
-   "home_proj": 102.0,
-   "away_proj": 89.0
+   "home_pts": 37.0,
+   "away_pts": 12.0,
+   "home_proj": 107.0,
+   "away_proj": 91.0
   },
   {
    "home": "Umbertos",
    "away": "FOTY*",
    "home_manager": "Rob Scerri",
    "away_manager": "Dave Abramson",
-   "home_pts": 37.0,
-   "away_pts": 48.0,
-   "home_proj": 104.0,
+   "home_pts": 40.0,
+   "away_pts": 50.0,
+   "home_proj": 102.0,
    "away_proj": 106.0
   },
   {
@@ -122,19 +122,19 @@
    "home_manager": "CJ Nelson",
    "away_manager": "Brandon Martinez",
    "home_pts": 6.0,
-   "away_pts": 23.0,
-   "home_proj": 92.0,
-   "away_proj": 93.0
+   "away_pts": 26.0,
+   "home_proj": 91.0,
+   "away_proj": 94.0
   },
   {
    "home": "Mooseknuckle's",
    "away": "Maverick",
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris Scerri",
-   "home_pts": 29.0,
-   "away_pts": 41.0,
-   "home_proj": 84.0,
-   "away_proj": 121.0
+   "home_pts": 32.0,
+   "away_pts": 48.0,
+   "home_proj": 85.0,
+   "away_proj": 127.0
   },
   {
    "home": "u got pzzzed",
@@ -142,9 +142,9 @@
    "home_manager": "Tony Oliverez",
    "away_manager": "Brandon Selvitella",
    "home_pts": 36.0,
-   "away_pts": 40.0,
-   "home_proj": 99.0,
-   "away_proj": 93.0
+   "away_pts": 47.0,
+   "home_proj": 94.0,
+   "away_proj": 98.0
   }
  ],
  "unmapped_teams": [],
