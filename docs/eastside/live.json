@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:15:12+00:00",
+ "updated": "2026-12-14T03:25:18+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -14,22 +14,22 @@
    "season_rank": 1
   },
   {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 150.0,
-   "week_proj": 171.0,
-   "season_pts": 1832.0,
-   "week_rank": 2,
-   "season_rank": 4
-  },
-  {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 148.0,
-   "week_proj": 165.0,
-   "season_pts": 1929.0,
-   "week_rank": 3,
+   "week_pts": 158.0,
+   "week_proj": 172.0,
+   "season_pts": 1939.0,
+   "week_rank": 2,
    "season_rank": 2
+  },
+  {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 152.0,
+   "week_proj": 171.0,
+   "season_pts": 1834.0,
+   "week_rank": 3,
+   "season_rank": 4
   },
   {
    "team": "Spider707",
@@ -43,9 +43,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 119.0,
-   "week_proj": 148.0,
-   "season_pts": 1732.0,
+   "week_pts": 120.0,
+   "week_proj": 144.0,
+   "season_pts": 1733.0,
    "week_rank": 5,
    "season_rank": 8
   },
@@ -53,7 +53,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 118.0,
-   "week_proj": 123.0,
+   "week_proj": 122.0,
    "season_pts": 1794.0,
    "week_rank": 6,
    "season_rank": 6
@@ -88,9 +88,9 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 83.0,
-   "week_proj": 97.0,
-   "season_pts": 1894.0,
+   "week_pts": 89.0,
+   "week_proj": 103.0,
+   "season_pts": 1900.0,
    "week_rank": 10,
    "season_rank": 3
   }
@@ -102,18 +102,18 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
    "home_pts": 102.0,
-   "away_pts": 148.0,
+   "away_pts": 158.0,
    "home_proj": 102.0,
-   "away_proj": 165.0
+   "away_proj": 172.0
   },
   {
    "home": "America's Team",
    "away": "Mcnastyfasty",
    "home_manager": "Frank Ciarabellini",
    "away_manager": "Billy",
-   "home_pts": 83.0,
+   "home_pts": 89.0,
    "away_pts": 163.0,
-   "home_proj": 97.0,
+   "home_proj": 103.0,
    "away_proj": 163.0
   },
   {
@@ -133,7 +133,7 @@
    "away_manager": "Eddy",
    "home_pts": 118.0,
    "away_pts": 92.0,
-   "home_proj": 123.0,
+   "home_proj": 122.0,
    "away_proj": 97.0
   },
   {
@@ -141,10 +141,10 @@
    "away": "Maverick",
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
-   "home_pts": 150.0,
-   "away_pts": 119.0,
+   "home_pts": 152.0,
+   "away_pts": 120.0,
    "home_proj": 171.0,
-   "away_proj": 148.0
+   "away_proj": 144.0
   }
  ],
  "unmapped_teams": [],
@@ -261,8 +261,8 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Half, 23-13 vs Buf",
-    17.0,
+    "Q3 10:23, 30-13 vs Buf",
+    23.0,
     null
    ],
    [
@@ -489,7 +489,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Half, 13-23 @ GB",
+    "Q3 10:23, 13-30 @ GB",
     5.0,
     null
    ],
@@ -725,8 +725,8 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Half, 23-13 vs Buf",
-    12.0,
+    "Q3 10:23, 30-13 vs Buf",
+    14.0,
     null
    ],
    [
@@ -751,7 +751,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Half, 13-23 @ GB",
+    "Q3 10:23, 13-30 @ GB",
     14.0,
     null
    ],
@@ -799,8 +799,8 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Half, 23-13 vs Buf",
-    2.0,
+    "Q3 10:23, 30-13 vs Buf",
+    12.0,
     null
    ],
    [
@@ -857,7 +857,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Half, 13-23 @ GB",
+    "Q3 10:23, 13-30 @ GB",
     10.0,
     null
    ],
@@ -905,7 +905,7 @@
     "TE",
     "Tucker Kraft",
     "GB - TE",
-    "Half, 23-13 vs Buf",
+    "Q3 10:23, 30-13 vs Buf",
     6.0,
     null
    ],
@@ -913,7 +913,7 @@
     "W/R/T",
     "Dalton Kincaid",
     "Buf - TE",
-    "Half, 13-23 @ GB",
+    "Q3 10:23, 13-30 @ GB",
     3.0,
     null
    ],
@@ -921,8 +921,8 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Half, 23-13 vs Buf",
-    11.0,
+    "Q3 10:23, 30-13 vs Buf",
+    12.0,
     null
    ],
    [
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T03:15:12+00:00"
+ "lineups_updated": "2026-12-14T03:25:18+00:00"
 }
