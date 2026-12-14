@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:35:08+00:00",
+ "updated": "2026-12-14T04:45:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,9 +7,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 179.0,
-   "week_proj": 179.0,
-   "season_pts": 1960.0,
+   "week_pts": 187.0,
+   "week_proj": 187.0,
+   "season_pts": 1968.0,
    "week_rank": 1,
    "season_rank": 2
   },
@@ -102,9 +102,9 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
    "home_pts": 102.0,
-   "away_pts": 179.0,
+   "away_pts": 187.0,
    "home_proj": 102.0,
-   "away_proj": 179.0
+   "away_proj": 187.0
   },
   {
    "home": "America's Team",
