@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:10:11+00:00",
+ "updated": "2026-12-14T04:20:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -17,7 +17,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 132.0,
-   "week_proj": 136.0,
+   "week_proj": 134.0,
    "season_pts": 1530.0,
    "week_rank": 2,
    "season_rank": 4
@@ -26,7 +26,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 119.0,
-   "week_proj": 124.0,
+   "week_proj": 125.0,
    "season_pts": 1470.0,
    "week_rank": 3,
    "season_rank": 8
@@ -34,11 +34,11 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 106.0,
-   "week_proj": 114.0,
-   "season_pts": 1496.0,
+   "week_pts": 114.0,
+   "week_proj": 120.0,
+   "season_pts": 1504.0,
    "week_rank": 4,
-   "season_rank": 6
+   "season_rank": 5
   },
   {
    "team": "Miwok Indians",
@@ -65,13 +65,13 @@
    "week_proj": 115.0,
    "season_pts": 1499.0,
    "week_rank": 7,
-   "season_rank": 5
+   "season_rank": 6
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 91.0,
-   "week_proj": 99.0,
+   "week_proj": 96.0,
    "season_pts": 1679.0,
    "week_rank": 8,
    "season_rank": 1
@@ -80,7 +80,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 88.0,
-   "week_proj": 104.0,
+   "week_proj": 102.0,
    "season_pts": 1311.0,
    "week_rank": 9,
    "season_rank": 10
@@ -103,8 +103,8 @@
    "away_manager": "Chris King",
    "home_pts": 119.0,
    "away_pts": 132.0,
-   "home_proj": 124.0,
-   "away_proj": 136.0
+   "home_proj": 125.0,
+   "away_proj": 134.0
   },
   {
    "home": "Umbertos",
@@ -113,7 +113,7 @@
    "away_manager": "Dave Abramson",
    "home_pts": 91.0,
    "away_pts": 103.0,
-   "home_proj": 99.0,
+   "home_proj": 96.0,
    "away_proj": 107.0
   },
   {
@@ -121,10 +121,10 @@
    "away": "Lincoln Hawk",
    "home_manager": "CJ Nelson",
    "away_manager": "Brandon Martinez",
-   "home_pts": 106.0,
+   "home_pts": 114.0,
    "away_pts": 88.0,
-   "home_proj": 114.0,
-   "away_proj": 104.0
+   "home_proj": 120.0,
+   "away_proj": 102.0
   },
   {
    "home": "Mooseknuckle's",
@@ -171,7 +171,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 8:37, 27-37 @ GB",
+    "Q4 5:25, 34-37 @ GB",
     21.0,
     null
    ],
@@ -333,7 +333,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 8:14, 37-27 vs Buf",
+    "Q4 5:25, 37-34 vs Buf",
     11.0,
     null
    ],
@@ -357,7 +357,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q4 8:14, 27-37 @ GB",
+    "Q4 5:25, 34-37 @ GB",
     0.0,
     null
    ]
@@ -367,7 +367,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 8:14, 37-27 vs Buf",
+    "Q4 5:25, 37-34 vs Buf",
     31.0,
     null
    ],
@@ -415,7 +415,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 8:14, 37-27 vs Buf",
+    "Q4 5:25, 37-34 vs Buf",
     10.0,
     null
    ],
@@ -447,7 +447,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 8:14, 27-37 @ GB",
+    "Q4 5:25, 34-37 @ GB",
     11.0,
     null
    ],
@@ -455,7 +455,7 @@
     "K",
     "Trey Smack",
     "GB - K",
-    "Q4 8:14, 37-27 vs Buf",
+    "Q4 5:25, 37-34 vs Buf",
     7.0,
     null
    ],
@@ -725,7 +725,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 8:06, 27-37 @ GB",
+    "Q4 5:25, 34-37 @ GB",
     11.0,
     null
    ],
@@ -1109,8 +1109,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 8:06, 27-37 @ GB",
-    22.0,
+    "Q4 5:25, 34-37 @ GB",
+    29.0,
     null
    ],
    [
@@ -1157,7 +1157,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q4 8:06, 37-27 vs Buf",
+    "Q4 5:25, 37-34 vs Buf",
     20.0,
     null
    ],
@@ -1197,8 +1197,8 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Q4 8:06, 27-37 @ GB",
-    3.0,
+    "Q4 5:25, 34-37 @ GB",
+    4.0,
     null
    ],
    [
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T04:10:11+00:00"
+ "lineups_updated": "2026-12-14T04:20:10+00:00"
 }
