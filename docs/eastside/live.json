@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:55:11+00:00",
+ "updated": "2026-12-14T03:05:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -17,7 +17,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 150.0,
-   "week_proj": 172.0,
+   "week_proj": 171.0,
    "season_pts": 1832.0,
    "week_rank": 2,
    "season_rank": 4
@@ -25,9 +25,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 141.0,
-   "week_proj": 159.0,
-   "season_pts": 1922.0,
+   "week_pts": 148.0,
+   "week_proj": 165.0,
+   "season_pts": 1929.0,
    "week_rank": 3,
    "season_rank": 2
   },
@@ -52,9 +52,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 116.0,
-   "week_proj": 122.0,
-   "season_pts": 1792.0,
+   "week_pts": 118.0,
+   "week_proj": 123.0,
+   "season_pts": 1794.0,
    "week_rank": 6,
    "season_rank": 6
   },
@@ -102,9 +102,9 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
    "home_pts": 102.0,
-   "away_pts": 141.0,
+   "away_pts": 148.0,
    "home_proj": 102.0,
-   "away_proj": 159.0
+   "away_proj": 165.0
   },
   {
    "home": "America's Team",
@@ -131,9 +131,9 @@
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 116.0,
+   "home_pts": 118.0,
    "away_pts": 92.0,
-   "home_proj": 122.0,
+   "home_proj": 123.0,
    "away_proj": 97.0
   },
   {
@@ -143,7 +143,7 @@
    "away_manager": "Chris Scerri",
    "home_pts": 150.0,
    "away_pts": 119.0,
-   "home_proj": 172.0,
+   "home_proj": 171.0,
    "away_proj": 148.0
   }
  ],
@@ -261,7 +261,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q2 0:57, 23-7 vs Buf",
+    "Half, 23-13 vs Buf",
     17.0,
     null
    ],
@@ -489,8 +489,8 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q2 0:57, 7-23 @ GB",
-    3.0,
+    "Half, 13-23 @ GB",
+    5.0,
     null
    ],
    [
@@ -725,7 +725,7 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Q2 0:53, 23-7 vs Buf",
+    "Half, 23-13 vs Buf",
     12.0,
     null
    ],
@@ -751,8 +751,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q2 0:53, 7-23 @ GB",
-    7.0,
+    "Half, 13-23 @ GB",
+    14.0,
     null
    ],
    [
@@ -799,7 +799,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q2 0:53, 23-7 vs Buf",
+    "Half, 23-13 vs Buf",
     2.0,
     null
    ],
@@ -857,7 +857,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q2 0:53, 7-23 @ GB",
+    "Half, 13-23 @ GB",
     10.0,
     null
    ],
@@ -905,7 +905,7 @@
     "TE",
     "Tucker Kraft",
     "GB - TE",
-    "Q2 0:53, 23-7 vs Buf",
+    "Half, 23-13 vs Buf",
     6.0,
     null
    ],
@@ -913,7 +913,7 @@
     "W/R/T",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q2 0:53, 7-23 @ GB",
+    "Half, 13-23 @ GB",
     3.0,
     null
    ],
@@ -921,7 +921,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q2 0:53, 23-7 vs Buf",
+    "Half, 23-13 vs Buf",
     11.0,
     null
    ],
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T02:55:11+00:00"
+ "lineups_updated": "2026-12-14T03:05:12+00:00"
 }
