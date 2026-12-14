@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:45:15+00:00",
+ "updated": "2026-12-14T02:55:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -14,22 +14,22 @@
    "season_rank": 1
   },
   {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 150.0,
+   "week_proj": 172.0,
+   "season_pts": 1832.0,
+   "week_rank": 2,
+   "season_rank": 4
+  },
+  {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 141.0,
-   "week_proj": 158.0,
+   "week_proj": 159.0,
    "season_pts": 1922.0,
-   "week_rank": 2,
-   "season_rank": 2
-  },
-  {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 140.0,
-   "week_proj": 161.0,
-   "season_pts": 1822.0,
    "week_rank": 3,
-   "season_rank": 5
+   "season_rank": 2
   },
   {
    "team": "Spider707",
@@ -44,7 +44,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 119.0,
-   "week_proj": 149.0,
+   "week_proj": 148.0,
    "season_pts": 1732.0,
    "week_rank": 5,
    "season_rank": 8
@@ -52,9 +52,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 114.0,
-   "week_proj": 120.0,
-   "season_pts": 1790.0,
+   "week_pts": 116.0,
+   "week_proj": 122.0,
+   "season_pts": 1792.0,
    "week_rank": 6,
    "season_rank": 6
   },
@@ -74,7 +74,7 @@
    "week_proj": 107.0,
    "season_pts": 1824.0,
    "week_rank": 8,
-   "season_rank": 4
+   "season_rank": 5
   },
   {
    "team": "Fast1nE",
@@ -88,9 +88,9 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 76.0,
-   "week_proj": 92.0,
-   "season_pts": 1887.0,
+   "week_pts": 83.0,
+   "week_proj": 97.0,
+   "season_pts": 1894.0,
    "week_rank": 10,
    "season_rank": 3
   }
@@ -104,16 +104,16 @@
    "home_pts": 102.0,
    "away_pts": 141.0,
    "home_proj": 102.0,
-   "away_proj": 158.0
+   "away_proj": 159.0
   },
   {
    "home": "America's Team",
    "away": "Mcnastyfasty",
    "home_manager": "Frank Ciarabellini",
    "away_manager": "Billy",
-   "home_pts": 76.0,
+   "home_pts": 83.0,
    "away_pts": 163.0,
-   "home_proj": 92.0,
+   "home_proj": 97.0,
    "away_proj": 163.0
   },
   {
@@ -131,9 +131,9 @@
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 114.0,
+   "home_pts": 116.0,
    "away_pts": 92.0,
-   "home_proj": 120.0,
+   "home_proj": 122.0,
    "away_proj": 97.0
   },
   {
@@ -141,10 +141,10 @@
    "away": "Maverick",
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
-   "home_pts": 140.0,
+   "home_pts": 150.0,
    "away_pts": 119.0,
-   "home_proj": 161.0,
-   "away_proj": 149.0
+   "home_proj": 172.0,
+   "away_proj": 148.0
   }
  ],
  "unmapped_teams": [],
@@ -261,8 +261,8 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q2 2:49, 23-7 vs Buf",
-    10.0,
+    "Q2 0:57, 23-7 vs Buf",
+    17.0,
     null
    ],
    [
@@ -489,8 +489,8 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q2 2:49, 7-23 @ GB",
-    1.0,
+    "Q2 0:57, 7-23 @ GB",
+    3.0,
     null
    ],
    [
@@ -725,7 +725,7 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Q2 2:49, 23-7 vs Buf",
+    "Q2 0:53, 23-7 vs Buf",
     12.0,
     null
    ],
@@ -751,7 +751,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q2 2:49, 7-23 @ GB",
+    "Q2 0:53, 7-23 @ GB",
     7.0,
     null
    ],
@@ -799,7 +799,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q2 2:49, 23-7 vs Buf",
+    "Q2 0:53, 23-7 vs Buf",
     2.0,
     null
    ],
@@ -857,7 +857,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q2 2:49, 7-23 @ GB",
+    "Q2 0:53, 7-23 @ GB",
     10.0,
     null
    ],
@@ -905,7 +905,7 @@
     "TE",
     "Tucker Kraft",
     "GB - TE",
-    "Q2 2:49, 23-7 vs Buf",
+    "Q2 0:53, 23-7 vs Buf",
     6.0,
     null
    ],
@@ -913,7 +913,7 @@
     "W/R/T",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q2 2:49, 7-23 @ GB",
+    "Q2 0:53, 7-23 @ GB",
     3.0,
     null
    ],
@@ -921,7 +921,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q2 2:49, 23-7 vs Buf",
+    "Q2 0:53, 23-7 vs Buf",
     11.0,
     null
    ],
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T02:45:15+00:00"
+ "lineups_updated": "2026-12-14T02:55:11+00:00"
 }
