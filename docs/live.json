@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:20:15+00:00",
+ "updated": "2026-12-14T00:30:17+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -44,7 +44,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 100.0,
-   "week_proj": 116.0,
+   "week_proj": 115.0,
    "season_pts": 1499.0,
    "week_rank": 5,
    "season_rank": 4
@@ -143,7 +143,7 @@
    "away_manager": "Brandon Selvitella",
    "home_pts": 100.0,
    "away_pts": 105.0,
-   "home_proj": 116.0,
+   "home_proj": 115.0,
    "away_proj": 105.0
   }
  ],
