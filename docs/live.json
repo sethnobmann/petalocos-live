@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:20:12+00:00",
+ "updated": "2026-12-14T03:30:18+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -14,12 +14,21 @@
    "season_rank": 2
   },
   {
+   "team": "FANTASY KING",
+   "manager": "Chris King",
+   "week_pts": 122.0,
+   "week_proj": 137.0,
+   "season_pts": 1520.0,
+   "week_rank": 2,
+   "season_rank": 4
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 118.0,
-   "week_proj": 125.0,
+   "week_proj": 124.0,
    "season_pts": 1469.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 8
   },
   {
@@ -28,17 +37,8 @@
    "week_pts": 105.0,
    "week_proj": 105.0,
    "season_pts": 1413.0,
-   "week_rank": 3,
-   "season_rank": 9
-  },
-  {
-   "team": "FANTASY KING",
-   "manager": "Chris King",
-   "week_pts": 104.0,
-   "week_proj": 122.0,
-   "season_pts": 1502.0,
    "week_rank": 4,
-   "season_rank": 4
+   "season_rank": 9
   },
   {
    "team": "FOTY*",
@@ -61,9 +61,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 86.0,
-   "week_proj": 103.0,
-   "season_pts": 1476.0,
+   "week_pts": 88.0,
+   "week_proj": 102.0,
+   "season_pts": 1478.0,
    "week_rank": 7,
    "season_rank": 6
   },
@@ -79,9 +79,9 @@
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 79.0,
+   "week_pts": 80.0,
    "week_proj": 96.0,
-   "season_pts": 1302.0,
+   "season_pts": 1303.0,
    "week_rank": 9,
    "season_rank": 10
   },
@@ -89,9 +89,9 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 79.0,
-   "week_proj": 88.0,
+   "week_proj": 87.0,
    "season_pts": 1667.0,
-   "week_rank": 9,
+   "week_rank": 10,
    "season_rank": 1
   }
  ],
@@ -102,9 +102,9 @@
    "home_manager": "Seth Nobmann",
    "away_manager": "Chris King",
    "home_pts": 118.0,
-   "away_pts": 104.0,
-   "home_proj": 125.0,
-   "away_proj": 122.0
+   "away_pts": 122.0,
+   "home_proj": 124.0,
+   "away_proj": 137.0
   },
   {
    "home": "Umbertos",
@@ -113,7 +113,7 @@
    "away_manager": "Dave Abramson",
    "home_pts": 79.0,
    "away_pts": 103.0,
-   "home_proj": 88.0,
+   "home_proj": 87.0,
    "away_proj": 107.0
   },
   {
@@ -121,9 +121,9 @@
    "away": "Lincoln Hawk",
    "home_manager": "CJ Nelson",
    "away_manager": "Brandon Martinez",
-   "home_pts": 86.0,
-   "away_pts": 79.0,
-   "home_proj": 103.0,
+   "home_pts": 88.0,
+   "away_pts": 80.0,
+   "home_proj": 102.0,
    "away_proj": 96.0
   },
   {
@@ -171,7 +171,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q3 13:15, 13-23 @ GB",
+    "Q3 7:53, 13-30 @ GB",
     9.0,
     null
    ],
@@ -333,7 +333,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q3 13:15, 23-13 vs Buf",
+    "Q3 7:53, 30-13 vs Buf",
     10.0,
     null
    ],
@@ -357,7 +357,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q3 13:15, 13-23 @ GB",
+    "Q3 7:53, 13-30 @ GB",
     0.0,
     null
    ]
@@ -367,8 +367,8 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q3 13:15, 23-13 vs Buf",
-    17.0,
+    "Q3 7:19, 30-13 vs Buf",
+    23.0,
     null
    ],
    [
@@ -415,8 +415,8 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q3 13:15, 23-13 vs Buf",
-    0.0,
+    "Q3 7:19, 30-13 vs Buf",
+    9.0,
     null
    ],
    [
@@ -447,16 +447,16 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q3 13:15, 13-23 @ GB",
-    9.0,
+    "Q3 7:19, 13-30 @ GB",
+    11.0,
     null
    ],
    [
     "K",
     "Trey Smack",
     "GB - K",
-    "Q3 13:15, 23-13 vs Buf",
-    5.0,
+    "Q3 7:19, 30-13 vs Buf",
+    6.0,
     null
    ],
    [
@@ -725,8 +725,8 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q3 12:28, 13-23 @ GB",
-    2.0,
+    "Q3 7:19, 13-30 @ GB",
+    3.0,
     null
    ],
    [
@@ -1109,8 +1109,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q3 12:28, 13-23 @ GB",
-    14.0,
+    "Q3 7:17, 13-30 @ GB",
+    15.0,
     null
    ],
    [
@@ -1157,8 +1157,8 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q3 12:28, 23-13 vs Buf",
-    10.0,
+    "Q3 7:17, 30-13 vs Buf",
+    11.0,
     null
    ],
    [
@@ -1197,7 +1197,7 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Q3 12:28, 13-23 @ GB",
+    "Q3 7:17, 13-30 @ GB",
     1.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T03:20:12+00:00"
+ "lineups_updated": "2026-12-14T03:30:18+00:00"
 }
