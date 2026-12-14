@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:55:09+00:00",
+ "updated": "2026-12-14T01:25:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -80,7 +80,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 89.0,
-   "week_proj": 136.0,
+   "week_proj": 135.0,
    "season_pts": 1702.0,
    "week_rank": 9,
    "season_rank": 9
@@ -144,7 +144,7 @@
    "home_pts": 138.0,
    "away_pts": 89.0,
    "home_proj": 166.0,
-   "away_proj": 136.0
+   "away_proj": 135.0
   }
  ],
  "unmapped_teams": [],
@@ -195,9 +195,9 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 2:00, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     44.0,
-    null
+    18.0
    ],
    [
     "WR",
@@ -243,9 +243,9 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 2:00, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     12.0,
-    null
+    8.0
    ]
   ],
   "America's Team": [
@@ -261,9 +261,9 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Sun 5:20 pm vs Buf",
-    null,
-    17.0
+    "Q1 14:37, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -489,9 +489,9 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Sun 5:20 pm @ GB",
-    null,
-    10.0
+    "Q1 14:55, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -547,9 +547,9 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q4 2:00, 10-38 @ Sea",
+    "Final L 10-38 @ Sea",
     10.0,
-    null
+    10.0
    ],
    [
     "QB",
@@ -717,17 +717,17 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q4 2:00, 10-38 @ Sea",
+    "Final L 10-38 @ Sea",
     10.0,
-    null
+    10.0
    ],
    [
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Sun 5:20 pm vs Buf",
-    null,
-    14.0
+    "Q1 14:55, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -751,9 +751,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Sun 5:20 pm @ GB",
-    null,
-    19.0
+    "Q1 14:55, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -799,9 +799,9 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Sun 5:20 pm vs Buf",
-    null,
-    14.0
+    "Q1 14:55, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -849,17 +849,17 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 2:00, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     34.0,
-    null
+    14.0
    ],
    [
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Sun 5:20 pm @ GB",
-    null,
-    11.0
+    "Q1 14:37, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -905,25 +905,25 @@
     "TE",
     "Tucker Kraft",
     "GB - TE",
-    "Sun 5:20 pm vs Buf",
-    null,
-    9.0
+    "Q1 14:37, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "W/R/T",
     "Dalton Kincaid",
     "Buf - TE",
-    "Sun 5:20 pm @ GB",
-    null,
-    7.0
+    "Q1 14:37, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Sun 5:20 pm vs Buf",
-    null,
-    12.0
+    "Q1 14:37, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -955,9 +955,9 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q4 2:00, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     14.0,
-    null
+    11.0
    ],
    [
     "RB",
@@ -1003,9 +1003,9 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q4 2:00, 10-38 @ Sea",
+    "Final L 10-38 @ Sea",
     18.0,
-    null
+    10.0
    ],
    [
     "W/R/T",
@@ -1019,9 +1019,9 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q4 2:00, 10-38 @ Sea",
+    "Final L 10-38 @ Sea",
     3.0,
-    null
+    6.0
    ],
    [
     "DEF",
@@ -1069,9 +1069,9 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q4 2:00, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     3.0,
-    null
+    4.0
    ],
    [
     "WR",
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T00:25:12+00:00"
+ "lineups_updated": "2026-12-14T01:25:11+00:00"
 }
