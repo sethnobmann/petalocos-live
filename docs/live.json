@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:30:15+00:00",
+ "updated": "2026-12-14T04:40:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -23,22 +23,22 @@
    "season_rank": 4
   },
   {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 124.0,
+   "week_proj": 124.0,
+   "season_pts": 1514.0,
+   "week_rank": 3,
+   "season_rank": 5
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 119.0,
    "week_proj": 123.0,
    "season_pts": 1470.0,
-   "week_rank": 3,
-   "season_rank": 8
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 115.0,
-   "week_proj": 116.0,
-   "season_pts": 1505.0,
    "week_rank": 4,
-   "season_rank": 5
+   "season_rank": 8
   },
   {
    "team": "Miwok Indians",
@@ -121,9 +121,9 @@
    "away": "Lincoln Hawk",
    "home_manager": "CJ Nelson",
    "away_manager": "Brandon Martinez",
-   "home_pts": 115.0,
+   "home_pts": 124.0,
    "away_pts": 89.0,
-   "home_proj": 116.0,
+   "home_proj": 124.0,
    "away_proj": 103.0
   },
   {
@@ -171,7 +171,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 1:54, 34-37 @ GB",
+    "Q4 0:14, 40-37 @ GB",
     21.0,
     null
    ],
@@ -333,7 +333,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 1:54, 37-34 vs Buf",
+    "Q4 0:14, 37-40 vs Buf",
     11.0,
     null
    ],
@@ -357,7 +357,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q4 1:54, 34-37 @ GB",
+    "Q4 0:14, 40-37 @ GB",
     0.0,
     null
    ]
@@ -367,7 +367,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 1:54, 37-34 vs Buf",
+    "Q4 0:14, 37-40 vs Buf",
     31.0,
     null
    ],
@@ -415,7 +415,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 1:54, 37-34 vs Buf",
+    "Q4 0:14, 37-40 vs Buf",
     10.0,
     null
    ],
@@ -447,7 +447,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 1:54, 34-37 @ GB",
+    "Q4 0:14, 40-37 @ GB",
     11.0,
     null
    ],
@@ -455,7 +455,7 @@
     "K",
     "Trey Smack",
     "GB - K",
-    "Q4 1:54, 37-34 vs Buf",
+    "Q4 0:14, 37-40 vs Buf",
     7.0,
     null
    ],
@@ -725,7 +725,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 1:54, 34-37 @ GB",
+    "Q4 0:14, 40-37 @ GB",
     12.0,
     null
    ],
@@ -1109,8 +1109,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 1:54, 34-37 @ GB",
-    30.0,
+    "Q4 0:09, 40-37 @ GB",
+    39.0,
     null
    ],
    [
@@ -1157,7 +1157,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q4 1:54, 37-34 vs Buf",
+    "Q4 0:09, 37-40 vs Buf",
     20.0,
     null
    ],
@@ -1197,7 +1197,7 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Q4 1:54, 34-37 @ GB",
+    "Q4 0:09, 40-37 @ GB",
     4.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T04:30:15+00:00"
+ "lineups_updated": "2026-12-14T04:40:09+00:00"
 }
