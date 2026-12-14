@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:50:29+00:00",
+ "updated": "2026-12-14T01:30:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -16,9 +16,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 108.0,
+   "week_pts": 118.0,
    "week_proj": 127.0,
-   "season_pts": 1459.0,
+   "season_pts": 1469.0,
    "week_rank": 2,
    "season_rank": 7
   },
@@ -89,7 +89,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 61.0,
-   "week_proj": 96.0,
+   "week_proj": 95.0,
    "season_pts": 1451.0,
    "week_rank": 10,
    "season_rank": 8
@@ -101,7 +101,7 @@
    "away": "FANTASY KING",
    "home_manager": "Seth Nobmann",
    "away_manager": "Chris King",
-   "home_pts": 108.0,
+   "home_pts": 118.0,
    "away_pts": 73.0,
    "home_proj": 127.0,
    "away_proj": 111.0
@@ -123,7 +123,7 @@
    "away_manager": "Brandon Martinez",
    "home_pts": 61.0,
    "away_pts": 77.0,
-   "home_proj": 96.0,
+   "home_proj": 95.0,
    "away_proj": 97.0
   },
   {
@@ -171,9 +171,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Sun 5:20 pm @ GB",
-    null,
-    10.0
+    "Q1 13:40, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -333,9 +333,9 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Sun 5:20 pm vs Buf",
-    null,
-    9.0
+    "Q1 13:40, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -357,9 +357,9 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Sun 5:20 pm @ GB",
-    null,
-    6.0
+    "Q1 13:40, 0-0 @ GB",
+    10.0,
+    null
    ]
   ],
   "FANTASY KING": [
@@ -367,9 +367,9 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Sun 5:20 pm vs Buf",
-    null,
-    17.0
+    "Q1 13:40, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -415,9 +415,9 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Sun 5:20 pm vs Buf",
-    null,
-    9.0
+    "Q1 13:40, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -447,17 +447,17 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Sun 5:20 pm @ GB",
-    null,
-    4.0
+    "Q1 13:40, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "K",
     "Trey Smack",
     "GB - K",
-    "Sun 5:20 pm vs Buf",
-    null,
-    8.0
+    "Q1 13:40, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -481,9 +481,9 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 4:01, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     34.0,
-    null
+    14.0
    ],
    [
     "RB",
@@ -643,9 +643,9 @@
     "TE",
     "AJ Barner",
     "Sea - TE",
-    "Q4 4:01, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     0.0,
-    null
+    3.0
    ],
    [
     "W/R/T",
@@ -725,9 +725,9 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Sun 5:20 pm @ GB",
-    null,
-    6.0
+    "Q1 12:59, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -749,9 +749,9 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q4 4:01, 10-38 @ Sea",
+    "Final L 10-38 @ Sea",
     11.0,
-    null
+    5.0
    ],
    [
     "W/R/T",
@@ -781,9 +781,9 @@
     "DEF",
     "Giants",
     "NYG - DEF",
-    "Q4 4:01, 10-38 @ Sea",
+    "Final L 10-38 @ Sea",
     2.0,
-    null
+    5.0
    ]
   ],
   "Maverick": [
@@ -839,9 +839,9 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 4:01, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     37.0,
-    null
+    13.0
    ],
    [
     "WR",
@@ -871,9 +871,9 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q4 4:01, 10-38 @ Sea",
+    "Final L 10-38 @ Sea",
     2.0,
-    null
+    5.0
    ],
    [
     "K",
@@ -955,7 +955,7 @@
     "LAC - WR",
     "Final W 41-18 @ LV",
     11.0,
-    6.0
+    7.0
    ],
    [
     "TE",
@@ -1097,7 +1097,7 @@
    ],
    [
     "DEF",
-    "Lions",
+    "Detroit",
     "Det - DEF",
     "Final W 31-24 vs Ten",
     4.0,
@@ -1109,9 +1109,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Sun 5:20 pm @ GB",
-    null,
-    19.0
+    "Q1 12:59, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -1141,9 +1141,9 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q4 4:01, 38-10 vs NYG",
+    "Final W 38-10 vs NYG",
     12.0,
-    null
+    9.0
    ],
    [
     "WR",
@@ -1157,9 +1157,9 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Sun 5:20 pm vs Buf",
-    null,
-    8.0
+    "Q1 12:59, 0-0 vs Buf",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -1197,9 +1197,9 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Sun 5:20 pm @ GB",
-    null,
-    8.0
+    "Q1 12:59, 0-0 @ GB",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T00:20:15+00:00"
+ "lineups_updated": "2026-12-14T01:30:11+00:00"
 }
