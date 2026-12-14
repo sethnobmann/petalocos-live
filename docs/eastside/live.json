@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:35:13+00:00",
+ "updated": "2026-12-14T01:45:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -14,6 +14,15 @@
    "season_rank": 1
   },
   {
+   "team": "King Ding-A-Ling",
+   "manager": "Jerre Hernandez",
+   "week_pts": 138.0,
+   "week_proj": 167.0,
+   "season_pts": 1919.0,
+   "week_rank": 2,
+   "season_rank": 2
+  },
+  {
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 138.0,
@@ -21,15 +30,6 @@
    "season_pts": 1820.0,
    "week_rank": 2,
    "season_rank": 5
-  },
-  {
-   "team": "King Ding-A-Ling",
-   "manager": "Jerre Hernandez",
-   "week_pts": 132.0,
-   "week_proj": 163.0,
-   "season_pts": 1913.0,
-   "week_rank": 3,
-   "season_rank": 2
   },
   {
    "team": "Spider707",
@@ -43,9 +43,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 113.0,
-   "week_proj": 123.0,
-   "season_pts": 1789.0,
+   "week_pts": 114.0,
+   "week_proj": 124.0,
+   "season_pts": 1790.0,
    "week_rank": 5,
    "season_rank": 6
   },
@@ -59,12 +59,21 @@
    "season_rank": 8
   },
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 101.0,
+   "week_proj": 144.0,
+   "season_pts": 1714.0,
+   "week_rank": 7,
+   "season_rank": 9
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 93.0,
    "week_proj": 107.0,
    "season_pts": 1824.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 4
   },
   {
@@ -73,23 +82,14 @@
    "week_pts": 92.0,
    "week_proj": 97.0,
    "season_pts": 1527.0,
-   "week_rank": 8,
-   "season_rank": 10
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 90.0,
-   "week_proj": 136.0,
-   "season_pts": 1703.0,
    "week_rank": 9,
-   "season_rank": 9
+   "season_rank": 10
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 66.0,
-   "week_proj": 89.0,
+   "week_proj": 88.0,
    "season_pts": 1877.0,
    "week_rank": 10,
    "season_rank": 3
@@ -102,9 +102,9 @@
    "home_manager": "Rob Scerri",
    "away_manager": "Jerre Hernandez",
    "home_pts": 102.0,
-   "away_pts": 132.0,
+   "away_pts": 138.0,
    "home_proj": 102.0,
-   "away_proj": 163.0
+   "away_proj": 167.0
   },
   {
    "home": "America's Team",
@@ -113,7 +113,7 @@
    "away_manager": "Billy",
    "home_pts": 66.0,
    "away_pts": 163.0,
-   "home_proj": 89.0,
+   "home_proj": 88.0,
    "away_proj": 163.0
   },
   {
@@ -131,9 +131,9 @@
    "away": "Fast1nE",
    "home_manager": "Danny",
    "away_manager": "Eddy",
-   "home_pts": 113.0,
+   "home_pts": 114.0,
    "away_pts": 92.0,
-   "home_proj": 123.0,
+   "home_proj": 124.0,
    "away_proj": 97.0
   },
   {
@@ -142,9 +142,9 @@
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
    "home_pts": 138.0,
-   "away_pts": 90.0,
+   "away_pts": 101.0,
    "home_proj": 164.0,
-   "away_proj": 136.0
+   "away_proj": 144.0
   }
  ],
  "unmapped_teams": [],
@@ -261,7 +261,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q1 12:41, 3-0 vs Buf",
+    "Q1 8:49, 3-7 vs Buf",
     0.0,
     null
    ],
@@ -489,8 +489,8 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q1 12:41, 0-3 @ GB",
-    0.0,
+    "Q1 8:49, 7-3 @ GB",
+    1.0,
     null
    ],
    [
@@ -725,7 +725,7 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Q1 12:18, 3-0 vs Buf",
+    "Q1 8:49, 3-7 vs Buf",
     0.0,
     null
    ],
@@ -751,8 +751,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q1 12:18, 0-3 @ GB",
-    0.0,
+    "Q1 8:49, 7-3 @ GB",
+    6.0,
     null
    ],
    [
@@ -799,7 +799,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q1 12:18, 3-0 vs Buf",
+    "Q1 8:49, 3-7 vs Buf",
     0.0,
     null
    ],
@@ -857,8 +857,8 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q1 12:18, 0-3 @ GB",
-    0.0,
+    "Q1 8:49, 7-3 @ GB",
+    9.0,
     null
    ],
    [
@@ -905,15 +905,15 @@
     "TE",
     "Tucker Kraft",
     "GB - TE",
-    "Q1 12:18, 3-0 vs Buf",
-    1.0,
+    "Q1 8:49, 3-7 vs Buf",
+    3.0,
     null
    ],
    [
     "W/R/T",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q1 12:18, 0-3 @ GB",
+    "Q1 8:49, 7-3 @ GB",
     0.0,
     null
    ],
@@ -921,8 +921,8 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q1 12:18, 3-0 vs Buf",
-    0.0,
+    "Q1 8:49, 3-7 vs Buf",
+    1.0,
     null
    ],
    [
@@ -1131,5 +1131,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T01:35:13+00:00"
+ "lineups_updated": "2026-12-14T01:45:12+00:00"
 }
