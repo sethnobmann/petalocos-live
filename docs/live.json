@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:10:10+00:00",
+ "updated": "2026-12-14T03:20:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -17,7 +17,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 118.0,
-   "week_proj": 124.0,
+   "week_proj": 125.0,
    "season_pts": 1469.0,
    "week_rank": 2,
    "season_rank": 8
@@ -35,7 +35,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 104.0,
-   "week_proj": 123.0,
+   "week_proj": 122.0,
    "season_pts": 1502.0,
    "week_rank": 4,
    "season_rank": 4
@@ -62,7 +62,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 86.0,
-   "week_proj": 104.0,
+   "week_proj": 103.0,
    "season_pts": 1476.0,
    "week_rank": 7,
    "season_rank": 6
@@ -89,7 +89,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 79.0,
-   "week_proj": 89.0,
+   "week_proj": 88.0,
    "season_pts": 1667.0,
    "week_rank": 9,
    "season_rank": 1
@@ -103,8 +103,8 @@
    "away_manager": "Chris King",
    "home_pts": 118.0,
    "away_pts": 104.0,
-   "home_proj": 124.0,
-   "away_proj": 123.0
+   "home_proj": 125.0,
+   "away_proj": 122.0
   },
   {
    "home": "Umbertos",
@@ -113,7 +113,7 @@
    "away_manager": "Dave Abramson",
    "home_pts": 79.0,
    "away_pts": 103.0,
-   "home_proj": 89.0,
+   "home_proj": 88.0,
    "away_proj": 107.0
   },
   {
@@ -123,7 +123,7 @@
    "away_manager": "Brandon Martinez",
    "home_pts": 86.0,
    "away_pts": 79.0,
-   "home_proj": 104.0,
+   "home_proj": 103.0,
    "away_proj": 96.0
   },
   {
@@ -171,7 +171,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Half, 13-23 @ GB",
+    "Q3 13:15, 13-23 @ GB",
     9.0,
     null
    ],
@@ -333,7 +333,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Half, 23-13 vs Buf",
+    "Q3 13:15, 23-13 vs Buf",
     10.0,
     null
    ],
@@ -357,7 +357,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Half, 13-23 @ GB",
+    "Q3 13:15, 13-23 @ GB",
     0.0,
     null
    ]
@@ -367,7 +367,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Half, 23-13 vs Buf",
+    "Q3 13:15, 23-13 vs Buf",
     17.0,
     null
    ],
@@ -415,7 +415,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Half, 23-13 vs Buf",
+    "Q3 13:15, 23-13 vs Buf",
     0.0,
     null
    ],
@@ -447,7 +447,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Half, 13-23 @ GB",
+    "Q3 13:15, 13-23 @ GB",
     9.0,
     null
    ],
@@ -455,7 +455,7 @@
     "K",
     "Trey Smack",
     "GB - K",
-    "Half, 23-13 vs Buf",
+    "Q3 13:15, 23-13 vs Buf",
     5.0,
     null
    ],
@@ -725,7 +725,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Half, 13-23 @ GB",
+    "Q3 12:28, 13-23 @ GB",
     2.0,
     null
    ],
@@ -1109,7 +1109,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Half, 13-23 @ GB",
+    "Q3 12:28, 13-23 @ GB",
     14.0,
     null
    ],
@@ -1157,7 +1157,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Half, 23-13 vs Buf",
+    "Q3 12:28, 23-13 vs Buf",
     10.0,
     null
    ],
@@ -1197,7 +1197,7 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Half, 13-23 @ GB",
+    "Q3 12:28, 13-23 @ GB",
     1.0,
     null
    ],
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T03:10:10+00:00"
+ "lineups_updated": "2026-12-14T03:20:12+00:00"
 }
