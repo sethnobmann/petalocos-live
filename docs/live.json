@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:40:12+00:00",
+ "updated": "2026-12-15T01:50:17+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,9 +7,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 149.0,
-   "week_proj": 159.0,
-   "season_pts": 1597.0,
+   "week_pts": 153.0,
+   "week_proj": 162.0,
+   "season_pts": 1601.0,
    "week_rank": 1,
    "season_rank": 2
   },
@@ -43,9 +43,9 @@
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 112.0,
-   "week_proj": 117.0,
-   "season_pts": 1511.0,
+   "week_pts": 107.0,
+   "week_proj": 110.0,
+   "season_pts": 1506.0,
    "week_rank": 5,
    "season_rank": 6
   },
@@ -80,7 +80,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 89.0,
-   "week_proj": 102.0,
+   "week_proj": 101.0,
    "season_pts": 1312.0,
    "week_rank": 9,
    "season_rank": 10
@@ -124,7 +124,7 @@
    "home_pts": 124.0,
    "away_pts": 89.0,
    "home_proj": 124.0,
-   "away_proj": 102.0
+   "away_proj": 101.0
   },
   {
    "home": "Mooseknuckle's",
@@ -132,18 +132,18 @@
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris Scerri",
    "home_pts": 81.0,
-   "away_pts": 149.0,
+   "away_pts": 153.0,
    "home_proj": 81.0,
-   "away_proj": 159.0
+   "away_proj": 162.0
   },
   {
    "home": "u got pzzzed",
    "away": "Miwok Indians",
    "home_manager": "Tony Oliverez",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 112.0,
+   "home_pts": 107.0,
    "away_pts": 105.0,
-   "home_proj": 117.0,
+   "home_proj": 110.0,
    "away_proj": 105.0
   }
  ],
@@ -195,7 +195,7 @@
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q1 7:05, 0-3 vs Pit",
+    "Q1 2:13, 3-3 vs Pit",
     0.0,
     null
    ],
@@ -317,7 +317,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q1 7:05, 3-0 @ Jax",
+    "Q1 2:13, 3-3 @ Jax",
     0.0,
     null
    ],
@@ -489,7 +489,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q1 7:05, 3-0 @ Jax",
+    "Q1 2:13, 3-3 @ Jax",
     0.0,
     null
    ],
@@ -537,7 +537,7 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Q1 7:05, 3-0 @ Jax",
+    "Q1 2:13, 3-3 @ Jax",
     0.0,
     null
    ],
@@ -569,8 +569,8 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q1 7:05, 3-0 @ Jax",
-    12.0,
+    "Q1 2:13, 3-3 @ Jax",
+    7.0,
     null
    ]
   ],
@@ -659,7 +659,7 @@
     "W/R/T",
     "Josh Cameron",
     "Jax - WR",
-    "Q1 7:05, 0-3 vs Pit",
+    "Q1 2:13, 3-3 vs Pit",
     0.0,
     null
    ],
@@ -685,7 +685,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q1 7:05, 0-3 vs Pit",
+    "Q1 2:13, 3-3 vs Pit",
     0.0,
     null
    ],
@@ -823,8 +823,8 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q1 7:00, 0-3 vs Pit",
-    0.0,
+    "Q1 2:13, 3-3 vs Pit",
+    1.0,
     null
    ],
    [
@@ -879,15 +879,15 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Q1 7:00, 0-3 vs Pit",
-    0.0,
+    "Q1 2:13, 3-3 vs Pit",
+    3.0,
     null
    ],
    [
     "DEF",
     "Jaguars",
     "Jax - DEF",
-    "Q1 7:00, 0-3 vs Pit",
+    "Q1 2:13, 3-3 vs Pit",
     6.0,
     null
    ]
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-15T01:40:12+00:00"
+ "lineups_updated": "2026-12-15T01:50:17+00:00"
 }
