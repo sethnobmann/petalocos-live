@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:15:11+00:00",
+ "updated": "2026-12-15T02:25:07+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -77,22 +77,22 @@
    "season_rank": 3
   },
   {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 96.0,
+   "week_proj": 101.0,
+   "season_pts": 1827.0,
+   "week_rank": 9,
+   "season_rank": 5
+  },
+  {
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 94.0,
    "week_proj": 91.0,
    "season_pts": 1529.0,
-   "week_rank": 9,
+   "week_rank": 10,
    "season_rank": 10
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 94.0,
-   "week_proj": 101.0,
-   "season_pts": 1825.0,
-   "week_rank": 9,
-   "season_rank": 5
   }
  ],
  "matchups": [
@@ -121,7 +121,7 @@
    "away": "Spider707",
    "home_manager": "Seth Nobmann",
    "away_manager": "Speedy",
-   "home_pts": 94.0,
+   "home_pts": 96.0,
    "away_pts": 142.0,
    "home_proj": 101.0,
    "away_proj": 145.0
@@ -285,7 +285,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q2 6:53, 9-6 vs Pit",
+    "Q2 5:49, 10-6 vs Pit",
     2.0,
     null
    ],
@@ -375,8 +375,8 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q2 6:53, 6-9 @ Jax",
-    1.0,
+    "Q2 5:49, 6-10 @ Jax",
+    3.0,
     null
    ],
    [
@@ -423,7 +423,7 @@
     "W/R/T",
     "Chris Rodriguez Jr.",
     "Jax - RB",
-    "Q2 6:53, 9-6 vs Pit",
+    "Q2 5:49, 10-6 vs Pit",
     0.0,
     null
    ],
@@ -635,7 +635,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q2 6:53, 6-10 @ Jax",
+    "Q2 5:49, 6-10 @ Jax",
     2.0,
     null
    ]
@@ -653,7 +653,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q2 6:53, 10-6 vs Pit",
+    "Q2 5:49, 10-6 vs Pit",
     1.0,
     null
    ],
@@ -897,7 +897,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q2 6:53, 6-10 @ Jax",
+    "Q2 5:49, 6-10 @ Jax",
     3.0,
     null
    ],
@@ -1117,19 +1117,19 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q2 6:53, 10-6 vs Pit",
-    4.0,
+    "Q2 5:49, 10-6 vs Pit",
+    6.0,
     null
    ],
    [
     "DEF",
     "Jaguars",
     "Jax - DEF",
-    "Q2 6:53, 10-6 vs Pit",
+    "Q2 5:49, 10-6 vs Pit",
     7.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-15T02:15:11+00:00"
+ "lineups_updated": "2026-12-15T02:25:07+00:00"
 }
