@@ -621,7 +621,7 @@ function toast(msg) {
 }
 /* refresh: if a newer app is on the server, reload into it; otherwise pull the latest scores right now.
    Either way say what happened, so a tap never looks like nothing. */
-const BUILD_ID = "20261215041514";
+const BUILD_ID = "20261215041711";
 async function hardRefresh(btn) {
   if (btn.classList.contains("spin")) return;
   btn.classList.add("spin");
@@ -1037,6 +1037,7 @@ function h2hBody() {
 }
 function renderH2H() {
   const L = D.live, weeks = Math.max(L.through, ...Object.keys(L.sched || {}).map(Number));
+  if (poOn()) return { tab: "h2h", band: band({ eyebrow: `2026 season · week ${poState().wk}`, title: "Head to head", sub: "Playoffs · weeks 15–17" }), body: h2hBody() };
   return { tab: "h2h", band: band({ eyebrow: `2026 season · week ${L.cur ? L.cur.week : L.through}`, title: "Head to head", sub: `${weeks}-week schedule` }), body: h2hBody() };
 }
 
@@ -1088,10 +1089,10 @@ function poBracket(P) {
   </div>`;
 }
 function poTile() {
-  const P = poState(), round = { 15: "Round 1", 16: "Semifinals", 17: "Final" }[P.wk];
+  const P = poState(), round = { 15: "Rd 1", 16: "Semis", 17: "Final" }[P.wk];
   const games = (P.wk === 15 ? P.r1 : P.wk === 16 ? P.r2 : [P.fin]).filter(g => g.a && g.b);
   const tag = P.champ ? "Final" : P.live ? '<b class="livetag">Live</b>' : "Up next";
-  let h = `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">${P.champ ? `Week 17 · Final` : `${round} · Week ${P.wk} · ${tag}`}</span></div>
+  let h = `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">${P.champ ? `Week 17 · Final` : `${round} · Wk ${P.wk} · ${tag}`}</span></div>
     <div class="pobox">${poBracket(P)}`;
   if (P.champ) {
     h += `<div class="posub">2026 H2H champion</div><p class="hnote" style="margin:4px 4px 2px"><b>${esc(P.champ.mgr)}</b> (${esc(P.champ.team)}) wins the H2H side pot.</p>`;
