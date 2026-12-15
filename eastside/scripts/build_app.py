@@ -154,7 +154,8 @@ except FileNotFoundError:
     live["cur"] = None
 # After a weekly roll live_week.json is a week behind: start the new week from the scraper's
 # docs/live.json (team totals only, no lineups); the app keeps pulling that file on its own.
-nweek = live["next"]["week"] if live["next"] else None
+# In the H2H playoffs (weeks 15-17) there's no schedule, but the scraper still tracks the live week.
+nweek = live["next"]["week"] if live["next"] else (through + 1 if through < 17 else None)
 if nweek and (not live["cur"] or live["cur"]["week"] != nweek):
     live["cur"] = None
     try:
@@ -167,6 +168,23 @@ if nweek and (not live["cur"] or live["cur"]["week"] != nweek):
             }
     except (FileNotFoundError, KeyError, ValueError):
         pass
+# ---- H2H playoffs: seeds frozen after the regular season (week 14), weekly points after that.
+# Top 6 by record, ties go to points through week 14. The app works out the bracket from these.
+REG = 14
+if through >= REG:
+    _wk = list(rd(f"{REPO}/data/weekly_scores_2026.csv"))
+    _reg = defaultdict(int)
+    _wpts = defaultdict(dict)
+    for _r in _wk:
+        _w = int(_r["Week"])
+        if _w <= REG:
+            _reg[_r["Team Name"]] += int(_r["Points"])
+        else:
+            _wpts[_r["Team Name"]][str(_w)] = int(_r["Points"])
+    _seeds = sorted(standings, key=lambda s: (-(s["w"] + s["t"] / 2), -_reg[s["team"]]))
+    live["po"] = {"reg": REG, "seeds": [s["team"] for s in _seeds], "wpts": dict(_wpts)}
+else:
+    live["po"] = None
 live["sched"] = {}
 for _r in rd(f"{REPO}/data/schedule_2026.csv"):
     if nxt and int(_r["Week"]) > int(nxt[0]["Week"]):

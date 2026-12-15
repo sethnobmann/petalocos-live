@@ -536,6 +536,18 @@ a.yrow:active, button.yrow:active { background: rgba(255, 255, 255, 0.035); }
   padding: 9px 15px; border-radius: 999px; background: var(--card); border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); font: 12px var(--mono); letter-spacing: 0.06em; color: var(--text); white-space: nowrap;
 }
+/* H2H playoffs tile (weeks 15-17): bracket + this week's playoff games in one box */
+.pohead { display: flex; align-items: baseline; gap: 10px; margin: 22px 2px 10px; white-space: nowrap; }
+.pot { font-weight: 800; font-size: 19px; letter-spacing: 0.03em; text-transform: uppercase; color: var(--text, #fff); }
+.pos { font: 11px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+.pobox { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 12px; }
+.pobox .bg { background: var(--card-2); }
+.posub { margin: 16px 4px 8px; padding-top: 14px; border-top: 1px solid var(--line); font: 11px var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); }
+.pobox .list { background: transparent; border: 0; box-shadow: none; margin: 0; }
+.pobox .list > * { background: rgba(0, 0, 0, 0.18); border-radius: 12px; margin-bottom: 8px; }
+.slot.ps { grid-template-columns: 18px minmax(0, 1fr) auto; }
+.slot i { font: 600 13px var(--mono); font-style: normal; color: var(--text, #fff); }
+.slot.lost { opacity: 0.45; }
 </style>
 
 </head>
@@ -643,7 +655,7 @@ function band({ back, eyebrow, title, sub, avatar }) {
 /* ---------- Home: 2026 season ---------- */
 function homeBody() {
   const L = D.live, wk = state.week;
-  let h = youCard() + `<div class="stepper">
+  let h = youCard() + (poOn() ? poTile() : "") + `<div class="stepper">
       <button data-act="prev" aria-label="Previous week" ${wk === 1 ? "disabled" : ""}>‹</button>
       <span>${wk ? `WEEK ${wk}` : "SEASON"}</span>
       <button data-act="next" aria-label="Next week" ${wk === null ? "disabled" : ""}>›</button>
@@ -749,7 +761,7 @@ function renderLineup(slug, from = "home") {
 /* live standings: Yahoo's official totals through last week + this week's live points, re-ranked */
 function liveTable() {
   const C = D.live.cur;
-  if (!C || !C.base || !D.live.next || C.week !== D.live.next.week) return null;
+  if (!C || !C.base || !C.teams || C.week !== D.live.through + 1) return null;
   const rows = D.live.standings.map(r => {
     const [base, off] = C.base[r.team] || [r.pts, r.place];
     const [wk, proj] = C.teams[r.team] || [0, 0];
@@ -779,7 +791,7 @@ function youCard() {
   return `<section class="you" aria-label="Your season">
     <div class="you-top"><div class="mid"><div class="eyebrow">${first} · your season</div><div class="name">${esc(r.team)}</div><div class="lede">${back}</div></div>
       <div class="badge ybadge${P === 1 ? " gold" : ""}"><b>${P}<sup>${ord(P).slice(String(P).length)}</sup></b>${lv ? "<i>live</i>" : ""}</div></div>
-    <div class="leds${lv ? "" : " two"}">${lv ? led(lv.wk, `Week ${L.cur.week}`) : ""}${led(pts, lv ? "Total" : "Points")}${led(`${recTxt(r)}`, lv ? `H2H ${ord(r.hp)}` : `H2H · ${ord(r.hp)}`, rec === "e" ? "" : rec)}</div>
+    <div class="leds${lv ? "" : " two"}">${lv ? led(lv.wk, `Week ${L.cur.week}`) : ""}${led(pts, lv ? "Total" : "Points")}${poOn() ? led(poSeed(r.team) <= 6 ? `#${poSeed(r.team)}` : "Out", "H2H seed", poSeed(r.team) <= 6 ? "w" : "l") : led(`${recTxt(r)}`, lv ? `H2H ${ord(r.hp)}` : `H2H · ${ord(r.hp)}`, rec === "e" ? "" : rec)}</div>
     <div class="yrows">${rows}</div>
   </section>`;
 }
@@ -996,6 +1008,12 @@ function seedRows(rows) {
   }).join("");
 }
 function h2hBody() {
+  if (poOn()) {
+    const t = state.h2hTab === "std" ? "std" : "po";
+    const c = (v, label) => `<button class="chip" data-act="htab" data-v="${v}" aria-pressed="${t === v}">${label}</button>`;
+    const seg = `<div class="seg" role="group" aria-label="Head to head">${c("po", "Playoffs")}${c("std", "Standings")}</div>`;
+    return seg + (t === "std" ? `<div class="h">Final regular-season standings</div>${seasonH2H()}` : poTile());
+  }
   const L = D.live, tab = state.h2hTab, wk = state.h2hWeek;
   const chip = (v, label) => `<button class="chip" data-act="htab" data-v="${v}" aria-pressed="${tab === v}">${label}</button>`;
   let h = `<div class="seg" role="group" aria-label="Head to head">${chip("std", "Standings")}${chip("live", "Live")}${chip("po", "Playoffs")}</div>`;
@@ -1020,6 +1038,73 @@ function h2hBody() {
 function renderH2H() {
   const L = D.live, weeks = Math.max(L.through, ...Object.keys(L.sched || {}).map(Number));
   return { tab: "h2h", band: band({ eyebrow: `2026 season · week ${L.cur ? L.cur.week : L.through}`, title: "Head to head", sub: `${weeks}-week schedule` }), body: h2hBody() };
+}
+
+
+/* ---------- H2H playoffs (weeks 15-17) ----------
+   Seeds are frozen after week 14 (top 6 by record, ties to points). Week 15: 3v6, 4v5, seeds 1-2 sit.
+   Week 16 re-seeds: #1 plays the lowest seed left. Week 17 is the final. A tied game goes to the higher seed. */
+const poOn = () => !!(D.live.po && D.live.through >= D.live.po.reg);
+function poState() {
+  const L = D.live, C = L.cur, PO = L.po, byTeam = {};
+  L.standings.forEach(s => { byTeam[s.team] = s; });
+  const seeds = PO.seeds.map((t, i) => ({ ...byTeam[t], seed: i + 1 })), S = n => seeds[n - 1];
+  const liveWk = C && C.teams && C.week > PO.reg && C.week === L.through + 1 ? C.week : null;
+  const score = (team, wk) => {
+    const f = PO.wpts[team] && PO.wpts[team][wk];
+    if (f !== undefined) return { pts: f, final: true };
+    if (liveWk === wk && C.teams[team]) return { pts: C.teams[team][0], proj: C.teams[team][1], final: false };
+    return null;
+  };
+  const game = (a, b, wk) => {
+    const g = { a, b, wk, sa: a && score(a.team, wk), sb: b && score(b.team, wk) };
+    if (a && b && g.sa && g.sb && g.sa.final && g.sb.final)
+      g.win = g.sa.pts > g.sb.pts ? a : g.sb.pts > g.sa.pts ? b : a.seed < b.seed ? a : b;
+    return g;
+  };
+  const bySeed = (x, y) => x.seed - y.seed;
+  const r1 = [game(S(3), S(6), 15), game(S(4), S(5), 15)];
+  let r2 = [game(S(1), null, 16), game(S(2), null, 16)];
+  if (r1.every(g => g.win)) { const w = r1.map(g => g.win).sort(bySeed); r2 = [game(S(1), w[1], 16), game(S(2), w[0], 16)]; }
+  let fin = game(null, null, 17);
+  if (r2.every(g => g.win)) { const w = r2.map(g => g.win).sort(bySeed); fin = game(w[0], w[1], 17); }
+  return { seeds, r1, r2, fin, wk: liveWk || Math.min(17, L.through + 1), live: !!liveWk, champ: fin.win || null };
+}
+const poSeed = team => (poOn() ? D.live.po.seeds.indexOf(team) + 1 : 0);
+function pslot(g, side, alt) {
+  const r = g[side], s = side === "a" ? g.sa : g.sb;
+  if (!r) return `<div class="slot tbd"><b></b><span><em>${alt}</em></span></div>`;
+  const cls = `slot${s ? " ps" : ""}${r.mgr === state.me ? " me" : ""}${g.win && g.win !== r ? " lost" : ""}`;
+  return `<div class="${cls}"><b${r.seed <= 2 ? ' class="gold"' : ""}>${r.seed}</b>
+    <span><strong>${esc(r.short)}</strong><small>${esc(r.team)}</small></span>${s ? `<i>${s.pts}</i>` : ""}</div>`;
+}
+function poBracket(P) {
+  const bg = (g, altA, altB, cls = "") => `<div class="bg${cls}">${pslot(g, "a", altA)}${pslot(g, "b", altB)}</div>`;
+  return `<div class="bracket">
+    <div class="rh">Wk 15</div><div class="rh">Wk 16 · Semis</div><div class="rh">Wk 17 · Final</div>
+    <div class="rnd r1">${bg(P.r1[0])}${bg(P.r1[1])}</div>
+    <div class="rnd r2">${bg(P.r2[0], "", "Low seed left")}${bg(P.r2[1], "", "Other winner")}</div>
+    <div class="rnd r3"><div class="bg fin"><div class="fin-h">${MEDAL}H2H champ${P.champ ? ` · ${esc(P.champ.short)}` : ""}</div>${pslot(P.fin, "a", "Semi winner")}${pslot(P.fin, "b", "Semi winner")}</div></div>
+  </div>`;
+}
+function poTile() {
+  const P = poState(), round = { 15: "Round 1", 16: "Semifinals", 17: "Final" }[P.wk];
+  const games = (P.wk === 15 ? P.r1 : P.wk === 16 ? P.r2 : [P.fin]).filter(g => g.a && g.b);
+  const tag = P.champ ? "Final" : P.live ? '<b class="livetag">Live</b>' : "Up next";
+  let h = `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">${P.champ ? `Week 17 · Final` : `${round} · Week ${P.wk} · ${tag}`}</span></div>
+    <div class="pobox">${poBracket(P)}`;
+  if (P.champ) {
+    h += `<div class="posub">2026 H2H champion</div><p class="hnote" style="margin:4px 4px 2px"><b>${esc(P.champ.mgr)}</b> (${esc(P.champ.team)}) wins the H2H side pot.</p>`;
+  } else if (games.length) {
+    h += `<div class="posub">${P.live ? "This week's games" : `Up next · Week ${P.wk}`}</div><div class="list">${games.map(g => mu(g.a.team, g.b.team, (team, right) => {
+      const isA = team === g.a.team, r = isA ? g.a : g.b, s = isA ? g.sa : g.sb, o = isA ? g.sb : g.sa;
+      if (!s) return muSide(team, right, "", `<div class="mu-score ${wlc(r.w, r.l)}">${recTxt(r)}</div><div class="mu-res">#${r.seed} seed</div>`, lineupHref(team));
+      const note = s.final ? "final" : o ? pct(winChance(s.pts, s.proj, o.pts, o.proj)) : `proj ${s.proj}`;
+      return muSide(team, right, o && s.pts > o.pts ? "win" : "", `<div class="mu-score">${s.pts}</div><div class="mu-res">#${r.seed} seed · ${note}</div>`, lineupHref(team));
+    })).join("")}</div>`;
+  }
+  if (P.wk === 15 && !P.champ) h += `<p class="hnote" style="margin:10px 4px 2px">Byes: #1 ${esc(P.seeds[0].short)} and #2 ${esc(P.seeds[1].short)}. They play the week 15 winners in week 16.</p>`;
+  return h + `</div>`;
 }
 
 /* ---------- Champions ---------- */
@@ -1349,6 +1434,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) pull
   let saved = null;
   try { saved = localStorage.getItem(ME_KEY); } catch (e) {}
   if (saved && players().includes(saved)) state.me = saved;
+  if (poOn()) state.h2hTab = "po";
   show();
   pullLive();
 })();
