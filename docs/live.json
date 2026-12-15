@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:10:10+00:00",
+ "updated": "2026-12-15T01:20:20+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,9 +7,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 143.0,
+   "week_pts": 153.0,
    "week_proj": 164.0,
-   "season_pts": 1591.0,
+   "season_pts": 1601.0,
    "week_rank": 1,
    "season_rank": 2
   },
@@ -41,12 +41,21 @@
    "season_rank": 8
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 110.0,
+   "week_proj": 115.0,
+   "season_pts": 1509.0,
+   "week_rank": 5,
+   "season_rank": 6
+  },
+  {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 105.0,
    "week_proj": 105.0,
    "season_pts": 1413.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 9
   },
   {
@@ -55,23 +64,14 @@
    "week_pts": 103.0,
    "week_proj": 107.0,
    "season_pts": 1559.0,
-   "week_rank": 6,
-   "season_rank": 3
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 100.0,
-   "week_proj": 115.0,
-   "season_pts": 1499.0,
    "week_rank": 7,
-   "season_rank": 6
+   "season_rank": 3
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 91.0,
-   "week_proj": 95.0,
+   "week_proj": 96.0,
    "season_pts": 1679.0,
    "week_rank": 8,
    "season_rank": 1
@@ -113,7 +113,7 @@
    "away_manager": "Dave Abramson",
    "home_pts": 91.0,
    "away_pts": 103.0,
-   "home_proj": 95.0,
+   "home_proj": 96.0,
    "away_proj": 107.0
   },
   {
@@ -132,7 +132,7 @@
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris Scerri",
    "home_pts": 81.0,
-   "away_pts": 143.0,
+   "away_pts": 153.0,
    "home_proj": 81.0,
    "away_proj": 164.0
   },
@@ -141,7 +141,7 @@
    "away": "Miwok Indians",
    "home_manager": "Tony Oliverez",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 100.0,
+   "home_pts": 110.0,
    "away_pts": 105.0,
    "home_proj": 115.0,
    "away_proj": 105.0
@@ -171,9 +171,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 0:14, 40-37 @ GB",
+    "Final W 40-37 @ GB",
     21.0,
-    null
+    10.0
    ],
    [
     "RB",
@@ -195,9 +195,9 @@
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Mon 5:15 pm vs Pit",
-    null,
-    4.0
+    "Q1 14:04, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -317,9 +317,9 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Mon 5:15 pm @ Jax",
-    null,
-    4.0
+    "Q1 14:04, 0-0 @ Jax",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -333,9 +333,9 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 0:14, 37-40 vs Buf",
+    "Final L 37-40 vs Buf",
     11.0,
-    null
+    9.0
    ],
    [
     "W/R/T",
@@ -357,9 +357,9 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q4 0:14, 40-37 @ GB",
+    "Final W 40-37 @ GB",
     0.0,
-    null
+    6.0
    ]
   ],
   "FANTASY KING": [
@@ -367,9 +367,9 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 0:14, 37-40 vs Buf",
+    "Final L 37-40 vs Buf",
     31.0,
-    null
+    17.0
    ],
    [
     "QB",
@@ -415,9 +415,9 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 0:14, 37-40 vs Buf",
+    "Final L 37-40 vs Buf",
     10.0,
-    null
+    9.0
    ],
    [
     "WR",
@@ -447,17 +447,17 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 0:14, 40-37 @ GB",
+    "Final W 40-37 @ GB",
     11.0,
-    null
+    4.0
    ],
    [
     "K",
     "Trey Smack",
     "GB - K",
-    "Q4 0:14, 37-40 vs Buf",
+    "Final L 37-40 vs Buf",
     7.0,
-    null
+    8.0
    ],
    [
     "DEF",
@@ -489,9 +489,9 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Mon 5:15 pm @ Jax",
-    null,
-    7.0
+    "Q1 14:04, 0-0 @ Jax",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -537,9 +537,9 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Mon 5:15 pm @ Jax",
-    null,
-    3.0
+    "Q1 14:04, 0-0 @ Jax",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -569,9 +569,9 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Mon 5:15 pm @ Jax",
-    null,
-    5.0
+    "Q1 14:04, 0-0 @ Jax",
+    10.0,
+    null
    ]
   ],
   "FOTY*": [
@@ -659,9 +659,9 @@
     "W/R/T",
     "Josh Cameron",
     "Jax - WR",
-    "Mon 5:15 pm vs Pit",
-    null,
-    4.0
+    "Q1 13:18, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "K",
@@ -685,9 +685,9 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Mon 5:15 pm vs Pit",
-    null,
-    14.0
+    "Q1 13:18, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -725,9 +725,9 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 0:14, 40-37 @ GB",
+    "Final W 40-37 @ GB",
     12.0,
-    null
+    6.0
    ],
    [
     "WR",
@@ -767,7 +767,7 @@
     "Det - RB",
     "Final W 31-24 vs Ten",
     1.0,
-    9.0
+    10.0
    ],
    [
     "K",
@@ -823,9 +823,9 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Mon 5:15 pm vs Pit",
-    null,
-    5.0
+    "Q1 13:18, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -879,17 +879,17 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Mon 5:15 pm vs Pit",
-    null,
-    9.0
+    "Q1 13:18, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "DEF",
     "Jaguars",
     "Jax - DEF",
-    "Mon 5:15 pm vs Pit",
-    null,
-    7.0
+    "Q1 13:18, 0-0 vs Pit",
+    10.0,
+    null
    ]
   ],
   "Miwok Indians": [
@@ -923,7 +923,7 @@
     "Was - RB",
     "Final W 22-19 vs Hou",
     8.0,
-    7.0
+    6.0
    ],
    [
     "RB",
@@ -1053,7 +1053,7 @@
     "Car - WR",
     "Final W 52-35 vs NO",
     11.0,
-    8.0
+    7.0
    ],
    [
     "WR",
@@ -1109,9 +1109,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 0:09, 40-37 @ GB",
+    "Final W 40-37 @ GB",
     39.0,
-    null
+    19.0
    ],
    [
     "QB",
@@ -1157,9 +1157,9 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q4 0:09, 37-40 vs Buf",
+    "Final L 37-40 vs Buf",
     20.0,
-    null
+    8.0
    ],
    [
     "WR",
@@ -1197,9 +1197,9 @@
     "K",
     "Tyler Bass",
     "Buf - K",
-    "Q4 0:09, 40-37 @ GB",
+    "Final W 40-37 @ GB",
     4.0,
-    null
+    8.0
    ],
    [
     "DEF",
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-14T04:40:09+00:00"
+ "lineups_updated": "2026-12-15T01:20:20+00:00"
 }
