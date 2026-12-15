@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:55:14+00:00",
+ "updated": "2026-12-15T01:25:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -32,12 +32,21 @@
    "season_rank": 4
   },
   {
+   "team": "Spider707",
+   "manager": "Speedy",
+   "week_pts": 142.0,
+   "week_proj": 148.0,
+   "season_pts": 1763.0,
+   "week_rank": 4,
+   "season_rank": 7
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 138.0,
    "week_proj": 146.0,
    "season_pts": 1751.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 8
   },
   {
@@ -46,17 +55,17 @@
    "week_pts": 132.0,
    "week_proj": 132.0,
    "season_pts": 1808.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 6
   },
   {
-   "team": "Spider707",
-   "manager": "Speedy",
-   "week_pts": 131.0,
-   "week_proj": 147.0,
-   "season_pts": 1752.0,
-   "week_rank": 6,
-   "season_rank": 7
+   "team": "Fast1nE",
+   "manager": "Eddy",
+   "week_pts": 102.0,
+   "week_proj": 98.0,
+   "season_pts": 1537.0,
+   "week_rank": 7,
+   "season_rank": 10
   },
   {
    "team": "bertobulge",
@@ -71,28 +80,19 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 97.0,
-   "week_proj": 103.0,
+   "week_proj": 105.0,
    "season_pts": 1908.0,
-   "week_rank": 8,
+   "week_rank": 9,
    "season_rank": 3
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 93.0,
-   "week_proj": 107.0,
+   "week_proj": 101.0,
    "season_pts": 1824.0,
-   "week_rank": 9,
-   "season_rank": 5
-  },
-  {
-   "team": "Fast1nE",
-   "manager": "Eddy",
-   "week_pts": 92.0,
-   "week_proj": 97.0,
-   "season_pts": 1527.0,
    "week_rank": 10,
-   "season_rank": 10
+   "season_rank": 5
   }
  ],
  "matchups": [
@@ -113,7 +113,7 @@
    "away_manager": "Billy",
    "home_pts": 97.0,
    "away_pts": 163.0,
-   "home_proj": 103.0,
+   "home_proj": 105.0,
    "away_proj": 163.0
   },
   {
@@ -122,9 +122,9 @@
    "home_manager": "Seth Nobmann",
    "away_manager": "Speedy",
    "home_pts": 93.0,
-   "away_pts": 131.0,
-   "home_proj": 107.0,
-   "away_proj": 147.0
+   "away_pts": 142.0,
+   "home_proj": 101.0,
+   "away_proj": 148.0
   },
   {
    "home": "El Jefe",
@@ -132,9 +132,9 @@
    "home_manager": "Danny",
    "away_manager": "Eddy",
    "home_pts": 132.0,
-   "away_pts": 92.0,
+   "away_pts": 102.0,
    "home_proj": 132.0,
-   "away_proj": 97.0
+   "away_proj": 98.0
   },
   {
    "home": "OneOmar",
@@ -261,9 +261,9 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 0:24, 37-34 vs Buf",
+    "Final L 37-40 vs Buf",
     31.0,
-    null
+    17.0
    ],
    [
     "RB",
@@ -285,9 +285,9 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Mon 5:15 pm vs Pit",
-    null,
-    6.0
+    "Q1 11:49, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -375,9 +375,9 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Mon 5:15 pm @ Jax",
-    null,
-    10.0
+    "Q1 11:49, 0-0 @ Jax",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -423,9 +423,9 @@
     "W/R/T",
     "Chris Rodriguez Jr.",
     "Jax - RB",
-    "Mon 5:15 pm vs Pit",
-    null,
-    4.0
+    "Q1 11:49, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -489,9 +489,9 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 0:24, 34-37 @ GB",
+    "Final W 40-37 @ GB",
     19.0,
-    null
+    10.0
    ],
    [
     "WR",
@@ -635,9 +635,9 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Mon 5:15 pm @ Jax",
-    null,
-    5.0
+    "Q1 11:26, 0-0 @ Jax",
+    10.0,
+    null
    ]
   ],
   "OneOmar": [
@@ -653,9 +653,9 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Mon 5:15 pm vs Pit",
-    null,
-    14.0
+    "Q1 11:26, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -695,7 +695,7 @@
     "Car - WR",
     "Final W 52-35 vs NO",
     16.0,
-    13.0
+    12.0
    ],
    [
     "WR",
@@ -725,9 +725,9 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Q4 0:24, 37-34 vs Buf",
+    "Final L 37-40 vs Buf",
     24.0,
-    null
+    14.0
    ],
    [
     "DEF",
@@ -751,9 +751,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 0:24, 34-37 @ GB",
-    31.0,
-    null
+    "Final W 40-37 @ GB",
+    39.0,
+    19.0
    ],
    [
     "RB",
@@ -799,9 +799,9 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 0:24, 37-34 vs Buf",
+    "Final L 37-40 vs Buf",
     16.0,
-    null
+    14.0
    ],
    [
     "TE",
@@ -857,9 +857,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 0:24, 34-37 @ GB",
+    "Final W 40-37 @ GB",
     24.0,
-    null
+    11.0
    ],
    [
     "RB",
@@ -897,33 +897,33 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Mon 5:15 pm @ Jax",
-    null,
-    8.0
+    "Q1 11:26, 0-0 @ Jax",
+    0.0,
+    null
    ],
    [
     "TE",
     "Tucker Kraft",
     "GB - TE",
-    "Q4 0:24, 37-34 vs Buf",
+    "Final L 37-40 vs Buf",
     6.0,
-    null
+    0.0
    ],
    [
     "W/R/T",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q4 0:24, 34-37 @ GB",
+    "Final W 40-37 @ GB",
     5.0,
-    null
+    7.0
    ],
    [
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 0:24, 37-34 vs Buf",
+    "Final L 37-40 vs Buf",
     14.0,
-    null
+    12.0
    ],
    [
     "DEF",
@@ -931,7 +931,7 @@
     "Hou - DEF",
     "Final L 19-22 @ Was",
     5.0,
-    7.0
+    6.0
    ]
   ],
   "Mcnastyfasty": [
@@ -973,7 +973,7 @@
     "Det - RB",
     "Final W 31-24 vs Ten",
     3.0,
-    12.0
+    13.0
    ],
    [
     "WR",
@@ -1013,7 +1013,7 @@
     "KC - WR",
     "Final L 20-30 @ Cin",
     2.0,
-    9.0
+    8.0
    ],
    [
     "W/R/T",
@@ -1117,19 +1117,19 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Mon 5:15 pm vs Pit",
-    null,
-    9.0
+    "Q1 11:26, 0-0 vs Pit",
+    0.0,
+    null
    ],
    [
     "DEF",
     "Jaguars",
     "Jax - DEF",
-    "Mon 5:15 pm vs Pit",
-    null,
-    7.0
+    "Q1 11:26, 0-0 vs Pit",
+    11.0,
+    null
    ]
   ]
  },
- "lineups_updated": "2026-12-14T04:35:08+00:00"
+ "lineups_updated": "2026-12-15T01:25:10+00:00"
 }
