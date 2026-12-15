@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:55:11+00:00",
+ "updated": "2026-12-15T02:05:18+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 14,
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 162.0,
-   "week_proj": 173.0,
+   "week_proj": 172.0,
    "season_pts": 1844.0,
    "week_rank": 3,
    "season_rank": 4
@@ -34,9 +34,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 138.0,
-   "week_proj": 144.0,
-   "season_pts": 1751.0,
+   "week_pts": 141.0,
+   "week_proj": 147.0,
+   "season_pts": 1754.0,
    "week_rank": 4,
    "season_rank": 8
   },
@@ -46,7 +46,7 @@
    "week_pts": 138.0,
    "week_proj": 143.0,
    "season_pts": 1759.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 7
   },
   {
@@ -71,7 +71,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 99.0,
-   "week_proj": 95.0,
+   "week_proj": 96.0,
    "season_pts": 1534.0,
    "week_rank": 8,
    "season_rank": 10
@@ -80,7 +80,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 98.0,
-   "week_proj": 105.0,
+   "week_proj": 104.0,
    "season_pts": 1909.0,
    "week_rank": 9,
    "season_rank": 3
@@ -88,9 +88,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 93.0,
-   "week_proj": 99.0,
-   "season_pts": 1824.0,
+   "week_pts": 94.0,
+   "week_proj": 102.0,
+   "season_pts": 1825.0,
    "week_rank": 10,
    "season_rank": 5
   }
@@ -113,7 +113,7 @@
    "away_manager": "Billy",
    "home_pts": 98.0,
    "away_pts": 163.0,
-   "home_proj": 105.0,
+   "home_proj": 104.0,
    "away_proj": 163.0
   },
   {
@@ -121,9 +121,9 @@
    "away": "Spider707",
    "home_manager": "Seth Nobmann",
    "away_manager": "Speedy",
-   "home_pts": 93.0,
+   "home_pts": 94.0,
    "away_pts": 138.0,
-   "home_proj": 99.0,
+   "home_proj": 102.0,
    "away_proj": 143.0
   },
   {
@@ -134,7 +134,7 @@
    "home_pts": 132.0,
    "away_pts": 99.0,
    "home_proj": 132.0,
-   "away_proj": 95.0
+   "away_proj": 96.0
   },
   {
    "home": "OneOmar",
@@ -142,9 +142,9 @@
    "home_manager": "Omar",
    "away_manager": "Chris Scerri",
    "home_pts": 162.0,
-   "away_pts": 138.0,
-   "home_proj": 173.0,
-   "away_proj": 144.0
+   "away_pts": 141.0,
+   "home_proj": 172.0,
+   "away_proj": 147.0
   }
  ],
  "unmapped_teams": [],
@@ -285,7 +285,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q1 1:06, 3-3 vs Pit",
+    "Q2 12:45, 3-3 vs Pit",
     1.0,
     null
    ],
@@ -375,8 +375,8 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q1 1:06, 3-3 @ Jax",
-    0.0,
+    "Q2 12:45, 3-3 @ Jax",
+    1.0,
     null
    ],
    [
@@ -423,7 +423,7 @@
     "W/R/T",
     "Chris Rodriguez Jr.",
     "Jax - RB",
-    "Q1 1:06, 3-3 vs Pit",
+    "Q2 12:45, 3-3 vs Pit",
     0.0,
     null
    ],
@@ -635,7 +635,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q1 1:06, 3-3 @ Jax",
+    "Q2 12:45, 3-3 @ Jax",
     7.0,
     null
    ]
@@ -653,7 +653,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q1 1:06, 3-3 vs Pit",
+    "Q2 12:04, 3-3 vs Pit",
     0.0,
     null
    ],
@@ -897,8 +897,8 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q1 1:06, 3-3 @ Jax",
-    0.0,
+    "Q2 12:04, 3-3 @ Jax",
+    3.0,
     null
    ],
    [
@@ -1117,7 +1117,7 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q1 1:06, 3-3 vs Pit",
+    "Q2 12:04, 3-3 vs Pit",
     1.0,
     null
    ],
@@ -1125,11 +1125,11 @@
     "DEF",
     "Jaguars",
     "Jax - DEF",
-    "Q1 1:06, 3-3 vs Pit",
-    6.0,
+    "Q2 12:04, 3-3 vs Pit",
+    7.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-15T01:55:11+00:00"
+ "lineups_updated": "2026-12-15T02:05:18+00:00"
 }
