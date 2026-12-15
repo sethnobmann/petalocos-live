@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:00:30+00:00",
+ "updated": "2026-12-15T04:10:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -7,9 +7,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 167.0,
-   "week_proj": 169.0,
-   "season_pts": 1615.0,
+   "week_pts": 168.0,
+   "week_proj": 168.0,
+   "season_pts": 1616.0,
    "week_rank": 1,
    "season_rank": 2
   },
@@ -80,7 +80,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 98.0,
-   "week_proj": 99.0,
+   "week_proj": 98.0,
    "season_pts": 1321.0,
    "week_rank": 9,
    "season_rank": 10
@@ -124,7 +124,7 @@
    "home_pts": 124.0,
    "away_pts": 98.0,
    "home_proj": 124.0,
-   "away_proj": 99.0
+   "away_proj": 98.0
   },
   {
    "home": "Mooseknuckle's",
@@ -132,9 +132,9 @@
    "home_manager": "Brian Lovrin",
    "away_manager": "Chris Scerri",
    "home_pts": 81.0,
-   "away_pts": 167.0,
+   "away_pts": 168.0,
    "home_proj": 81.0,
-   "away_proj": 169.0
+   "away_proj": 168.0
   },
   {
    "home": "u got pzzzed",
