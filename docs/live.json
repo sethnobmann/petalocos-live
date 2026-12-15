@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:50:17+00:00",
+ "updated": "2026-12-15T03:00:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 14,
@@ -41,22 +41,22 @@
    "season_rank": 7
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 106.0,
+   "week_proj": 109.0,
+   "season_pts": 1505.0,
+   "week_rank": 5,
+   "season_rank": 6
+  },
+  {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 105.0,
    "week_proj": 105.0,
    "season_pts": 1413.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 9
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 105.0,
-   "week_proj": 109.0,
-   "season_pts": 1504.0,
-   "week_rank": 5,
-   "season_rank": 6
   },
   {
    "team": "FOTY*",
@@ -141,7 +141,7 @@
    "away": "Miwok Indians",
    "home_manager": "Tony Oliverez",
    "away_manager": "Brandon Selvitella",
-   "home_pts": 105.0,
+   "home_pts": 106.0,
    "away_pts": 105.0,
    "home_proj": 109.0,
    "away_proj": 105.0
@@ -195,7 +195,7 @@
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Half, 17-6 vs Pit",
+    "Q3 14:16, 17-6 vs Pit",
     2.0,
     null
    ],
@@ -317,7 +317,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Half, 6-17 @ Jax",
+    "Q3 14:16, 6-17 @ Jax",
     2.0,
     null
    ],
@@ -489,8 +489,8 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Half, 6-17 @ Jax",
-    1.0,
+    "Q3 14:16, 6-17 @ Jax",
+    2.0,
     null
    ],
    [
@@ -537,7 +537,7 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Half, 6-17 @ Jax",
+    "Q3 14:16, 6-17 @ Jax",
     2.0,
     null
    ],
@@ -569,7 +569,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Half, 6-17 @ Jax",
+    "Q3 14:16, 6-17 @ Jax",
     2.0,
     null
    ]
@@ -659,7 +659,7 @@
     "W/R/T",
     "Josh Cameron",
     "Jax - WR",
-    "Half, 17-6 vs Pit",
+    "Q3 14:16, 17-6 vs Pit",
     1.0,
     null
    ],
@@ -685,7 +685,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Half, 17-6 vs Pit",
+    "Q3 14:16, 17-6 vs Pit",
     2.0,
     null
    ],
@@ -823,7 +823,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Half, 17-6 vs Pit",
+    "Q3 14:16, 17-6 vs Pit",
     10.0,
     null
    ],
@@ -879,7 +879,7 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Half, 17-6 vs Pit",
+    "Q3 14:16, 17-6 vs Pit",
     5.0,
     null
    ],
@@ -887,7 +887,7 @@
     "DEF",
     "Jaguars",
     "Jax - DEF",
-    "Half, 17-6 vs Pit",
+    "Q3 14:16, 17-6 vs Pit",
     8.0,
     null
    ]
@@ -1211,5 +1211,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-15T02:50:17+00:00"
+ "lineups_updated": "2026-12-15T03:00:11+00:00"
 }
