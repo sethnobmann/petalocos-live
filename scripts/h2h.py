@@ -209,7 +209,9 @@ def main():
         })
     out2 = os.path.join(D, "schedule_2026.csv")
     with open(out2, "w", newline="", encoding="utf-8-sig") as f:
-        w = csv.DictWriter(f, fieldnames=list(srows[0].keys()))
+        # after the last regular-season week there are no games left: still write the header
+        w = csv.DictWriter(f, fieldnames=list(srows[0].keys()) if srows else
+                           ["Week", "Week label", "Home", "Away", "Game", "Line", "Is next"])
         w.writeheader()
         w.writerows(srows)
     print("wrote", out2, len(srows), "games")
