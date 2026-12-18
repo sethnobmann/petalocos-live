@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:55:13+00:00",
+ "updated": "2026-12-18T02:05:19+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,46 +7,46 @@
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 22.0,
-   "week_proj": 133.0,
-   "season_pts": 1800.0,
+   "week_pts": 24.0,
+   "week_proj": 131.0,
+   "season_pts": 1802.0,
    "week_rank": 1,
    "season_rank": 7
   },
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 9.0,
-   "week_proj": 141.0,
-   "season_pts": 1817.0,
+   "week_pts": 18.0,
+   "week_proj": 153.0,
+   "season_pts": 1826.0,
    "week_rank": 2,
    "season_rank": 6
   },
   {
-   "team": "America's Team",
-   "manager": "Frank Ciarabellini",
-   "week_pts": 3.0,
-   "week_proj": 150.0,
-   "season_pts": 1922.0,
-   "week_rank": 3,
-   "season_rank": 3
-  },
-  {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 1.0,
-   "week_proj": 115.0,
-   "season_pts": 1532.0,
-   "week_rank": 4,
+   "week_pts": 11.0,
+   "week_proj": 123.0,
+   "season_pts": 1542.0,
+   "week_rank": 3,
    "season_rank": 10
+  },
+  {
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 5.0,
+   "week_proj": 151.0,
+   "season_pts": 1924.0,
+   "week_rank": 4,
+   "season_rank": 3
   },
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 1.0,
-   "week_proj": 147.0,
+   "week_proj": 146.0,
    "season_pts": 1969.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 2
   },
   {
@@ -62,7 +62,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 0.0,
-   "week_proj": 138.0,
+   "week_proj": 139.0,
    "season_pts": 2104.0,
    "week_rank": 6,
    "season_rank": 1
@@ -71,7 +71,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 0.0,
-   "week_proj": 136.0,
+   "week_proj": 137.0,
    "season_pts": 1853.0,
    "week_rank": 6,
    "season_rank": 4
@@ -258,8 +258,8 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q1 0:00, 14-7 @ LAC",
-    3.0,
+    "Q2 9:57, 21-7 @ LAC",
+    5.0,
     null
    ],
    [
@@ -398,8 +398,8 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q1 0:00, 14-7 @ LAC",
-    8.0,
+    "Q2 9:57, 21-7 @ LAC",
+    15.0,
     null
    ],
    [
@@ -408,7 +408,7 @@
     "Car - QB",
     "Sun 10:00 am vs Cin",
     null,
-    18.0
+    17.0
    ],
    [
     "RB",
@@ -478,8 +478,8 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q1 0:00, 14-7 @ LAC",
-    1.0,
+    "Q2 9:57, 21-7 @ LAC",
+    3.0,
     null
    ],
    [
@@ -560,8 +560,8 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q1 0:00, 14-7 @ LAC",
-    1.0,
+    "Q2 9:57, 21-7 @ LAC",
+    11.0,
     null
    ],
    [
@@ -636,7 +636,7 @@
     "Car - WR",
     "Sun 10:00 am vs Cin",
     null,
-    12.0
+    13.0
    ],
    [
     "WR",
@@ -764,7 +764,7 @@
     "W/R/T",
     "Omarion Hampton",
     "LAC - RB",
-    "Q1 0:00, 7-14 vs SF",
+    "Q2 9:57, 7-21 vs SF",
     1.0,
     null
    ],
@@ -898,7 +898,7 @@
     "NO - QB",
     "Sun 10:00 am @ TB",
     null,
-    13.0
+    14.0
    ],
    [
     "RB",
@@ -994,7 +994,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q1 0:00, 7-14 vs SF",
+    "Q2 9:57, 7-21 vs SF",
     7.0,
     null
    ],
@@ -1002,8 +1002,8 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q1 0:00, 14-7 @ LAC",
-    13.0,
+    "Q2 9:57, 21-7 @ LAC",
+    15.0,
     null
    ],
    [
@@ -1058,7 +1058,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q1 0:00, 7-14 vs SF",
+    "Q2 9:57, 7-21 vs SF",
     0.0,
     null
    ],
@@ -1068,17 +1068,17 @@
     "Jax - WR",
     "Sun 10:00 am @ Hou",
     null,
-    8.0
+    7.0
    ],
    [
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q1 0:00, 14-7 @ LAC",
+    "Q2 9:57, 21-7 @ LAC",
     2.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-18T01:55:13+00:00"
+ "lineups_updated": "2026-12-18T02:05:19+00:00"
 }
