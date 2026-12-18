@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:05:11+00:00",
+ "updated": "2026-12-18T04:15:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 42.0,
-   "week_proj": 127.0,
-   "season_pts": 1820.0,
+   "week_pts": 50.0,
+   "week_proj": 131.0,
+   "season_pts": 1828.0,
    "week_rank": 1,
    "season_rank": 7
   },
@@ -17,7 +17,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 30.0,
-   "week_proj": 148.0,
+   "week_proj": 140.0,
    "season_pts": 1838.0,
    "week_rank": 2,
    "season_rank": 5
@@ -26,7 +26,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 13.0,
-   "week_proj": 123.0,
+   "week_proj": 121.0,
    "season_pts": 1544.0,
    "week_rank": 3,
    "season_rank": 10
@@ -35,7 +35,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 10.0,
-   "week_proj": 149.0,
+   "week_proj": 148.0,
    "season_pts": 1929.0,
    "week_rank": 4,
    "season_rank": 3
@@ -44,7 +44,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 7.0,
-   "week_proj": 146.0,
+   "week_proj": 145.0,
    "season_pts": 1975.0,
    "week_rank": 5,
    "season_rank": 2
@@ -258,7 +258,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q4 4:53, 31-7 @ LAC",
+    "Q4 1:48, 31-13 @ LAC",
     10.0,
     null
    ],
@@ -398,7 +398,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q4 4:53, 31-7 @ LAC",
+    "Q4 1:48, 31-15 @ LAC",
     24.0,
     null
    ],
@@ -478,7 +478,7 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q4 4:53, 31-7 @ LAC",
+    "Q4 1:48, 31-15 @ LAC",
     6.0,
     null
    ],
@@ -560,7 +560,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q4 4:53, 31-7 @ LAC",
+    "Q4 1:48, 31-15 @ LAC",
     13.0,
     null
    ],
@@ -764,7 +764,7 @@
     "W/R/T",
     "Omarion Hampton",
     "LAC - RB",
-    "Q4 4:53, 7-31 vs SF",
+    "Q4 1:48, 15-31 vs SF",
     7.0,
     null
    ],
@@ -994,15 +994,15 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q4 4:53, 7-31 vs SF",
-    10.0,
+    "Q4 1:48, 15-31 vs SF",
+    19.0,
     null
    ],
    [
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q4 4:53, 31-7 @ LAC",
+    "Q4 1:48, 31-15 @ LAC",
     21.0,
     null
    ],
@@ -1058,8 +1058,8 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q4 4:53, 7-31 vs SF",
-    3.0,
+    "Q4 1:48, 15-31 vs SF",
+    4.0,
     null
    ],
    [
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q4 4:53, 31-7 @ LAC",
+    "Q4 1:48, 31-15 @ LAC",
     8.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-18T04:05:11+00:00"
+ "lineups_updated": "2026-12-18T04:15:10+00:00"
 }
