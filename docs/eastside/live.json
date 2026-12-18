@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:15:10+00:00",
+ "updated": "2026-12-18T04:25:18+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,11 +7,11 @@
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 50.0,
-   "week_proj": 131.0,
-   "season_pts": 1828.0,
+   "week_pts": 52.0,
+   "week_proj": 132.0,
+   "season_pts": 1830.0,
    "week_rank": 1,
-   "season_rank": 7
+   "season_rank": 6
   },
   {
    "team": "El Jefe",
@@ -258,9 +258,9 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q4 1:48, 31-13 @ LAC",
+    "Final W 31-21 @ LAC",
     10.0,
-    null
+    0.0
    ],
    [
     "TE",
@@ -398,9 +398,9 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q4 1:48, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     24.0,
-    null
+    20.0
    ],
    [
     "QB",
@@ -478,9 +478,9 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q4 1:48, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     6.0,
-    null
+    9.0
    ],
    [
     "DEF",
@@ -560,9 +560,9 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q4 1:48, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     13.0,
-    null
+    12.0
    ],
    [
     "W/R/T",
@@ -764,9 +764,9 @@
     "W/R/T",
     "Omarion Hampton",
     "LAC - RB",
-    "Q4 1:48, 15-31 vs SF",
+    "Final L 21-31 vs SF",
     7.0,
-    null
+    9.0
    ],
    [
     "W/R/T",
@@ -994,17 +994,17 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q4 1:48, 15-31 vs SF",
+    "Final L 21-31 vs SF",
     19.0,
-    null
+    14.0
    ],
    [
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q4 1:48, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     21.0,
-    null
+    18.0
    ],
    [
     "RB",
@@ -1058,9 +1058,9 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q4 1:48, 15-31 vs SF",
+    "Final L 21-31 vs SF",
     4.0,
-    null
+    12.0
    ],
    [
     "W/R/T",
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q4 1:48, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     8.0,
-    null
+    8.0
    ]
   ]
  },
- "lineups_updated": "2026-12-18T04:15:10+00:00"
+ "lineups_updated": "2026-12-18T04:25:18+00:00"
 }
