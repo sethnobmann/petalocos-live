@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:40:10+00:00",
+ "updated": "2026-12-18T03:50:18+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 32.0,
-   "week_proj": 131.0,
+   "week_proj": 127.0,
    "season_pts": 1562.0,
    "week_rank": 1,
    "season_rank": 4
@@ -25,18 +25,18 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 11.0,
-   "week_proj": 120.0,
-   "season_pts": 1525.0,
+   "week_pts": 12.0,
+   "week_proj": 119.0,
+   "season_pts": 1526.0,
    "week_rank": 3,
    "season_rank": 5
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 9.0,
+   "week_pts": 10.0,
    "week_proj": 113.0,
-   "season_pts": 1625.0,
+   "season_pts": 1626.0,
    "week_rank": 4,
    "season_rank": 2
   },
@@ -44,7 +44,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 7.0,
-   "week_proj": 112.0,
+   "week_proj": 111.0,
    "season_pts": 1481.0,
    "week_rank": 5,
    "season_rank": 7
@@ -258,7 +258,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q3 0:00, 28-7 @ LAC",
+    "Q4 11:39, 28-7 @ LAC",
     7.0,
     null
    ],
@@ -266,7 +266,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q3 0:00, 28-7 @ LAC",
+    "Q4 11:39, 28-7 @ LAC",
     0.0,
     null
    ],
@@ -324,7 +324,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q3 0:00, 28-7 @ LAC",
+    "Q4 11:39, 28-7 @ LAC",
     23.0,
     null
    ],
@@ -396,7 +396,7 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Q3 0:00, 28-7 @ LAC",
+    "Q4 11:39, 28-7 @ LAC",
     9.0,
     null
    ],
@@ -544,7 +544,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q3 0:00, 28-7 @ LAC",
+    "Q4 11:39, 28-7 @ LAC",
     13.0,
     null
    ],
@@ -740,8 +740,8 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q3 0:00, 7-28 vs SF",
-    9.0,
+    "Q4 11:39, 7-28 vs SF",
+    10.0,
     null
    ],
    [
@@ -902,7 +902,7 @@
     "WR",
     "Ladd McConkey",
     "LAC - WR",
-    "Q3 0:00, 7-28 vs SF",
+    "Q4 11:39, 7-28 vs SF",
     1.0,
     null
    ],
@@ -918,7 +918,7 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q3 0:00, 28-7 @ LAC",
+    "Q4 11:39, 28-7 @ LAC",
     2.0,
     null
    ],
@@ -1074,8 +1074,8 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q3 0:00, 7-28 vs SF",
-    2.0,
+    "Q4 11:39, 7-28 vs SF",
+    3.0,
     null
    ],
    [
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q3 0:00, 28-7 @ LAC",
+    "Q4 11:39, 28-7 @ LAC",
     9.0,
     null
    ],
@@ -1152,7 +1152,7 @@
    ],
    [
     "DEF",
-    "Seattle",
+    "Seahawks",
     "Sea - DEF",
     "Sat 2:00 pm @ Phi",
     null,
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-18T03:40:10+00:00"
+ "lineups_updated": "2026-12-18T03:50:18+00:00"
 }
