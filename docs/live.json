@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:40:17+00:00",
+ "updated": "2026-12-18T02:50:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -258,7 +258,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q2 0:40, 21-7 @ LAC",
+    "Half, 21-7 @ LAC",
     2.0,
     null
    ],
@@ -266,7 +266,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q2 0:40, 21-7 @ LAC",
+    "Half, 21-7 @ LAC",
     0.0,
     null
    ],
@@ -324,7 +324,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q2 0:40, 21-7 @ LAC",
+    "Half, 21-7 @ LAC",
     16.0,
     null
    ],
@@ -396,7 +396,7 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Q2 0:40, 21-7 @ LAC",
+    "Half, 21-7 @ LAC",
     8.0,
     null
    ],
@@ -544,7 +544,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q2 0:40, 21-7 @ LAC",
+    "Half, 21-7 @ LAC",
     13.0,
     null
    ],
@@ -740,7 +740,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q2 0:34, 7-21 vs SF",
+    "Half, 7-21 vs SF",
     8.0,
     null
    ],
@@ -902,7 +902,7 @@
     "WR",
     "Ladd McConkey",
     "LAC - WR",
-    "Q2 0:34, 7-21 vs SF",
+    "Half, 7-21 vs SF",
     0.0,
     null
    ],
@@ -918,7 +918,7 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q2 0:34, 21-7 @ LAC",
+    "Half, 21-7 @ LAC",
     1.0,
     null
    ],
@@ -1074,7 +1074,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q2 0:34, 7-21 vs SF",
+    "Half, 7-21 vs SF",
     2.0,
     null
    ],
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q2 0:34, 21-7 @ LAC",
+    "Half, 21-7 @ LAC",
     9.0,
     null
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-18T02:40:17+00:00"
+ "lineups_updated": "2026-12-18T02:50:09+00:00"
 }
