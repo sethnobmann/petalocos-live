@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:30:19+00:00",
+ "updated": "2026-12-18T01:40:29+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 10.0,
-   "week_proj": 122.0,
+   "week_proj": 120.0,
    "season_pts": 1571.0,
    "week_rank": 1,
    "season_rank": 3
@@ -17,18 +17,27 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 7.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1537.0,
    "week_rank": 2,
    "season_rank": 4
   },
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 7.0,
+   "week_proj": 120.0,
+   "season_pts": 1623.0,
+   "week_rank": 2,
+   "season_rank": 2
+  },
+  {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 1.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1515.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 5
   },
   {
@@ -37,25 +46,16 @@
    "week_pts": 0.0,
    "week_proj": 101.0,
    "season_pts": 1321.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 10
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 0.0,
-   "week_proj": 114.0,
-   "season_pts": 1616.0,
-   "week_rank": 4,
-   "season_rank": 2
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 0.0,
-   "week_proj": 99.0,
+   "week_proj": 97.0,
    "season_pts": 1413.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 9
   },
   {
@@ -64,7 +64,7 @@
    "week_pts": 0.0,
    "week_proj": 111.0,
    "season_pts": 1472.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 8
   },
   {
@@ -73,16 +73,16 @@
    "week_pts": 0.0,
    "week_proj": 120.0,
    "season_pts": 1691.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 1
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 0.0,
-   "week_proj": 113.0,
+   "week_proj": 110.0,
    "season_pts": 1474.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 7
   },
   {
@@ -91,7 +91,7 @@
    "week_pts": 0.0,
    "week_proj": 103.0,
    "season_pts": 1508.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 6
   }
  ],
@@ -258,7 +258,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q1 10:36, 7-0 @ LAC",
+    "Q1 5:09, 7-7 @ LAC",
     0.0,
     null
    ],
@@ -266,7 +266,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q1 10:36, 7-0 @ LAC",
+    "Q1 5:09, 7-7 @ LAC",
     0.0,
     null
    ],
@@ -324,7 +324,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q1 10:36, 7-0 @ LAC",
+    "Q1 5:09, 7-7 @ LAC",
     7.0,
     null
    ],
@@ -396,7 +396,7 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Q1 10:36, 7-0 @ LAC",
+    "Q1 5:09, 7-7 @ LAC",
     0.0,
     null
    ],
@@ -544,7 +544,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q1 10:36, 7-0 @ LAC",
+    "Q1 5:09, 7-7 @ LAC",
     10.0,
     null
    ],
@@ -740,8 +740,8 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q1 10:36, 0-7 vs SF",
-    0.0,
+    "Q1 5:09, 7-7 vs SF",
+    7.0,
     null
    ],
    [
@@ -902,7 +902,7 @@
     "WR",
     "Ladd McConkey",
     "LAC - WR",
-    "Q1 10:36, 0-7 vs SF",
+    "Q1 5:09, 7-7 vs SF",
     0.0,
     null
    ],
@@ -918,7 +918,7 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q1 10:36, 7-0 @ LAC",
+    "Q1 5:09, 7-7 @ LAC",
     0.0,
     null
    ],
@@ -1074,7 +1074,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q1 10:36, 0-7 vs SF",
+    "Q1 5:09, 7-7 vs SF",
     1.0,
     null
    ],
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q1 10:36, 7-0 @ LAC",
+    "Q1 5:09, 7-7 @ LAC",
     0.0,
     null
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-18T01:30:19+00:00"
+ "lineups_updated": "2026-12-18T01:40:29+00:00"
 }
