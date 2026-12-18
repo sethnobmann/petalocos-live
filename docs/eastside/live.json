@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:25:15+00:00",
+ "updated": "2026-12-18T03:35:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 37.0,
-   "week_proj": 130.0,
+   "week_proj": 131.0,
    "season_pts": 1815.0,
    "week_rank": 1,
    "season_rank": 7
@@ -16,9 +16,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 26.0,
-   "week_proj": 152.0,
-   "season_pts": 1834.0,
+   "week_pts": 28.0,
+   "week_proj": 151.0,
+   "season_pts": 1836.0,
    "week_rank": 2,
    "season_rank": 5
   },
@@ -35,7 +35,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 10.0,
-   "week_proj": 152.0,
+   "week_proj": 151.0,
    "season_pts": 1929.0,
    "week_rank": 4,
    "season_rank": 3
@@ -258,7 +258,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q3 5:38, 28-7 @ LAC",
+    "Q3 2:45, 28-7 @ LAC",
     10.0,
     null
    ],
@@ -398,7 +398,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q3 5:35, 28-7 @ LAC",
+    "Q3 2:12, 28-7 @ LAC",
     23.0,
     null
    ],
@@ -478,8 +478,8 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q3 5:35, 28-7 @ LAC",
-    3.0,
+    "Q3 2:12, 28-7 @ LAC",
+    5.0,
     null
    ],
    [
@@ -560,7 +560,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q3 5:35, 28-7 @ LAC",
+    "Q3 2:12, 28-7 @ LAC",
     11.0,
     null
    ],
@@ -764,7 +764,7 @@
     "W/R/T",
     "Omarion Hampton",
     "LAC - RB",
-    "Q3 5:35, 7-28 vs SF",
+    "Q3 2:12, 7-28 vs SF",
     3.0,
     null
    ],
@@ -994,7 +994,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q3 5:35, 7-28 vs SF",
+    "Q3 2:12, 7-28 vs SF",
     9.0,
     null
    ],
@@ -1002,7 +1002,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q3 5:35, 28-7 @ LAC",
+    "Q3 2:12, 28-7 @ LAC",
     19.0,
     null
    ],
@@ -1058,7 +1058,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q3 5:35, 7-28 vs SF",
+    "Q3 2:12, 7-28 vs SF",
     3.0,
     null
    ],
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q3 5:35, 28-7 @ LAC",
+    "Q3 2:12, 28-7 @ LAC",
     6.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-18T03:25:15+00:00"
+ "lineups_updated": "2026-12-18T03:35:10+00:00"
 }
