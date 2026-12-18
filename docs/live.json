@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:00:10+00:00",
+ "updated": "2026-12-18T03:10:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 24.0,
-   "week_proj": 129.0,
-   "season_pts": 1554.0,
+   "week_pts": 31.0,
+   "week_proj": 134.0,
+   "season_pts": 1561.0,
    "week_rank": 1,
    "season_rank": 4
   },
@@ -35,7 +35,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 8.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1624.0,
    "week_rank": 4,
    "season_rank": 2
@@ -43,18 +43,18 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 2.0,
-   "week_proj": 110.0,
-   "season_pts": 1476.0,
+   "week_pts": 7.0,
+   "week_proj": 114.0,
+   "season_pts": 1481.0,
    "week_rank": 5,
    "season_rank": 7
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 1.0,
+   "week_pts": 2.0,
    "week_proj": 95.0,
-   "season_pts": 1414.0,
+   "season_pts": 1415.0,
    "week_rank": 6,
    "season_rank": 9
   },
@@ -258,15 +258,15 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q3 14:51, 21-7 @ LAC",
-    2.0,
+    "Q3 10:03, 28-7 @ LAC",
+    7.0,
     null
    ],
    [
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q3 14:51, 21-7 @ LAC",
+    "Q3 10:03, 28-7 @ LAC",
     0.0,
     null
    ],
@@ -324,8 +324,8 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q3 14:51, 21-7 @ LAC",
-    16.0,
+    "Q3 10:28, 28-7 @ LAC",
+    23.0,
     null
    ],
    [
@@ -396,7 +396,7 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Q3 14:51, 21-7 @ LAC",
+    "Q3 10:28, 28-7 @ LAC",
     8.0,
     null
    ],
@@ -544,7 +544,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q3 14:51, 21-7 @ LAC",
+    "Q3 10:28, 28-7 @ LAC",
     13.0,
     null
    ],
@@ -740,7 +740,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q3 14:16, 7-21 vs SF",
+    "Q3 10:28, 7-28 vs SF",
     8.0,
     null
    ],
@@ -902,8 +902,8 @@
     "WR",
     "Ladd McConkey",
     "LAC - WR",
-    "Q3 14:16, 7-21 vs SF",
-    0.0,
+    "Q3 10:28, 7-28 vs SF",
+    1.0,
     null
    ],
    [
@@ -918,7 +918,7 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q3 14:16, 21-7 @ LAC",
+    "Q3 10:28, 28-7 @ LAC",
     1.0,
     null
    ],
@@ -1074,7 +1074,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q3 14:16, 7-21 vs SF",
+    "Q3 10:28, 7-28 vs SF",
     2.0,
     null
    ],
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q3 14:16, 21-7 @ LAC",
+    "Q3 10:28, 28-7 @ LAC",
     9.0,
     null
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-18T03:00:10+00:00"
+ "lineups_updated": "2026-12-18T03:10:11+00:00"
 }
