@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:45:17+00:00",
+ "updated": "2026-12-18T01:55:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,18 +7,18 @@
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 20.0,
-   "week_proj": 134.0,
-   "season_pts": 1798.0,
+   "week_pts": 22.0,
+   "week_proj": 133.0,
+   "season_pts": 1800.0,
    "week_rank": 1,
    "season_rank": 7
   },
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 8.0,
-   "week_proj": 142.0,
-   "season_pts": 1816.0,
+   "week_pts": 9.0,
+   "week_proj": 141.0,
+   "season_pts": 1817.0,
    "week_rank": 2,
    "season_rank": 6
   },
@@ -26,7 +26,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 3.0,
-   "week_proj": 151.0,
+   "week_proj": 150.0,
    "season_pts": 1922.0,
    "week_rank": 3,
    "season_rank": 3
@@ -258,7 +258,7 @@
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q1 3:34, 7-7 @ LAC",
+    "Q1 0:00, 14-7 @ LAC",
     3.0,
     null
    ],
@@ -398,7 +398,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q1 3:34, 7-7 @ LAC",
+    "Q1 0:00, 14-7 @ LAC",
     8.0,
     null
    ],
@@ -478,8 +478,8 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q1 3:34, 7-7 @ LAC",
-    0.0,
+    "Q1 0:00, 14-7 @ LAC",
+    1.0,
     null
    ],
    [
@@ -560,7 +560,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q1 3:34, 7-7 @ LAC",
+    "Q1 0:00, 14-7 @ LAC",
     1.0,
     null
    ],
@@ -764,7 +764,7 @@
     "W/R/T",
     "Omarion Hampton",
     "LAC - RB",
-    "Q1 3:34, 7-7 vs SF",
+    "Q1 0:00, 7-14 vs SF",
     1.0,
     null
    ],
@@ -994,7 +994,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q1 3:34, 7-7 vs SF",
+    "Q1 0:00, 7-14 vs SF",
     7.0,
     null
    ],
@@ -1002,8 +1002,8 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q1 3:34, 7-7 @ LAC",
-    11.0,
+    "Q1 0:00, 14-7 @ LAC",
+    13.0,
     null
    ],
    [
@@ -1058,7 +1058,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q1 3:34, 7-7 vs SF",
+    "Q1 0:00, 7-14 vs SF",
     0.0,
     null
    ],
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q1 3:34, 7-7 @ LAC",
+    "Q1 0:00, 14-7 @ LAC",
     2.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-18T01:45:17+00:00"
+ "lineups_updated": "2026-12-18T01:55:13+00:00"
 }
