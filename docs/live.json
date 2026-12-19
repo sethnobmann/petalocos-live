@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:20:11+00:00",
+ "updated": "2026-12-19T22:30:18+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -16,9 +16,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 21.0,
+   "week_pts": 22.0,
    "week_proj": 113.0,
-   "season_pts": 1535.0,
+   "season_pts": 1536.0,
    "week_rank": 2,
    "season_rank": 5
   },
@@ -26,7 +26,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 19.0,
-   "week_proj": 118.0,
+   "week_proj": 115.0,
    "season_pts": 1635.0,
    "week_rank": 3,
    "season_rank": 2
@@ -52,9 +52,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 3.0,
-   "week_proj": 94.0,
-   "season_pts": 1416.0,
+   "week_pts": 4.0,
+   "week_proj": 93.0,
+   "season_pts": 1417.0,
    "week_rank": 6,
    "season_rank": 9
   },
@@ -144,7 +144,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q1 4:00, 3-3 vs Sea",
+    "Q2 15:00, 3-3 vs Sea",
     0.0,
     null
    ],
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q1 4:00, 3-3 @ Phi",
+    "Q2 14:18, 3-3 @ Phi",
     0.0,
     null
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q1 4:00, 3-3 @ Phi",
+    "Q2 14:18, 3-3 @ Phi",
     0.0,
     null
    ],
@@ -878,8 +878,8 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Q1 4:00, 3-3 vs Sea",
-    0.0,
+    "Q2 14:18, 3-3 vs Sea",
+    1.0,
     null
    ],
    [
@@ -1090,7 +1090,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q1 4:00, 3-3 @ Phi",
+    "Q2 14:18, 3-3 @ Phi",
     0.0,
     null
    ],
@@ -1146,7 +1146,7 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q1 4:00, 3-3 @ Phi",
+    "Q2 14:18, 3-3 @ Phi",
     4.0,
     null
    ],
@@ -1154,11 +1154,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q1 4:00, 3-3 @ Phi",
-    5.0,
+    "Q2 14:18, 3-3 @ Phi",
+    6.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-19T22:20:11+00:00"
+ "lineups_updated": "2026-12-19T22:30:18+00:00"
 }
