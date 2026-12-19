@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:10:09+00:00",
+ "updated": "2026-12-19T23:20:20+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -16,9 +16,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 22.0,
-   "week_proj": 108.0,
-   "season_pts": 1536.0,
+   "week_pts": 23.0,
+   "week_proj": 109.0,
+   "season_pts": 1537.0,
    "week_rank": 2,
    "season_rank": 5
   },
@@ -144,7 +144,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q2 0:11, 10-6 vs Sea",
+    "Half, 10-6 vs Sea",
     0.0,
     null
    ],
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q2 0:15, 6-10 @ Phi",
+    "Half, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q2 0:15, 6-10 @ Phi",
+    "Half, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -878,7 +878,7 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Q2 0:11, 10-6 vs Sea",
+    "Half, 10-6 vs Sea",
     1.0,
     null
    ],
@@ -1090,7 +1090,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q2 0:11, 6-10 @ Phi",
+    "Half, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -1146,7 +1146,7 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q2 0:11, 6-10 @ Phi",
+    "Half, 6-10 @ Phi",
     7.0,
     null
    ],
@@ -1154,11 +1154,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q2 0:11, 6-10 @ Phi",
-    2.0,
+    "Half, 6-10 @ Phi",
+    3.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-19T23:10:09+00:00"
+ "lineups_updated": "2026-12-19T23:20:20+00:00"
 }
