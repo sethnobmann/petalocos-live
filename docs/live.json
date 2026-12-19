@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:10:10+00:00",
+ "updated": "2026-12-19T22:20:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -16,9 +16,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 22.0,
-   "week_proj": 116.0,
-   "season_pts": 1536.0,
+   "week_pts": 21.0,
+   "week_proj": 113.0,
+   "season_pts": 1535.0,
    "week_rank": 2,
    "season_rank": 5
   },
@@ -26,7 +26,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 19.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1635.0,
    "week_rank": 3,
    "season_rank": 2
@@ -89,7 +89,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 0.0,
-   "week_proj": 106.0,
+   "week_proj": 105.0,
    "season_pts": 1508.0,
    "week_rank": 7,
    "season_rank": 6
@@ -142,17 +142,9 @@
    ],
    [
     "WR",
-    "Jakobi Meyers",
-    "Jax - WR",
-    "Sun 10:00 am @ Hou",
-    null,
-    4.0
-   ],
-   [
-    "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q1 8:58, 0-0 vs Sea",
+    "Q1 4:00, 3-3 vs Sea",
     0.0,
     null
    ],
@@ -163,6 +155,14 @@
     "Sun 5:20 pm vs Det",
     null,
     4.0
+   ],
+   [
+    "WR",
+    "Adonai Mitchell",
+    "NYJ - WR",
+    "Sun 1:05 pm @ Ari",
+    null,
+    5.0
    ],
    [
     "TE",
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q1 8:58, 0-0 @ Phi",
+    "Q1 4:00, 3-3 @ Phi",
     0.0,
     null
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q1 8:58, 0-0 @ Phi",
+    "Q1 4:00, 3-3 @ Phi",
     0.0,
     null
    ],
@@ -878,7 +878,7 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Q1 8:58, 0-0 vs Sea",
+    "Q1 4:00, 3-3 vs Sea",
     0.0,
     null
    ],
@@ -1090,7 +1090,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q1 8:53, 0-0 @ Phi",
+    "Q1 4:00, 3-3 @ Phi",
     0.0,
     null
    ],
@@ -1146,19 +1146,19 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q1 8:53, 0-0 @ Phi",
-    0.0,
+    "Q1 4:00, 3-3 @ Phi",
+    4.0,
     null
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q1 8:53, 0-0 @ Phi",
-    10.0,
+    "Q1 4:00, 3-3 @ Phi",
+    5.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-19T22:10:10+00:00"
+ "lineups_updated": "2026-12-19T22:20:11+00:00"
 }
