@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:45:10+00:00",
+ "updated": "2026-12-19T22:55:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -16,18 +16,18 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 32.0,
-   "week_proj": 139.0,
-   "season_pts": 1840.0,
+   "week_pts": 33.0,
+   "week_proj": 140.0,
+   "season_pts": 1841.0,
    "week_rank": 2,
    "season_rank": 5
   },
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 16.0,
-   "week_proj": 122.0,
-   "season_pts": 1547.0,
+   "week_pts": 17.0,
+   "week_proj": 123.0,
+   "season_pts": 1548.0,
    "week_rank": 3,
    "season_rank": 10
   },
@@ -52,9 +52,9 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 4.0,
+   "week_pts": 5.0,
    "week_proj": 121.0,
-   "season_pts": 1727.0,
+   "season_pts": 1728.0,
    "week_rank": 6,
    "season_rank": 9
   },
@@ -62,7 +62,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 1.0,
-   "week_proj": 134.0,
+   "week_proj": 132.0,
    "season_pts": 1759.0,
    "week_rank": 7,
    "season_rank": 8
@@ -144,7 +144,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q2 6:41, 6-10 @ Phi",
+    "Q2 2:00, 6-10 @ Phi",
     3.0,
     null
    ],
@@ -192,8 +192,8 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q2 6:41, 6-10 @ Phi",
-    1.0,
+    "Q2 2:00, 6-10 @ Phi",
+    2.0,
     null
    ]
   ],
@@ -242,7 +242,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q2 6:41, 10-6 vs Sea",
+    "Q2 2:00, 10-6 vs Sea",
     1.0,
     null
    ],
@@ -478,8 +478,8 @@
     "W/R/T",
     "Saquon Barkley",
     "Phi - RB",
-    "Q2 6:41, 10-6 vs Sea",
-    2.0,
+    "Q2 2:00, 10-6 vs Sea",
+    3.0,
     null
    ],
    [
@@ -544,8 +544,8 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Q2 6:41, 10-6 vs Sea",
-    3.0,
+    "Q2 2:00, 10-6 vs Sea",
+    4.0,
     null
    ],
    [
@@ -798,7 +798,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q2 6:41, 6-10 @ Phi",
+    "Q2 2:00, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -904,7 +904,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q2 6:41, 6-10 @ Phi",
+    "Q2 2:00, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-19T22:45:10+00:00"
+ "lineups_updated": "2026-12-19T22:55:11+00:00"
 }
