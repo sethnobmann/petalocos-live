@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:15:10+00:00",
+ "updated": "2026-12-19T23:25:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -144,7 +144,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Half, 6-10 @ Phi",
+    "Q3 15:00, 6-10 @ Phi",
     3.0,
     null
    ],
@@ -192,7 +192,7 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Half, 6-10 @ Phi",
+    "Q3 15:00, 6-10 @ Phi",
     3.0,
     null
    ]
@@ -242,7 +242,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Half, 10-6 vs Sea",
+    "Q3 15:00, 10-6 vs Sea",
     1.0,
     null
    ],
@@ -478,7 +478,7 @@
     "W/R/T",
     "Saquon Barkley",
     "Phi - RB",
-    "Half, 10-6 vs Sea",
+    "Q3 15:00, 10-6 vs Sea",
     3.0,
     null
    ],
@@ -544,7 +544,7 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Half, 10-6 vs Sea",
+    "Q3 15:00, 10-6 vs Sea",
     4.0,
     null
    ],
@@ -798,7 +798,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Half, 6-10 @ Phi",
+    "Q3 15:00, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -904,7 +904,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Half, 6-10 @ Phi",
+    "Q3 15:00, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-19T23:15:10+00:00"
+ "lineups_updated": "2026-12-19T23:25:11+00:00"
 }
