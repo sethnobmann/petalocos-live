@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:50:29+00:00",
+ "updated": "2026-12-19T22:10:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -14,12 +14,21 @@
    "season_rank": 4
   },
   {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 22.0,
+   "week_proj": 116.0,
+   "season_pts": 1536.0,
+   "week_rank": 2,
+   "season_rank": 5
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 19.0,
    "week_proj": 119.0,
    "season_pts": 1635.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 2
   },
   {
@@ -28,23 +37,14 @@
    "week_pts": 16.0,
    "week_proj": 115.0,
    "season_pts": 1577.0,
-   "week_rank": 3,
-   "season_rank": 3
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 12.0,
-   "week_proj": 117.0,
-   "season_pts": 1526.0,
    "week_rank": 4,
-   "season_rank": 5
+   "season_rank": 3
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 7.0,
-   "week_proj": 109.0,
+   "week_proj": 110.0,
    "season_pts": 1481.0,
    "week_rank": 5,
    "season_rank": 7
@@ -53,7 +53,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 3.0,
-   "week_proj": 91.0,
+   "week_proj": 94.0,
    "season_pts": 1416.0,
    "week_rank": 6,
    "season_rank": 9
@@ -62,7 +62,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
-   "week_proj": 106.0,
+   "week_proj": 110.0,
    "season_pts": 1321.0,
    "week_rank": 7,
    "season_rank": 10
@@ -89,7 +89,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 0.0,
-   "week_proj": 103.0,
+   "week_proj": 106.0,
    "season_pts": 1508.0,
    "week_rank": 7,
    "season_rank": 6
@@ -122,7 +122,7 @@
     "Buf - RB",
     "Sat 5:20 pm vs Chi",
     null,
-    14.0
+    11.0
    ],
    [
     "RB",
@@ -130,7 +130,7 @@
     "LAR - RB",
     "Sun 1:25 pm vs Dal",
     null,
-    11.0
+    14.0
    ],
    [
     "RB",
@@ -152,9 +152,9 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Sat 2:00 pm vs Sea",
-    null,
-    6.0
+    "Q1 8:58, 0-0 vs Sea",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -212,7 +212,7 @@
     "LAR - QB",
     "Sun 1:25 pm vs Dal",
     null,
-    18.0
+    17.0
    ],
    [
     "QB",
@@ -236,7 +236,7 @@
     "Cin - RB",
     "Sun 10:00 am @ Car",
     null,
-    7.0
+    8.0
    ],
    [
     "RB",
@@ -252,23 +252,23 @@
     "Det - WR",
     "Sun 5:20 pm @ Min",
     null,
-    5.0
+    6.0
    ],
    [
     "WR",
     "Mike Evans",
     "SF - WR",
-    "Q4 1:29, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     7.0,
-    null
+    7.0
    ],
    [
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q4 1:29, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     0.0,
-    null
+    3.0
    ],
    [
     "TE",
@@ -324,9 +324,9 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q4 1:29, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     24.0,
-    null
+    20.0
    ],
    [
     "RB",
@@ -396,9 +396,9 @@
     "W/R/T",
     "Kaelon Black",
     "SF - RB",
-    "Q4 1:29, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     9.0,
-    null
+    3.0
    ],
    [
     "K",
@@ -424,15 +424,15 @@
     "Den - QB",
     "Sun 1:25 pm @ LV",
     null,
-    16.0
+    15.0
    ],
    [
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Sat 2:00 pm @ Phi",
-    null,
-    14.0
+    "Q1 8:58, 0-0 @ Phi",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -440,7 +440,7 @@
     "Pit - RB",
     "Sun 10:00 am vs Bal",
     null,
-    7.0
+    8.0
    ],
    [
     "RB",
@@ -456,7 +456,7 @@
     "TB - RB",
     "Sun 10:00 am vs NO",
     null,
-    9.0
+    10.0
    ],
    [
     "WR",
@@ -492,19 +492,19 @@
    ],
    [
     "W/R/T",
-    "Justice Hill",
-    "Bal - RB",
-    "Sun 10:00 am @ Pit",
-    null,
-    3.0
-   ],
-   [
-    "W/R/T",
     "RJ Harvey",
     "Den - RB",
     "Sun 1:25 pm @ LV",
     null,
     4.0
+   ],
+   [
+    "W/R/T",
+    "Raheim Sanders",
+    "Cle - RB",
+    "Sun 10:00 am @ NYG",
+    null,
+    5.0
    ],
    [
     "K",
@@ -520,7 +520,7 @@
     "Pit - DEF",
     "Sun 10:00 am vs Bal",
     null,
-    6.0
+    7.0
    ]
   ],
   "FOTY*": [
@@ -544,9 +544,9 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q4 1:29, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     16.0,
-    null
+    14.0
    ],
    [
     "RB",
@@ -644,7 +644,7 @@
     "Was - QB",
     "Sun 10:00 am vs Atl",
     null,
-    18.0
+    17.0
    ],
    [
     "RB",
@@ -708,15 +708,15 @@
     "Cle - RB",
     "Sun 10:00 am @ NYG",
     null,
-    4.0
+    5.0
    ],
    [
     "W/R/T",
-    "Tank Dell",
-    "Hou - WR",
-    "Sun 10:00 am vs Jax",
+    "Ollie Gordon II",
+    "Mia - RB",
+    "Sun 10:00 am @ GB",
     null,
-    3.0
+    6.0
    ],
    [
     "K",
@@ -728,11 +728,11 @@
    ],
    [
     "DEF",
-    "Giants",
-    "NYG - DEF",
-    "Sun 10:00 am vs Cle",
+    "Broncos",
+    "Den - DEF",
+    "Sun 1:25 pm @ LV",
     null,
-    7.0
+    8.0
    ]
   ],
   "Maverick": [
@@ -740,9 +740,9 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q4 1:29, 15-31 vs SF",
+    "Final L 21-31 vs SF",
     19.0,
-    null
+    15.0
    ],
    [
     "QB",
@@ -774,7 +774,7 @@
     "Jax - RB",
     "Sun 10:00 am @ Hou",
     null,
-    7.0
+    8.0
    ],
    [
     "WR",
@@ -788,9 +788,9 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Sat 2:00 pm @ Phi",
-    null,
-    13.0
+    "Q1 8:58, 0-0 @ Phi",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -802,11 +802,11 @@
    ],
    [
     "TE",
-    "T.J. Hockenson",
-    "Min - TE",
-    "Sun 5:20 pm vs Det",
+    "Dalton Kincaid",
+    "Buf - TE",
+    "Sat 5:20 pm vs Chi",
     null,
-    5.0
+    4.0
    ],
    [
     "W/R/T",
@@ -872,15 +872,15 @@
     "Was - RB",
     "Sun 10:00 am vs Atl",
     null,
-    7.0
+    9.0
    ],
    [
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Sat 2:00 pm vs Sea",
-    null,
-    5.0
+    "Q1 8:58, 0-0 vs Sea",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -902,9 +902,9 @@
     "WR",
     "Ladd McConkey",
     "LAC - WR",
-    "Q4 1:29, 15-31 vs SF",
+    "Final L 21-31 vs SF",
     1.0,
-    null
+    6.0
    ],
    [
     "TE",
@@ -918,9 +918,9 @@
     "W/R/T",
     "Deebo Samuel Sr.",
     "SF - WR",
-    "Q4 1:29, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     2.0,
-    null
+    6.0
    ],
    [
     "W/R/T",
@@ -954,7 +954,7 @@
     "NYJ - QB",
     "Sun 1:05 pm @ Ari",
     null,
-    16.0
+    15.0
    ],
    [
     "QB",
@@ -974,19 +974,19 @@
    ],
    [
     "RB",
-    "Samaje Perine",
-    "Cin - RB",
-    "Sun 10:00 am @ Car",
-    null,
-    5.0
-   ],
-   [
-    "RB",
     "Kenneth Walker III",
     "KC - RB",
     "Mon 5:15 pm vs NE",
     null,
     14.0
+   ],
+   [
+    "RB",
+    "Kyle Monangai",
+    "Chi - RB",
+    "Sat 5:20 pm @ Buf",
+    null,
+    5.0
    ],
    [
     "WR",
@@ -1002,7 +1002,7 @@
     "Car - WR",
     "Sun 10:00 am vs Cin",
     null,
-    8.0
+    7.0
    ],
    [
     "WR",
@@ -1014,11 +1014,11 @@
    ],
    [
     "TE",
-    "Chig Okonkwo",
-    "Was - TE",
-    "Sun 10:00 am vs Atl",
+    "Tommy Tremble",
+    "Car - TE",
+    "Sun 10:00 am vs Cin",
     null,
-    3.0
+    5.0
    ],
    [
     "W/R/T",
@@ -1030,9 +1030,9 @@
    ],
    [
     "W/R/T",
-    "Kyle Monangai",
-    "Chi - RB",
-    "Sat 5:20 pm @ Buf",
+    "Josh Downs",
+    "KC - WR",
+    "Mon 5:15 pm vs NE",
     null,
     5.0
    ],
@@ -1074,9 +1074,9 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q4 1:29, 15-31 vs SF",
+    "Final L 21-31 vs SF",
     3.0,
-    null
+    7.0
    ],
    [
     "RB",
@@ -1084,15 +1084,15 @@
     "NE - RB",
     "Mon 5:15 pm @ KC",
     null,
-    7.0
+    6.0
    ],
    [
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Sat 2:00 pm @ Phi",
-    null,
-    9.0
+    "Q1 8:53, 0-0 @ Phi",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -1122,9 +1122,9 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q4 1:29, 31-15 @ LAC",
+    "Final W 31-21 @ LAC",
     9.0,
-    null
+    7.0
    ],
    [
     "W/R/T",
@@ -1132,7 +1132,7 @@
     "TB - WR",
     "Sun 10:00 am vs NO",
     null,
-    5.0
+    6.0
    ],
    [
     "W/R/T",
@@ -1146,19 +1146,19 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Sat 2:00 pm @ Phi",
-    null,
-    9.0
+    "Q1 8:53, 0-0 @ Phi",
+    0.0,
+    null
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Sat 2:00 pm @ Phi",
-    null,
-    9.0
+    "Q1 8:53, 0-0 @ Phi",
+    10.0,
+    null
    ]
   ]
  },
- "lineups_updated": "2026-12-18T04:20:09+00:00"
+ "lineups_updated": "2026-12-19T22:10:10+00:00"
 }
