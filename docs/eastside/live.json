@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:25:11+00:00",
+ "updated": "2026-12-19T23:35:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 52.0,
-   "week_proj": 133.0,
+   "week_proj": 134.0,
    "season_pts": 1830.0,
    "week_rank": 1,
    "season_rank": 6
@@ -17,7 +17,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 33.0,
-   "week_proj": 140.0,
+   "week_proj": 139.0,
    "season_pts": 1841.0,
    "week_rank": 2,
    "season_rank": 5
@@ -35,7 +35,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 11.0,
-   "week_proj": 146.0,
+   "week_proj": 144.0,
    "season_pts": 1930.0,
    "week_rank": 4,
    "season_rank": 3
@@ -52,29 +52,29 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 6.0,
+   "week_pts": 7.0,
    "week_proj": 122.0,
-   "season_pts": 1729.0,
-   "week_rank": 6,
+   "season_pts": 1730.0,
+   "week_rank": 5,
    "season_rank": 9
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 1.0,
-   "week_proj": 132.0,
-   "season_pts": 1759.0,
-   "week_rank": 7,
-   "season_rank": 8
   },
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 1.0,
+   "week_pts": 3.0,
    "week_proj": 139.0,
-   "season_pts": 2105.0,
+   "season_pts": 2107.0,
    "week_rank": 7,
    "season_rank": 1
+  },
+  {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 2.0,
+   "week_proj": 131.0,
+   "season_pts": 1760.0,
+   "week_rank": 8,
+   "season_rank": 8
   },
   {
    "team": "OneOmar",
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 0.0,
-   "week_proj": 131.0,
+   "week_proj": 130.0,
    "season_pts": 1830.0,
    "week_rank": 9,
    "season_rank": 6
@@ -144,8 +144,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q3 15:00, 6-10 @ Phi",
-    3.0,
+    "Q3 9:12, 6-10 @ Phi",
+    4.0,
     null
    ],
    [
@@ -192,7 +192,7 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q3 15:00, 6-10 @ Phi",
+    "Q3 9:12, 6-10 @ Phi",
     3.0,
     null
    ]
@@ -242,7 +242,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q3 15:00, 10-6 vs Sea",
+    "Q3 9:12, 10-6 vs Sea",
     1.0,
     null
    ],
@@ -358,7 +358,7 @@
     "Dal - WR",
     "Sun 1:25 pm @ LAR",
     null,
-    12.0
+    11.0
    ],
    [
     "TE",
@@ -478,7 +478,7 @@
     "W/R/T",
     "Saquon Barkley",
     "Phi - RB",
-    "Q3 15:00, 10-6 vs Sea",
+    "Q3 9:12, 10-6 vs Sea",
     3.0,
     null
    ],
@@ -544,7 +544,7 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Q3 15:00, 10-6 vs Sea",
+    "Q3 9:02, 10-6 vs Sea",
     4.0,
     null
    ],
@@ -798,8 +798,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q3 15:00, 6-10 @ Phi",
-    1.0,
+    "Q3 9:02, 6-10 @ Phi",
+    2.0,
     null
    ],
    [
@@ -904,8 +904,8 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q3 15:00, 6-10 @ Phi",
-    1.0,
+    "Q3 9:02, 6-10 @ Phi",
+    3.0,
     null
    ],
    [
@@ -1020,7 +1020,7 @@
     "Ari - RB",
     "Sun 1:05 pm vs NYJ",
     null,
-    7.0
+    8.0
    ],
    [
     "WR",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-19T23:25:11+00:00"
+ "lineups_updated": "2026-12-19T23:35:10+00:00"
 }
