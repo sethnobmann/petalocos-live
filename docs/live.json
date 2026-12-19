@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:40:15+00:00",
+ "updated": "2026-12-19T22:50:15+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -14,22 +14,22 @@
    "season_rank": 4
   },
   {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 21.0,
+   "week_proj": 109.0,
+   "season_pts": 1535.0,
+   "week_rank": 2,
+   "season_rank": 5
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 20.0,
    "week_proj": 114.0,
    "season_pts": 1636.0,
-   "week_rank": 2,
-   "season_rank": 2
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 17.0,
-   "week_proj": 106.0,
-   "season_pts": 1531.0,
    "week_rank": 3,
-   "season_rank": 5
+   "season_rank": 2
   },
   {
    "team": "FOTY*",
@@ -52,11 +52,20 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 4.0,
-   "week_proj": 93.0,
-   "season_pts": 1417.0,
+   "week_pts": 5.0,
+   "week_proj": 94.0,
+   "season_pts": 1418.0,
    "week_rank": 6,
    "season_rank": 9
+  },
+  {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 1.0,
+   "week_proj": 103.0,
+   "season_pts": 1509.0,
+   "week_rank": 7,
+   "season_rank": 6
   },
   {
    "team": "Lincoln Hawk",
@@ -64,7 +73,7 @@
    "week_pts": 0.0,
    "week_proj": 110.0,
    "season_pts": 1321.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 10
   },
   {
@@ -73,7 +82,7 @@
    "week_pts": 0.0,
    "week_proj": 112.0,
    "season_pts": 1472.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 8
   },
   {
@@ -82,17 +91,8 @@
    "week_pts": 0.0,
    "week_proj": 119.0,
    "season_pts": 1691.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 1
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 0.0,
-   "week_proj": 103.0,
-   "season_pts": 1508.0,
-   "week_rank": 7,
-   "season_rank": 6
   }
  ],
  "matchups": [],
@@ -144,7 +144,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q2 9:39, 10-3 vs Sea",
+    "Q2 4:03, 10-6 vs Sea",
     0.0,
     null
    ],
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q2 9:39, 3-10 @ Phi",
+    "Q2 4:03, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q2 9:39, 3-10 @ Phi",
+    "Q2 4:03, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -878,7 +878,7 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Q2 9:39, 10-3 vs Sea",
+    "Q2 4:03, 10-6 vs Sea",
     1.0,
     null
    ],
@@ -1090,8 +1090,8 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q2 9:39, 3-10 @ Phi",
-    0.0,
+    "Q2 4:03, 6-10 @ Phi",
+    1.0,
     null
    ],
    [
@@ -1146,19 +1146,19 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q2 9:39, 3-10 @ Phi",
-    4.0,
+    "Q2 4:03, 6-10 @ Phi",
+    7.0,
     null
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q2 9:39, 3-10 @ Phi",
+    "Q2 4:03, 6-10 @ Phi",
     1.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-19T22:40:15+00:00"
+ "lineups_updated": "2026-12-19T22:50:15+00:00"
 }
