@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:20:20+00:00",
+ "updated": "2026-12-19T23:30:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 33.0,
-   "week_proj": 124.0,
+   "week_proj": 125.0,
    "season_pts": 1563.0,
    "week_rank": 1,
    "season_rank": 4
@@ -26,7 +26,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 20.0,
-   "week_proj": 113.0,
+   "week_proj": 112.0,
    "season_pts": 1636.0,
    "week_rank": 3,
    "season_rank": 2
@@ -53,7 +53,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 4.0,
-   "week_proj": 94.0,
+   "week_proj": 93.0,
    "season_pts": 1417.0,
    "week_rank": 6,
    "season_rank": 9
@@ -144,7 +144,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Half, 10-6 vs Sea",
+    "Q3 12:54, 10-6 vs Sea",
     0.0,
     null
    ],
@@ -350,7 +350,7 @@
     "Ari - RB",
     "Sun 1:05 pm vs NYJ",
     null,
-    5.0
+    6.0
    ],
    [
     "WR",
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Half, 6-10 @ Phi",
+    "Q3 12:15, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Half, 6-10 @ Phi",
+    "Q3 12:15, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -878,7 +878,7 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Half, 10-6 vs Sea",
+    "Q3 12:15, 10-6 vs Sea",
     1.0,
     null
    ],
@@ -1090,7 +1090,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Half, 6-10 @ Phi",
+    "Q3 12:15, 6-10 @ Phi",
     1.0,
     null
    ],
@@ -1146,7 +1146,7 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Half, 6-10 @ Phi",
+    "Q3 12:15, 6-10 @ Phi",
     7.0,
     null
    ],
@@ -1154,11 +1154,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Half, 6-10 @ Phi",
+    "Q3 12:15, 6-10 @ Phi",
     3.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-19T23:20:20+00:00"
+ "lineups_updated": "2026-12-19T23:30:12+00:00"
 }
