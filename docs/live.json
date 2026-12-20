@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:20:12+00:00",
+ "updated": "2026-12-20T21:30:15+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,18 +7,18 @@
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 107.0,
-   "week_proj": 146.0,
-   "season_pts": 1579.0,
+   "week_pts": 113.0,
+   "week_proj": 151.0,
+   "season_pts": 1585.0,
    "week_rank": 1,
    "season_rank": 6
   },
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 99.0,
-   "week_proj": 127.0,
-   "season_pts": 1629.0,
+   "week_pts": 100.0,
+   "week_proj": 125.0,
+   "season_pts": 1630.0,
    "week_rank": 2,
    "season_rank": 3
   },
@@ -26,34 +26,34 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 99.0,
-   "week_proj": 105.0,
+   "week_proj": 104.0,
    "season_pts": 1715.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 2
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 93.0,
-   "week_proj": 122.0,
-   "season_pts": 1607.0,
-   "week_rank": 4,
-   "season_rank": 5
   },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 86.0,
-   "week_proj": 118.0,
-   "season_pts": 1407.0,
-   "week_rank": 5,
+   "week_pts": 96.0,
+   "week_proj": 117.0,
+   "season_pts": 1417.0,
+   "week_rank": 4,
    "season_rank": 10
+  },
+  {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 95.0,
+   "week_proj": 124.0,
+   "season_pts": 1609.0,
+   "week_rank": 5,
+   "season_rank": 5
   },
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 67.0,
-   "week_proj": 103.0,
+   "week_proj": 104.0,
    "season_pts": 1628.0,
    "week_rank": 6,
    "season_rank": 4
@@ -62,7 +62,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 58.0,
-   "week_proj": 105.0,
+   "week_proj": 104.0,
    "season_pts": 1749.0,
    "week_rank": 7,
    "season_rank": 1
@@ -79,9 +79,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 53.0,
-   "week_proj": 115.0,
-   "season_pts": 1527.0,
+   "week_pts": 54.0,
+   "week_proj": 114.0,
+   "season_pts": 1528.0,
    "week_rank": 9,
    "season_rank": 8
   },
@@ -128,15 +128,15 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Sun 1:25 pm vs Dal",
-    null,
+    "Q1 12:06, 0-0 vs Dal",
+    0.0,
     14.0
    ],
    [
     "RB",
     "Josh Williams",
     "TB - RB",
-    "Q4 0:19, 20-32 vs NO",
+    "Final L 20-32 vs NO",
     1.0,
     5.0
    ],
@@ -160,7 +160,7 @@
     "WR",
     "Adonai Mitchell",
     "NYJ - WR",
-    "Q1 10:32, 0-0 @ Ari",
+    "Q1 4:58, 7-0 @ Ari",
     0.0,
     5.0
    ],
@@ -176,16 +176,16 @@
     "W/R/T",
     "Brock Bowers",
     "LV - TE",
-    "Sun 1:25 pm vs Den",
-    null,
+    "Q1 12:01, 0-0 vs Den",
+    0.0,
     7.0
    ],
    [
     "W/R/T",
     "CeeDee Lamb",
     "Dal - WR",
-    "Sun 1:25 pm @ LAR",
-    null,
+    "Q1 12:06, 0-0 @ LAR",
+    0.0,
     9.0
    ],
    [
@@ -210,16 +210,16 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Sun 1:25 pm vs Dal",
-    null,
+    "Q1 12:06, 0-0 vs Dal",
+    0.0,
     17.0
    ],
    [
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Sun 1:25 pm @ LAR",
-    null,
+    "Q1 12:06, 0-0 @ LAR",
+    0.0,
     17.0
    ],
    [
@@ -242,8 +242,8 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Sun 1:25 pm vs Dal",
-    null,
+    "Q1 12:06, 0-0 vs Dal",
+    0.0,
     8.0
    ],
    [
@@ -282,8 +282,8 @@
     "W/R/T",
     "DK Metcalf",
     "Pit - WR",
-    "OT 5:41, 13-13 vs Bal",
-    1.0,
+    "OT 1:16, 13-13 vs Bal",
+    2.0,
     5.0
    ],
    [
@@ -332,7 +332,7 @@
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Q4 0:14, 32-20 @ TB",
+    "Final W 32-20 @ TB",
     10.0,
     5.0
    ],
@@ -348,7 +348,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q1 9:54, 0-0 vs NYJ",
+    "Q1 4:58, 0-7 vs NYJ",
     1.0,
     7.0
    ],
@@ -372,7 +372,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "OT 5:41, 13-13 @ Pit",
+    "OT 1:16, 13-13 @ Pit",
     2.0,
     7.0
    ],
@@ -380,7 +380,7 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Q1 9:54, 0-0 vs NYJ",
+    "Q1 4:58, 0-7 vs NYJ",
     0.0,
     7.0
    ],
@@ -404,8 +404,8 @@
     "K",
     "Jason Sanders",
     "NYJ - K",
-    "Q1 9:54, 0-0 @ Ari",
-    0.0,
+    "Q1 4:58, 7-0 @ Ari",
+    1.0,
     9.0
    ],
    [
@@ -422,8 +422,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Sun 1:25 pm @ LV",
-    null,
+    "Q1 11:25, 0-0 @ LV",
+    0.0,
     15.0
    ],
    [
@@ -438,7 +438,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "OT 5:41, 13-13 vs Bal",
+    "OT 1:16, 13-13 vs Bal",
     0.0,
     8.0
    ],
@@ -454,7 +454,7 @@
     "RB",
     "Sean Tucker",
     "TB - RB",
-    "Q4 0:14, 20-32 vs NO",
+    "Final L 20-32 vs NO",
     20.0,
     10.0
    ],
@@ -470,23 +470,23 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Sun 1:25 pm @ LV",
-    null,
+    "Q1 11:25, 0-0 @ LV",
+    0.0,
     5.0
    ],
    [
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Sun 1:25 pm @ LAR",
-    null,
+    "Q1 12:06, 0-0 @ LAR",
+    0.0,
     6.0
    ],
    [
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "OT 5:41, 13-13 vs Bal",
+    "OT 1:16, 13-13 vs Bal",
     2.0,
     4.0
    ],
@@ -494,8 +494,8 @@
     "W/R/T",
     "RJ Harvey",
     "Den - RB",
-    "Sun 1:25 pm @ LV",
-    null,
+    "Q1 11:25, 0-0 @ LV",
+    0.0,
     4.0
    ],
    [
@@ -510,15 +510,15 @@
     "K",
     "Matt Gay",
     "LV - K",
-    "Sun 1:25 pm vs Den",
-    null,
+    "Q1 11:25, 0-0 vs Den",
+    0.0,
     8.0
    ],
    [
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "OT 5:41, 13-13 vs Bal",
+    "OT 1:16, 13-13 vs Bal",
     5.0,
     7.0
    ]
@@ -536,7 +536,7 @@
     "QB",
     "Spencer Rattler",
     "NO - QB",
-    "Q4 0:14, 32-20 @ TB",
+    "Final W 32-20 @ TB",
     10.0,
     14.0
    ],
@@ -552,16 +552,16 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Sun 1:25 pm vs Den",
-    null,
+    "Q1 11:25, 0-0 vs Den",
+    0.0,
     7.0
    ],
    [
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Sun 1:25 pm @ LAR",
-    null,
+    "Q1 11:22, 0-0 @ LAR",
+    0.0,
     9.0
    ],
    [
@@ -584,8 +584,8 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Sun 1:25 pm @ LV",
-    null,
+    "Q1 11:25, 0-0 @ LV",
+    1.0,
     5.0
    ],
    [
@@ -616,8 +616,8 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Sun 1:25 pm @ LAR",
-    null,
+    "Q1 11:22, 0-0 @ LAR",
+    0.0,
     8.0
    ],
    [
@@ -650,15 +650,15 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Sun 1:25 pm @ LV",
-    null,
+    "Q1 11:25, 0-0 @ LV",
+    0.0,
     9.0
    ],
    [
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q1 9:54, 0-0 @ Ari",
+    "Q1 4:58, 7-0 @ Ari",
     0.0,
     6.0
    ],
@@ -690,7 +690,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q1 9:54, 0-0 @ Ari",
+    "Q1 4:58, 7-0 @ Ari",
     0.0,
     7.0
    ],
@@ -722,7 +722,7 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Q4 0:14, 20-32 vs NO",
+    "Final L 20-32 vs NO",
     10.0,
     9.0
    ],
@@ -730,8 +730,8 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Sun 1:25 pm @ LV",
-    null,
+    "Q1 11:25, 0-0 @ LV",
+    10.0,
     8.0
    ]
   ],
@@ -748,7 +748,7 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Q4 0:14, 20-32 vs NO",
+    "Final L 20-32 vs NO",
     4.0,
     16.0
    ],
@@ -764,7 +764,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "OT 5:41, 13-13 @ Pit",
+    "OT 1:16, 13-13 @ Pit",
     10.0,
     9.0
    ],
@@ -942,7 +942,7 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q4 0:14, 20-32 vs NO",
+    "Final L 20-32 vs NO",
     6.0,
     7.0
    ]
@@ -952,8 +952,8 @@
     "QB",
     "Geno Smith",
     "NYJ - QB",
-    "Q1 9:54, 0-0 @ Ari",
-    0.0,
+    "Q1 4:58, 7-0 @ Ari",
+    6.0,
     15.0
    ],
    [
@@ -1066,8 +1066,8 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Sun 1:25 pm vs Den",
-    null,
+    "Q1 11:21, 0-3 vs Den",
+    0.0,
     14.0
    ],
    [
@@ -1098,7 +1098,7 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Q4 0:14, 32-20 @ TB",
+    "Final W 32-20 @ TB",
     15.0,
     6.0
    ],
@@ -1130,7 +1130,7 @@
     "W/R/T",
     "Emeka Egbuka",
     "TB - WR",
-    "Q4 0:14, 20-32 vs NO",
+    "Final L 20-32 vs NO",
     1.0,
     5.0
    ],
@@ -1138,8 +1138,8 @@
     "W/R/T",
     "Breece Hall",
     "NYJ - RB",
-    "Q1 9:54, 0-0 @ Ari",
-    0.0,
+    "Q1 4:58, 7-0 @ Ari",
+    2.0,
     8.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T21:20:12+00:00"
+ "lineups_updated": "2026-12-20T21:30:15+00:00"
 }
