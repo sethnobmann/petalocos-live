@@ -161,7 +161,9 @@ def parse_team(html):
             gs = pc.find(cls="ysf-game-status")
             st = gs.text() if gs else ""
             pts = _num(C[fi].text()) if fi is not None and fi < len(C) else None
-            proj = _num(C[pi].text()) if pi is not None and pi < len(C) else None
+            # once a game starts Yahoo shows two numbers here: the pre-game projection, then the
+            # live-adjusted one in small italics ("22 20"). Keep the pre-game projection.
+            proj = _num((C[pi].text().split() or [""])[0]) if pi is not None and pi < len(C) else None
             rows.append([clean(slot), clean(name), clean(tp), clean(st), pts, proj])
     return rows
 
