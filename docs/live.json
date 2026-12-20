@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:30:19+00:00",
+ "updated": "2026-12-20T22:40:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -20,7 +20,7 @@
    "week_proj": 125.0,
    "season_pts": 1636.0,
    "week_rank": 2,
-   "season_rank": 3
+   "season_rank": 4
   },
   {
    "team": "SHOW ME THE $$$$",
@@ -35,7 +35,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 99.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1420.0,
    "week_rank": 4,
    "season_rank": 10
@@ -50,38 +50,38 @@
    "season_rank": 2
   },
   {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 71.0,
-   "week_proj": 108.0,
-   "season_pts": 1762.0,
-   "week_rank": 6,
-   "season_rank": 1
-  },
-  {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 70.0,
-   "week_proj": 94.0,
-   "season_pts": 1631.0,
-   "week_rank": 7,
-   "season_rank": 4
+   "week_pts": 81.0,
+   "week_proj": 105.0,
+   "season_pts": 1642.0,
+   "week_rank": 6,
+   "season_rank": 3
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 65.0,
-   "week_proj": 108.0,
-   "season_pts": 1539.0,
-   "week_rank": 8,
+   "week_pts": 74.0,
+   "week_proj": 116.0,
+   "season_pts": 1548.0,
+   "week_rank": 7,
    "season_rank": 8
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 71.0,
+   "week_proj": 106.0,
+   "season_pts": 1762.0,
+   "week_rank": 8,
+   "season_rank": 1
   },
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 63.0,
-   "week_proj": 108.0,
-   "season_pts": 1571.0,
+   "week_pts": 70.0,
+   "week_proj": 112.0,
+   "season_pts": 1578.0,
    "week_rank": 9,
    "season_rank": 7
   },
@@ -128,7 +128,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q2 2:00, 7-6 vs Dal",
+    "Q2 0:23, 7-13 vs Dal",
     10.0,
     14.0
    ],
@@ -160,7 +160,7 @@
     "WR",
     "Adonai Mitchell",
     "NYJ - WR",
-    "Q2 0:04, 17-0 @ Ari",
+    "Half, 17-0 @ Ari",
     0.0,
     5.0
    ],
@@ -176,7 +176,7 @@
     "W/R/T",
     "Brock Bowers",
     "LV - TE",
-    "Q2 4:42, 13-10 vs Den",
+    "Q2 2:24, 13-17 vs Den",
     3.0,
     7.0
    ],
@@ -184,7 +184,7 @@
     "W/R/T",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q2 2:00, 6-7 @ LAR",
+    "Q2 0:23, 13-7 @ LAR",
     0.0,
     9.0
    ],
@@ -210,7 +210,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q2 2:00, 7-6 vs Dal",
+    "Q2 0:23, 7-13 vs Dal",
     1.0,
     17.0
    ],
@@ -218,8 +218,8 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q2 2:00, 6-7 @ LAR",
-    9.0,
+    "Q2 0:23, 13-7 @ LAR",
+    18.0,
     17.0
    ],
    [
@@ -242,7 +242,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q2 2:00, 7-6 vs Dal",
+    "Q2 0:23, 7-13 vs Dal",
     0.0,
     8.0
    ],
@@ -348,7 +348,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q2 0:04, 0-17 vs NYJ",
+    "Half, 0-17 vs NYJ",
     1.0,
     7.0
    ],
@@ -380,7 +380,7 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Q2 0:04, 0-17 vs NYJ",
+    "Half, 0-17 vs NYJ",
     2.0,
     7.0
    ],
@@ -404,7 +404,7 @@
     "K",
     "Jason Sanders",
     "NYJ - K",
-    "Q2 0:04, 17-0 @ Ari",
+    "Half, 17-0 @ Ari",
     5.0,
     9.0
    ],
@@ -422,8 +422,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q2 3:53, 10-13 @ LV",
-    2.0,
+    "Q2 2:24, 17-13 @ LV",
+    9.0,
     15.0
    ],
    [
@@ -470,7 +470,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q2 3:53, 10-13 @ LV",
+    "Q2 2:24, 17-13 @ LV",
     0.0,
     5.0
    ],
@@ -478,7 +478,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q2 2:00, 6-7 @ LAR",
+    "Q2 0:23, 13-7 @ LAR",
     1.0,
     6.0
    ],
@@ -494,7 +494,7 @@
     "W/R/T",
     "RJ Harvey",
     "Den - RB",
-    "Q2 3:53, 10-13 @ LV",
+    "Q2 2:24, 17-13 @ LV",
     1.0,
     4.0
    ],
@@ -510,7 +510,7 @@
     "K",
     "Matt Gay",
     "LV - K",
-    "Q2 3:53, 13-10 vs Den",
+    "Q2 2:24, 13-17 vs Den",
     7.0,
     8.0
    ],
@@ -552,16 +552,16 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q2 3:53, 13-10 vs Den",
-    2.0,
+    "Q2 2:24, 13-17 vs Den",
+    3.0,
     7.0
    ],
    [
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q2 2:00, 6-7 @ LAR",
-    0.0,
+    "Q2 0:23, 13-7 @ LAR",
+    1.0,
     9.0
    ],
    [
@@ -584,8 +584,8 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q2 3:53, 10-13 @ LV",
-    1.0,
+    "Q2 2:24, 17-13 @ LV",
+    10.0,
     5.0
    ],
    [
@@ -616,8 +616,8 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q2 2:00, 6-7 @ LAR",
-    0.0,
+    "Q2 0:23, 13-7 @ LAR",
+    1.0,
     8.0
    ],
    [
@@ -650,7 +650,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q2 3:53, 10-13 @ LV",
+    "Q2 2:24, 17-13 @ LV",
     9.0,
     9.0
    ],
@@ -658,7 +658,7 @@
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q2 0:02, 17-0 @ Ari",
+    "Half, 17-0 @ Ari",
     0.0,
     6.0
    ],
@@ -690,7 +690,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q2 0:02, 17-0 @ Ari",
+    "Half, 17-0 @ Ari",
     3.0,
     7.0
    ],
@@ -730,7 +730,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q2 3:53, 10-13 @ LV",
+    "Q2 2:24, 17-13 @ LV",
     1.0,
     8.0
    ]
@@ -952,7 +952,7 @@
     "QB",
     "Geno Smith",
     "NYJ - QB",
-    "Q2 0:02, 17-0 @ Ari",
+    "Half, 17-0 @ Ari",
     15.0,
     15.0
    ],
@@ -1066,7 +1066,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q2 3:53, 13-10 vs Den",
+    "Q2 2:23, 13-17 vs Den",
     8.0,
     14.0
    ],
@@ -1138,7 +1138,7 @@
     "W/R/T",
     "Breece Hall",
     "NYJ - RB",
-    "Q2 0:02, 17-0 @ Ari",
+    "Half, 17-0 @ Ari",
     2.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T22:30:19+00:00"
+ "lineups_updated": "2026-12-20T22:40:13+00:00"
 }
