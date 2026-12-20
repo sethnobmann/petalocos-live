@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:45:29+00:00",
+ "updated": "2026-12-20T11:17:54+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -44,7 +44,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 36.0,
-   "week_proj": 154.0,
+   "week_proj": 153.0,
    "season_pts": 1955.0,
    "week_rank": 5,
    "season_rank": 3
@@ -71,7 +71,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 20.0,
-   "week_proj": 134.0,
+   "week_proj": 135.0,
    "season_pts": 1850.0,
    "week_rank": 7,
    "season_rank": 6
@@ -80,7 +80,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 11.0,
-   "week_proj": 142.0,
+   "week_proj": 141.0,
    "season_pts": 1864.0,
    "week_rank": 9,
    "season_rank": 5
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 4.0,
-   "week_proj": 137.0,
+   "week_proj": 135.0,
    "season_pts": 2108.0,
    "week_rank": 10,
    "season_rank": 1
@@ -190,7 +190,7 @@
    ],
    [
     "DEF",
-    "Seahawks",
+    "Seattle",
     "Sea - DEF",
     "Final W 25-17 @ Phi",
     6.0,
@@ -228,7 +228,7 @@
     "Jax - RB",
     "Sun 10:00 am @ Hou",
     null,
-    10.0
+    9.0
    ],
    [
     "RB",
@@ -250,9 +250,9 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 2:00, 28-31 @ Buf",
+    "Final L 28-34 @ Buf",
     10.0,
-    null
+    11.0
    ],
    [
     "WR",
@@ -288,7 +288,7 @@
    ],
    [
     "DEF",
-    "Chiefs",
+    "Kansas City",
     "KC - DEF",
     "Mon 5:15 pm vs NE",
     null,
@@ -332,9 +332,9 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 2:00, 28-31 @ Buf",
+    "Final L 28-34 @ Buf",
     15.0,
-    null
+    11.0
    ],
    [
     "WR",
@@ -358,7 +358,7 @@
     "Dal - WR",
     "Sun 1:25 pm @ LAR",
     null,
-    11.0
+    12.0
    ],
    [
     "TE",
@@ -388,9 +388,9 @@
     "DEF",
     "Bears",
     "Chi - DEF",
-    "Q4 2:00, 28-31 @ Buf",
+    "Final L 28-34 @ Buf",
     5.0,
-    null
+    6.0
    ]
   ],
   "El Jefe": [
@@ -438,9 +438,9 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 2:00, 31-28 vs Chi",
+    "Final W 34-28 vs Chi",
     27.0,
-    null
+    11.0
    ],
    [
     "WR",
@@ -612,15 +612,15 @@
     "Ind - RB",
     "Sun 10:00 am @ Ten",
     null,
-    14.0
+    13.0
    ],
    [
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 2:00, 28-31 @ Buf",
+    "Final L 28-34 @ Buf",
     11.0,
-    null
+    7.0
    ],
    [
     "RB",
@@ -692,9 +692,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 2:00, 31-28 vs Chi",
+    "Final W 34-28 vs Chi",
     33.0,
-    null
+    22.0
    ],
    [
     "QB",
@@ -732,9 +732,9 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 2:00, 28-31 @ Buf",
+    "Final L 28-34 @ Buf",
     18.0,
-    null
+    11.0
    ],
    [
     "WR",
@@ -772,9 +772,9 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 2:00, 31-28 vs Chi",
+    "Final W 34-28 vs Chi",
     19.0,
-    null
+    8.0
    ],
    [
     "DEF",
@@ -790,9 +790,9 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 2:00, 28-31 @ Buf",
+    "Final L 28-34 @ Buf",
     29.0,
-    null
+    17.0
    ],
    [
     "QB",
@@ -806,9 +806,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 2:00, 31-28 vs Chi",
-    6.0,
-    null
+    "Final W 34-28 vs Chi",
+    5.0,
+    12.0
    ],
    [
     "RB",
@@ -854,9 +854,9 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q4 2:00, 31-28 vs Chi",
+    "Final W 34-28 vs Chi",
     1.0,
-    null
+    8.0
    ],
    [
     "W/R/T",
@@ -954,7 +954,7 @@
     "NYG - TE",
     "Sun 10:00 am vs Cle",
     null,
-    11.0
+    10.0
    ],
    [
     "W/R/T",
@@ -962,7 +962,7 @@
     "Ari - TE",
     "Sun 1:05 pm vs NYJ",
     null,
-    14.0
+    13.0
    ],
    [
     "W/R/T",
@@ -996,7 +996,7 @@
     "LAC - QB",
     "Final L 21-31 vs SF",
     19.0,
-    15.0
+    14.0
    ],
    [
     "RB",
@@ -1004,7 +1004,7 @@
     "SF - RB",
     "Final W 31-21 @ LAC",
     21.0,
-    18.0
+    17.0
    ],
    [
     "RB",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T04:25:17+00:00"
+ "lineups_updated": "2026-12-20T11:17:54+00:00"
 }
