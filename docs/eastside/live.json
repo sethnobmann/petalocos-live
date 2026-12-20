@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:35:13+00:00",
+ "updated": "2026-12-20T21:45:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 127.0,
-   "week_proj": 154.0,
+   "week_proj": 152.0,
    "season_pts": 2095.0,
    "week_rank": 1,
    "season_rank": 2
@@ -16,27 +16,27 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 120.0,
-   "week_proj": 157.0,
-   "season_pts": 1928.0,
+   "week_pts": 114.0,
+   "week_proj": 147.0,
+   "season_pts": 1922.0,
    "week_rank": 2,
    "season_rank": 5
   },
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 112.0,
-   "week_proj": 130.0,
-   "season_pts": 1965.0,
+   "week_pts": 113.0,
+   "week_proj": 131.0,
+   "season_pts": 1966.0,
    "week_rank": 3,
    "season_rank": 4
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 95.0,
-   "week_proj": 130.0,
-   "season_pts": 1853.0,
+   "week_pts": 98.0,
+   "week_proj": 132.0,
+   "season_pts": 1856.0,
    "week_rank": 4,
    "season_rank": 8
   },
@@ -44,7 +44,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 91.0,
-   "week_proj": 152.0,
+   "week_proj": 150.0,
    "season_pts": 2010.0,
    "week_rank": 5,
    "season_rank": 3
@@ -53,35 +53,35 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 81.0,
-   "week_proj": 117.0,
+   "week_proj": 114.0,
    "season_pts": 1859.0,
    "week_rank": 6,
    "season_rank": 7
   },
   {
-   "team": "Fast1nE",
-   "manager": "Eddy",
-   "week_pts": 72.0,
-   "week_proj": 106.0,
-   "season_pts": 1603.0,
-   "week_rank": 7,
-   "season_rank": 10
-  },
-  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 72.0,
-   "week_proj": 122.0,
-   "season_pts": 1902.0,
+   "week_pts": 74.0,
+   "week_proj": 121.0,
+   "season_pts": 1904.0,
    "week_rank": 7,
    "season_rank": 6
   },
   {
+   "team": "Fast1nE",
+   "manager": "Eddy",
+   "week_pts": 73.0,
+   "week_proj": 103.0,
+   "season_pts": 1604.0,
+   "week_rank": 8,
+   "season_rank": 10
+  },
+  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 64.0,
-   "week_proj": 136.0,
-   "season_pts": 1787.0,
+   "week_pts": 65.0,
+   "week_proj": 135.0,
+   "season_pts": 1788.0,
    "week_rank": 9,
    "season_rank": 9
   },
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 61.0,
-   "week_proj": 112.0,
+   "week_proj": 111.0,
    "season_pts": 2165.0,
    "week_rank": 10,
    "season_rank": 1
@@ -112,7 +112,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q1 8:42, 0-0 vs Dal",
+    "Q1 4:49, 0-0 vs Dal",
     0.0,
     17.0
    ],
@@ -128,15 +128,15 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q1 8:42, 0-0 vs Dal",
-    0.0,
+    "Q1 4:49, 0-0 vs Dal",
+    1.0,
     11.0
    ],
    [
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "OT 0:23, 13-13 @ Pit",
+    "Final T 13-13 @ Pit",
     13.0,
     11.0
    ],
@@ -152,7 +152,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q1 9:05, 3-0 @ LV",
+    "Q1 3:01, 3-3 @ LV",
     0.0,
     8.0
    ],
@@ -176,7 +176,7 @@
     "W/R/T",
     "Harrison Wallace III",
     "Ari - WR",
-    "Q1 4:10, 0-7 vs NYJ",
+    "Q2 13:29, 0-7 vs NYJ",
     0.0,
     8.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q1 8:42, 0-0 @ LAR",
+    "Q1 4:49, 0-0 @ LAR",
     0.0,
     12.0
    ],
@@ -308,7 +308,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q1 8:42, 0-0 @ LAR",
+    "Q1 4:49, 0-0 @ LAR",
     0.0,
     17.0
    ],
@@ -324,7 +324,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "OT 0:23, 13-13 vs Bal",
+    "Final T 13-13 vs Bal",
     2.0,
     10.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q1 8:42, 0-0 @ LAR",
+    "Q1 4:49, 0-0 @ LAR",
     0.0,
     12.0
    ],
@@ -372,7 +372,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q1 9:05, 0-3 vs Den",
+    "Q1 3:01, 3-3 vs Den",
     0.0,
     7.0
    ],
@@ -380,8 +380,8 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q1 8:42, 0-0 vs Dal",
-    2.0,
+    "Q1 4:49, 0-0 vs Dal",
+    4.0,
     10.0
    ],
    [
@@ -430,8 +430,8 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q1 4:10, 7-0 @ Ari",
-    2.0,
+    "Q2 13:29, 7-0 @ Ari",
+    1.0,
     11.0
    ],
    [
@@ -462,7 +462,7 @@
     "TE",
     "Brock Bowers",
     "LV - TE",
-    "Q1 9:05, 0-3 vs Den",
+    "Q1 3:01, 3-3 vs Den",
     0.0,
     13.0
    ],
@@ -486,8 +486,8 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q1 9:05, 3-0 @ LV",
-    11.0,
+    "Q1 3:01, 3-3 @ LV",
+    6.0,
     8.0
    ]
   ],
@@ -504,8 +504,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q1 9:05, 3-0 @ LV",
-    0.0,
+    "Q1 3:01, 3-3 @ LV",
+    1.0,
     15.0
    ],
    [
@@ -520,7 +520,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q1 9:05, 0-3 vs Den",
+    "Q1 3:01, 3-3 vs Den",
     0.0,
     11.0
    ],
@@ -552,7 +552,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q1 3:31, 7-0 @ Ari",
+    "Q2 13:29, 7-0 @ Ari",
     0.0,
     11.0
    ],
@@ -576,7 +576,7 @@
     "W/R/T",
     "Michael Pittman Jr.",
     "Pit - WR",
-    "OT 0:23, 13-13 vs Bal",
+    "Final T 13-13 vs Bal",
     1.0,
     4.0
    ],
@@ -584,7 +584,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "OT 0:23, 13-13 vs Bal",
+    "Final T 13-13 vs Bal",
     5.0,
     7.0
    ]
@@ -626,8 +626,8 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q1 9:05, 3-0 @ LV",
-    0.0,
+    "Q1 3:01, 3-3 @ LV",
+    1.0,
     8.0
    ],
    [
@@ -708,7 +708,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q1 9:05, 3-0 @ LV",
+    "Q1 3:01, 3-3 @ LV",
     1.0,
     11.0
    ],
@@ -814,8 +814,8 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q1 8:42, 0-0 vs Dal",
-    1.0,
+    "Q1 4:10, 0-0 vs Dal",
+    3.0,
     14.0
    ],
    [
@@ -846,7 +846,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "OT 0:18, 13-13 vs Bal",
+    "Final T 13-13 vs Bal",
     9.0,
     9.0
    ],
@@ -862,8 +862,8 @@
     "W/R/T",
     "Omar Cooper Jr.",
     "NYJ - WR",
-    "Q1 3:13, 7-0 @ Ari",
-    0.0,
+    "Q2 13:29, 7-0 @ Ari",
+    1.0,
     8.0
    ],
    [
@@ -960,7 +960,7 @@
     "W/R/T",
     "Trey McBride",
     "Ari - TE",
-    "Q1 3:31, 0-7 vs NYJ",
+    "Q2 13:29, 0-7 vs NYJ",
     0.0,
     14.0
    ],
@@ -1018,7 +1018,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q1 3:31, 0-7 vs NYJ",
+    "Q2 13:23, 0-7 vs NYJ",
     1.0,
     9.0
    ],
@@ -1026,7 +1026,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q1 9:05, 3-0 @ LV",
+    "Q1 3:01, 3-3 @ LV",
     3.0,
     9.0
    ],
@@ -1034,7 +1034,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "OT 0:18, 13-13 @ Pit",
+    "Final T 13-13 @ Pit",
     8.0,
     13.0
    ],
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q1 8:42, 0-0 @ LAR",
+    "Q1 4:10, 0-0 @ LAR",
     0.0,
     16.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T21:35:13+00:00"
+ "lineups_updated": "2026-12-20T21:45:10+00:00"
 }
