@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:00:10+00:00",
+ "updated": "2026-12-20T02:10:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 45.0,
-   "week_proj": 120.0,
-   "season_pts": 1559.0,
+   "week_pts": 46.0,
+   "week_proj": 115.0,
+   "season_pts": 1560.0,
    "week_rank": 1,
    "season_rank": 5
   },
@@ -26,7 +26,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 30.0,
-   "week_proj": 116.0,
+   "week_proj": 115.0,
    "season_pts": 1646.0,
    "week_rank": 3,
    "season_rank": 2
@@ -35,7 +35,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 28.0,
-   "week_proj": 123.0,
+   "week_proj": 120.0,
    "season_pts": 1589.0,
    "week_rank": 4,
    "season_rank": 3
@@ -50,22 +50,22 @@
    "season_rank": 6
   },
   {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 12.0,
-   "week_proj": 125.0,
-   "season_pts": 1703.0,
-   "week_rank": 6,
-   "season_rank": 1
-  },
-  {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 10.0,
-   "week_proj": 120.0,
-   "season_pts": 1331.0,
-   "week_rank": 7,
+   "week_pts": 15.0,
+   "week_proj": 125.0,
+   "season_pts": 1336.0,
+   "week_rank": 6,
    "season_rank": 10
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 13.0,
+   "week_proj": 125.0,
+   "season_pts": 1704.0,
+   "week_rank": 7,
+   "season_rank": 1
   },
   {
    "team": "Mooseknuckle's",
@@ -74,14 +74,14 @@
    "week_proj": 121.0,
    "season_pts": 1481.0,
    "week_rank": 8,
-   "season_rank": 7
+   "season_rank": 8
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 7.0,
-   "week_proj": 101.0,
-   "season_pts": 1481.0,
+   "week_pts": 8.0,
+   "week_proj": 102.0,
+   "season_pts": 1482.0,
    "week_rank": 9,
    "season_rank": 7
   },
@@ -120,8 +120,8 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q1 1:56, 6-14 vs Chi",
-    0.0,
+    "Q2 11:48, 6-14 vs Chi",
+    1.0,
     null
    ],
    [
@@ -306,8 +306,8 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q1 1:56, 6-14 vs Chi",
-    0.0,
+    "Q2 11:44, 6-14 vs Chi",
+    1.0,
     null
    ]
   ],
@@ -388,7 +388,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q1 1:56, 6-14 vs Chi",
+    "Q2 11:48, 6-14 vs Chi",
     0.0,
     null
    ],
@@ -536,7 +536,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q1 1:56, 14-6 @ Buf",
+    "Q2 11:48, 14-6 @ Buf",
     11.0,
     null
    ],
@@ -568,7 +568,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q1 1:56, 14-6 @ Buf",
+    "Q2 11:48, 14-6 @ Buf",
     1.0,
     null
    ],
@@ -674,8 +674,8 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q1 1:56, 6-14 vs Chi",
-    10.0,
+    "Q2 11:48, 6-14 vs Chi",
+    15.0,
     null
    ],
    [
@@ -804,7 +804,7 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q1 1:56, 6-14 vs Chi",
+    "Q2 11:48, 6-14 vs Chi",
     0.0,
     null
    ],
@@ -926,7 +926,7 @@
     "W/R/T",
     "D'Andre Swift",
     "Chi - RB",
-    "Q1 1:56, 14-6 @ Buf",
+    "Q2 11:48, 14-6 @ Buf",
     0.0,
     null
    ],
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q1 1:56, 14-6 @ Buf",
+    "Q2 11:48, 14-6 @ Buf",
     9.0,
     null
    ],
@@ -1058,8 +1058,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q1 1:56, 6-14 vs Chi",
-    7.0,
+    "Q2 11:48, 6-14 vs Chi",
+    8.0,
     null
    ],
    [
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q1 1:56, 14-6 @ Buf",
+    "Q2 11:48, 14-6 @ Buf",
     2.0,
     null
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T02:00:10+00:00"
+ "lineups_updated": "2026-12-20T02:10:12+00:00"
 }
