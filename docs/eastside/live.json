@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:45:14+00:00",
+ "updated": "2026-12-20T22:55:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -17,7 +17,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 120.0,
-   "week_proj": 150.0,
+   "week_proj": 149.0,
    "season_pts": 1928.0,
    "week_rank": 2,
    "season_rank": 6
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 114.0,
-   "week_proj": 129.0,
+   "week_proj": 128.0,
    "season_pts": 1967.0,
    "week_rank": 3,
    "season_rank": 4
@@ -50,31 +50,31 @@
    "season_rank": 5
   },
   {
+   "team": "Fast1nE",
+   "manager": "Eddy",
+   "week_pts": 101.0,
+   "week_proj": 120.0,
+   "season_pts": 1632.0,
+   "week_rank": 6,
+   "season_rank": 10
+  },
+  {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 94.0,
    "week_proj": 152.0,
    "season_pts": 2013.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 3
   },
   {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 94.0,
-   "week_proj": 120.0,
+   "week_proj": 119.0,
    "season_pts": 1872.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 7
-  },
-  {
-   "team": "Fast1nE",
-   "manager": "Eddy",
-   "week_pts": 91.0,
-   "week_proj": 110.0,
-   "season_pts": 1622.0,
-   "week_rank": 8,
-   "season_rank": 10
   },
   {
    "team": "bertobulge",
@@ -88,9 +88,9 @@
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 65.0,
-   "week_proj": 111.0,
-   "season_pts": 2169.0,
+   "week_pts": 66.0,
+   "week_proj": 113.0,
+   "season_pts": 2170.0,
    "week_rank": 10,
    "season_rank": 1
   }
@@ -152,7 +152,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q2 0:39, 17-13 @ LV",
+    "Half, 17-20 @ LV",
     0.0,
     8.0
    ],
@@ -176,7 +176,7 @@
     "W/R/T",
     "Harrison Wallace III",
     "Ari - WR",
-    "Q3 15:00, 0-17 vs NYJ",
+    "Q3 12:39, 0-17 vs NYJ",
     1.0,
     8.0
    ],
@@ -372,7 +372,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q2 0:39, 13-17 vs Den",
+    "Half, 20-17 vs Den",
     9.0,
     7.0
    ],
@@ -430,7 +430,7 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q3 15:00, 17-0 @ Ari",
+    "Q3 12:40, 17-0 @ Ari",
     3.0,
     11.0
    ],
@@ -462,7 +462,7 @@
     "TE",
     "Brock Bowers",
     "LV - TE",
-    "Q2 0:39, 13-17 vs Den",
+    "Half, 20-17 vs Den",
     9.0,
     13.0
    ],
@@ -486,7 +486,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q2 0:39, 17-13 @ LV",
+    "Half, 17-20 @ LV",
     1.0,
     8.0
    ]
@@ -504,7 +504,7 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q2 0:35, 17-13 @ LV",
+    "Half, 17-20 @ LV",
     9.0,
     15.0
    ],
@@ -520,8 +520,8 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q2 0:35, 13-17 vs Den",
-    5.0,
+    "Half, 20-17 vs Den",
+    15.0,
     11.0
    ],
    [
@@ -552,7 +552,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q3 15:00, 17-0 @ Ari",
+    "Q3 12:40, 17-0 @ Ari",
     5.0,
     11.0
    ],
@@ -626,7 +626,7 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q2 0:39, 17-13 @ LV",
+    "Half, 17-20 @ LV",
     2.0,
     8.0
    ],
@@ -708,7 +708,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q2 0:35, 17-13 @ LV",
+    "Half, 17-20 @ LV",
     11.0,
     11.0
    ],
@@ -862,7 +862,7 @@
     "W/R/T",
     "Omar Cooper Jr.",
     "NYJ - WR",
-    "Q3 15:00, 17-0 @ Ari",
+    "Q3 12:40, 17-0 @ Ari",
     1.0,
     8.0
    ],
@@ -960,8 +960,8 @@
     "W/R/T",
     "Trey McBride",
     "Ari - TE",
-    "Q3 15:00, 0-17 vs NYJ",
-    4.0,
+    "Q3 12:40, 0-17 vs NYJ",
+    5.0,
     14.0
    ],
    [
@@ -1018,7 +1018,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q3 14:56, 0-17 vs NYJ",
+    "Q3 12:40, 0-17 vs NYJ",
     2.0,
     9.0
    ],
@@ -1026,7 +1026,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q2 0:35, 17-13 @ LV",
+    "Half, 17-20 @ LV",
     14.0,
     9.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T22:45:14+00:00"
+ "lineups_updated": "2026-12-20T22:55:10+00:00"
 }
