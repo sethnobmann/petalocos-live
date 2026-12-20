@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:50:29+00:00",
+ "updated": "2026-12-20T11:16:33+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 76.0,
-   "week_proj": 125.0,
+   "week_proj": 124.0,
    "season_pts": 1590.0,
    "week_rank": 1,
    "season_rank": 4
@@ -26,7 +26,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 49.0,
-   "week_proj": 137.0,
+   "week_proj": 136.0,
    "season_pts": 1579.0,
    "week_rank": 3,
    "season_rank": 5
@@ -44,7 +44,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 23.0,
-   "week_proj": 125.0,
+   "week_proj": 126.0,
    "season_pts": 1344.0,
    "week_rank": 5,
    "season_rank": 10
@@ -71,7 +71,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 15.0,
-   "week_proj": 93.0,
+   "week_proj": 95.0,
    "season_pts": 1428.0,
    "week_rank": 8,
    "season_rank": 9
@@ -80,7 +80,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 12.0,
-   "week_proj": 110.0,
+   "week_proj": 111.0,
    "season_pts": 1486.0,
    "week_rank": 9,
    "season_rank": 7
@@ -120,9 +120,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 0:23, 34-28 vs Chi",
+    "Final W 34-28 vs Chi",
     7.0,
-    null
+    11.0
    ],
    [
     "RB",
@@ -292,7 +292,7 @@
     "GB - RB",
     "Sun 10:00 am vs Mia",
     null,
-    11.0
+    12.0
    ],
    [
     "K",
@@ -304,11 +304,11 @@
    ],
    [
     "DEF",
-    "Bills",
+    "Buffalo",
     "Buf - DEF",
-    "Q4 0:23, 34-28 vs Chi",
+    "Final W 34-28 vs Chi",
     5.0,
-    null
+    6.0
    ]
   ],
   "FANTASY KING": [
@@ -342,7 +342,7 @@
     "Ind - RB",
     "Sun 10:00 am @ Ten",
     null,
-    11.0
+    10.0
    ],
    [
     "RB",
@@ -388,9 +388,9 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 0:23, 34-28 vs Chi",
+    "Final W 34-28 vs Chi",
     16.0,
-    null
+    4.0
    ],
    [
     "W/R/T",
@@ -410,7 +410,7 @@
    ],
    [
     "DEF",
-    "Chiefs",
+    "Kansas City",
     "KC - DEF",
     "Mon 5:15 pm vs NE",
     null,
@@ -536,9 +536,9 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 0:23, 28-34 @ Buf",
+    "Final L 28-34 @ Buf",
     25.0,
-    null
+    17.0
    ],
    [
     "RB",
@@ -546,7 +546,7 @@
     "SF - RB",
     "Final W 31-21 @ LAC",
     16.0,
-    14.0
+    13.0
    ],
    [
     "RB",
@@ -568,9 +568,9 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 0:23, 28-34 @ Buf",
+    "Final L 28-34 @ Buf",
     12.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -668,15 +668,15 @@
     "Atl - RB",
     "Sun 10:00 am @ Was",
     null,
-    9.0
+    10.0
    ],
    [
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 0:23, 34-28 vs Chi",
+    "Final W 34-28 vs Chi",
     23.0,
-    null
+    7.0
    ],
    [
     "WR",
@@ -728,7 +728,7 @@
    ],
    [
     "DEF",
-    "Broncos",
+    "Denver",
     "Den - DEF",
     "Sun 1:25 pm @ LV",
     null,
@@ -742,7 +742,7 @@
     "LAC - QB",
     "Final L 21-31 vs SF",
     19.0,
-    15.0
+    14.0
    ],
    [
     "QB",
@@ -804,9 +804,9 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q4 0:23, 34-28 vs Chi",
+    "Final W 34-28 vs Chi",
     0.0,
-    null
+    4.0
    ],
    [
     "W/R/T",
@@ -852,11 +852,11 @@
    ],
    [
     "QB",
-    "Shedeur Sanders",
-    "Cle - QB",
-    "Sun 10:00 am @ NYG",
+    "Anthony Richardson Sr.",
+    "Ind - QB",
+    "Sun 10:00 am @ Ten",
     null,
-    14.0
+    16.0
    ],
    [
     "RB",
@@ -926,9 +926,9 @@
     "W/R/T",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 0:23, 28-34 @ Buf",
+    "Final L 28-34 @ Buf",
     11.0,
-    null
+    8.0
    ],
    [
     "K",
@@ -984,9 +984,9 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 0:23, 28-34 @ Buf",
+    "Final L 28-34 @ Buf",
     10.0,
-    null
+    6.0
    ],
    [
     "WR",
@@ -1046,7 +1046,7 @@
    ],
    [
     "DEF",
-    "Lions",
+    "Detroit",
     "Det - DEF",
     "Sun 5:20 pm @ Min",
     null,
@@ -1058,9 +1058,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 0:23, 34-28 vs Chi",
+    "Final W 34-28 vs Chi",
     33.0,
-    null
+    22.0
    ],
    [
     "QB",
@@ -1114,9 +1114,9 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 0:23, 28-34 @ Buf",
+    "Final L 28-34 @ Buf",
     7.0,
-    null
+    7.0
    ],
    [
     "TE",
@@ -1132,7 +1132,7 @@
     "TB - WR",
     "Sun 10:00 am vs NO",
     null,
-    6.0
+    5.0
    ],
    [
     "W/R/T",
@@ -1152,7 +1152,7 @@
    ],
    [
     "DEF",
-    "Seahawks",
+    "Seattle",
     "Sea - DEF",
     "Final W 25-17 @ Phi",
     6.0,
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T04:30:18+00:00"
+ "lineups_updated": "2026-12-20T11:16:33+00:00"
 }
