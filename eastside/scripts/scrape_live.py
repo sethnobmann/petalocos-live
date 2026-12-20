@@ -485,10 +485,12 @@ def main():
 
     out = build(week, live, note)
     today = f"{now:%Y-%m-%d}"
-    # every run while games are on (player points stay live), plus one load once the day's last
-    # game is final so the board ends the day on final player points
-    want_lineups = force or why == "game on" or (why in ("wrap-up", "week over") and state.get("day_done")
-                                                 and state.get("lineups_day") != today)
+    # every run while games are on (player points stay live), and
+    # also every wrap-up run (the half hour after the last game ends), so the board ends on final
+    # player points even when the last game goes final between two runs. (The old once-after-final
+    # check never fired: lineups_day was already today from the game-on loads.)
+    want_lineups = force or why in ("game on", "wrap-up") or (why == "week over"
+                                                             and state.get("lineups_day") != today)
     if want_lineups and not no_lineups:
         state["lineups_day"] = today
         try:  # players are a bonus: if a team page won't load or parse, the totals still go out
