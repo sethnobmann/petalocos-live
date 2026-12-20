@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:20:14+00:00",
+ "updated": "2026-12-20T01:30:15+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 36.0,
-   "week_proj": 114.0,
+   "week_proj": 111.0,
    "season_pts": 1550.0,
    "week_rank": 1,
    "season_rank": 5
@@ -34,9 +34,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 16.0,
-   "week_proj": 116.0,
-   "season_pts": 1577.0,
+   "week_pts": 17.0,
+   "week_proj": 115.0,
+   "season_pts": 1578.0,
    "week_rank": 4,
    "season_rank": 3
   },
@@ -46,25 +46,34 @@
    "week_pts": 16.0,
    "week_proj": 109.0,
    "season_pts": 1524.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 6
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 12.0,
-   "week_proj": 127.0,
+   "week_proj": 126.0,
    "season_pts": 1703.0,
    "week_rank": 6,
    "season_rank": 1
   },
   {
+   "team": "Mooseknuckle's",
+   "manager": "Brian Lovrin",
+   "week_pts": 8.0,
+   "week_proj": 120.0,
+   "season_pts": 1480.0,
+   "week_rank": 7,
+   "season_rank": 8
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 7.0,
-   "week_proj": 110.0,
+   "week_proj": 100.0,
    "season_pts": 1481.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 7
   },
   {
@@ -73,7 +82,7 @@
    "week_pts": 4.0,
    "week_proj": 90.0,
    "season_pts": 1417.0,
-   "week_rank": 8,
+   "week_rank": 9,
    "season_rank": 9
   },
   {
@@ -82,17 +91,8 @@
    "week_pts": 0.0,
    "week_proj": 109.0,
    "season_pts": 1321.0,
-   "week_rank": 9,
+   "week_rank": 10,
    "season_rank": 10
-  },
-  {
-   "team": "Mooseknuckle's",
-   "manager": "Brian Lovrin",
-   "week_pts": 0.0,
-   "week_proj": 113.0,
-   "season_pts": 1472.0,
-   "week_rank": 9,
-   "season_rank": 8
   }
  ],
  "matchups": [],
@@ -120,9 +120,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Sat 5:20 pm vs Chi",
-    null,
-    11.0
+    "Q1 11:14, 0-7 vs Chi",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -144,9 +144,9 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q4 1:01, 17-25 vs Sea",
+    "Final L 17-25 vs Sea",
     12.0,
-    null
+    6.0
    ],
    [
     "WR",
@@ -306,9 +306,9 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Sat 5:20 pm vs Chi",
-    null,
-    6.0
+    "Q1 11:14, 0-7 vs Chi",
+    0.0,
+    null
    ]
   ],
   "FANTASY KING": [
@@ -388,9 +388,9 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Sat 5:20 pm vs Chi",
-    null,
-    4.0
+    "Q1 11:14, 0-7 vs Chi",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -430,9 +430,9 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 1:01, 25-17 @ Phi",
+    "Final W 25-17 @ Phi",
     16.0,
-    null
+    14.0
    ],
    [
     "RB",
@@ -536,9 +536,9 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Sat 5:20 pm @ Buf",
-    null,
-    17.0
+    "Q1 11:14, 7-0 @ Buf",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -568,9 +568,9 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Sat 5:20 pm @ Buf",
-    null,
-    7.0
+    "Q1 11:14, 7-0 @ Buf",
+    1.0,
+    null
    ],
    [
     "WR",
@@ -668,15 +668,15 @@
     "Atl - RB",
     "Sun 10:00 am @ Was",
     null,
-    10.0
+    9.0
    ],
    [
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Sat 5:20 pm vs Chi",
-    null,
-    7.0
+    "Q1 11:14, 0-7 vs Chi",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -774,7 +774,7 @@
     "Jax - RB",
     "Sun 10:00 am @ Hou",
     null,
-    8.0
+    7.0
    ],
    [
     "WR",
@@ -788,9 +788,9 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 1:01, 25-17 @ Phi",
+    "Final W 25-17 @ Phi",
     11.0,
-    null
+    13.0
    ],
    [
     "WR",
@@ -804,9 +804,9 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Sat 5:20 pm vs Chi",
-    null,
-    4.0
+    "Q1 11:14, 0-7 vs Chi",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -878,9 +878,9 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Q4 0:42, 17-25 vs Sea",
+    "Final L 17-25 vs Sea",
     1.0,
-    null
+    5.0
    ],
    [
     "WR",
@@ -926,9 +926,9 @@
     "W/R/T",
     "D'Andre Swift",
     "Chi - RB",
-    "Sat 5:20 pm @ Buf",
-    null,
-    8.0
+    "Q1 11:14, 7-0 @ Buf",
+    0.0,
+    null
    ],
    [
     "K",
@@ -984,9 +984,9 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Sat 5:20 pm @ Buf",
-    null,
-    5.0
+    "Q1 11:14, 7-0 @ Buf",
+    8.0,
+    null
    ],
    [
     "WR",
@@ -1058,9 +1058,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Sat 5:20 pm vs Chi",
-    null,
-    22.0
+    "Q1 10:38, 0-7 vs Chi",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -1090,9 +1090,9 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q4 0:43, 25-17 @ Phi",
+    "Final W 25-17 @ Phi",
     3.0,
-    null
+    9.0
    ],
    [
     "WR",
@@ -1114,9 +1114,9 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Sat 5:20 pm @ Buf",
-    null,
-    7.0
+    "Q1 10:38, 7-0 @ Buf",
+    0.0,
+    null
    ],
    [
     "TE",
@@ -1146,19 +1146,19 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q4 0:43, 25-17 @ Phi",
+    "Final W 25-17 @ Phi",
     15.0,
-    null
+    9.0
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 0:43, 25-17 @ Phi",
-    4.0,
-    null
+    "Final W 25-17 @ Phi",
+    6.0,
+    9.0
    ]
   ]
  },
- "lineups_updated": "2026-12-20T00:50:10+00:00"
+ "lineups_updated": "2026-12-20T01:30:15+00:00"
 }
