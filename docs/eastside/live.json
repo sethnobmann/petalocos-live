@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:45:15+00:00",
+ "updated": "2026-12-20T03:55:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -14,28 +14,28 @@
    "season_rank": 4
   },
   {
+   "team": "King Ding-A-Ling",
+   "manager": "Jerre Hernandez",
+   "week_pts": 57.0,
+   "week_proj": 162.0,
+   "season_pts": 2025.0,
+   "week_rank": 2,
+   "season_rank": 2
+  },
+  {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 52.0,
    "week_proj": 134.0,
    "season_pts": 1830.0,
-   "week_rank": 2,
-   "season_rank": 7
-  },
-  {
-   "team": "King Ding-A-Ling",
-   "manager": "Jerre Hernandez",
-   "week_pts": 39.0,
-   "week_proj": 144.0,
-   "season_pts": 2007.0,
    "week_rank": 3,
-   "season_rank": 2
+   "season_rank": 7
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 34.0,
-   "week_proj": 154.0,
+   "week_proj": 153.0,
    "season_pts": 1953.0,
    "week_rank": 4,
    "season_rank": 3
@@ -250,7 +250,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 11:48, 14-17 @ Buf",
+    "Q4 11:14, 14-24 @ Buf",
     8.0,
     null
    ],
@@ -332,7 +332,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 11:48, 14-17 @ Buf",
+    "Q4 11:14, 14-24 @ Buf",
     7.0,
     null
    ],
@@ -388,7 +388,7 @@
     "DEF",
     "Bears",
     "Chi - DEF",
-    "Q4 11:48, 14-17 @ Buf",
+    "Q4 11:14, 14-24 @ Buf",
     5.0,
     null
    ]
@@ -438,7 +438,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 11:48, 17-14 vs Chi",
+    "Q4 11:14, 24-14 vs Chi",
     27.0,
     null
    ],
@@ -618,7 +618,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 11:48, 14-17 @ Buf",
+    "Q4 11:14, 14-24 @ Buf",
     11.0,
     null
    ],
@@ -692,8 +692,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 11:48, 17-14 vs Chi",
-    19.0,
+    "Q4 11:14, 24-14 vs Chi",
+    26.0,
     null
    ],
    [
@@ -732,7 +732,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 11:48, 14-17 @ Buf",
+    "Q4 11:14, 14-24 @ Buf",
     5.0,
     null
    ],
@@ -772,8 +772,8 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 11:48, 17-14 vs Chi",
-    8.0,
+    "Q4 11:14, 24-14 vs Chi",
+    19.0,
     null
    ],
    [
@@ -790,7 +790,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 11:48, 14-17 @ Buf",
+    "Q4 11:14, 14-24 @ Buf",
     14.0,
     null
    ],
@@ -806,7 +806,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 11:48, 17-14 vs Chi",
+    "Q4 11:14, 24-14 vs Chi",
     3.0,
     null
    ],
@@ -854,7 +854,7 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q4 11:48, 17-14 vs Chi",
+    "Q4 11:14, 24-14 vs Chi",
     1.0,
     null
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T03:45:15+00:00"
+ "lineups_updated": "2026-12-20T03:55:11+00:00"
 }
