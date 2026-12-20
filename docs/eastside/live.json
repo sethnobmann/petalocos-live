@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:25:09+00:00",
+ "updated": "2026-12-20T00:35:15+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -35,7 +35,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 20.0,
-   "week_proj": 123.0,
+   "week_proj": 122.0,
    "season_pts": 1551.0,
    "week_rank": 4,
    "season_rank": 10
@@ -43,18 +43,18 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 19.0,
-   "week_proj": 129.0,
-   "season_pts": 1742.0,
-   "week_rank": 5,
+   "week_pts": 20.0,
+   "week_proj": 128.0,
+   "season_pts": 1743.0,
+   "week_rank": 4,
    "season_rank": 9
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 15.0,
+   "week_pts": 16.0,
    "week_proj": 141.0,
-   "season_pts": 1773.0,
+   "season_pts": 1774.0,
    "week_rank": 6,
    "season_rank": 8
   },
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 0.0,
-   "week_proj": 130.0,
+   "week_proj": 131.0,
    "season_pts": 1830.0,
    "week_rank": 9,
    "season_rank": 6
@@ -144,7 +144,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 8:38, 22-17 @ Phi",
+    "Q4 3:37, 22-17 @ Phi",
     16.0,
     null
    ],
@@ -192,8 +192,8 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 8:38, 22-17 @ Phi",
-    3.0,
+    "Q4 3:37, 22-17 @ Phi",
+    4.0,
     null
    ]
   ],
@@ -242,7 +242,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q4 8:38, 17-22 vs Sea",
+    "Q4 3:37, 17-22 vs Sea",
     15.0,
     null
    ],
@@ -334,7 +334,7 @@
     "Chi - RB",
     "Sat 5:20 pm @ Buf",
     null,
-    10.0
+    11.0
    ],
    [
     "WR",
@@ -478,7 +478,7 @@
     "W/R/T",
     "Saquon Barkley",
     "Phi - RB",
-    "Q4 8:38, 17-22 vs Sea",
+    "Q4 3:37, 17-22 vs Sea",
     3.0,
     null
    ],
@@ -544,7 +544,7 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Q4 8:18, 17-22 vs Sea",
+    "Q4 3:37, 17-22 vs Sea",
     7.0,
     null
    ],
@@ -798,8 +798,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 8:38, 22-17 @ Phi",
-    15.0,
+    "Q4 3:37, 22-17 @ Phi",
+    16.0,
     null
    ],
    [
@@ -904,7 +904,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q4 8:38, 22-17 @ Phi",
+    "Q4 3:37, 22-17 @ Phi",
     4.0,
     null
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T00:25:09+00:00"
+ "lineups_updated": "2026-12-20T00:35:15+00:00"
 }
