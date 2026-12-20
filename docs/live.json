@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:30:15+00:00",
+ "updated": "2026-12-20T01:40:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 36.0,
-   "week_proj": 111.0,
+   "week_proj": 110.0,
    "season_pts": 1550.0,
    "week_rank": 1,
    "season_rank": 5
@@ -71,7 +71,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 7.0,
-   "week_proj": 100.0,
+   "week_proj": 101.0,
    "season_pts": 1481.0,
    "week_rank": 8,
    "season_rank": 7
@@ -89,7 +89,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
-   "week_proj": 109.0,
+   "week_proj": 108.0,
    "season_pts": 1321.0,
    "week_rank": 10,
    "season_rank": 10
@@ -120,7 +120,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q1 11:14, 0-7 vs Chi",
+    "Q1 8:20, 0-7 vs Chi",
     0.0,
     null
    ],
@@ -306,7 +306,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q1 11:14, 0-7 vs Chi",
+    "Q1 8:20, 0-7 vs Chi",
     0.0,
     null
    ]
@@ -388,7 +388,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q1 11:14, 0-7 vs Chi",
+    "Q1 8:20, 0-7 vs Chi",
     0.0,
     null
    ],
@@ -536,7 +536,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q1 11:14, 7-0 @ Buf",
+    "Q1 8:20, 7-0 @ Buf",
     0.0,
     null
    ],
@@ -568,7 +568,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q1 11:14, 7-0 @ Buf",
+    "Q1 8:20, 7-0 @ Buf",
     1.0,
     null
    ],
@@ -674,7 +674,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q1 11:14, 0-7 vs Chi",
+    "Q1 8:20, 0-7 vs Chi",
     0.0,
     null
    ],
@@ -804,7 +804,7 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q1 11:14, 0-7 vs Chi",
+    "Q1 8:20, 0-7 vs Chi",
     0.0,
     null
    ],
@@ -926,7 +926,7 @@
     "W/R/T",
     "D'Andre Swift",
     "Chi - RB",
-    "Q1 11:14, 7-0 @ Buf",
+    "Q1 8:20, 7-0 @ Buf",
     0.0,
     null
    ],
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q1 11:14, 7-0 @ Buf",
+    "Q1 8:20, 7-0 @ Buf",
     8.0,
     null
    ],
@@ -1058,7 +1058,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q1 10:38, 0-7 vs Chi",
+    "Q1 8:20, 0-7 vs Chi",
     0.0,
     null
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q1 10:38, 7-0 @ Buf",
+    "Q1 8:20, 7-0 @ Buf",
     0.0,
     null
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T01:30:15+00:00"
+ "lineups_updated": "2026-12-20T01:40:12+00:00"
 }
