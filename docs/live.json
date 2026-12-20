@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:10:10+00:00",
+ "updated": "2026-12-20T21:20:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 107.0,
-   "week_proj": 147.0,
+   "week_proj": 146.0,
    "season_pts": 1579.0,
    "week_rank": 1,
    "season_rank": 6
@@ -16,27 +16,27 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 98.0,
-   "week_proj": 128.0,
-   "season_pts": 1628.0,
+   "week_pts": 99.0,
+   "week_proj": 127.0,
+   "season_pts": 1629.0,
    "week_rank": 2,
    "season_rank": 3
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 97.0,
-   "week_proj": 102.0,
-   "season_pts": 1713.0,
-   "week_rank": 3,
+   "week_pts": 99.0,
+   "week_proj": 105.0,
+   "season_pts": 1715.0,
+   "week_rank": 2,
    "season_rank": 2
   },
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 92.0,
+   "week_pts": 93.0,
    "week_proj": 122.0,
-   "season_pts": 1606.0,
+   "season_pts": 1607.0,
    "week_rank": 4,
    "season_rank": 5
   },
@@ -56,7 +56,16 @@
    "week_proj": 103.0,
    "season_pts": 1628.0,
    "week_rank": 6,
-   "season_rank": 3
+   "season_rank": 4
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 58.0,
+   "week_proj": 105.0,
+   "season_pts": 1749.0,
+   "week_rank": 7,
+   "season_rank": 1
   },
   {
    "team": "Miwok Indians",
@@ -64,23 +73,14 @@
    "week_pts": 57.0,
    "week_proj": 74.0,
    "season_pts": 1470.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 9
-  },
-  {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 57.0,
-   "week_proj": 105.0,
-   "season_pts": 1748.0,
-   "week_rank": 7,
-   "season_rank": 1
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 53.0,
-   "week_proj": 114.0,
+   "week_proj": 115.0,
    "season_pts": 1527.0,
    "week_rank": 9,
    "season_rank": 8
@@ -89,7 +89,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 52.0,
-   "week_proj": 111.0,
+   "week_proj": 112.0,
    "season_pts": 1560.0,
    "week_rank": 10,
    "season_rank": 7
@@ -112,7 +112,7 @@
     "QB",
     "C.J. Stroud",
     "Hou - QB",
-    "Q4 2:00, 10-16 vs Jax",
+    "Final L 10-16 vs Jax",
     10.0,
     16.0
    ],
@@ -136,8 +136,8 @@
     "RB",
     "Josh Williams",
     "TB - RB",
-    "Q4 1:46, 20-32 vs NO",
-    0.0,
+    "Q4 0:19, 20-32 vs NO",
+    1.0,
     5.0
    ],
    [
@@ -160,7 +160,7 @@
     "WR",
     "Adonai Mitchell",
     "NYJ - WR",
-    "Q1 13:30, 0-0 @ Ari",
+    "Q1 10:32, 0-0 @ Ari",
     0.0,
     5.0
    ],
@@ -282,7 +282,7 @@
     "W/R/T",
     "DK Metcalf",
     "Pit - WR",
-    "Q4 0:00, 13-13 vs Bal",
+    "OT 5:41, 13-13 vs Bal",
     1.0,
     5.0
    ],
@@ -332,7 +332,7 @@
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Q4 1:46, 32-20 @ TB",
+    "Q4 0:14, 32-20 @ TB",
     10.0,
     5.0
    ],
@@ -348,8 +348,8 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q1 13:14, 0-0 vs NYJ",
-    0.0,
+    "Q1 9:54, 0-0 vs NYJ",
+    1.0,
     7.0
    ],
    [
@@ -372,7 +372,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q4 0:00, 13-13 @ Pit",
+    "OT 5:41, 13-13 @ Pit",
     2.0,
     7.0
    ],
@@ -380,7 +380,7 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Q1 13:14, 0-0 vs NYJ",
+    "Q1 9:54, 0-0 vs NYJ",
     0.0,
     7.0
    ],
@@ -404,7 +404,7 @@
     "K",
     "Jason Sanders",
     "NYJ - K",
-    "Q1 13:14, 0-0 @ Ari",
+    "Q1 9:54, 0-0 @ Ari",
     0.0,
     9.0
    ],
@@ -438,7 +438,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q4 0:00, 13-13 vs Bal",
+    "OT 5:41, 13-13 vs Bal",
     0.0,
     8.0
    ],
@@ -454,7 +454,7 @@
     "RB",
     "Sean Tucker",
     "TB - RB",
-    "Q4 1:46, 20-32 vs NO",
+    "Q4 0:14, 20-32 vs NO",
     20.0,
     10.0
    ],
@@ -486,7 +486,7 @@
     "TE",
     "Pat Freiermuth",
     "Pit - TE",
-    "Q4 0:00, 13-13 vs Bal",
+    "OT 5:41, 13-13 vs Bal",
     2.0,
     4.0
    ],
@@ -518,7 +518,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q4 0:00, 13-13 vs Bal",
+    "OT 5:41, 13-13 vs Bal",
     5.0,
     7.0
    ]
@@ -536,7 +536,7 @@
     "QB",
     "Spencer Rattler",
     "NO - QB",
-    "Q4 1:46, 32-20 @ TB",
+    "Q4 0:14, 32-20 @ TB",
     10.0,
     14.0
    ],
@@ -578,7 +578,7 @@
     "Atl - WR",
     "Final W 22-21 @ Was",
     0.0,
-    0.0
+    7.0
    ],
    [
     "WR",
@@ -600,7 +600,7 @@
     "W/R/T",
     "Parker Washington",
     "Jax - WR",
-    "Q4 2:00, 16-10 @ Hou",
+    "Final W 16-10 @ Hou",
     1.0,
     7.0
    ],
@@ -608,7 +608,7 @@
     "W/R/T",
     "Jawhar Jordan",
     "Hou - RB",
-    "Q4 2:00, 10-16 vs Jax",
+    "Final L 10-16 vs Jax",
     0.0,
     5.0
    ],
@@ -658,7 +658,7 @@
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q1 13:14, 0-0 @ Ari",
+    "Q1 9:54, 0-0 @ Ari",
     0.0,
     6.0
    ],
@@ -690,7 +690,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q1 13:14, 0-0 @ Ari",
+    "Q1 9:54, 0-0 @ Ari",
     0.0,
     7.0
    ],
@@ -722,7 +722,7 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Q4 1:46, 20-32 vs NO",
+    "Q4 0:14, 20-32 vs NO",
     10.0,
     9.0
    ],
@@ -748,8 +748,8 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Q4 1:46, 20-32 vs NO",
-    3.0,
+    "Q4 0:14, 20-32 vs NO",
+    4.0,
     16.0
    ],
    [
@@ -764,15 +764,15 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q4 0:00, 13-13 @ Pit",
-    9.0,
+    "OT 5:41, 13-13 @ Pit",
+    10.0,
     9.0
    ],
    [
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q4 2:00, 16-10 @ Hou",
+    "Final W 16-10 @ Hou",
     11.0,
     8.0
    ],
@@ -780,7 +780,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q4 2:00, 10-16 vs Jax",
+    "Final L 10-16 vs Jax",
     1.0,
     7.0
    ],
@@ -814,7 +814,7 @@
     "Ten - WR",
     "Final W 20-14 vs Ind",
     1.0,
-    0.0
+    8.0
    ],
    [
     "W/R/T",
@@ -828,7 +828,7 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Q4 2:00, 16-10 @ Hou",
+    "Final W 16-10 @ Hou",
     12.0,
     8.0
    ],
@@ -836,7 +836,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q4 2:00, 10-16 vs Jax",
+    "Final L 10-16 vs Jax",
     3.0,
     7.0
    ]
@@ -934,7 +934,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q4 2:00, 10-16 vs Jax",
+    "Final L 10-16 vs Jax",
     6.0,
     9.0
    ],
@@ -942,7 +942,7 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q4 1:46, 20-32 vs NO",
+    "Q4 0:14, 20-32 vs NO",
     6.0,
     7.0
    ]
@@ -952,7 +952,7 @@
     "QB",
     "Geno Smith",
     "NYJ - QB",
-    "Q1 13:14, 0-0 @ Ari",
+    "Q1 9:54, 0-0 @ Ari",
     0.0,
     15.0
    ],
@@ -1098,7 +1098,7 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Q4 1:46, 32-20 @ TB",
+    "Q4 0:14, 32-20 @ TB",
     15.0,
     6.0
    ],
@@ -1130,15 +1130,15 @@
     "W/R/T",
     "Emeka Egbuka",
     "TB - WR",
-    "Q4 1:46, 20-32 vs NO",
-    0.0,
+    "Q4 0:14, 20-32 vs NO",
+    1.0,
     5.0
    ],
    [
     "W/R/T",
     "Breece Hall",
     "NYJ - RB",
-    "Q1 13:14, 0-0 @ Ari",
+    "Q1 9:54, 0-0 @ Ari",
     0.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T21:10:10+00:00"
+ "lineups_updated": "2026-12-20T21:20:12+00:00"
 }
