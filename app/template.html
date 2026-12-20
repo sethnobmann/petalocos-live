@@ -548,6 +548,7 @@ a.yrow:active, button.yrow:active { background: rgba(255, 255, 255, 0.035); }
 .slot.ps { grid-template-columns: 18px minmax(0, 1fr) auto; }
 .slot i { font: 600 13px var(--mono); font-style: normal; color: var(--text, #fff); }
 .slot.lost { opacity: 0.45; }
+.lproj { font: 10px var(--mono); letter-spacing: 0.06em; color: var(--muted); text-align: right; margin-top: 2px; text-transform: uppercase; }
 </style>
 
 </head>
@@ -749,7 +750,7 @@ function renderLineup(slug, from = "home") {
         <div class="mid"><div class="pname">${esc(shortName(name, slot))}</div>
           <div class="pmeta" style="--pc:${posColor(ppos)}"><b>${esc(ppos)}</b> • ${esc(nfl.toUpperCase())}</div>
           <div class="pgame">${esc(gameText(st))}</div>${on ? `<div class="gbar"><i style="width:${gameDone(st)}%"></i></div>` : ""}</div>
-        <div><div class="lpts${cls}">${num}</div><div class="lsub${on ? " live" : ""}">${on ? "live" : done ? "final" : "proj"}</div></div></div>`;
+        <div><div class="lpts${cls}">${num}</div><div class="lsub${on ? " live" : ""}">${on ? "live" : done ? "final" : "proj"}</div>${on && proj !== null ? `<div class="lproj">proj ${fmtPts(proj)}</div>` : ""}</div></div>`;
     }).join("")}</div>
     ${r ? `<a class="morelink" href="${mlink(r.mgr)}">${esc(r.mgr)}'s league history ›</a>` : ""}`;
   return {
