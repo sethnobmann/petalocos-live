@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:15:18+00:00",
+ "updated": "2026-12-20T01:25:15+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -11,7 +11,7 @@
    "week_proj": 134.0,
    "season_pts": 1830.0,
    "week_rank": 1,
-   "season_rank": 6
+   "season_rank": 7
   },
   {
    "team": "El Jefe",
@@ -20,13 +20,13 @@
    "week_proj": 135.0,
    "season_pts": 1841.0,
    "week_rank": 2,
-   "season_rank": 5
+   "season_rank": 6
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 26.0,
-   "week_proj": 155.0,
+   "week_proj": 154.0,
    "season_pts": 1945.0,
    "week_rank": 3,
    "season_rank": 3
@@ -53,18 +53,27 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 16.0,
-   "week_proj": 140.0,
+   "week_proj": 138.0,
    "season_pts": 1774.0,
    "week_rank": 6,
    "season_rank": 8
   },
   {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 12.0,
+   "week_proj": 133.0,
+   "season_pts": 1842.0,
+   "week_rank": 7,
+   "season_rank": 5
+  },
+  {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 7.0,
-   "week_proj": 145.0,
-   "season_pts": 1975.0,
-   "week_rank": 7,
+   "week_pts": 9.0,
+   "week_proj": 144.0,
+   "season_pts": 1977.0,
+   "week_rank": 8,
    "season_rank": 2
   },
   {
@@ -73,26 +82,17 @@
    "week_pts": 4.0,
    "week_proj": 136.0,
    "season_pts": 2108.0,
-   "week_rank": 8,
+   "week_rank": 9,
    "season_rank": 1
   },
   {
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 0.0,
-   "week_proj": 138.0,
+   "week_proj": 137.0,
    "season_pts": 1853.0,
-   "week_rank": 9,
+   "week_rank": 10,
    "season_rank": 4
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 0.0,
-   "week_proj": 131.0,
-   "season_pts": 1830.0,
-   "week_rank": 9,
-   "season_rank": 6
   }
  ],
  "matchups": [],
@@ -250,9 +250,9 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Sat 5:20 pm @ Buf",
-    null,
-    11.0
+    "Q1 11:34, 0-0 @ Buf",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -332,9 +332,9 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Sat 5:20 pm @ Buf",
-    null,
-    11.0
+    "Q1 11:34, 0-0 @ Buf",
+    2.0,
+    null
    ],
    [
     "WR",
@@ -388,9 +388,9 @@
     "DEF",
     "Bears",
     "Chi - DEF",
-    "Sat 5:20 pm @ Buf",
-    null,
-    6.0
+    "Q1 11:34, 0-0 @ Buf",
+    10.0,
+    null
    ]
   ],
   "El Jefe": [
@@ -438,9 +438,9 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Sat 5:20 pm vs Chi",
-    null,
-    11.0
+    "Q1 11:34, 0-0 vs Chi",
+    0.0,
+    null
    ],
    [
     "WR",
@@ -480,7 +480,7 @@
     "Phi - RB",
     "Final L 17-25 vs Sea",
     3.0,
-    0.0
+    7.0
    ],
    [
     "DEF",
@@ -618,9 +618,9 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Sat 5:20 pm @ Buf",
-    null,
-    6.0
+    "Q1 11:34, 0-0 @ Buf",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -692,9 +692,9 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Sat 5:20 pm vs Chi",
-    null,
-    22.0
+    "Q1 11:34, 0-0 vs Chi",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -732,9 +732,9 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Sat 5:20 pm @ Buf",
-    null,
-    11.0
+    "Q1 11:34, 0-0 @ Buf",
+    2.0,
+    null
    ],
    [
     "WR",
@@ -772,9 +772,9 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Sat 5:20 pm vs Chi",
-    null,
-    9.0
+    "Q1 11:34, 0-0 vs Chi",
+    0.0,
+    null
    ],
    [
     "DEF",
@@ -790,9 +790,9 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Sat 5:20 pm @ Buf",
-    null,
-    17.0
+    "Q1 11:25, 0-0 @ Buf",
+    0.0,
+    null
    ],
    [
     "QB",
@@ -806,9 +806,9 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Sat 5:20 pm vs Chi",
-    null,
-    12.0
+    "Q1 11:25, 0-0 vs Chi",
+    0.0,
+    null
    ],
    [
     "RB",
@@ -854,9 +854,9 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Sat 5:20 pm vs Chi",
-    null,
-    8.0
+    "Q1 11:25, 0-0 vs Chi",
+    0.0,
+    null
    ],
    [
     "W/R/T",
@@ -906,7 +906,7 @@
     "Sea - RB",
     "Final W 25-17 @ Phi",
     4.0,
-    0.0
+    12.0
    ],
    [
     "RB",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T00:55:18+00:00"
+ "lineups_updated": "2026-12-20T01:25:15+00:00"
 }
