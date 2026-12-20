@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:54:19+00:00",
+ "updated": "2026-12-20T19:55:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -79,9 +79,9 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 36.0,
-   "week_proj": 92.0,
-   "season_pts": 1567.0,
+   "week_pts": 37.0,
+   "week_proj": 93.0,
+   "season_pts": 1568.0,
    "week_rank": 9,
    "season_rank": 10
   },
@@ -136,7 +136,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q3 10:57, 7-10 @ Pit",
+    "Q3 10:15, 7-10 @ Pit",
     10.0,
     11.0
    ],
@@ -184,7 +184,7 @@
     "W/R/T",
     "Raheim Sanders",
     "Cle - RB",
-    "Q3 5:58, 10-0 @ NYG",
+    "Q3 5:52, 10-6 @ NYG",
     11.0,
     6.0
    ],
@@ -202,7 +202,7 @@
     "QB",
     "Jayden Daniels",
     "Was - QB",
-    "Q3 5:54, 7-7 vs Atl",
+    "Q3 5:46, 7-7 vs Atl",
     8.0,
     17.0
    ],
@@ -282,7 +282,7 @@
     "W/R/T",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Q3 5:54, 7-7 vs Atl",
+    "Q3 5:46, 7-7 vs Atl",
     1.0,
     10.0
    ],
@@ -324,7 +324,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q3 10:52, 10-7 vs Bal",
+    "Q3 10:07, 10-7 vs Bal",
     1.0,
     10.0
    ],
@@ -446,7 +446,7 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Q3 5:54, 7-7 vs Atl",
+    "Q3 5:46, 7-7 vs Atl",
     8.0,
     11.0
    ],
@@ -528,7 +528,7 @@
     "RB",
     "Ollie Gordon II",
     "Mia - RB",
-    "Q3 8:57, 7-14 @ GB",
+    "Q3 8:36, 7-14 @ GB",
     0.0,
     0.0
    ],
@@ -568,7 +568,7 @@
     "W/R/T",
     "Caleb Douglas",
     "Mia - WR",
-    "Q3 8:57, 7-14 @ GB",
+    "Q3 8:36, 7-14 @ GB",
     2.0,
     8.0
    ],
@@ -576,7 +576,7 @@
     "W/R/T",
     "Michael Pittman Jr.",
     "Pit - WR",
-    "Q3 10:52, 10-7 vs Bal",
+    "Q3 10:07, 10-7 vs Bal",
     1.0,
     4.0
    ],
@@ -584,8 +584,8 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q3 10:52, 10-7 vs Bal",
-    1.0,
+    "Q3 10:07, 10-7 vs Bal",
+    2.0,
     7.0
    ]
   ],
@@ -716,7 +716,7 @@
     "RB",
     "Bijan Robinson",
     "Atl - RB",
-    "Q3 5:54, 7-7 @ Was",
+    "Q3 5:46, 7-7 @ Was",
     6.0,
     13.0
    ],
@@ -846,7 +846,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q3 10:52, 10-7 vs Bal",
+    "Q3 10:07, 10-7 vs Bal",
     3.0,
     9.0
    ],
@@ -878,7 +878,7 @@
     "DEF",
     "Commanders",
     "Was - DEF",
-    "Q3 5:54, 7-7 vs Atl",
+    "Q3 5:46, 7-7 vs Atl",
     0.0,
     6.0
    ]
@@ -936,7 +936,7 @@
     "WR",
     "Drake London",
     "Atl - WR",
-    "Q3 5:54, 7-7 @ Was",
+    "Q3 5:46, 7-7 @ Was",
     0.0,
     0.0
    ],
@@ -1034,7 +1034,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q3 10:52, 7-10 @ Pit",
+    "Q3 10:07, 7-10 @ Pit",
     5.0,
     13.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T19:54:19+00:00"
+ "lineups_updated": "2026-12-20T19:55:09+00:00"
 }
