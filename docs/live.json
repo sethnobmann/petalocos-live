@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:50:23+00:00",
+ "updated": "2026-12-20T00:00:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -14,22 +14,22 @@
    "season_rank": 4
   },
   {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 28.0,
-   "week_proj": 112.0,
-   "season_pts": 1542.0,
-   "week_rank": 2,
-   "season_rank": 5
-  },
-  {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 20.0,
-   "week_proj": 111.0,
-   "season_pts": 1636.0,
-   "week_rank": 3,
+   "week_pts": 30.0,
+   "week_proj": 120.0,
+   "season_pts": 1646.0,
+   "week_rank": 2,
    "season_rank": 2
+  },
+  {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 29.0,
+   "week_proj": 112.0,
+   "season_pts": 1543.0,
+   "week_rank": 3,
+   "season_rank": 5
   },
   {
    "team": "FOTY*",
@@ -50,12 +50,21 @@
    "season_rank": 1
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 9.0,
+   "week_proj": 106.0,
+   "season_pts": 1517.0,
+   "week_rank": 6,
+   "season_rank": 6
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 7.0,
    "week_proj": 110.0,
    "season_pts": 1481.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 7
   },
   {
@@ -64,17 +73,8 @@
    "week_pts": 4.0,
    "week_proj": 89.0,
    "season_pts": 1417.0,
-   "week_rank": 7,
-   "season_rank": 9
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 2.0,
-   "week_proj": 100.0,
-   "season_pts": 1510.0,
    "week_rank": 8,
-   "season_rank": 6
+   "season_rank": 9
   },
   {
    "team": "Lincoln Hawk",
@@ -144,7 +144,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q3 3:45, 17-9 vs Sea",
+    "Q3 1:29, 17-15 vs Sea",
     12.0,
     null
    ],
@@ -430,8 +430,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q3 4:04, 9-17 @ Phi",
-    2.0,
+    "Q3 1:29, 15-17 @ Phi",
+    9.0,
     null
    ],
    [
@@ -788,8 +788,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q3 4:04, 9-17 @ Phi",
-    1.0,
+    "Q3 1:29, 15-17 @ Phi",
+    11.0,
     null
    ],
    [
@@ -878,7 +878,7 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Q3 4:04, 17-9 vs Sea",
+    "Q3 1:29, 17-15 vs Sea",
     1.0,
     null
    ],
@@ -1090,8 +1090,8 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q3 4:04, 9-17 @ Phi",
-    2.0,
+    "Q3 1:29, 15-17 @ Phi",
+    3.0,
     null
    ],
    [
@@ -1146,7 +1146,7 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q3 4:04, 9-17 @ Phi",
+    "Q3 1:29, 15-17 @ Phi",
     11.0,
     null
    ],
@@ -1154,11 +1154,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q3 4:04, 9-17 @ Phi",
+    "Q3 1:29, 15-17 @ Phi",
     3.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-19T23:50:23+00:00"
+ "lineups_updated": "2026-12-20T00:00:10+00:00"
 }
