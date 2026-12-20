@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:10:10+00:00",
+ "updated": "2026-12-20T03:20:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,11 +7,11 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 48.0,
-   "week_proj": 113.0,
-   "season_pts": 1562.0,
+   "week_pts": 49.0,
+   "week_proj": 110.0,
+   "season_pts": 1563.0,
    "week_rank": 1,
-   "season_rank": 5
+   "season_rank": 4
   },
   {
    "team": "FANTASY KING",
@@ -25,9 +25,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 30.0,
-   "week_proj": 118.0,
-   "season_pts": 1591.0,
+   "week_pts": 32.0,
+   "week_proj": 116.0,
+   "season_pts": 1593.0,
    "week_rank": 3,
    "season_rank": 3
   },
@@ -37,7 +37,7 @@
    "week_pts": 30.0,
    "week_proj": 114.0,
    "season_pts": 1646.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 2
   },
   {
@@ -53,7 +53,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 15.0,
-   "week_proj": 120.0,
+   "week_proj": 119.0,
    "season_pts": 1336.0,
    "week_rank": 6,
    "season_rank": 10
@@ -62,35 +62,35 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 14.0,
-   "week_proj": 123.0,
+   "week_proj": 122.0,
    "season_pts": 1705.0,
    "week_rank": 7,
    "season_rank": 1
   },
   {
-   "team": "Mooseknuckle's",
-   "manager": "Brian Lovrin",
-   "week_pts": 9.0,
-   "week_proj": 120.0,
-   "season_pts": 1481.0,
-   "week_rank": 8,
-   "season_rank": 8
-  },
-  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 9.0,
-   "week_proj": 104.0,
-   "season_pts": 1483.0,
+   "week_pts": 10.0,
+   "week_proj": 106.0,
+   "season_pts": 1484.0,
    "week_rank": 8,
    "season_rank": 7
   },
   {
+   "team": "Mooseknuckle's",
+   "manager": "Brian Lovrin",
+   "week_pts": 9.0,
+   "week_proj": 119.0,
+   "season_pts": 1481.0,
+   "week_rank": 9,
+   "season_rank": 8
+  },
+  {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 5.0,
+   "week_pts": 6.0,
    "week_proj": 87.0,
-   "season_pts": 1418.0,
+   "season_pts": 1419.0,
    "week_rank": 10,
    "season_rank": 9
   }
@@ -120,7 +120,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q3 11:35, 9-14 vs Chi",
+    "Q3 6:49, 9-14 vs Chi",
     2.0,
     null
    ],
@@ -306,8 +306,8 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q3 11:35, 9-14 vs Chi",
-    2.0,
+    "Q3 6:49, 9-14 vs Chi",
+    3.0,
     null
    ]
   ],
@@ -388,7 +388,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q3 11:35, 9-14 vs Chi",
+    "Q3 6:49, 9-14 vs Chi",
     0.0,
     null
    ],
@@ -536,8 +536,8 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q3 11:00, 14-9 @ Buf",
-    13.0,
+    "Q3 6:49, 14-9 @ Buf",
+    14.0,
     null
    ],
    [
@@ -568,8 +568,8 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q3 11:00, 14-9 @ Buf",
-    1.0,
+    "Q3 6:49, 14-9 @ Buf",
+    2.0,
     null
    ],
    [
@@ -674,7 +674,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q3 11:00, 9-14 vs Chi",
+    "Q3 6:49, 9-14 vs Chi",
     15.0,
     null
    ],
@@ -804,7 +804,7 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q3 11:00, 9-14 vs Chi",
+    "Q3 6:44, 9-14 vs Chi",
     0.0,
     null
    ],
@@ -926,8 +926,8 @@
     "W/R/T",
     "D'Andre Swift",
     "Chi - RB",
-    "Q3 11:00, 14-9 @ Buf",
-    1.0,
+    "Q3 6:44, 14-9 @ Buf",
+    2.0,
     null
    ],
    [
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q3 11:00, 14-9 @ Buf",
+    "Q3 6:44, 14-9 @ Buf",
     9.0,
     null
    ],
@@ -1058,7 +1058,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q3 11:00, 9-14 vs Chi",
+    "Q3 6:44, 9-14 vs Chi",
     9.0,
     null
    ],
@@ -1114,8 +1114,8 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q3 11:00, 14-9 @ Buf",
-    3.0,
+    "Q3 6:44, 14-9 @ Buf",
+    4.0,
     null
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T03:10:10+00:00"
+ "lineups_updated": "2026-12-20T03:20:14+00:00"
 }
