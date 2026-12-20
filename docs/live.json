@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:20:15+00:00",
+ "updated": "2026-12-20T00:30:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -14,22 +14,22 @@
    "season_rank": 4
   },
   {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 31.0,
+   "week_proj": 111.0,
+   "season_pts": 1545.0,
+   "week_rank": 2,
+   "season_rank": 5
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 30.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1646.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 2
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 30.0,
-   "week_proj": 110.0,
-   "season_pts": 1544.0,
-   "week_rank": 2,
-   "season_rank": 5
   },
   {
    "team": "FOTY*",
@@ -44,7 +44,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 15.0,
-   "week_proj": 111.0,
+   "week_proj": 110.0,
    "season_pts": 1523.0,
    "week_rank": 5,
    "season_rank": 6
@@ -71,7 +71,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 4.0,
-   "week_proj": 89.0,
+   "week_proj": 90.0,
    "season_pts": 1417.0,
    "week_rank": 8,
    "season_rank": 9
@@ -144,7 +144,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q4 10:07, 17-22 vs Sea",
+    "Q4 7:10, 17-22 vs Sea",
     12.0,
     null
    ],
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 10:07, 22-17 @ Phi",
+    "Q4 7:10, 22-17 @ Phi",
     15.0,
     null
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 10:07, 22-17 @ Phi",
+    "Q4 7:10, 22-17 @ Phi",
     11.0,
     null
    ],
@@ -878,7 +878,7 @@
     "RB",
     "Saquon Barkley",
     "Phi - RB",
-    "Q4 10:07, 17-22 vs Sea",
+    "Q4 7:10, 17-22 vs Sea",
     1.0,
     null
    ],
@@ -928,7 +928,7 @@
     "Chi - RB",
     "Sat 5:20 pm @ Buf",
     null,
-    7.0
+    8.0
    ],
    [
     "K",
@@ -1090,7 +1090,7 @@
     "RB",
     "Zach Charbonnet",
     "Sea - RB",
-    "Q4 10:07, 22-17 @ Phi",
+    "Q4 7:10, 22-17 @ Phi",
     3.0,
     null
    ],
@@ -1146,7 +1146,7 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q4 10:07, 22-17 @ Phi",
+    "Q4 7:10, 22-17 @ Phi",
     12.0,
     null
    ],
@@ -1154,11 +1154,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 10:07, 22-17 @ Phi",
-    3.0,
+    "Q4 7:10, 22-17 @ Phi",
+    4.0,
     null
    ]
   ]
  },
- "lineups_updated": "2026-12-20T00:20:15+00:00"
+ "lineups_updated": "2026-12-20T00:30:10+00:00"
 }
