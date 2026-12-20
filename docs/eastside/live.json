@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:35:11+00:00",
+ "updated": "2026-12-20T23:45:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -16,9 +16,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 121.0,
-   "week_proj": 145.0,
-   "season_pts": 1929.0,
+   "week_pts": 122.0,
+   "week_proj": 143.0,
+   "season_pts": 1930.0,
    "week_rank": 2,
    "season_rank": 6
   },
@@ -26,7 +26,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 118.0,
-   "week_proj": 130.0,
+   "week_proj": 128.0,
    "season_pts": 1649.0,
    "week_rank": 3,
    "season_rank": 10
@@ -35,43 +35,43 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 116.0,
-   "week_proj": 129.0,
+   "week_proj": 128.0,
    "season_pts": 1969.0,
    "week_rank": 4,
    "season_rank": 4
   },
   {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 109.0,
-   "week_proj": 131.0,
-   "season_pts": 1867.0,
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 113.0,
+   "week_proj": 128.0,
+   "season_pts": 1943.0,
    "week_rank": 5,
-   "season_rank": 8
+   "season_rank": 5
   },
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 108.0,
-   "week_proj": 153.0,
-   "season_pts": 1831.0,
+   "week_pts": 112.0,
+   "week_proj": 154.0,
+   "season_pts": 1835.0,
    "week_rank": 6,
    "season_rank": 9
   },
   {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 107.0,
-   "week_proj": 126.0,
-   "season_pts": 1937.0,
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 109.0,
+   "week_proj": 130.0,
+   "season_pts": 1867.0,
    "week_rank": 7,
-   "season_rank": 5
+   "season_rank": 8
   },
   {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 100.0,
-   "week_proj": 114.0,
+   "week_proj": 112.0,
    "season_pts": 1878.0,
    "week_rank": 8,
    "season_rank": 7
@@ -79,18 +79,18 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 95.0,
+   "week_pts": 96.0,
    "week_proj": 149.0,
-   "season_pts": 2014.0,
+   "season_pts": 2015.0,
    "week_rank": 9,
    "season_rank": 3
   },
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 66.0,
-   "week_proj": 109.0,
-   "season_pts": 2170.0,
+   "week_pts": 67.0,
+   "week_proj": 110.0,
+   "season_pts": 2171.0,
    "week_rank": 10,
    "season_rank": 1
   }
@@ -112,7 +112,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q3 0:32, 23-13 vs Dal",
+    "Q4 11:47, 23-13 vs Dal",
     8.0,
     17.0
    ],
@@ -128,7 +128,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q3 0:32, 23-13 vs Dal",
+    "Q4 11:47, 23-13 vs Dal",
     12.0,
     11.0
    ],
@@ -152,7 +152,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q3 3:29, 24-27 @ LV",
+    "Q3 0:00, 24-27 @ LV",
     11.0,
     8.0
    ],
@@ -176,8 +176,8 @@
     "W/R/T",
     "Harrison Wallace III",
     "Ari - WR",
-    "Q4 12:55, 7-27 vs NYJ",
-    13.0,
+    "Q4 8:25, 7-35 vs NYJ",
+    17.0,
     8.0
    ],
    [
@@ -234,8 +234,8 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q3 0:32, 13-23 @ LAR",
-    4.0,
+    "Q4 11:47, 13-23 @ LAR",
+    5.0,
     12.0
    ],
    [
@@ -308,8 +308,8 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q3 0:32, 13-23 @ LAR",
-    18.0,
+    "Q4 11:34, 13-23 @ LAR",
+    19.0,
     17.0
    ],
    [
@@ -356,8 +356,8 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q3 0:32, 13-23 @ LAR",
-    3.0,
+    "Q4 11:34, 13-23 @ LAR",
+    8.0,
     12.0
    ],
    [
@@ -372,7 +372,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q3 3:29, 27-24 vs Den",
+    "Q3 0:00, 27-24 vs Den",
     9.0,
     7.0
    ],
@@ -380,7 +380,7 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q3 0:32, 23-13 vs Dal",
+    "Q4 11:34, 23-13 vs Dal",
     7.0,
     10.0
    ],
@@ -430,7 +430,7 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q4 12:55, 27-7 @ Ari",
+    "Q4 8:25, 35-7 @ Ari",
     3.0,
     11.0
    ],
@@ -462,7 +462,7 @@
     "TE",
     "Brock Bowers",
     "LV - TE",
-    "Q3 3:29, 27-24 vs Den",
+    "Q3 0:00, 27-24 vs Den",
     9.0,
     13.0
    ],
@@ -486,8 +486,8 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q3 3:29, 24-27 @ LV",
-    2.0,
+    "Q3 0:00, 24-27 @ LV",
+    3.0,
     8.0
    ]
   ],
@@ -504,7 +504,7 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q3 3:29, 24-27 @ LV",
+    "Q3 0:00, 24-27 @ LV",
     16.0,
     15.0
    ],
@@ -520,7 +520,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q3 3:29, 27-24 vs Den",
+    "Q3 0:00, 27-24 vs Den",
     15.0,
     11.0
    ],
@@ -552,7 +552,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q4 12:55, 27-7 @ Ari",
+    "Q4 8:22, 35-13 @ Ari",
     15.0,
     11.0
    ],
@@ -626,7 +626,7 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q3 3:29, 24-27 @ LV",
+    "Q3 0:00, 24-27 @ LV",
     4.0,
     8.0
    ],
@@ -708,7 +708,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q3 3:25, 24-27 @ LV",
+    "Q3 0:00, 24-27 @ LV",
     12.0,
     11.0
    ],
@@ -814,7 +814,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q3 0:32, 23-13 vs Dal",
+    "Q4 11:34, 23-13 vs Dal",
     14.0,
     14.0
    ],
@@ -862,7 +862,7 @@
     "W/R/T",
     "Omar Cooper Jr.",
     "NYJ - WR",
-    "Q4 12:51, 33-7 @ Ari",
+    "Q4 8:22, 35-13 @ Ari",
     1.0,
     8.0
    ],
@@ -960,8 +960,8 @@
     "W/R/T",
     "Trey McBride",
     "Ari - TE",
-    "Q4 12:51, 7-33 vs NYJ",
-    5.0,
+    "Q4 8:22, 13-35 vs NYJ",
+    6.0,
     14.0
    ],
    [
@@ -1018,7 +1018,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q4 12:51, 7-33 vs NYJ",
+    "Q4 8:22, 13-35 vs NYJ",
     3.0,
     9.0
    ],
@@ -1026,7 +1026,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q3 3:25, 24-27 @ LV",
+    "Q3 0:00, 24-27 @ LV",
     19.0,
     9.0
    ],
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q3 0:32, 13-23 @ LAR",
+    "Q4 11:34, 13-23 @ LAR",
     1.0,
     16.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T23:35:11+00:00"
+ "lineups_updated": "2026-12-20T23:45:10+00:00"
 }
