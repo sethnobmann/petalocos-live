@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:10:11+00:00",
+ "updated": "2026-12-20T04:20:16+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,10 +8,19 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 76.0,
-   "week_proj": 127.0,
+   "week_proj": 126.0,
    "season_pts": 1590.0,
    "week_rank": 1,
    "season_rank": 4
+  },
+  {
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 53.0,
+   "week_proj": 134.0,
+   "season_pts": 1614.0,
+   "week_rank": 2,
+   "season_rank": 3
   },
   {
    "team": "FANTASY KING",
@@ -19,17 +28,8 @@
    "week_pts": 49.0,
    "week_proj": 137.0,
    "season_pts": 1579.0,
-   "week_rank": 2,
-   "season_rank": 5
-  },
-  {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
-   "week_pts": 34.0,
-   "week_proj": 114.0,
-   "season_pts": 1595.0,
    "week_rank": 3,
-   "season_rank": 3
+   "season_rank": 5
   },
   {
    "team": "Maverick",
@@ -79,9 +79,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 11.0,
-   "week_proj": 109.0,
-   "season_pts": 1485.0,
+   "week_pts": 12.0,
+   "week_proj": 110.0,
+   "season_pts": 1486.0,
    "week_rank": 9,
    "season_rank": 7
   },
@@ -120,7 +120,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 4:48, 31-21 vs Chi",
+    "Q4 2:36, 31-28 vs Chi",
     7.0,
     null
    ],
@@ -306,8 +306,8 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q4 4:48, 31-21 vs Chi",
-    4.0,
+    "Q4 2:36, 31-28 vs Chi",
+    5.0,
     null
    ]
   ],
@@ -388,7 +388,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 4:41, 31-21 vs Chi",
+    "Q4 2:36, 31-28 vs Chi",
     16.0,
     null
    ],
@@ -536,8 +536,8 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 4:41, 21-31 @ Buf",
-    15.0,
+    "Q4 2:36, 28-31 @ Buf",
+    25.0,
     null
    ],
    [
@@ -568,8 +568,8 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 4:41, 21-31 @ Buf",
-    3.0,
+    "Q4 2:36, 28-31 @ Buf",
+    12.0,
     null
    ],
    [
@@ -674,7 +674,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 4:41, 31-21 vs Chi",
+    "Q4 2:36, 31-28 vs Chi",
     23.0,
     null
    ],
@@ -804,7 +804,7 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q4 4:41, 31-21 vs Chi",
+    "Q4 2:30, 31-28 vs Chi",
     0.0,
     null
    ],
@@ -926,7 +926,7 @@
     "W/R/T",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 4:41, 21-31 @ Buf",
+    "Q4 2:30, 28-31 @ Buf",
     11.0,
     null
    ],
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 4:12, 21-31 @ Buf",
+    "Q4 2:30, 28-31 @ Buf",
     10.0,
     null
    ],
@@ -1058,7 +1058,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 4:12, 31-21 vs Chi",
+    "Q4 2:30, 31-28 vs Chi",
     33.0,
     null
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 4:12, 21-31 @ Buf",
+    "Q4 2:30, 28-31 @ Buf",
     7.0,
     null
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-20T04:10:11+00:00"
+ "lineups_updated": "2026-12-20T04:20:16+00:00"
 }
