@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-21T01:40:19+00:00",
+ "updated": "2026-12-21T01:50:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
  "teams": [
-  {
-   "team": "Mooseknuckle's",
-   "manager": "Brian Lovrin",
-   "week_pts": 134.0,
-   "week_proj": 150.0,
-   "season_pts": 1606.0,
-   "week_rank": 1,
-   "season_rank": 7
-  },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 129.0,
    "week_proj": 132.0,
    "season_pts": 1450.0,
-   "week_rank": 2,
+   "week_rank": 1,
    "season_rank": 10
+  },
+  {
+   "team": "Mooseknuckle's",
+   "manager": "Brian Lovrin",
+   "week_pts": 124.0,
+   "week_proj": 140.0,
+   "season_pts": 1596.0,
+   "week_rank": 2,
+   "season_rank": 7
   },
   {
    "team": "SHOW ME THE $$$$",
@@ -44,7 +44,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 111.0,
-   "week_proj": 127.0,
+   "week_proj": 126.0,
    "season_pts": 1585.0,
    "week_rank": 5,
    "season_rank": 8
@@ -53,7 +53,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 106.0,
-   "week_proj": 103.0,
+   "week_proj": 104.0,
    "season_pts": 1667.0,
    "week_rank": 6,
    "season_rank": 3
@@ -62,7 +62,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 103.0,
-   "week_proj": 123.0,
+   "week_proj": 122.0,
    "season_pts": 1611.0,
    "week_rank": 7,
    "season_rank": 6
@@ -79,9 +79,9 @@
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 85.0,
-   "week_proj": 97.0,
-   "season_pts": 1776.0,
+   "week_pts": 94.0,
+   "week_proj": 107.0,
+   "season_pts": 1785.0,
    "week_rank": 9,
    "season_rank": 1
   },
@@ -89,7 +89,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 57.0,
-   "week_proj": 74.0,
+   "week_proj": 71.0,
    "season_pts": 1470.0,
    "week_rank": 10,
    "season_rank": 9
@@ -152,8 +152,8 @@
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q1 4:49, 0-3 vs Det",
-    0.0,
+    "Q1 0:23, 7-3 vs Det",
+    9.0,
     4.0
    ],
    [
@@ -250,7 +250,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q1 4:49, 3-0 @ Min",
+    "Q1 0:00, 3-7 @ Min",
     0.0,
     6.0
    ],
@@ -298,7 +298,7 @@
     "K",
     "Jake Bates",
     "Det - K",
-    "Q1 4:49, 3-0 @ Min",
+    "Q1 0:00, 3-7 @ Min",
     3.0,
     8.0
    ],
@@ -446,7 +446,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q1 4:49, 3-0 @ Min",
+    "Q1 0:00, 3-7 @ Min",
     0.0,
     12.0
    ],
@@ -462,7 +462,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q1 4:49, 0-3 vs Det",
+    "Q1 0:00, 7-3 vs Det",
     0.0,
     9.0
    ],
@@ -624,7 +624,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q1 4:49, 0-3 vs Det",
+    "Q1 0:00, 7-3 vs Det",
     5.0,
     7.0
    ]
@@ -756,7 +756,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q1 4:49, 0-3 vs Det",
+    "Q1 0:00, 7-3 vs Det",
     0.0,
     5.0
    ],
@@ -862,7 +862,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q1 4:49, 0-3 vs Det",
+    "Q1 0:00, 7-3 vs Det",
     0.0,
     5.0
    ],
@@ -886,7 +886,7 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q1 4:49, 3-0 @ Min",
+    "Q1 0:00, 3-7 @ Min",
     0.0,
     8.0
    ],
@@ -910,7 +910,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q1 4:49, 3-0 @ Min",
+    "Q1 0:00, 3-7 @ Min",
     0.0,
     4.0
    ],
@@ -1048,8 +1048,8 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q1 4:28, 3-0 @ Min",
-    10.0,
+    "Q1 0:00, 3-7 @ Min",
+    0.0,
     6.0
    ]
   ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T01:40:19+00:00"
+ "lineups_updated": "2026-12-21T01:50:13+00:00"
 }
