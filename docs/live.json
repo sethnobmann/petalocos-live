@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:10:10+00:00",
+ "updated": "2026-12-21T04:20:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 141.0,
-   "week_proj": 160.0,
-   "season_pts": 1613.0,
+   "week_pts": 143.0,
+   "week_proj": 162.0,
+   "season_pts": 1615.0,
    "week_rank": 1,
    "season_rank": 7
   },
@@ -17,7 +17,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 137.0,
-   "week_proj": 138.0,
+   "week_proj": 137.0,
    "season_pts": 1645.0,
    "week_rank": 2,
    "season_rank": 4
@@ -44,7 +44,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 122.0,
-   "week_proj": 128.0,
+   "week_proj": 127.0,
    "season_pts": 1596.0,
    "week_rank": 4,
    "season_rank": 8
@@ -88,9 +88,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 59.0,
-   "week_proj": 59.0,
-   "season_pts": 1472.0,
+   "week_pts": 60.0,
+   "week_proj": 60.0,
+   "season_pts": 1473.0,
    "week_rank": 10,
    "season_rank": 9
   }
@@ -152,7 +152,7 @@
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q4 1:55, 24-27 vs Det",
+    "Final L 24-27 vs Det",
     12.0,
     4.0
    ],
@@ -250,7 +250,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q4 1:55, 27-24 @ Min",
+    "Final W 27-24 @ Min",
     3.0,
     6.0
    ],
@@ -298,7 +298,7 @@
     "K",
     "Jake Bates",
     "Det - K",
-    "Q4 1:55, 27-24 @ Min",
+    "Final W 27-24 @ Min",
     11.0,
     8.0
    ],
@@ -446,7 +446,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q4 1:55, 27-24 @ Min",
+    "Final W 27-24 @ Min",
     24.0,
     12.0
    ],
@@ -462,7 +462,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q4 1:55, 24-27 vs Det",
+    "Final L 24-27 vs Det",
     10.0,
     9.0
    ],
@@ -624,7 +624,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q4 1:55, 24-27 vs Det",
+    "Final L 24-27 vs Det",
     1.0,
     7.0
    ]
@@ -756,7 +756,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q4 1:55, 24-27 vs Det",
+    "Final L 24-27 vs Det",
     1.0,
     5.0
    ],
@@ -862,8 +862,8 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q4 1:55, 24-27 vs Det",
-    1.0,
+    "Final L 24-27 vs Det",
+    2.0,
     5.0
    ],
    [
@@ -886,7 +886,7 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q4 1:55, 27-24 @ Min",
+    "Final W 27-24 @ Min",
     1.0,
     0.0
    ],
@@ -910,7 +910,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q4 1:55, 27-24 @ Min",
+    "Final W 27-24 @ Min",
     0.0,
     4.0
    ],
@@ -1048,8 +1048,8 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q4 1:55, 27-24 @ Min",
-    17.0,
+    "Final W 27-24 @ Min",
+    19.0,
     6.0
    ]
   ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T04:10:10+00:00"
+ "lineups_updated": "2026-12-21T04:20:10+00:00"
 }
