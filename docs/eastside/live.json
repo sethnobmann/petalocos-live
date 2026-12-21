@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:25:05+00:00",
+ "updated": "2026-12-21T02:35:14+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 142.0,
-   "week_proj": 158.0,
-   "season_pts": 1950.0,
+   "week_pts": 144.0,
+   "week_proj": 159.0,
+   "season_pts": 1952.0,
    "week_rank": 1,
    "season_rank": 6
   },
@@ -44,7 +44,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 128.0,
-   "week_proj": 148.0,
+   "week_proj": 146.0,
    "season_pts": 1851.0,
    "week_rank": 4,
    "season_rank": 9
@@ -52,18 +52,18 @@
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 124.0,
-   "week_proj": 130.0,
-   "season_pts": 1977.0,
+   "week_pts": 125.0,
+   "week_proj": 131.0,
+   "season_pts": 1978.0,
    "week_rank": 6,
    "season_rank": 4
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 115.0,
-   "week_proj": 125.0,
-   "season_pts": 1873.0,
+   "week_pts": 118.0,
+   "week_proj": 126.0,
+   "season_pts": 1876.0,
    "week_rank": 7,
    "season_rank": 8
   },
@@ -71,7 +71,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 102.0,
-   "week_proj": 107.0,
+   "week_proj": 105.0,
    "season_pts": 1880.0,
    "week_rank": 8,
    "season_rank": 7
@@ -80,7 +80,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 100.0,
-   "week_proj": 141.0,
+   "week_proj": 138.0,
    "season_pts": 2019.0,
    "week_rank": 9,
    "season_rank": 3
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 83.0,
-   "week_proj": 111.0,
+   "week_proj": 109.0,
    "season_pts": 2187.0,
    "week_rank": 10,
    "season_rank": 1
@@ -104,7 +104,7 @@
     "QB",
     "Kirk Cousins",
     "Min - QB",
-    "Q2 5:48, 7-10 vs Det",
+    "Q2 1:34, 7-10 vs Det",
     7.0,
     16.0
    ],
@@ -120,7 +120,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q2 5:48, 7-10 vs Det",
+    "Q2 1:34, 7-10 vs Det",
     0.0,
     8.0
    ],
@@ -168,7 +168,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q2 5:48, 10-7 @ Min",
+    "Q2 1:34, 10-7 @ Min",
     2.0,
     8.0
    ],
@@ -266,7 +266,7 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q2 5:48, 7-10 vs Det",
+    "Q2 1:22, 7-10 vs Det",
     0.0,
     10.0
    ],
@@ -274,7 +274,7 @@
     "W/R/T",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q2 5:48, 10-7 @ Min",
+    "Q2 1:22, 10-7 @ Min",
     4.0,
     16.0
    ],
@@ -454,8 +454,8 @@
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q2 5:48, 7-10 vs Det",
-    11.0,
+    "Q2 1:15, 7-10 vs Det",
+    13.0,
     8.0
    ],
    [
@@ -642,8 +642,8 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q2 5:48, 10-7 @ Min",
-    5.0,
+    "Q2 1:15, 10-7 @ Min",
+    6.0,
     10.0
    ],
    [
@@ -780,7 +780,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q2 5:48, 7-10 vs Det",
+    "Q2 1:15, 7-10 vs Det",
     0.0,
     7.0
    ]
@@ -830,8 +830,8 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q2 5:48, 7-10 vs Det",
-    3.0,
+    "Q2 1:15, 7-10 vs Det",
+    7.0,
     16.0
    ],
    [
@@ -888,7 +888,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q2 5:43, 10-7 @ Min",
+    "Q2 1:15, 10-7 @ Min",
     2.0,
     15.0
    ],
@@ -912,7 +912,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q2 5:43, 10-7 @ Min",
+    "Q2 1:15, 10-7 @ Min",
     11.0,
     17.0
    ],
@@ -1010,7 +1010,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q2 5:48, 7-10 vs Det",
+    "Q2 1:05, 7-10 vs Det",
     0.0,
     7.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T02:25:05+00:00"
+ "lineups_updated": "2026-12-21T02:35:14+00:00"
 }
