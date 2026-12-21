@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:20:13+00:00",
+ "updated": "2026-12-21T00:30:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 127.0,
-   "week_proj": 130.0,
-   "season_pts": 1448.0,
+   "week_pts": 129.0,
+   "week_proj": 132.0,
+   "season_pts": 1450.0,
    "week_rank": 1,
    "season_rank": 10
   },
@@ -50,12 +50,21 @@
    "season_rank": 8
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 103.0,
+   "week_proj": 124.0,
+   "season_pts": 1611.0,
+   "week_rank": 6,
+   "season_rank": 6
+  },
+  {
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 101.0,
-   "week_proj": 109.0,
+   "week_proj": 108.0,
    "season_pts": 1662.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 3
   },
   {
@@ -64,24 +73,15 @@
    "week_pts": 99.0,
    "week_proj": 104.0,
    "season_pts": 1715.0,
-   "week_rank": 7,
-   "season_rank": 2
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 96.0,
-   "week_proj": 117.0,
-   "season_pts": 1604.0,
    "week_rank": 8,
-   "season_rank": 6
+   "season_rank": 2
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 88.0,
-   "week_proj": 101.0,
-   "season_pts": 1779.0,
+   "week_pts": 85.0,
+   "week_proj": 98.0,
+   "season_pts": 1776.0,
    "week_rank": 9,
    "season_rank": 1
   },
@@ -129,7 +129,7 @@
     "Blake Corum",
     "LAR - RB",
     "Final W 30-23 vs Dal",
-    20.0,
+    17.0,
     14.0
    ],
    [
@@ -176,7 +176,7 @@
     "W/R/T",
     "Brock Bowers",
     "LV - TE",
-    "Q4 1:51, 30-24 vs Den",
+    "Final L 30-31 vs Den",
     7.0,
     7.0
    ],
@@ -422,8 +422,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q4 1:27, 24-30 @ LV",
-    17.0,
+    "Final W 31-30 @ LV",
+    24.0,
     15.0
    ],
    [
@@ -470,7 +470,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q4 1:27, 24-30 @ LV",
+    "Final W 31-30 @ LV",
     8.0,
     5.0
    ],
@@ -494,7 +494,7 @@
     "W/R/T",
     "RJ Harvey",
     "Den - RB",
-    "Q4 1:27, 24-30 @ LV",
+    "Final W 31-30 @ LV",
     1.0,
     4.0
    ],
@@ -510,7 +510,7 @@
     "K",
     "Matt Gay",
     "LV - K",
-    "Q4 1:27, 30-24 vs Den",
+    "Final L 30-31 vs Den",
     14.0,
     8.0
    ],
@@ -552,7 +552,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q4 1:27, 30-24 vs Den",
+    "Final L 30-31 vs Den",
     13.0,
     7.0
    ],
@@ -584,7 +584,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q4 1:27, 24-30 @ LV",
+    "Final W 31-30 @ LV",
     12.0,
     5.0
    ],
@@ -650,7 +650,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q4 1:27, 24-30 @ LV",
+    "Final W 31-30 @ LV",
     11.0,
     9.0
    ],
@@ -730,8 +730,8 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q4 1:27, 24-30 @ LV",
-    5.0,
+    "Final W 31-30 @ LV",
+    7.0,
     8.0
    ]
   ],
@@ -1066,7 +1066,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q4 1:05, 30-24 vs Den",
+    "Final L 30-31 vs Den",
     27.0,
     14.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T00:20:13+00:00"
+ "lineups_updated": "2026-12-21T00:30:10+00:00"
 }
