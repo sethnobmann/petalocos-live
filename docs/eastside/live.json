@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:05:13+00:00",
+ "updated": "2026-12-21T02:15:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -79,9 +79,9 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 99.0,
+   "week_pts": 100.0,
    "week_proj": 142.0,
-   "season_pts": 2018.0,
+   "season_pts": 2019.0,
    "week_rank": 9,
    "season_rank": 3
   },
@@ -104,7 +104,7 @@
     "QB",
     "Kirk Cousins",
     "Min - QB",
-    "Q2 12:24, 7-10 vs Det",
+    "Q2 11:19, 7-10 vs Det",
     6.0,
     16.0
    ],
@@ -120,7 +120,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q2 12:24, 7-10 vs Det",
+    "Q2 11:19, 7-10 vs Det",
     0.0,
     8.0
    ],
@@ -168,7 +168,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q2 12:24, 10-7 @ Min",
+    "Q2 11:19, 10-7 @ Min",
     1.0,
     8.0
    ],
@@ -266,7 +266,7 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q2 12:24, 7-10 vs Det",
+    "Q2 11:19, 7-10 vs Det",
     0.0,
     10.0
    ],
@@ -274,8 +274,8 @@
     "W/R/T",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q2 12:24, 10-7 @ Min",
-    3.0,
+    "Q2 11:19, 10-7 @ Min",
+    4.0,
     16.0
    ],
    [
@@ -454,7 +454,7 @@
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q2 12:24, 7-10 vs Det",
+    "Q2 11:19, 7-10 vs Det",
     10.0,
     8.0
    ],
@@ -642,7 +642,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q2 12:02, 10-7 @ Min",
+    "Q2 11:19, 10-7 @ Min",
     3.0,
     10.0
    ],
@@ -780,7 +780,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q2 12:02, 7-10 vs Det",
+    "Q2 11:19, 7-10 vs Det",
     0.0,
     7.0
    ]
@@ -830,7 +830,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q2 12:02, 7-10 vs Det",
+    "Q2 11:19, 7-10 vs Det",
     3.0,
     16.0
    ],
@@ -888,7 +888,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q2 12:02, 10-7 @ Min",
+    "Q2 11:19, 10-7 @ Min",
     1.0,
     15.0
    ],
@@ -912,7 +912,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q2 12:02, 10-7 @ Min",
+    "Q2 11:19, 10-7 @ Min",
     11.0,
     17.0
    ],
@@ -1010,7 +1010,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q2 12:02, 7-10 vs Det",
+    "Q2 11:19, 7-10 vs Det",
     0.0,
     7.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T02:05:13+00:00"
+ "lineups_updated": "2026-12-21T02:15:11+00:00"
 }
