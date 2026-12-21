@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-21T03:55:14+00:00",
+ "updated": "2026-12-21T04:05:08+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
  "teams": [
   {
+   "team": "bertobulge",
+   "manager": "Rob Scerri",
+   "week_pts": 150.0,
+   "week_proj": 151.0,
+   "season_pts": 1873.0,
+   "week_rank": 1,
+   "season_rank": 9
+  },
+  {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 147.0,
-   "week_proj": 158.0,
-   "season_pts": 1955.0,
-   "week_rank": 1,
+   "week_pts": 149.0,
+   "week_proj": 159.0,
+   "season_pts": 1957.0,
+   "week_rank": 2,
    "season_rank": 6
   },
   {
@@ -19,17 +28,8 @@
    "week_pts": 142.0,
    "week_proj": 151.0,
    "season_pts": 2110.0,
-   "week_rank": 2,
-   "season_rank": 2
-  },
-  {
-   "team": "bertobulge",
-   "manager": "Rob Scerri",
-   "week_pts": 141.0,
-   "week_proj": 145.0,
-   "season_pts": 1864.0,
    "week_rank": 3,
-   "season_rank": 9
+   "season_rank": 2
   },
   {
    "team": "dontmindme",
@@ -43,9 +43,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 129.0,
+   "week_pts": 130.0,
    "week_proj": 130.0,
-   "season_pts": 1887.0,
+   "season_pts": 1888.0,
    "week_rank": 5,
    "season_rank": 7
   },
@@ -62,34 +62,34 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 128.0,
-   "week_proj": 130.0,
+   "week_proj": 129.0,
    "season_pts": 1981.0,
    "week_rank": 6,
    "season_rank": 4
   },
   {
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 114.0,
+   "week_proj": 139.0,
+   "season_pts": 2033.0,
+   "week_rank": 8,
+   "season_rank": 3
+  },
+  {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 104.0,
-   "week_proj": 105.0,
+   "week_proj": 104.0,
    "season_pts": 1882.0,
-   "week_rank": 8,
-   "season_rank": 8
-  },
-  {
-   "team": "America's Team",
-   "manager": "Frank Ciarabellini",
-   "week_pts": 102.0,
-   "week_proj": 128.0,
-   "season_pts": 2021.0,
    "week_rank": 9,
-   "season_rank": 3
+   "season_rank": 8
   },
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 98.0,
-   "week_proj": 109.0,
+   "week_proj": 107.0,
    "season_pts": 2202.0,
    "week_rank": 10,
    "season_rank": 1
@@ -104,8 +104,8 @@
     "QB",
     "Kirk Cousins",
     "Min - QB",
-    "Q4 6:51, 17-27 vs Det",
-    15.0,
+    "Q4 2:04, 24-27 vs Det",
+    22.0,
     16.0
    ],
    [
@@ -120,8 +120,8 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q4 6:51, 17-27 vs Det",
-    2.0,
+    "Q4 2:04, 24-27 vs Det",
+    4.0,
     8.0
    ],
    [
@@ -168,7 +168,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q4 6:51, 27-17 @ Min",
+    "Q4 2:04, 27-24 @ Min",
     5.0,
     8.0
    ],
@@ -266,15 +266,15 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q4 6:51, 17-27 vs Det",
-    2.0,
+    "Q4 2:04, 24-27 vs Det",
+    14.0,
     10.0
    ],
    [
     "W/R/T",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q4 6:51, 27-17 @ Min",
+    "Q4 2:04, 27-24 @ Min",
     4.0,
     0.0
    ],
@@ -454,8 +454,8 @@
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q4 6:51, 17-27 vs Det",
-    16.0,
+    "Q4 2:04, 24-27 vs Det",
+    18.0,
     8.0
    ],
    [
@@ -642,7 +642,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q4 6:51, 27-17 @ Min",
+    "Q4 2:04, 27-24 @ Min",
     9.0,
     10.0
    ],
@@ -780,7 +780,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q4 6:51, 17-27 vs Det",
+    "Q4 2:04, 24-27 vs Det",
     1.0,
     7.0
    ]
@@ -830,8 +830,8 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q4 6:51, 17-27 vs Det",
-    17.0,
+    "Q4 2:04, 24-27 vs Det",
+    18.0,
     16.0
    ],
    [
@@ -888,7 +888,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q4 6:51, 27-17 @ Min",
+    "Q4 2:04, 27-24 @ Min",
     3.0,
     15.0
    ],
@@ -912,7 +912,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q4 6:51, 27-17 @ Min",
+    "Q4 2:04, 27-24 @ Min",
     25.0,
     17.0
    ],
@@ -1010,7 +1010,7 @@
     "RB",
     "Jordan Mason",
     "Min - RB",
-    "Q4 6:51, 17-27 vs Det",
+    "Q4 2:04, 24-27 vs Det",
     2.0,
     7.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T03:55:14+00:00"
+ "lineups_updated": "2026-12-21T04:05:08+00:00"
 }
