@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:15:21+00:00",
+ "updated": "2026-12-21T00:25:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 140.0,
-   "week_proj": 156.0,
-   "season_pts": 2108.0,
+   "week_pts": 141.0,
+   "week_proj": 157.0,
+   "season_pts": 2109.0,
    "week_rank": 1,
    "season_rank": 2
   },
@@ -25,20 +25,29 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 128.0,
+   "week_pts": 129.0,
    "week_proj": 148.0,
-   "season_pts": 1936.0,
+   "season_pts": 1937.0,
    "week_rank": 3,
    "season_rank": 6
   },
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 120.0,
-   "week_proj": 123.0,
-   "season_pts": 1651.0,
+   "week_pts": 128.0,
+   "week_proj": 128.0,
+   "season_pts": 1659.0,
    "week_rank": 4,
    "season_rank": 10
+  },
+  {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 119.0,
+   "week_proj": 129.0,
+   "season_pts": 1972.0,
+   "week_rank": 5,
+   "season_rank": 4
   },
   {
    "team": "bertobulge",
@@ -50,20 +59,11 @@
    "season_rank": 9
   },
   {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 117.0,
-   "week_proj": 127.0,
-   "season_pts": 1970.0,
-   "week_rank": 6,
-   "season_rank": 4
-  },
-  {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 112.0,
-   "week_proj": 128.0,
-   "season_pts": 1870.0,
+   "week_pts": 117.0,
+   "week_proj": 133.0,
+   "season_pts": 1875.0,
    "week_rank": 7,
    "season_rank": 8
   },
@@ -112,7 +112,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q4 2:00, 30-23 vs Dal",
+    "Final W 30-23 vs Dal",
     15.0,
     17.0
    ],
@@ -128,7 +128,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q4 2:00, 30-23 vs Dal",
+    "Final W 30-23 vs Dal",
     12.0,
     11.0
    ],
@@ -152,7 +152,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q4 3:17, 24-30 @ LV",
+    "Q4 0:29, 31-30 @ LV",
     11.0,
     8.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q4 2:00, 23-30 @ LAR",
+    "Final L 23-30 @ LAR",
     5.0,
     12.0
    ],
@@ -308,7 +308,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q4 2:00, 23-30 @ LAR",
+    "Final L 23-30 @ LAR",
     29.0,
     17.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q4 2:00, 23-30 @ LAR",
+    "Final L 23-30 @ LAR",
     9.0,
     12.0
    ],
@@ -372,7 +372,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q4 2:42, 30-24 vs Den",
+    "Q4 0:29, 30-31 vs Den",
     10.0,
     7.0
    ],
@@ -380,7 +380,7 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q4 2:00, 30-23 vs Dal",
+    "Final W 30-23 vs Dal",
     16.0,
     10.0
    ],
@@ -462,8 +462,8 @@
     "TE",
     "Brock Bowers",
     "LV - TE",
-    "Q4 2:42, 30-24 vs Den",
-    13.0,
+    "Q4 0:29, 30-31 vs Den",
+    14.0,
     13.0
    ],
    [
@@ -486,7 +486,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q4 2:42, 24-30 @ LV",
+    "Q4 0:29, 31-30 @ LV",
     5.0,
     8.0
    ]
@@ -504,8 +504,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q4 2:42, 24-30 @ LV",
-    16.0,
+    "Q4 0:29, 31-30 @ LV",
+    24.0,
     15.0
    ],
    [
@@ -520,7 +520,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q4 2:42, 30-24 vs Den",
+    "Q4 0:29, 30-31 vs Den",
     17.0,
     11.0
    ],
@@ -626,8 +626,8 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q4 2:42, 24-30 @ LV",
-    4.0,
+    "Q4 0:23, 31-30 @ LV",
+    7.0,
     8.0
    ],
    [
@@ -708,8 +708,8 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q4 2:42, 24-30 @ LV",
-    14.0,
+    "Q4 0:23, 31-30 @ LV",
+    15.0,
     11.0
    ],
    [
@@ -814,7 +814,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q4 2:00, 30-23 vs Dal",
+    "Final W 30-23 vs Dal",
     17.0,
     14.0
    ],
@@ -1026,7 +1026,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q4 2:42, 24-30 @ LV",
+    "Q4 0:23, 31-30 @ LV",
     19.0,
     9.0
    ],
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q4 2:00, 23-30 @ LAR",
+    "Final L 23-30 @ LAR",
     3.0,
     16.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T00:15:21+00:00"
+ "lineups_updated": "2026-12-21T00:25:11+00:00"
 }
