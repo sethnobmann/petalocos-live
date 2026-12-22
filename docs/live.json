@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:50:12+00:00",
+ "updated": "2026-12-22T04:00:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 166.0,
-   "week_proj": 168.0,
+   "week_proj": 166.0,
    "season_pts": 1638.0,
    "week_rank": 1,
    "season_rank": 7
@@ -25,18 +25,18 @@
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 129.0,
-   "week_proj": 129.0,
-   "season_pts": 1450.0,
+   "week_pts": 130.0,
+   "week_proj": 130.0,
+   "season_pts": 1451.0,
    "week_rank": 3,
    "season_rank": 10
   },
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 126.0,
+   "week_pts": 127.0,
    "week_proj": 127.0,
-   "season_pts": 1640.0,
+   "season_pts": 1641.0,
    "week_rank": 4,
    "season_rank": 6
   },
@@ -52,9 +52,9 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 117.0,
-   "week_proj": 117.0,
-   "season_pts": 1647.0,
+   "week_pts": 118.0,
+   "week_proj": 118.0,
+   "season_pts": 1648.0,
    "week_rank": 6,
    "season_rank": 4
   },
@@ -62,7 +62,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 106.0,
-   "week_proj": 107.0,
+   "week_proj": 106.0,
    "season_pts": 1797.0,
    "week_rank": 7,
    "season_rank": 1
@@ -192,7 +192,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Q4 5:53, 20-13 vs NE",
+    "Q4 2:00, 20-16 vs NE",
     9.0,
     8.0
    ],
@@ -274,7 +274,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q4 5:53, 20-13 vs NE",
+    "Q4 2:00, 20-16 vs NE",
     3.0,
     5.0
    ],
@@ -412,8 +412,8 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q4 5:53, 20-13 vs NE",
-    5.0,
+    "Q4 2:00, 20-16 vs NE",
+    6.0,
     8.0
    ]
   ],
@@ -682,8 +682,8 @@
     "WR",
     "Romeo Doubs",
     "NE - WR",
-    "Q4 5:53, 13-20 @ KC",
-    0.0,
+    "Q4 2:00, 16-20 @ KC",
+    1.0,
     3.0
    ],
    [
@@ -714,7 +714,7 @@
     "W/R/T",
     "TreVeyon Henderson",
     "NE - RB",
-    "Q4 5:53, 13-20 @ KC",
+    "Q4 2:00, 16-20 @ KC",
     0.0,
     0.0
    ],
@@ -976,7 +976,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q4 5:42, 20-13 vs NE",
+    "Q4 2:00, 20-16 vs NE",
     23.0,
     14.0
    ],
@@ -1032,7 +1032,7 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Q4 5:42, 20-13 vs NE",
+    "Q4 2:00, 20-16 vs NE",
     0.0,
     4.0
    ],
@@ -1082,8 +1082,8 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q4 5:53, 13-20 @ KC",
-    4.0,
+    "Q4 2:00, 16-20 @ KC",
+    5.0,
     8.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-22T03:50:12+00:00"
+ "lineups_updated": "2026-12-22T04:00:11+00:00"
 }
