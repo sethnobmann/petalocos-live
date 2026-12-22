@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:25:18+00:00",
+ "updated": "2026-12-22T01:35:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -25,9 +25,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 143.0,
-   "week_proj": 151.0,
-   "season_pts": 2111.0,
+   "week_pts": 144.0,
+   "week_proj": 153.0,
+   "season_pts": 2112.0,
    "week_rank": 3,
    "season_rank": 2
   },
@@ -35,7 +35,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 134.0,
-   "week_proj": 142.0,
+   "week_proj": 140.0,
    "season_pts": 1964.0,
    "week_rank": 4,
    "season_rank": 5
@@ -71,7 +71,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 115.0,
-   "week_proj": 129.0,
+   "week_proj": 127.0,
    "season_pts": 2034.0,
    "week_rank": 8,
    "season_rank": 3
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 98.0,
-   "week_proj": 106.0,
+   "week_proj": 104.0,
    "season_pts": 2202.0,
    "week_rank": 10,
    "season_rank": 1
@@ -218,7 +218,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q1 9:49, 0-7 vs NE",
+    "Q1 6:02, 0-7 vs NE",
     0.0,
     17.0
    ],
@@ -290,7 +290,7 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q1 9:49, 0-7 vs NE",
+    "Q1 6:02, 0-7 vs NE",
     0.0,
     8.0
    ]
@@ -340,7 +340,7 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Q1 9:49, 0-7 vs NE",
+    "Q1 6:02, 0-7 vs NE",
     0.0,
     8.0
    ],
@@ -422,7 +422,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q1 9:49, 7-0 @ KC",
+    "Q1 6:02, 7-0 @ KC",
     0.0,
     11.0
    ],
@@ -756,8 +756,8 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q1 9:49, 0-7 vs NE",
-    1.0,
+    "Q1 6:02, 0-7 vs NE",
+    2.0,
     9.0
    ],
    [
@@ -968,7 +968,7 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Q1 9:49, 0-7 vs NE",
+    "Q1 6:02, 0-7 vs NE",
     0.0,
     8.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-22T01:25:18+00:00"
+ "lineups_updated": "2026-12-22T01:35:10+00:00"
 }
