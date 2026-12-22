@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:05:09+00:00",
+ "updated": "2026-12-22T03:15:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 156.0,
-   "week_proj": 161.0,
+   "week_proj": 159.0,
    "season_pts": 1964.0,
    "week_rank": 1,
    "season_rank": 6
@@ -26,7 +26,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 146.0,
-   "week_proj": 151.0,
+   "week_proj": 149.0,
    "season_pts": 2114.0,
    "week_rank": 3,
    "season_rank": 2
@@ -34,18 +34,18 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 139.0,
+   "week_pts": 140.0,
    "week_proj": 145.0,
-   "season_pts": 2058.0,
+   "season_pts": 2059.0,
    "week_rank": 4,
    "season_rank": 3
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 135.0,
+   "week_pts": 136.0,
    "week_proj": 139.0,
-   "season_pts": 1965.0,
+   "season_pts": 1966.0,
    "week_rank": 5,
    "season_rank": 5
   },
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 99.0,
-   "week_proj": 103.0,
+   "week_proj": 102.0,
    "season_pts": 2203.0,
    "week_rank": 10,
    "season_rank": 1
@@ -218,8 +218,8 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q3 11:13, 14-13 vs NE",
-    20.0,
+    "Q3 6:02, 17-13 vs NE",
+    21.0,
     17.0
    ],
    [
@@ -290,7 +290,7 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q3 11:13, 14-13 vs NE",
+    "Q3 6:02, 17-13 vs NE",
     4.0,
     8.0
    ]
@@ -340,8 +340,8 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Q3 11:13, 14-13 vs NE",
-    1.0,
+    "Q3 6:02, 17-13 vs NE",
+    2.0,
     8.0
    ],
    [
@@ -422,7 +422,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q3 11:13, 13-14 @ KC",
+    "Q3 6:02, 13-17 @ KC",
     6.0,
     11.0
    ],
@@ -756,7 +756,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q3 11:09, 14-13 vs NE",
+    "Q3 6:02, 17-13 vs NE",
     4.0,
     9.0
    ],
@@ -968,7 +968,7 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Q3 11:09, 14-13 vs NE",
+    "Q3 6:02, 17-13 vs NE",
     1.0,
     8.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-22T03:05:09+00:00"
+ "lineups_updated": "2026-12-22T03:15:10+00:00"
 }
