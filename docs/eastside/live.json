@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:45:11+00:00",
+ "updated": "2026-12-22T02:55:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -218,7 +218,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Half, 14-13 vs NE",
+    "Q3 15:00, 14-13 vs NE",
     19.0,
     17.0
    ],
@@ -290,7 +290,7 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Half, 14-13 vs NE",
+    "Q3 15:00, 14-13 vs NE",
     3.0,
     8.0
    ]
@@ -340,7 +340,7 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Half, 14-13 vs NE",
+    "Q3 15:00, 14-13 vs NE",
     1.0,
     8.0
    ],
@@ -422,7 +422,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Half, 13-14 @ KC",
+    "Q3 15:00, 13-14 @ KC",
     6.0,
     11.0
    ],
@@ -756,7 +756,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Half, 14-13 vs NE",
+    "Q3 15:00, 14-13 vs NE",
     4.0,
     9.0
    ],
@@ -968,7 +968,7 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Half, 14-13 vs NE",
+    "Q3 15:00, 14-13 vs NE",
     1.0,
     8.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-22T02:45:11+00:00"
+ "lineups_updated": "2026-12-22T02:55:10+00:00"
 }
