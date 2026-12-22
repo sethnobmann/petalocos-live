@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:45:14+00:00",
+ "updated": "2026-12-22T01:25:18+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -17,7 +17,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 150.0,
-   "week_proj": 160.0,
+   "week_proj": 159.0,
    "season_pts": 1958.0,
    "week_rank": 2,
    "season_rank": 6
@@ -25,9 +25,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 142.0,
+   "week_pts": 143.0,
    "week_proj": 151.0,
-   "season_pts": 2110.0,
+   "season_pts": 2111.0,
    "week_rank": 3,
    "season_rank": 2
   },
@@ -71,7 +71,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 115.0,
-   "week_proj": 140.0,
+   "week_proj": 129.0,
    "season_pts": 2034.0,
    "week_rank": 8,
    "season_rank": 3
@@ -218,8 +218,8 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Mon 5:15 pm vs NE",
-    null,
+    "Q1 9:49, 0-7 vs NE",
+    0.0,
     17.0
    ],
    [
@@ -244,7 +244,7 @@
     "Phi - WR",
     "Final L 17-25 vs Sea",
     16.0,
-    12.0
+    11.0
    ],
    [
     "WR",
@@ -276,7 +276,7 @@
     "Det - WR",
     "Final W 27-24 @ Min",
     4.0,
-    0.0
+    15.0
    ],
    [
     "W/R/T",
@@ -290,8 +290,8 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Mon 5:15 pm vs NE",
-    null,
+    "Q1 9:49, 0-7 vs NE",
+    0.0,
     8.0
    ]
   ],
@@ -340,8 +340,8 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Mon 5:15 pm vs NE",
-    null,
+    "Q1 9:49, 0-7 vs NE",
+    0.0,
     8.0
    ],
    [
@@ -422,9 +422,9 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Mon 5:15 pm @ KC",
-    null,
-    10.0
+    "Q1 9:49, 7-0 @ KC",
+    0.0,
+    11.0
    ],
    [
     "RB",
@@ -726,7 +726,7 @@
     "Cin - RB",
     "Final L 20-45 @ Car",
     6.0,
-    13.0
+    12.0
    ],
    [
     "WR",
@@ -756,8 +756,8 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Mon 5:15 pm vs NE",
-    null,
+    "Q1 9:49, 0-7 vs NE",
+    1.0,
     9.0
    ],
    [
@@ -968,8 +968,8 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Mon 5:15 pm vs NE",
-    null,
+    "Q1 9:49, 0-7 vs NE",
+    0.0,
     8.0
    ],
    [
@@ -1004,7 +1004,7 @@
     "SF - RB",
     "Final W 31-21 @ LAC",
     21.0,
-    17.0
+    18.0
    ],
    [
     "RB",
@@ -1060,7 +1060,7 @@
     "LAC - WR",
     "Final L 21-31 vs SF",
     4.0,
-    12.0
+    11.0
    ],
    [
     "W/R/T",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-21T04:45:14+00:00"
+ "lineups_updated": "2026-12-22T01:25:18+00:00"
 }
