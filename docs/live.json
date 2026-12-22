@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:30:12+00:00",
+ "updated": "2026-12-22T03:40:15+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 166.0,
-   "week_proj": 170.0,
+   "week_proj": 169.0,
    "season_pts": 1638.0,
    "week_rank": 1,
    "season_rank": 7
@@ -26,7 +26,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 129.0,
-   "week_proj": 130.0,
+   "week_proj": 129.0,
    "season_pts": 1450.0,
    "week_rank": 3,
    "season_rank": 10
@@ -53,7 +53,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 117.0,
-   "week_proj": 116.0,
+   "week_proj": 117.0,
    "season_pts": 1647.0,
    "week_rank": 6,
    "season_rank": 4
@@ -192,7 +192,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Q3 0:54, 20-13 vs NE",
+    "Q4 11:50, 20-13 vs NE",
     9.0,
     8.0
    ],
@@ -274,7 +274,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q3 0:54, 20-13 vs NE",
+    "Q4 11:50, 20-13 vs NE",
     2.0,
     5.0
    ],
@@ -412,7 +412,7 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q3 0:17, 20-13 vs NE",
+    "Q4 11:46, 20-13 vs NE",
     5.0,
     8.0
    ]
@@ -682,7 +682,7 @@
     "WR",
     "Romeo Doubs",
     "NE - WR",
-    "Q3 0:17, 13-20 @ KC",
+    "Q4 11:46, 13-20 @ KC",
     0.0,
     3.0
    ],
@@ -714,7 +714,7 @@
     "W/R/T",
     "TreVeyon Henderson",
     "NE - RB",
-    "Q3 0:17, 13-20 @ KC",
+    "Q4 11:46, 13-20 @ KC",
     0.0,
     0.0
    ],
@@ -976,7 +976,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q3 0:00, 20-13 vs NE",
+    "Q4 11:46, 20-13 vs NE",
     23.0,
     14.0
    ],
@@ -1032,7 +1032,7 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Q3 0:00, 20-13 vs NE",
+    "Q4 11:46, 20-13 vs NE",
     0.0,
     4.0
    ],
@@ -1082,7 +1082,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q3 0:00, 13-20 @ KC",
+    "Q4 11:04, 13-20 @ KC",
     4.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-22T03:30:12+00:00"
+ "lineups_updated": "2026-12-22T03:40:15+00:00"
 }
