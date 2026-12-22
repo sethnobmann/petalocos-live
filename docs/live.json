@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:40:15+00:00",
+ "updated": "2026-12-22T03:50:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 15,
@@ -8,7 +8,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 166.0,
-   "week_proj": 169.0,
+   "week_proj": 168.0,
    "season_pts": 1638.0,
    "week_rank": 1,
    "season_rank": 7
@@ -35,7 +35,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 126.0,
-   "week_proj": 128.0,
+   "week_proj": 127.0,
    "season_pts": 1640.0,
    "week_rank": 4,
    "season_rank": 6
@@ -43,9 +43,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 124.0,
+   "week_pts": 125.0,
    "week_proj": 125.0,
-   "season_pts": 1598.0,
+   "season_pts": 1599.0,
    "week_rank": 5,
    "season_rank": 8
   },
@@ -62,7 +62,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 106.0,
-   "week_proj": 108.0,
+   "week_proj": 107.0,
    "season_pts": 1797.0,
    "week_rank": 7,
    "season_rank": 1
@@ -192,7 +192,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Q4 11:50, 20-13 vs NE",
+    "Q4 5:53, 20-13 vs NE",
     9.0,
     8.0
    ],
@@ -274,8 +274,8 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q4 11:50, 20-13 vs NE",
-    2.0,
+    "Q4 5:53, 20-13 vs NE",
+    3.0,
     5.0
    ],
    [
@@ -412,7 +412,7 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q4 11:46, 20-13 vs NE",
+    "Q4 5:53, 20-13 vs NE",
     5.0,
     8.0
    ]
@@ -682,7 +682,7 @@
     "WR",
     "Romeo Doubs",
     "NE - WR",
-    "Q4 11:46, 13-20 @ KC",
+    "Q4 5:53, 13-20 @ KC",
     0.0,
     3.0
    ],
@@ -714,7 +714,7 @@
     "W/R/T",
     "TreVeyon Henderson",
     "NE - RB",
-    "Q4 11:46, 13-20 @ KC",
+    "Q4 5:53, 13-20 @ KC",
     0.0,
     0.0
    ],
@@ -976,7 +976,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q4 11:46, 20-13 vs NE",
+    "Q4 5:42, 20-13 vs NE",
     23.0,
     14.0
    ],
@@ -1032,7 +1032,7 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Q4 11:46, 20-13 vs NE",
+    "Q4 5:42, 20-13 vs NE",
     0.0,
     4.0
    ],
@@ -1082,7 +1082,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q4 11:04, 13-20 @ KC",
+    "Q4 5:53, 13-20 @ KC",
     4.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-22T03:40:15+00:00"
+ "lineups_updated": "2026-12-22T03:50:12+00:00"
 }
