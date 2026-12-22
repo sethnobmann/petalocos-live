@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:05:16+00:00",
+ "updated": "2026-12-22T04:15:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 15,
@@ -7,9 +7,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 158.0,
-   "week_proj": 158.0,
-   "season_pts": 1966.0,
+   "week_pts": 159.0,
+   "week_proj": 159.0,
+   "season_pts": 1967.0,
    "week_rank": 1,
    "season_rank": 5
   },
@@ -47,7 +47,7 @@
    "week_proj": 136.0,
    "season_pts": 1966.0,
    "week_rank": 5,
-   "season_rank": 5
+   "season_rank": 6
   },
   {
    "team": "Maverick",
@@ -218,7 +218,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q4 1:49, 20-16 vs NE",
+    "Q4 0:27, 20-16 vs NE",
     22.0,
     17.0
    ],
@@ -290,7 +290,7 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q4 1:49, 20-16 vs NE",
+    "Q4 0:27, 20-16 vs NE",
     6.0,
     8.0
    ]
@@ -340,7 +340,7 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Q4 1:49, 20-16 vs NE",
+    "Q4 0:27, 20-16 vs NE",
     2.0,
     8.0
    ],
@@ -422,8 +422,8 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q4 1:49, 16-20 @ KC",
-    8.0,
+    "Q4 0:27, 16-20 @ KC",
+    9.0,
     11.0
    ],
    [
@@ -756,7 +756,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q4 1:49, 20-16 vs NE",
+    "Q4 0:27, 20-16 vs NE",
     8.0,
     9.0
    ],
@@ -968,7 +968,7 @@
     "W/R/T",
     "Josh Downs",
     "KC - WR",
-    "Q4 1:49, 20-16 vs NE",
+    "Q4 0:27, 20-16 vs NE",
     1.0,
     8.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-22T04:05:16+00:00"
+ "lineups_updated": "2026-12-22T04:15:10+00:00"
 }
