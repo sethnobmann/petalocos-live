@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:40:29+00:00",
+ "updated": "2026-12-25T18:50:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 6.0,
-   "week_proj": 121.0,
+   "week_proj": 120.0,
    "season_pts": 1669.0,
    "week_rank": 3,
    "season_rank": 3
@@ -35,7 +35,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 5.0,
-   "week_proj": 100.0,
+   "week_proj": 96.0,
    "season_pts": 1653.0,
    "week_rank": 4,
    "season_rank": 4
@@ -50,22 +50,22 @@
    "season_rank": 2
   },
   {
+   "team": "Mooseknuckle's",
+   "manager": "Brian Lovrin",
+   "week_pts": 1.0,
+   "week_proj": 109.0,
+   "season_pts": 1639.0,
+   "week_rank": 6,
+   "season_rank": 7
+  },
+  {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
    "week_proj": 93.0,
    "season_pts": 1451.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 10
-  },
-  {
-   "team": "Mooseknuckle's",
-   "manager": "Brian Lovrin",
-   "week_pts": 0.0,
-   "week_proj": 108.0,
-   "season_pts": 1638.0,
-   "week_rank": 6,
-   "season_rank": 7
   },
   {
    "team": "Umbertos",
@@ -73,7 +73,7 @@
    "week_pts": 0.0,
    "week_proj": 118.0,
    "season_pts": 1797.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 1
   },
   {
@@ -82,7 +82,7 @@
    "week_pts": 0.0,
    "week_proj": 100.0,
    "season_pts": 1599.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 8
   },
   {
@@ -91,7 +91,7 @@
    "week_pts": 0.0,
    "week_proj": 115.0,
    "season_pts": 1645.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 6
   }
  ],
@@ -290,7 +290,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q1 0:02, 0-7 @ Chi",
+    "Q2 12:08, 0-7 @ Chi",
     0.0,
     10.0
    ],
@@ -316,7 +316,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q1 0:02, 0-7 @ Chi",
+    "Q2 12:08, 0-7 @ Chi",
     1.0,
     17.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q1 0:02, 0-7 @ Chi",
+    "Q2 12:08, 0-7 @ Chi",
     1.0,
     9.0
    ],
@@ -528,7 +528,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q1 0:02, 7-0 vs GB",
+    "Q2 12:08, 7-0 vs GB",
     6.0,
     17.0
    ],
@@ -568,7 +568,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q1 0:02, 7-0 vs GB",
+    "Q2 12:08, 7-0 vs GB",
     0.0,
     6.0
    ],
@@ -870,7 +870,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q1 0:02, 7-0 vs GB",
+    "Q2 11:21, 7-0 vs GB",
     1.0,
     8.0
    ],
@@ -984,8 +984,8 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q1 0:02, 7-0 vs GB",
-    0.0,
+    "Q2 11:21, 7-0 vs GB",
+    1.0,
     6.0
    ],
    [
@@ -1106,7 +1106,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q1 0:02, 0-7 @ Chi",
+    "Q2 11:21, 0-7 @ Chi",
     0.0,
     8.0
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q1 0:02, 7-0 vs GB",
+    "Q2 11:21, 7-0 vs GB",
     8.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T18:40:29+00:00"
+ "lineups_updated": "2026-12-25T18:50:13+00:00"
 }
