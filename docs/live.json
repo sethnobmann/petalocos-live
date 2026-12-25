@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:40:17+00:00",
+ "updated": "2026-12-25T02:50:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 11.0,
-   "week_proj": 103.0,
-   "season_pts": 1484.0,
+   "week_pts": 15.0,
+   "week_proj": 107.0,
+   "season_pts": 1488.0,
    "week_rank": 1,
    "season_rank": 9
   },
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T02:40:17+00:00"
+ "lineups_updated": "2026-12-25T02:50:10+00:00"
 }
