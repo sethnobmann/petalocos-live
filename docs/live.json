@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:10:10+00:00",
+ "updated": "2026-12-25T03:20:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 2.0,
-   "week_proj": 104.0,
+   "week_proj": 103.0,
    "season_pts": 1650.0,
    "week_rank": 3,
    "season_rank": 4
@@ -388,7 +388,7 @@
     "W/R/T",
     "Woody Marks",
     "Hou - RB",
-    "Q3 7:11, 10-7 @ Phi",
+    "Q3 3:30, 10-10 @ Phi",
     2.0,
     7.0
    ],
@@ -780,7 +780,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q3 7:11, 10-7 @ Phi",
+    "Q3 3:30, 10-10 @ Phi",
     0.0,
     7.0
    ],
@@ -836,7 +836,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q3 7:11, 10-7 @ Phi",
+    "Q3 3:30, 10-10 @ Phi",
     3.0,
     8.0
    ]
@@ -878,7 +878,7 @@
     "RB",
     "Tank Bigsby",
     "Phi - RB",
-    "Q3 7:11, 7-10 vs Hou",
+    "Q3 3:30, 10-10 vs Hou",
     11.0,
     7.0
    ],
@@ -934,7 +934,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q3 7:11, 10-7 @ Phi",
+    "Q3 3:30, 10-10 @ Phi",
     5.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T03:10:10+00:00"
+ "lineups_updated": "2026-12-25T03:20:13+00:00"
 }
