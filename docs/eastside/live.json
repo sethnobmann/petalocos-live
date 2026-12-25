@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:35:11+00:00",
+ "updated": "2026-12-25T18:45:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 26.0,
-   "week_proj": 131.0,
+   "week_proj": 130.0,
    "season_pts": 1992.0,
    "week_rank": 1,
    "season_rank": 4
@@ -16,9 +16,9 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 14.0,
+   "week_pts": 15.0,
    "week_proj": 136.0,
-   "season_pts": 2076.0,
+   "season_pts": 2077.0,
    "week_rank": 2,
    "season_rank": 3
   },
@@ -26,9 +26,9 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 14.0,
-   "week_proj": 116.0,
+   "week_proj": 115.0,
    "season_pts": 1902.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 7
   },
   {
@@ -50,22 +50,31 @@
    "season_rank": 10
   },
   {
+   "team": "King Ding-A-Ling",
+   "manager": "Jerre Hernandez",
+   "week_pts": 3.0,
+   "week_proj": 130.0,
+   "season_pts": 2121.0,
+   "week_rank": 6,
+   "season_rank": 2
+  },
+  {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 1.0,
+   "week_proj": 139.0,
+   "season_pts": 1982.0,
+   "week_rank": 7,
+   "season_rank": 5
+  },
+  {
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 0.0,
    "week_proj": 134.0,
    "season_pts": 1968.0,
-   "week_rank": 6,
+   "week_rank": 8,
    "season_rank": 6
-  },
-  {
-   "team": "King Ding-A-Ling",
-   "manager": "Jerre Hernandez",
-   "week_pts": 0.0,
-   "week_proj": 127.0,
-   "season_pts": 2118.0,
-   "week_rank": 6,
-   "season_rank": 2
   },
   {
    "team": "Mcnastyfasty",
@@ -73,17 +82,8 @@
    "week_pts": 0.0,
    "week_proj": 156.0,
    "season_pts": 2203.0,
-   "week_rank": 6,
+   "week_rank": 8,
    "season_rank": 1
-  },
-  {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 0.0,
-   "week_proj": 138.0,
-   "season_pts": 1981.0,
-   "week_rank": 6,
-   "season_rank": 5
   },
   {
    "team": "Spider707",
@@ -91,7 +91,7 @@
    "week_pts": 0.0,
    "week_proj": 135.0,
    "season_pts": 1882.0,
-   "week_rank": 6,
+   "week_rank": 8,
    "season_rank": 9
   }
  ],
@@ -210,8 +210,8 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q1 3:19, 0-7 @ Chi",
-    0.0,
+    "Q2 15:00, 0-7 @ Chi",
+    1.0,
     17.0
    ],
    [
@@ -250,7 +250,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q1 3:19, 7-0 vs GB",
+    "Q2 15:00, 7-0 vs GB",
     9.0,
     11.0
    ],
@@ -332,7 +332,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q1 3:19, 7-0 vs GB",
+    "Q2 15:00, 7-0 vs GB",
     2.0,
     11.0
    ],
@@ -388,7 +388,7 @@
     "DEF",
     "Bears",
     "Chi - DEF",
-    "Q1 3:19, 7-0 vs GB",
+    "Q2 15:00, 7-0 vs GB",
     10.0,
     7.0
    ]
@@ -576,7 +576,7 @@
     "W/R/T",
     "Colston Loveland",
     "Chi - TE",
-    "Q1 3:19, 7-0 vs GB",
+    "Q2 15:00, 7-0 vs GB",
     3.0,
     7.0
    ],
@@ -618,7 +618,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q1 2:41, 7-0 vs GB",
+    "Q2 15:00, 7-0 vs GB",
     0.0,
     7.0
    ],
@@ -674,8 +674,8 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Q1 2:41, 0-7 @ Chi",
-    0.0,
+    "Q2 15:00, 0-7 @ Chi",
+    1.0,
     13.0
    ],
    [
@@ -732,7 +732,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q1 2:41, 7-0 vs GB",
+    "Q2 15:00, 7-0 vs GB",
     0.0,
     11.0
    ],
@@ -740,8 +740,8 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q1 2:41, 0-7 @ Chi",
-    0.0,
+    "Q2 15:00, 0-7 @ Chi",
+    3.0,
     14.0
    ],
    [
@@ -790,7 +790,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q1 2:41, 7-0 vs GB",
+    "Q2 15:00, 7-0 vs GB",
     6.0,
     17.0
    ],
@@ -822,7 +822,7 @@
     "RB",
     "Josh Jacobs",
     "GB - RB",
-    "Q1 2:41, 0-7 @ Chi",
+    "Q2 15:00, 0-7 @ Chi",
     0.0,
     13.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T18:35:11+00:00"
+ "lineups_updated": "2026-12-25T18:45:10+00:00"
 }
