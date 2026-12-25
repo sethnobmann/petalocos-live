@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:50:13+00:00",
+ "updated": "2026-12-25T23:00:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -34,9 +34,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 10.0,
+   "week_pts": 11.0,
    "week_proj": 103.0,
-   "season_pts": 1673.0,
+   "season_pts": 1674.0,
    "week_rank": 4,
    "season_rank": 3
   },
@@ -61,10 +61,10 @@
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 3.0,
-   "week_proj": 109.0,
-   "season_pts": 1648.0,
-   "week_rank": 7,
+   "week_pts": 5.0,
+   "week_proj": 110.0,
+   "season_pts": 1650.0,
+   "week_rank": 6,
    "season_rank": 6
   },
   {
@@ -120,7 +120,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q2 2:00, 10-3 @ Den",
+    "Q2 0:47, 10-6 @ Den",
     1.0,
     10.0
    ],
@@ -306,7 +306,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q2 2:00, 10-3 @ Den",
+    "Q2 0:47, 10-6 @ Den",
     5.0,
     6.0
    ]
@@ -372,7 +372,7 @@
     "WR",
     "Khalil Shakir",
     "Buf - WR",
-    "Q2 2:00, 10-3 @ Den",
+    "Q2 0:47, 10-6 @ Den",
     0.0,
     4.0
    ],
@@ -422,8 +422,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q2 2:00, 3-10 vs Buf",
-    2.0,
+    "Q2 0:47, 6-10 vs Buf",
+    3.0,
     15.0
    ],
    [
@@ -454,7 +454,7 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q2 2:00, 3-10 vs Buf",
+    "Q2 0:47, 6-10 vs Buf",
     1.0,
     5.0
    ],
@@ -470,8 +470,8 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q2 2:00, 3-10 vs Buf",
-    0.0,
+    "Q2 0:47, 6-10 vs Buf",
+    1.0,
     4.0
    ],
    [
@@ -576,8 +576,8 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q2 2:00, 3-10 vs Buf",
-    1.0,
+    "Q2 0:47, 6-10 vs Buf",
+    2.0,
     7.0
    ],
    [
@@ -650,7 +650,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q2 2:00, 3-10 vs Buf",
+    "Q2 0:47, 6-10 vs Buf",
     0.0,
     8.0
    ],
@@ -674,7 +674,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q2 2:00, 10-3 @ Den",
+    "Q2 0:47, 10-6 @ Den",
     0.0,
     7.0
    ],
@@ -730,7 +730,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q2 2:00, 3-10 vs Buf",
+    "Q2 0:47, 6-10 vs Buf",
     1.0,
     6.0
    ]
@@ -1058,7 +1058,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q2 2:00, 10-3 @ Den",
+    "Q2 0:47, 10-6 @ Den",
     8.0,
     20.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T22:50:13+00:00"
+ "lineups_updated": "2026-12-25T23:00:11+00:00"
 }
