@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:30:10+00:00",
+ "updated": "2026-12-25T23:40:07+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -17,7 +17,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 28.0,
-   "week_proj": 118.0,
+   "week_proj": 115.0,
    "season_pts": 1670.0,
    "week_rank": 2,
    "season_rank": 5
@@ -26,7 +26,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 24.0,
-   "week_proj": 98.0,
+   "week_proj": 97.0,
    "season_pts": 1672.0,
    "week_rank": 3,
    "season_rank": 4
@@ -35,18 +35,36 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 11.0,
-   "week_proj": 103.0,
+   "week_proj": 102.0,
    "season_pts": 1674.0,
    "week_rank": 4,
    "season_rank": 3
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 8.0,
+   "week_proj": 106.0,
+   "season_pts": 1653.0,
+   "week_rank": 5,
+   "season_rank": 6
+  },
+  {
+   "team": "Lincoln Hawk",
+   "manager": "Brandon Martinez",
+   "week_pts": 6.0,
+   "week_proj": 88.0,
+   "season_pts": 1457.0,
+   "week_rank": 6,
+   "season_rank": 10
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 6.0,
-   "week_proj": 85.0,
+   "week_proj": 86.0,
    "season_pts": 1605.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 8
   },
   {
@@ -55,26 +73,8 @@
    "week_pts": 5.0,
    "week_proj": 111.0,
    "season_pts": 1721.0,
-   "week_rank": 6,
-   "season_rank": 2
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 5.0,
-   "week_proj": 107.0,
-   "season_pts": 1650.0,
-   "week_rank": 6,
-   "season_rank": 6
-  },
-  {
-   "team": "Lincoln Hawk",
-   "manager": "Brandon Martinez",
-   "week_pts": 4.0,
-   "week_proj": 88.0,
-   "season_pts": 1455.0,
    "week_rank": 8,
-   "season_rank": 10
+   "season_rank": 2
   },
   {
    "team": "Mooseknuckle's",
@@ -89,7 +89,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 2.0,
-   "week_proj": 116.0,
+   "week_proj": 115.0,
    "season_pts": 1799.0,
    "week_rank": 9,
    "season_rank": 1
@@ -120,7 +120,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q3 11:20, 10-6 @ Den",
+    "Q3 3:42, 10-6 @ Den",
     2.0,
     10.0
    ],
@@ -306,7 +306,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q3 11:20, 10-6 @ Den",
+    "Q3 3:42, 10-6 @ Den",
     5.0,
     6.0
    ]
@@ -372,7 +372,7 @@
     "WR",
     "Khalil Shakir",
     "Buf - WR",
-    "Q3 11:20, 10-6 @ Den",
+    "Q3 3:42, 10-6 @ Den",
     2.0,
     4.0
    ],
@@ -422,8 +422,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q3 11:20, 6-10 vs Buf",
-    3.0,
+    "Q3 3:42, 6-10 vs Buf",
+    4.0,
     15.0
    ],
    [
@@ -454,8 +454,8 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q3 11:20, 6-10 vs Buf",
-    1.0,
+    "Q3 3:42, 6-10 vs Buf",
+    2.0,
     5.0
    ],
    [
@@ -470,8 +470,8 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q3 11:20, 6-10 vs Buf",
-    1.0,
+    "Q3 3:42, 6-10 vs Buf",
+    2.0,
     4.0
    ],
    [
@@ -576,7 +576,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q3 11:20, 6-10 vs Buf",
+    "Q3 3:42, 6-10 vs Buf",
     2.0,
     7.0
    ],
@@ -650,8 +650,8 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q3 11:20, 6-10 vs Buf",
-    1.0,
+    "Q3 3:42, 6-10 vs Buf",
+    2.0,
     8.0
    ],
    [
@@ -674,7 +674,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q3 11:20, 10-6 @ Den",
+    "Q3 3:42, 10-6 @ Den",
     0.0,
     7.0
    ],
@@ -730,7 +730,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q3 11:20, 6-10 vs Buf",
+    "Q3 3:42, 6-10 vs Buf",
     4.0,
     6.0
    ]
@@ -1058,7 +1058,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q3 11:20, 10-6 @ Den",
+    "Q3 3:21, 10-6 @ Den",
     9.0,
     20.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T23:30:10+00:00"
+ "lineups_updated": "2026-12-25T23:40:07+00:00"
 }
