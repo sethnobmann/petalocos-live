@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:15:11+00:00",
+ "updated": "2026-12-25T03:25:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,34 +8,34 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 13.0,
-   "week_proj": 141.0,
+   "week_proj": 140.0,
    "season_pts": 1889.0,
    "week_rank": 1,
    "season_rank": 8
   },
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 7.0,
+   "week_proj": 118.0,
+   "season_pts": 1895.0,
+   "week_rank": 2,
+   "season_rank": 7
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 7.0,
-   "week_proj": 127.0,
+   "week_proj": 126.0,
    "season_pts": 1973.0,
    "week_rank": 2,
    "season_rank": 5
   },
   {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 6.0,
-   "week_proj": 118.0,
-   "season_pts": 1894.0,
-   "week_rank": 3,
-   "season_rank": 7
-  },
-  {
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 2.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1661.0,
    "week_rank": 4,
    "season_rank": 10
@@ -44,7 +44,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 1.0,
-   "week_proj": 132.0,
+   "week_proj": 131.0,
    "season_pts": 2063.0,
    "week_rank": 5,
    "season_rank": 3
@@ -176,7 +176,7 @@
     "W/R/T",
     "Tank Bigsby",
     "Phi - RB",
-    "Q3 5:03, 10-10 vs Hou",
+    "Q3 2:05, 10-10 vs Hou",
     13.0,
     8.0
    ],
@@ -242,7 +242,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q3 5:03, 10-10 vs Hou",
+    "Q3 2:05, 10-10 vs Hou",
     1.0,
     11.0
    ],
@@ -300,7 +300,7 @@
     "QB",
     "C.J. Stroud",
     "Hou - QB",
-    "Q3 5:03, 10-10 @ Phi",
+    "Q3 2:05, 10-10 @ Phi",
     7.0,
     15.0
    ],
@@ -544,7 +544,7 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Q3 5:03, 10-10 vs Hou",
+    "Q3 2:05, 10-10 vs Hou",
     2.0,
     6.0
    ],
@@ -838,7 +838,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q3 5:03, 10-10 @ Phi",
+    "Q3 2:05, 10-10 @ Phi",
     3.0,
     11.0
    ],
@@ -878,8 +878,8 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q3 5:03, 10-10 @ Phi",
-    3.0,
+    "Q3 2:05, 10-10 @ Phi",
+    4.0,
     8.0
    ]
   ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T03:15:11+00:00"
+ "lineups_updated": "2026-12-25T03:25:13+00:00"
 }
