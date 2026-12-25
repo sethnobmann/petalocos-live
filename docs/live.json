@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:10:10+00:00",
+ "updated": "2026-12-25T19:20:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 12.0,
-   "week_proj": 101.0,
+   "week_proj": 100.0,
    "season_pts": 1660.0,
    "week_rank": 3,
    "season_rank": 4
@@ -35,7 +35,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 6.0,
-   "week_proj": 117.0,
+   "week_proj": 116.0,
    "season_pts": 1669.0,
    "week_rank": 4,
    "season_rank": 3
@@ -290,7 +290,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q2 5:00, 7-7 @ Chi",
+    "Q2 2:53, 7-7 @ Chi",
     0.0,
     10.0
    ],
@@ -316,7 +316,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q2 5:00, 7-7 @ Chi",
+    "Q2 2:53, 7-7 @ Chi",
     8.0,
     17.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q2 5:00, 7-7 @ Chi",
+    "Q2 2:53, 7-7 @ Chi",
     1.0,
     9.0
    ],
@@ -528,7 +528,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q2 5:00, 7-7 vs GB",
+    "Q2 2:53, 7-7 vs GB",
     6.0,
     17.0
    ],
@@ -568,7 +568,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q2 5:00, 7-7 vs GB",
+    "Q2 2:53, 7-7 vs GB",
     0.0,
     6.0
    ],
@@ -870,7 +870,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q2 5:00, 7-7 vs GB",
+    "Q2 2:11, 7-7 vs GB",
     0.0,
     8.0
    ],
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q2 5:00, 7-7 vs GB",
+    "Q2 2:11, 7-7 vs GB",
     1.0,
     6.0
    ],
@@ -1106,7 +1106,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q2 5:00, 7-7 @ Chi",
+    "Q2 2:00, 7-7 @ Chi",
     9.0,
     8.0
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q2 5:00, 7-7 vs GB",
+    "Q2 2:00, 7-7 vs GB",
     8.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T19:10:10+00:00"
+ "lineups_updated": "2026-12-25T19:20:11+00:00"
 }
