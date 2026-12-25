@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:30:10+00:00",
+ "updated": "2026-12-25T18:10:16+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 3.0,
-   "week_proj": 102.0,
+   "week_proj": 100.0,
    "season_pts": 1651.0,
    "week_rank": 3,
    "season_rank": 4
@@ -44,7 +44,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
-   "week_proj": 97.0,
+   "week_proj": 93.0,
    "season_pts": 1451.0,
    "week_rank": 4,
    "season_rank": 10
@@ -53,7 +53,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 0.0,
-   "week_proj": 108.0,
+   "week_proj": 109.0,
    "season_pts": 1638.0,
    "week_rank": 4,
    "season_rank": 7
@@ -62,7 +62,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 0.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1642.0,
    "week_rank": 4,
    "season_rank": 6
@@ -71,7 +71,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 0.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1797.0,
    "week_rank": 4,
    "season_rank": 1
@@ -106,7 +106,7 @@
     "Cin - QB",
     "Sat 1:30 pm @ Ind",
     null,
-    22.0
+    23.0
    ],
    [
     "QB",
@@ -138,7 +138,7 @@
     "Sea - RB",
     "Fri 5:15 pm vs LAR",
     null,
-    8.0
+    6.0
    ],
    [
     "WR",
@@ -212,7 +212,7 @@
     "LAR - QB",
     "Fri 5:15 pm @ Sea",
     null,
-    10.0
+    11.0
    ],
    [
     "QB",
@@ -290,8 +290,8 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Fri 10:00 am @ Chi",
-    null,
+    "Q1 12:10, 0-0 @ Chi",
+    0.0,
     10.0
    ],
    [
@@ -316,8 +316,8 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Fri 10:00 am @ Chi",
-    null,
+    "Q1 12:10, 0-0 @ Chi",
+    0.0,
     17.0
    ],
    [
@@ -356,8 +356,8 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Fri 10:00 am @ Chi",
-    null,
+    "Q1 12:10, 0-0 @ Chi",
+    0.0,
     9.0
    ],
    [
@@ -436,14 +436,6 @@
    ],
    [
     "RB",
-    "Jaylen Warren",
-    "Pit - RB",
-    "Sun 10:00 am vs Car",
-    null,
-    8.0
-   ],
-   [
-    "RB",
     "Jahmyr Gibbs",
     "Det - RB",
     "Mon 5:15 pm vs NYG",
@@ -457,6 +449,14 @@
     "Sun 10:00 am @ Atl",
     null,
     11.0
+   ],
+   [
+    "RB",
+    "RJ Harvey",
+    "Den - RB",
+    "Fri 1:30 pm vs Buf",
+    null,
+    5.0
    ],
    [
     "WR",
@@ -492,11 +492,11 @@
    ],
    [
     "W/R/T",
-    "RJ Harvey",
-    "Den - RB",
-    "Fri 1:30 pm vs Buf",
+    "Jaylen Warren",
+    "Pit - RB",
+    "Sun 10:00 am vs Car",
     null,
-    5.0
+    8.0
    ],
    [
     "W/R/T",
@@ -528,8 +528,8 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Fri 10:00 am vs GB",
-    null,
+    "Q1 12:10, 0-0 vs GB",
+    0.0,
     17.0
    ],
    [
@@ -562,15 +562,15 @@
     "Dal - RB",
     "Sun 5:20 pm vs Jax",
     null,
-    8.0
+    9.0
    ],
    [
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Fri 10:00 am vs GB",
-    null,
-    5.0
+    "Q1 12:10, 0-0 vs GB",
+    0.0,
+    6.0
    ],
    [
     "WR",
@@ -668,7 +668,7 @@
     "Atl - RB",
     "Sun 10:00 am vs TB",
     null,
-    8.0
+    4.0
    ],
    [
     "WR",
@@ -870,9 +870,9 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Fri 10:00 am vs GB",
-    null,
-    7.0
+    "Q1 12:10, 0-0 vs GB",
+    0.0,
+    8.0
    ],
    [
     "RB",
@@ -984,8 +984,8 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Fri 10:00 am vs GB",
-    null,
+    "Q1 12:10, 0-0 vs GB",
+    0.0,
     6.0
    ],
    [
@@ -1030,11 +1030,11 @@
    ],
    [
     "W/R/T",
-    "Josh Downs",
-    "KC - WR",
-    "Sun 1:25 pm vs SF",
+    "Samaje Perine",
+    "Cin - RB",
+    "Sat 1:30 pm @ Ind",
     null,
-    4.0
+    5.0
    ],
    [
     "K",
@@ -1106,16 +1106,16 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Fri 10:00 am @ Chi",
-    null,
+    "Q1 12:10, 0-0 @ Chi",
+    0.0,
     8.0
    ],
    [
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Fri 10:00 am vs GB",
-    null,
+    "Q1 12:10, 0-0 vs GB",
+    0.0,
     7.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T04:30:10+00:00"
+ "lineups_updated": "2026-12-25T18:10:16+00:00"
 }
