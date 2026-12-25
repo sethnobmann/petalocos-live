@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:25:13+00:00",
+ "updated": "2026-12-25T19:35:08+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -32,22 +32,22 @@
    "season_rank": 7
   },
   {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 14.0,
+   "week_proj": 146.0,
+   "season_pts": 1995.0,
+   "week_rank": 4,
+   "season_rank": 4
+  },
+  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 13.0,
    "week_proj": 138.0,
    "season_pts": 1889.0,
-   "week_rank": 4,
-   "season_rank": 8
-  },
-  {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 12.0,
-   "week_proj": 145.0,
-   "season_pts": 1993.0,
    "week_rank": 5,
-   "season_rank": 4
+   "season_rank": 8
   },
   {
    "team": "Fast1nE",
@@ -210,7 +210,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q2 1:05, 7-7 @ Chi",
+    "Half, 10-7 @ Chi",
     8.0,
     17.0
    ],
@@ -250,7 +250,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q2 1:05, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     9.0,
     11.0
    ],
@@ -332,7 +332,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q2 0:42, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     2.0,
     11.0
    ],
@@ -388,7 +388,7 @@
     "DEF",
     "Bears",
     "Chi - DEF",
-    "Q2 0:42, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     2.0,
     7.0
    ]
@@ -576,7 +576,7 @@
     "W/R/T",
     "Colston Loveland",
     "Chi - TE",
-    "Q2 0:42, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     3.0,
     7.0
    ],
@@ -618,7 +618,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q2 0:42, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     1.0,
     7.0
    ],
@@ -674,8 +674,8 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Q2 0:42, 7-7 @ Chi",
-    11.0,
+    "Half, 10-7 @ Chi",
+    13.0,
     13.0
    ],
    [
@@ -732,7 +732,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q2 0:42, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     0.0,
     11.0
    ],
@@ -740,7 +740,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q2 0:42, 7-7 @ Chi",
+    "Half, 10-7 @ Chi",
     3.0,
     14.0
    ],
@@ -790,7 +790,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q2 0:23, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     6.0,
     17.0
    ],
@@ -822,7 +822,7 @@
     "RB",
     "Josh Jacobs",
     "GB - RB",
-    "Q2 0:23, 7-7 @ Chi",
+    "Half, 10-7 @ Chi",
     1.0,
     13.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T19:25:13+00:00"
+ "lineups_updated": "2026-12-25T19:35:08+00:00"
 }
