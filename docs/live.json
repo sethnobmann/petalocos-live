@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:30:11+00:00",
+ "updated": "2026-12-25T19:40:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -870,7 +870,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Half, 7-10 vs GB",
+    "Q3 15:00, 7-10 vs GB",
     0.0,
     8.0
    ],
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Half, 7-10 vs GB",
+    "Q3 15:00, 7-10 vs GB",
     1.0,
     6.0
    ],
@@ -1106,7 +1106,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Half, 10-7 @ Chi",
+    "Q3 15:00, 10-7 @ Chi",
     10.0,
     8.0
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Half, 7-10 vs GB",
+    "Q3 15:00, 7-10 vs GB",
     8.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T19:30:11+00:00"
+ "lineups_updated": "2026-12-25T19:40:10+00:00"
 }
