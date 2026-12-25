@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:45:09+00:00",
+ "updated": "2026-12-25T21:55:30+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -23,22 +23,22 @@
    "season_rank": 3
   },
   {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 22.0,
+   "week_proj": 144.0,
+   "season_pts": 2003.0,
+   "week_rank": 3,
+   "season_rank": 5
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 19.0,
-   "week_proj": 97.0,
+   "week_proj": 96.0,
    "season_pts": 1907.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 7
-  },
-  {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 19.0,
-   "week_proj": 141.0,
-   "season_pts": 2000.0,
-   "week_rank": 3,
-   "season_rank": 5
   },
   {
    "team": "bertobulge",
@@ -53,7 +53,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 10.0,
-   "week_proj": 137.0,
+   "week_proj": 135.0,
    "season_pts": 1978.0,
    "week_rank": 6,
    "season_rank": 6
@@ -62,7 +62,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 10.0,
-   "week_proj": 118.0,
+   "week_proj": 117.0,
    "season_pts": 2128.0,
    "week_rank": 6,
    "season_rank": 2
@@ -89,7 +89,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 0.0,
-   "week_proj": 137.0,
+   "week_proj": 135.0,
    "season_pts": 1882.0,
    "week_rank": 9,
    "season_rank": 9
@@ -438,7 +438,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q1 12:25, 0-0 @ Den",
+    "Q1 7:17, 0-3 @ Den",
     0.0,
     11.0
    ],
@@ -486,7 +486,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q1 12:25, 0-0 vs Buf",
+    "Q1 7:17, 3-0 vs Buf",
     10.0,
     6.0
    ]
@@ -504,7 +504,7 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q1 12:09, 0-0 vs Buf",
+    "Q1 7:17, 3-0 vs Buf",
     0.0,
     15.0
    ],
@@ -626,8 +626,8 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q1 12:25, 0-0 vs Buf",
-    0.0,
+    "Q1 6:36, 3-0 vs Buf",
+    3.0,
     9.0
    ],
    [
@@ -700,7 +700,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q1 12:25, 0-0 @ Den",
+    "Q1 6:36, 0-3 @ Den",
     0.0,
     20.0
    ],
@@ -708,7 +708,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q1 12:25, 0-0 vs Buf",
+    "Q1 6:36, 3-0 vs Buf",
     0.0,
     10.0
    ],
@@ -764,7 +764,7 @@
     "W/R/T",
     "Khalil Shakir",
     "Buf - WR",
-    "Q1 12:25, 0-0 @ Den",
+    "Q1 6:36, 0-3 @ Den",
     0.0,
     9.0
    ],
@@ -806,7 +806,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q1 12:25, 0-0 @ Den",
+    "Q1 6:36, 0-3 @ Den",
     0.0,
     11.0
    ],
@@ -854,8 +854,8 @@
     "TE",
     "Dalton Kincaid",
     "Buf - TE",
-    "Q1 12:25, 0-0 @ Den",
-    0.0,
+    "Q1 6:36, 0-3 @ Den",
+    1.0,
     7.0
    ],
    [
@@ -1026,7 +1026,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q1 12:25, 0-0 vs Buf",
+    "Q1 6:36, 3-0 vs Buf",
     0.0,
     11.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T21:45:09+00:00"
+ "lineups_updated": "2026-12-25T21:55:30+00:00"
 }
