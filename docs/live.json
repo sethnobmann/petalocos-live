@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:30:14+00:00",
+ "updated": "2026-12-25T21:40:15+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -62,7 +62,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 1.0,
-   "week_proj": 88.0,
+   "week_proj": 78.0,
    "season_pts": 1600.0,
    "week_rank": 7,
    "season_rank": 8
@@ -71,7 +71,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
-   "week_proj": 89.0,
+   "week_proj": 79.0,
    "season_pts": 1451.0,
    "week_rank": 8,
    "season_rank": 10
@@ -120,8 +120,8 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Fri 1:30 pm @ Den",
-    null,
+    "Q1 15:00, 0-0 @ Den",
+    0.0,
     10.0
    ],
    [
@@ -306,8 +306,8 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Fri 1:30 pm @ Den",
-    null,
+    "Q1 15:00, 0-0 @ Den",
+    0.0,
     6.0
    ]
   ],
@@ -372,8 +372,8 @@
     "WR",
     "Khalil Shakir",
     "Buf - WR",
-    "Fri 1:30 pm @ Den",
-    null,
+    "Q1 15:00, 0-0 @ Den",
+    0.0,
     4.0
    ],
    [
@@ -422,8 +422,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Fri 1:30 pm vs Buf",
-    null,
+    "Q1 15:00, 0-0 vs Buf",
+    0.0,
     15.0
    ],
    [
@@ -454,8 +454,8 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Fri 1:30 pm vs Buf",
-    null,
+    "Q1 15:00, 0-0 vs Buf",
+    0.0,
     5.0
    ],
    [
@@ -470,8 +470,8 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Fri 1:30 pm vs Buf",
-    null,
+    "Q1 15:00, 0-0 vs Buf",
+    0.0,
     4.0
    ],
    [
@@ -576,8 +576,8 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Fri 1:30 pm vs Buf",
-    null,
+    "Q1 15:00, 0-0 vs Buf",
+    0.0,
     7.0
    ],
    [
@@ -650,8 +650,8 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Fri 1:30 pm vs Buf",
-    null,
+    "Q1 15:00, 0-0 vs Buf",
+    0.0,
     8.0
    ],
    [
@@ -674,8 +674,8 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Fri 1:30 pm @ Den",
-    null,
+    "Q1 15:00, 0-0 @ Den",
+    0.0,
     7.0
    ],
    [
@@ -730,8 +730,8 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Fri 1:30 pm vs Buf",
-    null,
+    "Q1 15:00, 0-0 vs Buf",
+    10.0,
     6.0
    ]
   ],
@@ -1058,8 +1058,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Fri 1:30 pm @ Den",
-    null,
+    "Q1 15:00, 0-0 @ Den",
+    0.0,
     20.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T21:30:14+00:00"
+ "lineups_updated": "2026-12-25T21:40:15+00:00"
 }
