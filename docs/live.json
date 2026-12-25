@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:10:14+00:00",
+ "updated": "2026-12-25T21:20:30+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 36.0,
-   "week_proj": 115.0,
+   "week_proj": 112.0,
    "season_pts": 1509.0,
    "week_rank": 1,
    "season_rank": 9
@@ -35,7 +35,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 9.0,
-   "week_proj": 100.0,
+   "week_proj": 104.0,
    "season_pts": 1672.0,
    "week_rank": 4,
    "season_rank": 3
@@ -62,7 +62,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 1.0,
-   "week_proj": 94.0,
+   "week_proj": 88.0,
    "season_pts": 1600.0,
    "week_rank": 7,
    "season_rank": 8
@@ -260,7 +260,7 @@
     "SF - WR",
     "Sun 1:25 pm @ KC",
     null,
-    6.0
+    0.0
    ],
    [
     "WR",
@@ -290,7 +290,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 0:32, 19-21 @ Chi",
+    "Final L 19-21 @ Chi",
     1.0,
     10.0
    ],
@@ -316,7 +316,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 0:32, 19-21 @ Chi",
+    "Final L 19-21 @ Chi",
     17.0,
     17.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 0:32, 19-21 @ Chi",
+    "Final L 19-21 @ Chi",
     2.0,
     9.0
    ],
@@ -528,7 +528,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 0:32, 21-19 vs GB",
+    "Final W 21-19 vs GB",
     8.0,
     17.0
    ],
@@ -568,7 +568,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 0:32, 21-19 vs GB",
+    "Final W 21-19 vs GB",
     1.0,
     6.0
    ],
@@ -598,19 +598,19 @@
    ],
    [
     "W/R/T",
-    "Drake London",
-    "Atl - WR",
-    "Sun 10:00 am vs TB",
-    null,
-    0.0
-   ],
-   [
-    "W/R/T",
     "Ted Hurst III",
     "TB - WR",
     "Sun 10:00 am @ Atl",
     null,
     5.0
+   ],
+   [
+    "W/R/T",
+    "Kyle Pitts Sr.",
+    "Atl - TE",
+    "Sun 10:00 am vs TB",
+    null,
+    4.0
    ],
    [
     "K",
@@ -870,7 +870,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 0:32, 21-19 vs GB",
+    "Final W 21-19 vs GB",
     19.0,
     8.0
    ],
@@ -904,7 +904,7 @@
     "SF - WR",
     "Sun 1:25 pm @ KC",
     null,
-    3.0
+    0.0
    ],
    [
     "TE",
@@ -984,9 +984,9 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 0:32, 21-19 vs GB",
+    "Final W 21-19 vs GB",
     2.0,
-    6.0
+    0.0
    ],
    [
     "WR",
@@ -1106,7 +1106,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q4 0:32, 19-21 @ Chi",
+    "Final L 19-21 @ Chi",
     11.0,
     8.0
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 0:32, 21-19 vs GB",
+    "Final W 21-19 vs GB",
     8.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T21:10:14+00:00"
+ "lineups_updated": "2026-12-25T21:20:30+00:00"
 }
