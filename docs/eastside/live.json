@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:25:14+00:00",
+ "updated": "2026-12-25T21:35:07+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -62,7 +62,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 9.0,
-   "week_proj": 119.0,
+   "week_proj": 120.0,
    "season_pts": 1668.0,
    "week_rank": 7,
    "season_rank": 10
@@ -71,7 +71,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 0.0,
-   "week_proj": 135.0,
+   "week_proj": 136.0,
    "season_pts": 1968.0,
    "week_rank": 8,
    "season_rank": 6
@@ -400,7 +400,7 @@
     "SF - QB",
     "Sun 1:25 pm @ KC",
     null,
-    17.0
+    18.0
    ],
    [
     "QB",
@@ -562,7 +562,7 @@
     "SF - TE",
     "Sun 1:25 pm @ KC",
     null,
-    10.0
+    11.0
    ],
    [
     "W/R/T",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T21:25:14+00:00"
+ "lineups_updated": "2026-12-25T21:35:07+00:00"
 }
