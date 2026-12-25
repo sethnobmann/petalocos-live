@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:00:10+00:00",
+ "updated": "2026-12-25T21:10:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -14,22 +14,22 @@
    "season_rank": 9
   },
   {
+   "team": "FANTASY KING",
+   "manager": "Chris King",
+   "week_pts": 22.0,
+   "week_proj": 96.0,
+   "season_pts": 1670.0,
+   "week_rank": 2,
+   "season_rank": 4
+  },
+  {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 19.0,
    "week_proj": 119.0,
    "season_pts": 1661.0,
-   "week_rank": 2,
-   "season_rank": 5
-  },
-  {
-   "team": "FANTASY KING",
-   "manager": "Chris King",
-   "week_pts": 15.0,
-   "week_proj": 89.0,
-   "season_pts": 1663.0,
    "week_rank": 3,
-   "season_rank": 4
+   "season_rank": 5
   },
   {
    "team": "FOTY*",
@@ -290,7 +290,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 2:00, 13-21 @ Chi",
+    "Q4 0:32, 19-21 @ Chi",
     1.0,
     10.0
    ],
@@ -316,8 +316,8 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 2:00, 13-21 @ Chi",
-    10.0,
+    "Q4 0:32, 19-21 @ Chi",
+    17.0,
     17.0
    ],
    [
@@ -356,7 +356,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 2:00, 13-21 @ Chi",
+    "Q4 0:32, 19-21 @ Chi",
     2.0,
     9.0
    ],
@@ -528,7 +528,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 2:00, 21-13 vs GB",
+    "Q4 0:32, 21-19 vs GB",
     8.0,
     17.0
    ],
@@ -568,7 +568,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 2:00, 21-13 vs GB",
+    "Q4 0:32, 21-19 vs GB",
     1.0,
     6.0
    ],
@@ -870,7 +870,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 2:00, 21-13 vs GB",
+    "Q4 0:32, 21-19 vs GB",
     19.0,
     8.0
    ],
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 2:00, 21-13 vs GB",
+    "Q4 0:32, 21-19 vs GB",
     2.0,
     6.0
    ],
@@ -1106,7 +1106,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q4 2:00, 13-21 @ Chi",
+    "Q4 0:32, 19-21 @ Chi",
     11.0,
     8.0
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 2:00, 21-13 vs GB",
+    "Q4 0:32, 21-19 vs GB",
     8.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T21:00:10+00:00"
+ "lineups_updated": "2026-12-25T21:10:14+00:00"
 }
