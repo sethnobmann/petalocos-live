@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:25:18+00:00",
+ "updated": "2026-12-25T02:35:19+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -14,22 +14,22 @@
    "season_rank": 8
   },
   {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 7.0,
+   "week_proj": 130.0,
+   "season_pts": 1973.0,
+   "week_rank": 2,
+   "season_rank": 5
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 6.0,
-   "week_proj": 121.0,
+   "week_proj": 120.0,
    "season_pts": 1894.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 7
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 6.0,
-   "week_proj": 130.0,
-   "season_pts": 1972.0,
-   "week_rank": 2,
-   "season_rank": 5
   },
   {
    "team": "Fast1nE",
@@ -176,7 +176,7 @@
     "W/R/T",
     "Tank Bigsby",
     "Phi - RB",
-    "Q2 2:00, 7-7 vs Hou",
+    "Q2 0:20, 7-7 vs Hou",
     12.0,
     8.0
    ],
@@ -242,7 +242,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q2 2:00, 7-7 vs Hou",
+    "Q2 0:20, 7-7 vs Hou",
     1.0,
     11.0
    ],
@@ -300,8 +300,8 @@
     "QB",
     "C.J. Stroud",
     "Hou - QB",
-    "Q2 1:54, 7-7 @ Phi",
-    6.0,
+    "Q2 0:20, 7-7 @ Phi",
+    7.0,
     15.0
    ],
    [
@@ -544,7 +544,7 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Q2 1:54, 7-7 vs Hou",
+    "Q2 0:20, 7-7 vs Hou",
     2.0,
     6.0
    ],
@@ -838,7 +838,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q2 1:54, 7-7 @ Phi",
+    "Q2 0:12, 7-7 @ Phi",
     3.0,
     11.0
    ],
@@ -878,7 +878,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q2 1:54, 7-7 @ Phi",
+    "Q2 0:12, 7-7 @ Phi",
     3.0,
     8.0
    ]
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T02:25:18+00:00"
+ "lineups_updated": "2026-12-25T02:35:19+00:00"
 }
