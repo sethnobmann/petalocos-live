@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:20:07+00:00",
+ "updated": "2026-12-25T20:30:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 26.0,
-   "week_proj": 106.0,
-   "season_pts": 1499.0,
+   "week_pts": 35.0,
+   "week_proj": 117.0,
+   "season_pts": 1508.0,
    "week_rank": 1,
    "season_rank": 9
   },
@@ -17,7 +17,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 19.0,
-   "week_proj": 123.0,
+   "week_proj": 122.0,
    "season_pts": 1661.0,
    "week_rank": 2,
    "season_rank": 4
@@ -26,7 +26,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 13.0,
-   "week_proj": 93.0,
+   "week_proj": 92.0,
    "season_pts": 1661.0,
    "week_rank": 3,
    "season_rank": 4
@@ -34,9 +34,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 7.0,
+   "week_pts": 9.0,
    "week_proj": 110.0,
-   "season_pts": 1670.0,
+   "season_pts": 1672.0,
    "week_rank": 4,
    "season_rank": 3
   },
@@ -53,7 +53,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 2.0,
-   "week_proj": 107.0,
+   "week_proj": 106.0,
    "season_pts": 1640.0,
    "week_rank": 6,
    "season_rank": 7
@@ -290,7 +290,7 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q4 14:23, 10-14 @ Chi",
+    "Q4 9:32, 10-21 @ Chi",
     1.0,
     10.0
    ],
@@ -316,7 +316,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q4 14:23, 10-14 @ Chi",
+    "Q4 9:32, 10-21 @ Chi",
     9.0,
     17.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q4 14:23, 10-14 @ Chi",
+    "Q4 9:32, 10-21 @ Chi",
     1.0,
     9.0
    ],
@@ -528,7 +528,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q4 14:23, 14-10 vs GB",
+    "Q4 9:32, 21-10 vs GB",
     8.0,
     17.0
    ],
@@ -568,8 +568,8 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q4 14:23, 14-10 vs GB",
-    0.0,
+    "Q4 9:32, 21-10 vs GB",
+    1.0,
     6.0
    ],
    [
@@ -848,7 +848,7 @@
     "Ten - QB",
     "Sun 1:05 pm @ LV",
     null,
-    16.0
+    17.0
    ],
    [
     "QB",
@@ -870,8 +870,8 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q4 14:23, 14-10 vs GB",
-    9.0,
+    "Q4 9:32, 21-10 vs GB",
+    18.0,
     8.0
    ],
    [
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q4 13:45, 14-10 vs GB",
+    "Q4 9:32, 21-10 vs GB",
     2.0,
     6.0
    ],
@@ -1106,7 +1106,7 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q4 13:45, 10-14 @ Chi",
+    "Q4 9:32, 10-21 @ Chi",
     11.0,
     8.0
    ],
@@ -1114,7 +1114,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q4 13:45, 14-10 vs GB",
+    "Q4 9:32, 21-10 vs GB",
     8.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T20:20:07+00:00"
+ "lineups_updated": "2026-12-25T20:30:10+00:00"
 }
