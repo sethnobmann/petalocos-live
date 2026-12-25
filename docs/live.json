@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:10:10+00:00",
+ "updated": "2026-12-25T04:20:16+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -388,7 +388,7 @@
     "W/R/T",
     "Woody Marks",
     "Hou - RB",
-    "Q4 0:33, 17-13 @ Phi",
+    "Final W 17-13 @ Phi",
     3.0,
     7.0
    ],
@@ -780,7 +780,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q4 0:33, 17-13 @ Phi",
+    "Final W 17-13 @ Phi",
     0.0,
     7.0
    ],
@@ -836,7 +836,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q4 0:33, 17-13 @ Phi",
+    "Final W 17-13 @ Phi",
     5.0,
     8.0
    ]
@@ -878,7 +878,7 @@
     "RB",
     "Tank Bigsby",
     "Phi - RB",
-    "Q4 0:33, 13-17 vs Hou",
+    "Final L 13-17 vs Hou",
     11.0,
     7.0
    ],
@@ -934,7 +934,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q4 0:33, 17-13 @ Phi",
+    "Final W 17-13 @ Phi",
     6.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T04:10:10+00:00"
+ "lineups_updated": "2026-12-25T04:20:16+00:00"
 }
