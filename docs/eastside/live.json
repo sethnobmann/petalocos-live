@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:15:05+00:00",
+ "updated": "2026-12-25T20:25:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -17,10 +17,19 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 24.0,
-   "week_proj": 131.0,
+   "week_proj": 130.0,
    "season_pts": 2086.0,
    "week_rank": 2,
    "season_rank": 3
+  },
+  {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 18.0,
+   "week_proj": 102.0,
+   "season_pts": 1906.0,
+   "week_rank": 3,
+   "season_rank": 7
   },
   {
    "team": "OneOmar",
@@ -30,15 +39,6 @@
    "season_pts": 1999.0,
    "week_rank": 3,
    "season_rank": 4
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 17.0,
-   "week_proj": 103.0,
-   "season_pts": 1905.0,
-   "week_rank": 4,
-   "season_rank": 7
   },
   {
    "team": "bertobulge",
@@ -53,7 +53,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 9.0,
-   "week_proj": 121.0,
+   "week_proj": 120.0,
    "season_pts": 1668.0,
    "week_rank": 6,
    "season_rank": 10
@@ -61,9 +61,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 3.0,
-   "week_proj": 118.0,
-   "season_pts": 2121.0,
+   "week_pts": 7.0,
+   "week_proj": 120.0,
+   "season_pts": 2125.0,
    "week_rank": 7,
    "season_rank": 2
   },
@@ -210,7 +210,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q3 0:49, 10-14 @ Chi",
+    "Q4 11:44, 10-14 @ Chi",
     9.0,
     17.0
    ],
@@ -250,7 +250,7 @@
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q3 0:49, 14-10 vs GB",
+    "Q4 11:44, 14-10 vs GB",
     10.0,
     11.0
    ],
@@ -332,7 +332,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q3 0:49, 14-10 vs GB",
+    "Q4 11:44, 14-10 vs GB",
     11.0,
     11.0
    ],
@@ -388,7 +388,7 @@
     "DEF",
     "Bears",
     "Chi - DEF",
-    "Q3 0:49, 14-10 vs GB",
+    "Q4 11:44, 14-10 vs GB",
     4.0,
     7.0
    ]
@@ -576,7 +576,7 @@
     "W/R/T",
     "Colston Loveland",
     "Chi - TE",
-    "Q3 0:43, 14-10 vs GB",
+    "Q4 11:44, 14-10 vs GB",
     4.0,
     7.0
    ],
@@ -618,7 +618,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q3 0:43, 14-10 vs GB",
+    "Q4 11:44, 14-10 vs GB",
     3.0,
     7.0
    ],
@@ -674,7 +674,7 @@
     "W/R/T",
     "Matthew Golden",
     "GB - WR",
-    "Q3 0:43, 10-14 @ Chi",
+    "Q4 11:44, 10-14 @ Chi",
     15.0,
     13.0
    ],
@@ -732,15 +732,15 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q3 0:43, 14-10 vs GB",
-    0.0,
+    "Q4 11:44, 14-10 vs GB",
+    4.0,
     11.0
    ],
    [
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q3 0:43, 10-14 @ Chi",
+    "Q4 11:44, 10-14 @ Chi",
     3.0,
     14.0
    ],
@@ -790,8 +790,8 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q3 0:43, 14-10 vs GB",
-    7.0,
+    "Q4 11:44, 14-10 vs GB",
+    8.0,
     17.0
    ],
    [
@@ -822,7 +822,7 @@
     "RB",
     "Josh Jacobs",
     "GB - RB",
-    "Q3 0:43, 10-14 @ Chi",
+    "Q4 11:44, 10-14 @ Chi",
     2.0,
     13.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T20:15:05+00:00"
+ "lineups_updated": "2026-12-25T20:25:11+00:00"
 }
