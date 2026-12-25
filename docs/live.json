@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:20:30+00:00",
+ "updated": "2026-12-25T21:30:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 36.0,
-   "week_proj": 112.0,
+   "week_proj": 115.0,
    "season_pts": 1509.0,
    "week_rank": 1,
    "season_rank": 9
@@ -17,7 +17,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 22.0,
-   "week_proj": 96.0,
+   "week_proj": 97.0,
    "season_pts": 1670.0,
    "week_rank": 2,
    "season_rank": 4
@@ -326,7 +326,7 @@
     "SF - QB",
     "Sun 1:25 pm @ KC",
     null,
-    17.0
+    18.0
    ],
    [
     "RB",
@@ -900,11 +900,11 @@
    ],
    [
     "WR",
-    "Deebo Samuel Sr.",
-    "SF - WR",
-    "Sun 1:25 pm @ KC",
+    "Germie Bernard",
+    "Pit - WR",
+    "Sun 10:00 am vs Car",
     null,
-    0.0
+    3.0
    ],
    [
     "TE",
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T21:20:30+00:00"
+ "lineups_updated": "2026-12-25T21:30:14+00:00"
 }
