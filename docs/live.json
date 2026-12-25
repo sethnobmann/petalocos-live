@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-25T19:20:11+00:00",
+ "updated": "2026-12-25T19:30:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
+  {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 18.0,
+   "week_proj": 125.0,
+   "season_pts": 1660.0,
+   "week_rank": 1,
+   "season_rank": 4
+  },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 17.0,
    "week_proj": 101.0,
    "season_pts": 1490.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 9
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 17.0,
-   "week_proj": 125.0,
-   "season_pts": 1659.0,
-   "week_rank": 1,
-   "season_rank": 5
   },
   {
    "team": "FANTASY KING",
@@ -53,10 +53,19 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 1.0,
-   "week_proj": 108.0,
+   "week_proj": 107.0,
    "season_pts": 1639.0,
    "week_rank": 6,
    "season_rank": 7
+  },
+  {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 1.0,
+   "week_proj": 98.0,
+   "season_pts": 1600.0,
+   "week_rank": 6,
+   "season_rank": 8
   },
   {
    "team": "Lincoln Hawk",
@@ -64,7 +73,7 @@
    "week_pts": 0.0,
    "week_proj": 93.0,
    "season_pts": 1451.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 10
   },
   {
@@ -73,17 +82,8 @@
    "week_pts": 0.0,
    "week_proj": 118.0,
    "season_pts": 1797.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 1
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 0.0,
-   "week_proj": 99.0,
-   "season_pts": 1599.0,
-   "week_rank": 7,
-   "season_rank": 8
   },
   {
    "team": "u got pzzzed",
@@ -91,7 +91,7 @@
    "week_pts": 0.0,
    "week_proj": 115.0,
    "season_pts": 1645.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 6
   }
  ],
@@ -212,7 +212,7 @@
     "LAR - QB",
     "Fri 5:15 pm @ Sea",
     null,
-    11.0
+    10.0
    ],
    [
     "QB",
@@ -290,8 +290,8 @@
     "W/R/T",
     "Josh Jacobs",
     "GB - RB",
-    "Q2 2:53, 7-7 @ Chi",
-    0.0,
+    "Half, 10-7 @ Chi",
+    1.0,
     10.0
    ],
    [
@@ -316,7 +316,7 @@
     "QB",
     "Jordan Love",
     "GB - QB",
-    "Q2 2:53, 7-7 @ Chi",
+    "Half, 10-7 @ Chi",
     8.0,
     17.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "Christian Watson",
     "GB - WR",
-    "Q2 2:53, 7-7 @ Chi",
+    "Half, 10-7 @ Chi",
     1.0,
     9.0
    ],
@@ -414,7 +414,7 @@
     "Was - DEF",
     "Sat 5:00 pm @ Min",
     null,
-    5.0
+    6.0
    ]
   ],
   "u got pzzzed": [
@@ -528,7 +528,7 @@
     "QB",
     "Caleb Williams",
     "Chi - QB",
-    "Q2 2:53, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     6.0,
     17.0
    ],
@@ -568,7 +568,7 @@
     "WR",
     "Luther Burden III",
     "Chi - WR",
-    "Q2 2:53, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     0.0,
     6.0
    ],
@@ -870,7 +870,7 @@
     "RB",
     "D'Andre Swift",
     "Chi - RB",
-    "Q2 2:11, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     0.0,
     8.0
    ],
@@ -984,7 +984,7 @@
     "RB",
     "Kyle Monangai",
     "Chi - RB",
-    "Q2 2:11, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     1.0,
     6.0
    ],
@@ -1106,15 +1106,15 @@
     "WR",
     "Matthew Golden",
     "GB - WR",
-    "Q2 2:00, 7-7 @ Chi",
-    9.0,
+    "Half, 10-7 @ Chi",
+    10.0,
     8.0
    ],
    [
     "WR",
     "Rome Odunze",
     "Chi - WR",
-    "Q2 2:00, 7-7 vs GB",
+    "Half, 7-10 vs GB",
     8.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T19:20:11+00:00"
+ "lineups_updated": "2026-12-25T19:30:11+00:00"
 }
