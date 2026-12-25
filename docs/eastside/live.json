@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:35:10+00:00",
+ "updated": "2026-12-25T03:45:18+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 13.0,
-   "week_proj": 140.0,
+   "week_proj": 139.0,
    "season_pts": 1889.0,
    "week_rank": 1,
    "season_rank": 8
@@ -17,7 +17,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 7.0,
-   "week_proj": 119.0,
+   "week_proj": 117.0,
    "season_pts": 1895.0,
    "week_rank": 2,
    "season_rank": 7
@@ -26,7 +26,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 7.0,
-   "week_proj": 126.0,
+   "week_proj": 124.0,
    "season_pts": 1973.0,
    "week_rank": 2,
    "season_rank": 5
@@ -35,7 +35,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 2.0,
-   "week_proj": 118.0,
+   "week_proj": 117.0,
    "season_pts": 1661.0,
    "week_rank": 4,
    "season_rank": 10
@@ -44,7 +44,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 1.0,
-   "week_proj": 131.0,
+   "week_proj": 130.0,
    "season_pts": 2063.0,
    "week_rank": 5,
    "season_rank": 3
@@ -176,7 +176,7 @@
     "W/R/T",
     "Tank Bigsby",
     "Phi - RB",
-    "Q4 14:12, 10-10 vs Hou",
+    "Q4 9:12, 10-10 vs Hou",
     13.0,
     8.0
    ],
@@ -242,7 +242,7 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q4 14:12, 10-10 vs Hou",
+    "Q4 9:12, 10-10 vs Hou",
     1.0,
     11.0
    ],
@@ -300,7 +300,7 @@
     "QB",
     "C.J. Stroud",
     "Hou - QB",
-    "Q4 14:12, 10-10 @ Phi",
+    "Q4 9:12, 10-10 @ Phi",
     7.0,
     15.0
    ],
@@ -544,7 +544,7 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Q4 14:12, 10-10 vs Hou",
+    "Q4 9:12, 10-10 vs Hou",
     2.0,
     6.0
    ],
@@ -838,7 +838,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q4 14:12, 10-10 @ Phi",
+    "Q4 9:12, 10-10 @ Phi",
     3.0,
     11.0
    ],
@@ -878,8 +878,8 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q4 14:12, 10-10 @ Phi",
-    4.0,
+    "Q4 9:12, 10-10 @ Phi",
+    5.0,
     8.0
    ]
   ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T03:35:10+00:00"
+ "lineups_updated": "2026-12-25T03:45:18+00:00"
 }
