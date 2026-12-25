@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-25T04:05:09+00:00",
+ "updated": "2026-12-25T04:15:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
+  {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 14.0,
+   "week_proj": 129.0,
+   "season_pts": 1980.0,
+   "week_rank": 1,
+   "season_rank": 5
+  },
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 13.0,
    "week_proj": 138.0,
    "season_pts": 1889.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 8
   },
   {
@@ -19,33 +28,24 @@
    "week_pts": 8.0,
    "week_proj": 117.0,
    "season_pts": 1896.0,
-   "week_rank": 2,
-   "season_rank": 7
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 7.0,
-   "week_proj": 122.0,
-   "season_pts": 1973.0,
    "week_rank": 3,
-   "season_rank": 5
+   "season_rank": 7
   },
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 3.0,
-   "week_proj": 117.0,
-   "season_pts": 1662.0,
+   "week_pts": 5.0,
+   "week_proj": 119.0,
+   "season_pts": 1664.0,
    "week_rank": 4,
    "season_rank": 10
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 1.0,
-   "week_proj": 128.0,
-   "season_pts": 2063.0,
+   "week_pts": 4.0,
+   "week_proj": 131.0,
+   "season_pts": 2066.0,
    "week_rank": 5,
    "season_rank": 3
   },
@@ -176,7 +176,7 @@
     "W/R/T",
     "Tank Bigsby",
     "Phi - RB",
-    "Q4 0:54, 13-10 vs Hou",
+    "Q4 0:09, 13-17 vs Hou",
     13.0,
     8.0
    ],
@@ -242,8 +242,8 @@
     "WR",
     "DeVonta Smith",
     "Phi - WR",
-    "Q4 0:54, 13-10 vs Hou",
-    1.0,
+    "Q4 0:09, 13-17 vs Hou",
+    4.0,
     11.0
    ],
    [
@@ -300,8 +300,8 @@
     "QB",
     "C.J. Stroud",
     "Hou - QB",
-    "Q4 0:54, 10-13 @ Phi",
-    7.0,
+    "Q4 0:09, 17-13 @ Phi",
+    14.0,
     15.0
    ],
    [
@@ -544,8 +544,8 @@
     "WR",
     "Makai Lemon",
     "Phi - WR",
-    "Q4 0:55, 13-10 vs Hou",
-    3.0,
+    "Q4 0:09, 13-17 vs Hou",
+    5.0,
     6.0
    ],
    [
@@ -838,7 +838,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q4 0:55, 10-13 @ Phi",
+    "Q4 0:09, 17-13 @ Phi",
     3.0,
     11.0
    ],
@@ -878,7 +878,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q4 0:55, 10-13 @ Phi",
+    "Q4 0:09, 17-13 @ Phi",
     5.0,
     8.0
    ]
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T04:05:09+00:00"
+ "lineups_updated": "2026-12-25T04:15:10+00:00"
 }
