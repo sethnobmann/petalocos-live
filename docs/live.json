@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:50:12+00:00",
+ "updated": "2026-12-25T04:00:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 16.0,
-   "week_proj": 102.0,
+   "week_proj": 101.0,
    "season_pts": 1489.0,
    "week_rank": 1,
    "season_rank": 9
@@ -17,7 +17,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 5.0,
-   "week_proj": 110.0,
+   "week_proj": 109.0,
    "season_pts": 1721.0,
    "week_rank": 2,
    "season_rank": 2
@@ -25,9 +25,9 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 2.0,
-   "week_proj": 103.0,
-   "season_pts": 1650.0,
+   "week_pts": 3.0,
+   "week_proj": 102.0,
+   "season_pts": 1651.0,
    "week_rank": 3,
    "season_rank": 4
   },
@@ -388,8 +388,8 @@
     "W/R/T",
     "Woody Marks",
     "Hou - RB",
-    "Q4 7:52, 10-10 @ Phi",
-    2.0,
+    "Q4 3:28, 10-13 @ Phi",
+    3.0,
     7.0
    ],
    [
@@ -780,7 +780,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q4 7:52, 10-10 @ Phi",
+    "Q4 2:52, 10-13 @ Phi",
     0.0,
     7.0
    ],
@@ -836,7 +836,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q4 7:52, 10-10 @ Phi",
+    "Q4 2:52, 10-13 @ Phi",
     5.0,
     8.0
    ]
@@ -878,7 +878,7 @@
     "RB",
     "Tank Bigsby",
     "Phi - RB",
-    "Q4 7:52, 10-10 vs Hou",
+    "Q4 2:52, 13-10 vs Hou",
     11.0,
     7.0
    ],
@@ -934,7 +934,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q4 7:52, 10-10 @ Phi",
+    "Q4 2:52, 10-13 @ Phi",
     5.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T03:50:12+00:00"
+ "lineups_updated": "2026-12-25T04:00:09+00:00"
 }
