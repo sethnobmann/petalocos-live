@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:50:10+00:00",
+ "updated": "2026-12-25T03:00:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -17,7 +17,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 3.0,
-   "week_proj": 110.0,
+   "week_proj": 109.0,
    "season_pts": 1719.0,
    "week_rank": 2,
    "season_rank": 2
@@ -388,7 +388,7 @@
     "W/R/T",
     "Woody Marks",
     "Hou - RB",
-    "Half, 10-7 @ Phi",
+    "Q3 11:54, 10-7 @ Phi",
     2.0,
     7.0
    ],
@@ -780,7 +780,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Half, 10-7 @ Phi",
+    "Q3 11:54, 10-7 @ Phi",
     0.0,
     7.0
    ],
@@ -836,7 +836,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Half, 10-7 @ Phi",
+    "Q3 11:54, 10-7 @ Phi",
     3.0,
     8.0
    ]
@@ -878,7 +878,7 @@
     "RB",
     "Tank Bigsby",
     "Phi - RB",
-    "Half, 7-10 vs Hou",
+    "Q3 11:54, 7-10 vs Hou",
     10.0,
     7.0
    ],
@@ -934,7 +934,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Half, 10-7 @ Phi",
+    "Q3 11:54, 10-7 @ Phi",
     5.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T02:50:10+00:00"
+ "lineups_updated": "2026-12-25T03:00:13+00:00"
 }
