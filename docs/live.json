@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:40:18+00:00",
+ "updated": "2026-12-25T01:50:19+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 1.0,
-   "week_proj": 99.0,
+   "week_proj": 98.0,
    "season_pts": 1474.0,
    "week_rank": 2,
    "season_rank": 9
@@ -388,7 +388,7 @@
     "W/R/T",
     "Woody Marks",
     "Hou - RB",
-    "Q1 2:54, 7-0 @ Phi",
+    "Q1 0:00, 7-0 @ Phi",
     1.0,
     7.0
    ],
@@ -780,7 +780,7 @@
     "WR",
     "Nico Collins",
     "Hou - WR",
-    "Q1 2:54, 7-0 @ Phi",
+    "Q1 0:00, 7-0 @ Phi",
     0.0,
     7.0
    ],
@@ -836,7 +836,7 @@
     "DEF",
     "Texans",
     "Hou - DEF",
-    "Q1 2:54, 7-0 @ Phi",
+    "Q1 0:00, 7-0 @ Phi",
     10.0,
     8.0
    ]
@@ -878,7 +878,7 @@
     "RB",
     "Tank Bigsby",
     "Phi - RB",
-    "Q1 2:54, 0-7 vs Hou",
+    "Q1 0:00, 0-7 vs Hou",
     0.0,
     7.0
    ],
@@ -934,7 +934,7 @@
     "K",
     "Ka'imi Fairbairn",
     "Hou - K",
-    "Q1 2:54, 7-0 @ Phi",
+    "Q1 0:00, 7-0 @ Phi",
     1.0,
     8.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-25T01:40:18+00:00"
+ "lineups_updated": "2026-12-25T01:50:19+00:00"
 }
