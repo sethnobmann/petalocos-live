@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:30:10+00:00",
+ "updated": "2026-12-26T00:40:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 36.0,
-   "week_proj": 117.0,
+   "week_proj": 116.0,
    "season_pts": 1678.0,
    "week_rank": 2,
    "season_rank": 5
@@ -120,7 +120,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 2:00, 17-17 @ Den",
+    "Q4 1:30, 17-20 @ Den",
     4.0,
     10.0
    ],
@@ -306,7 +306,7 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q4 2:00, 17-17 @ Den",
+    "Q4 1:30, 17-20 @ Den",
     0.0,
     6.0
    ]
@@ -372,7 +372,7 @@
     "WR",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 2:00, 17-17 @ Den",
+    "Q4 1:30, 17-20 @ Den",
     15.0,
     4.0
    ],
@@ -422,7 +422,7 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q4 2:00, 17-17 vs Buf",
+    "Q4 1:30, 20-17 vs Buf",
     13.0,
     15.0
    ],
@@ -454,7 +454,7 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q4 2:00, 17-17 vs Buf",
+    "Q4 1:30, 20-17 vs Buf",
     2.0,
     5.0
    ],
@@ -470,7 +470,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q4 2:00, 17-17 vs Buf",
+    "Q4 1:30, 20-17 vs Buf",
     2.0,
     4.0
    ],
@@ -576,7 +576,7 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q4 2:00, 17-17 vs Buf",
+    "Q4 1:30, 20-17 vs Buf",
     15.0,
     7.0
    ],
@@ -650,7 +650,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q4 2:00, 17-17 vs Buf",
+    "Q4 1:30, 20-17 vs Buf",
     2.0,
     8.0
    ],
@@ -674,7 +674,7 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 2:00, 17-17 @ Den",
+    "Q4 1:30, 17-20 @ Den",
     0.0,
     7.0
    ],
@@ -730,7 +730,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q4 2:00, 17-17 vs Buf",
+    "Q4 1:30, 20-17 vs Buf",
     8.0,
     6.0
    ]
@@ -1058,7 +1058,7 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 2:00, 17-17 @ Den",
+    "Q4 1:30, 17-20 @ Den",
     17.0,
     20.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T00:30:10+00:00"
+ "lineups_updated": "2026-12-26T00:40:14+00:00"
 }
