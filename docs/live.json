@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:30:11+00:00",
+ "updated": "2026-12-26T02:40:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -53,7 +53,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 20.0,
-   "week_proj": 104.0,
+   "week_proj": 103.0,
    "season_pts": 1665.0,
    "week_rank": 6,
    "season_rank": 6
@@ -79,9 +79,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 4.0,
-   "week_proj": 78.0,
-   "season_pts": 1603.0,
+   "week_pts": 5.0,
+   "week_proj": 79.0,
+   "season_pts": 1604.0,
    "week_rank": 9,
    "season_rank": 8
   },
@@ -128,7 +128,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q2 1:18, 7-10 @ Sea",
+    "Q2 0:07, 7-10 @ Sea",
     9.0,
     8.0
    ],
@@ -136,7 +136,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q2 1:18, 10-7 vs LAR",
+    "Q2 0:07, 10-7 vs LAR",
     3.0,
     6.0
    ],
@@ -210,8 +210,8 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q2 1:18, 7-10 @ Sea",
-    1.0,
+    "Q2 0:07, 7-10 @ Sea",
+    2.0,
     11.0
    ],
    [
@@ -242,7 +242,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q2 1:18, 7-10 @ Sea",
+    "Q2 0:07, 7-10 @ Sea",
     0.0,
     4.0
    ],
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q2 1:18, 10-7 vs LAR",
+    "Q2 0:07, 10-7 vs LAR",
     1.0,
     13.0
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q2 1:18, 10-7 vs LAR",
+    "Q2 0:07, 10-7 vs LAR",
     1.0,
     13.0
    ],
@@ -1146,7 +1146,7 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q2 1:18, 10-7 vs LAR",
+    "Q2 0:03, 10-7 vs LAR",
     6.0,
     8.0
    ],
@@ -1154,11 +1154,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q2 1:18, 10-7 vs LAR",
+    "Q2 0:03, 10-7 vs LAR",
     2.0,
     7.0
    ]
   ]
  },
- "lineups_updated": "2026-12-26T02:30:11+00:00"
+ "lineups_updated": "2026-12-26T02:40:13+00:00"
 }
