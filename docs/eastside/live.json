@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:55:16+00:00",
+ "updated": "2026-12-26T22:05:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -23,28 +23,28 @@
    "season_rank": 2
   },
   {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 52.0,
+   "week_proj": 150.0,
+   "season_pts": 2033.0,
+   "week_rank": 3,
+   "season_rank": 4
+  },
+  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 52.0,
-   "week_proj": 141.0,
+   "week_proj": 140.0,
    "season_pts": 2018.0,
    "week_rank": 3,
    "season_rank": 5
   },
   {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 51.0,
-   "week_proj": 153.0,
-   "season_pts": 2032.0,
-   "week_rank": 4,
-   "season_rank": 4
-  },
-  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 43.0,
-   "week_proj": 141.0,
+   "week_proj": 140.0,
    "season_pts": 1919.0,
    "week_rank": 5,
    "season_rank": 8
@@ -70,9 +70,9 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 23.0,
-   "week_proj": 120.0,
-   "season_pts": 1682.0,
+   "week_pts": 24.0,
+   "week_proj": 119.0,
+   "season_pts": 1683.0,
    "week_rank": 8,
    "season_rank": 10
   },
@@ -152,7 +152,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q1 4:09, 7-6 @ Ind",
+    "Q2 14:23, 7-6 @ Ind",
     0.0,
     14.0
    ],
@@ -364,7 +364,7 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q1 4:09, 6-7 vs Cin",
+    "Q2 14:23, 6-7 vs Cin",
     2.0,
     10.0
    ],
@@ -536,8 +536,8 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q1 4:09, 7-6 @ Ind",
-    0.0,
+    "Q2 14:23, 7-6 @ Ind",
+    1.0,
     18.0
    ],
    [
@@ -594,8 +594,8 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q1 4:09, 7-6 @ Ind",
-    6.0,
+    "Q2 14:23, 7-6 @ Ind",
+    7.0,
     23.0
    ],
    [
@@ -610,7 +610,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q1 4:09, 6-7 vs Cin",
+    "Q2 14:23, 6-7 vs Cin",
     9.0,
     12.0
    ],
@@ -658,7 +658,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q1 4:09, 7-6 @ Ind",
+    "Q2 14:23, 7-6 @ Ind",
     9.0,
     6.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T21:55:16+00:00"
+ "lineups_updated": "2026-12-26T22:05:10+00:00"
 }
