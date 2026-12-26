@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:55:06+00:00",
+ "updated": "2026-12-26T01:05:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 41.0,
-   "week_proj": 140.0,
+   "week_proj": 139.0,
    "season_pts": 2007.0,
    "week_rank": 3,
    "season_rank": 5
@@ -44,7 +44,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 27.0,
-   "week_proj": 140.0,
+   "week_proj": 138.0,
    "season_pts": 2008.0,
    "week_rank": 5,
    "season_rank": 4
@@ -53,7 +53,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 24.0,
-   "week_proj": 150.0,
+   "week_proj": 151.0,
    "season_pts": 1906.0,
    "week_rank": 6,
    "season_rank": 8
@@ -62,7 +62,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 23.0,
-   "week_proj": 119.0,
+   "week_proj": 121.0,
    "season_pts": 1682.0,
    "week_rank": 7,
    "season_rank": 10
@@ -71,7 +71,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 22.0,
-   "week_proj": 141.0,
+   "week_proj": 142.0,
    "season_pts": 1990.0,
    "week_rank": 8,
    "season_rank": 6
@@ -350,7 +350,7 @@
     "TB - WR",
     "Sun 10:00 am @ Atl",
     null,
-    9.0
+    8.0
    ],
    [
     "WR",
@@ -408,7 +408,7 @@
     "Car - QB",
     "Sun 10:00 am @ Pit",
     null,
-    16.0
+    15.0
    ],
    [
     "RB",
@@ -424,7 +424,7 @@
     "NE - RB",
     "Sun 10:00 am @ NYJ",
     null,
-    11.0
+    12.0
    ],
    [
     "RB",
@@ -464,7 +464,7 @@
     "LV - TE",
     "Sun 1:05 pm vs Ten",
     null,
-    15.0
+    16.0
    ],
    [
     "W/R/T",
@@ -522,7 +522,7 @@
     "LV - RB",
     "Sun 1:05 pm vs Ten",
     null,
-    14.0
+    15.0
    ],
    [
     "RB",
@@ -562,7 +562,7 @@
     "SF - TE",
     "Sun 1:25 pm @ KC",
     null,
-    11.0
+    12.0
    ],
    [
     "W/R/T",
@@ -668,7 +668,7 @@
     "Car - WR",
     "Sun 10:00 am @ Pit",
     null,
-    9.0
+    7.0
    ],
    [
     "W/R/T",
@@ -1004,7 +1004,7 @@
     "SF - RB",
     "Sun 1:25 pm @ KC",
     null,
-    16.0
+    17.0
    ],
    [
     "RB",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T00:55:06+00:00"
+ "lineups_updated": "2026-12-26T01:05:10+00:00"
 }
