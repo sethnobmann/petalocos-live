@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:30:11+00:00",
+ "updated": "2026-12-26T03:40:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 51.0,
-   "week_proj": 119.0,
-   "season_pts": 1693.0,
+   "week_pts": 52.0,
+   "week_proj": 120.0,
+   "season_pts": 1694.0,
    "week_rank": 1,
    "season_rank": 3
   },
@@ -32,12 +32,21 @@
    "season_rank": 9
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 27.0,
+   "week_proj": 107.0,
+   "season_pts": 1672.0,
+   "week_rank": 4,
+   "season_rank": 6
+  },
+  {
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 25.0,
    "week_proj": 114.0,
    "season_pts": 1688.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 4
   },
   {
@@ -46,7 +55,7 @@
    "week_pts": 21.0,
    "week_proj": 98.0,
    "season_pts": 1472.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 10
   },
   {
@@ -55,33 +64,24 @@
    "week_pts": 21.0,
    "week_proj": 120.0,
    "season_pts": 1818.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 1
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 21.0,
-   "week_proj": 101.0,
-   "season_pts": 1666.0,
-   "week_rank": 5,
-   "season_rank": 6
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 8.0,
-   "week_proj": 102.0,
-   "season_pts": 1724.0,
+   "week_pts": 17.0,
+   "week_proj": 113.0,
+   "season_pts": 1733.0,
    "week_rank": 8,
    "season_rank": 2
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 5.0,
-   "week_proj": 76.0,
-   "season_pts": 1604.0,
+   "week_pts": 6.0,
+   "week_proj": 75.0,
+   "season_pts": 1605.0,
    "week_rank": 9,
    "season_rank": 8
   },
@@ -128,7 +128,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q4 15:00, 10-10 @ Sea",
+    "Q4 11:01, 10-17 @ Sea",
     10.0,
     8.0
    ],
@@ -136,7 +136,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q4 15:00, 10-10 vs LAR",
+    "Q4 11:01, 17-10 vs LAR",
     7.0,
     6.0
    ],
@@ -210,7 +210,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q4 15:00, 10-10 @ Sea",
+    "Q4 11:01, 10-17 @ Sea",
     2.0,
     11.0
    ],
@@ -242,8 +242,8 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q4 15:00, 10-10 @ Sea",
-    0.0,
+    "Q4 11:01, 10-17 @ Sea",
+    1.0,
     4.0
    ],
    [
@@ -430,8 +430,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 14:11, 10-10 vs LAR",
-    2.0,
+    "Q4 11:01, 17-10 vs LAR",
+    8.0,
     13.0
    ],
    [
@@ -788,8 +788,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 14:11, 10-10 vs LAR",
-    3.0,
+    "Q4 11:01, 17-10 vs LAR",
+    12.0,
     13.0
    ],
    [
@@ -1146,19 +1146,19 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q4 14:11, 10-10 vs LAR",
-    6.0,
+    "Q4 11:01, 17-10 vs LAR",
+    7.0,
     8.0
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 14:11, 10-10 vs LAR",
+    "Q4 11:01, 17-10 vs LAR",
     2.0,
     7.0
    ]
   ]
  },
- "lineups_updated": "2026-12-26T03:30:11+00:00"
+ "lineups_updated": "2026-12-26T03:40:13+00:00"
 }
