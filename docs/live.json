@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:10:11+00:00",
+ "updated": "2026-12-26T04:20:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -128,7 +128,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q4 1:58, 10-20 @ Sea",
+    "Final L 13-20 @ Sea",
     10.0,
     8.0
    ],
@@ -136,7 +136,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q4 1:58, 20-10 vs LAR",
+    "Final W 20-13 vs LAR",
     7.0,
     6.0
    ],
@@ -210,7 +210,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q4 1:58, 10-20 @ Sea",
+    "Final L 13-20 @ Sea",
     3.0,
     11.0
    ],
@@ -242,7 +242,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q4 1:58, 10-20 @ Sea",
+    "Final L 13-20 @ Sea",
     1.0,
     4.0
    ],
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 1:58, 20-10 vs LAR",
+    "Final W 20-13 vs LAR",
     9.0,
     13.0
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 1:58, 20-10 vs LAR",
+    "Final W 20-13 vs LAR",
     16.0,
     13.0
    ],
@@ -1146,7 +1146,7 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q4 1:58, 20-10 vs LAR",
+    "Final W 20-13 vs LAR",
     10.0,
     8.0
    ],
@@ -1154,11 +1154,11 @@
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 1:58, 20-10 vs LAR",
+    "Final W 20-13 vs LAR",
     4.0,
     7.0
    ]
   ]
  },
- "lineups_updated": "2026-12-26T04:10:11+00:00"
+ "lineups_updated": "2026-12-26T04:20:12+00:00"
 }
