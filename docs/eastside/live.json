@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:15:13+00:00",
+ "updated": "2026-12-26T03:25:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -17,7 +17,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 57.0,
-   "week_proj": 102.0,
+   "week_proj": 101.0,
    "season_pts": 1945.0,
    "week_rank": 2,
    "season_rank": 7
@@ -43,9 +43,9 @@
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 29.0,
-   "week_proj": 151.0,
-   "season_pts": 1911.0,
+   "week_pts": 31.0,
+   "week_proj": 153.0,
+   "season_pts": 1913.0,
    "week_rank": 5,
    "season_rank": 8
   },
@@ -68,22 +68,22 @@
    "season_rank": 10
   },
   {
+   "team": "bertobulge",
+   "manager": "Rob Scerri",
+   "week_pts": 23.0,
+   "week_proj": 129.0,
+   "season_pts": 1899.0,
+   "week_rank": 7,
+   "season_rank": 9
+  },
+  {
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 22.0,
    "week_proj": 142.0,
    "season_pts": 1990.0,
-   "week_rank": 8,
+   "week_rank": 9,
    "season_rank": 6
-  },
-  {
-   "team": "bertobulge",
-   "manager": "Rob Scerri",
-   "week_pts": 22.0,
-   "week_proj": 131.0,
-   "season_pts": 1898.0,
-   "week_rank": 8,
-   "season_rank": 9
   },
   {
    "team": "Mcnastyfasty",
@@ -128,7 +128,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q3 5:48, 10-10 @ Sea",
+    "Q3 1:20, 10-10 @ Sea",
     1.0,
     6.0
    ],
@@ -144,8 +144,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q3 5:48, 10-10 vs LAR",
-    8.0,
+    "Q3 1:20, 10-10 vs LAR",
+    9.0,
     18.0
    ],
    [
@@ -380,7 +380,7 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q3 5:07, 10-10 @ Sea",
+    "Q3 1:20, 10-10 @ Sea",
     6.0,
     8.0
    ],
@@ -798,7 +798,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q3 5:07, 10-10 vs LAR",
+    "Q3 1:20, 10-10 vs LAR",
     2.0,
     13.0
    ],
@@ -814,8 +814,8 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q3 5:07, 10-10 @ Sea",
-    11.0,
+    "Q3 1:20, 10-10 @ Sea",
+    12.0,
     10.0
    ],
    [
@@ -1010,8 +1010,8 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q3 5:07, 10-10 vs LAR",
-    6.0,
+    "Q3 1:20, 10-10 vs LAR",
+    7.0,
     8.0
    ],
    [
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T03:15:13+00:00"
+ "lineups_updated": "2026-12-26T03:25:10+00:00"
 }
