@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:05:10+00:00",
+ "updated": "2026-12-26T01:25:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -16,20 +16,20 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 44.0,
-   "week_proj": 104.0,
-   "season_pts": 1932.0,
+   "week_pts": 46.0,
+   "week_proj": 103.0,
+   "season_pts": 1934.0,
    "week_rank": 2,
    "season_rank": 7
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 41.0,
+   "week_pts": 42.0,
    "week_proj": 139.0,
-   "season_pts": 2007.0,
+   "season_pts": 2008.0,
    "week_rank": 3,
-   "season_rank": 5
+   "season_rank": 4
   },
   {
    "team": "America's Team",
@@ -53,7 +53,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 24.0,
-   "week_proj": 151.0,
+   "week_proj": 150.0,
    "season_pts": 1906.0,
    "week_rank": 6,
    "season_rank": 8
@@ -80,7 +80,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 13.0,
-   "week_proj": 138.0,
+   "week_proj": 135.0,
    "season_pts": 1889.0,
    "week_rank": 9,
    "season_rank": 9
@@ -128,8 +128,8 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Fri 5:15 pm @ Sea",
-    null,
+    "Q1 8:51, 0-0 @ Sea",
+    0.0,
     6.0
    ],
    [
@@ -144,8 +144,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 8:51, 0-0 vs LAR",
+    0.0,
     18.0
    ],
    [
@@ -380,8 +380,8 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Fri 5:15 pm @ Sea",
-    null,
+    "Q1 8:51, 0-0 @ Sea",
+    1.0,
     8.0
    ],
    [
@@ -798,8 +798,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 8:51, 0-0 vs LAR",
+    0.0,
     13.0
    ],
    [
@@ -814,8 +814,8 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Fri 5:15 pm @ Sea",
-    null,
+    "Q1 8:51, 0-0 @ Sea",
+    2.0,
     10.0
    ],
    [
@@ -1010,8 +1010,8 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 8:07, 0-0 vs LAR",
+    0.0,
     8.0
    ],
    [
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T01:05:10+00:00"
+ "lineups_updated": "2026-12-26T01:25:11+00:00"
 }
