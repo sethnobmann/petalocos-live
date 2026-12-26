@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:00:05+00:00",
+ "updated": "2026-12-26T04:10:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 54.0,
-   "week_proj": 121.0,
-   "season_pts": 1696.0,
+   "week_pts": 57.0,
+   "week_proj": 124.0,
+   "season_pts": 1699.0,
    "week_rank": 1,
    "season_rank": 3
   },
@@ -71,7 +71,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 21.0,
-   "week_proj": 118.0,
+   "week_proj": 117.0,
    "season_pts": 1818.0,
    "week_rank": 6,
    "season_rank": 1
@@ -128,7 +128,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q4 3:14, 10-17 @ Sea",
+    "Q4 1:58, 10-20 @ Sea",
     10.0,
     8.0
    ],
@@ -136,7 +136,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q4 3:14, 17-10 vs LAR",
+    "Q4 1:58, 20-10 vs LAR",
     7.0,
     6.0
    ],
@@ -210,7 +210,7 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Q4 3:09, 10-17 @ Sea",
+    "Q4 1:58, 10-20 @ Sea",
     3.0,
     11.0
    ],
@@ -242,7 +242,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q4 3:09, 10-17 @ Sea",
+    "Q4 1:58, 10-20 @ Sea",
     1.0,
     4.0
    ],
@@ -430,7 +430,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 3:09, 17-10 vs LAR",
+    "Q4 1:58, 20-10 vs LAR",
     9.0,
     13.0
    ],
@@ -788,7 +788,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 3:09, 17-10 vs LAR",
+    "Q4 1:58, 20-10 vs LAR",
     16.0,
     13.0
    ],
@@ -1146,19 +1146,19 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Q4 3:09, 17-10 vs LAR",
-    7.0,
+    "Q4 1:58, 20-10 vs LAR",
+    10.0,
     8.0
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Q4 3:09, 17-10 vs LAR",
+    "Q4 1:58, 20-10 vs LAR",
     4.0,
     7.0
    ]
   ]
  },
- "lineups_updated": "2026-12-26T04:00:05+00:00"
+ "lineups_updated": "2026-12-26T04:10:11+00:00"
 }
