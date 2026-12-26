@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:25:19+00:00",
+ "updated": "2026-12-26T22:35:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 54.0,
-   "week_proj": 140.0,
+   "week_proj": 139.0,
    "season_pts": 2020.0,
    "week_rank": 3,
    "season_rank": 5
@@ -35,7 +35,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 52.0,
-   "week_proj": 145.0,
+   "week_proj": 144.0,
    "season_pts": 2033.0,
    "week_rank": 4,
    "season_rank": 4
@@ -44,7 +44,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 43.0,
-   "week_proj": 138.0,
+   "week_proj": 137.0,
    "season_pts": 1919.0,
    "week_rank": 5,
    "season_rank": 8
@@ -70,9 +70,9 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 24.0,
-   "week_proj": 117.0,
-   "season_pts": 1683.0,
+   "week_pts": 26.0,
+   "week_proj": 118.0,
+   "season_pts": 1685.0,
    "week_rank": 8,
    "season_rank": 10
   },
@@ -152,7 +152,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q2 5:44, 10-13 @ Ind",
+    "Q2 2:34, 17-13 @ Ind",
     0.0,
     14.0
    ],
@@ -364,7 +364,7 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q2 5:44, 13-10 vs Cin",
+    "Q2 2:34, 13-17 vs Cin",
     4.0,
     10.0
    ],
@@ -536,8 +536,8 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q2 5:44, 10-13 @ Ind",
-    1.0,
+    "Q2 2:34, 17-13 @ Ind",
+    3.0,
     18.0
    ],
    [
@@ -594,7 +594,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q2 5:44, 10-13 @ Ind",
+    "Q2 2:34, 17-13 @ Ind",
     7.0,
     23.0
    ],
@@ -610,7 +610,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q2 5:44, 13-10 vs Cin",
+    "Q2 2:34, 13-17 vs Cin",
     9.0,
     12.0
    ],
@@ -658,7 +658,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q2 5:44, 10-13 @ Ind",
+    "Q2 2:34, 17-13 @ Ind",
     9.0,
     6.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T22:25:19+00:00"
+ "lineups_updated": "2026-12-26T22:35:12+00:00"
 }
