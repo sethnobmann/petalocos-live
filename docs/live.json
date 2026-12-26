@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:10:14+00:00",
+ "updated": "2026-12-26T01:20:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,11 +7,11 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 43.0,
+   "week_pts": 53.0,
    "week_proj": 125.0,
-   "season_pts": 1685.0,
+   "season_pts": 1695.0,
    "week_rank": 1,
-   "season_rank": 4
+   "season_rank": 3
   },
   {
    "team": "FANTASY KING",
@@ -20,7 +20,7 @@
    "week_proj": 107.0,
    "season_pts": 1685.0,
    "week_rank": 2,
-   "season_rank": 4
+   "season_rank": 5
   },
   {
    "team": "Miwok Indians",
@@ -38,7 +38,7 @@
    "week_proj": 114.0,
    "season_pts": 1688.0,
    "week_rank": 4,
-   "season_rank": 3
+   "season_rank": 4
   },
   {
    "team": "Lincoln Hawk",
@@ -62,7 +62,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 5.0,
-   "week_proj": 111.0,
+   "week_proj": 110.0,
    "season_pts": 1721.0,
    "week_rank": 7,
    "season_rank": 2
@@ -80,7 +80,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 3.0,
-   "week_proj": 84.0,
+   "week_proj": 83.0,
    "season_pts": 1602.0,
    "week_rank": 9,
    "season_rank": 8
@@ -128,16 +128,16 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Fri 5:15 pm @ Sea",
-    null,
+    "Q1 12:55, 0-0 @ Sea",
+    0.0,
     8.0
    ],
    [
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 12:55, 0-0 vs LAR",
+    0.0,
     6.0
    ],
    [
@@ -210,8 +210,8 @@
     "QB",
     "Matthew Stafford",
     "LAR - QB",
-    "Fri 5:15 pm @ Sea",
-    null,
+    "Q1 12:55, 0-0 @ Sea",
+    0.0,
     11.0
    ],
    [
@@ -242,8 +242,8 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Fri 5:15 pm @ Sea",
-    null,
+    "Q1 12:55, 0-0 @ Sea",
+    0.0,
     4.0
    ],
    [
@@ -430,8 +430,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 12:55, 0-0 vs LAR",
+    0.0,
     13.0
    ],
    [
@@ -788,8 +788,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 12:55, 0-0 vs LAR",
+    0.0,
     13.0
    ],
    [
@@ -1146,19 +1146,19 @@
     "K",
     "Jason Myers",
     "Sea - K",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 12:55, 0-0 vs LAR",
+    0.0,
     8.0
    ],
    [
     "DEF",
     "Seahawks",
     "Sea - DEF",
-    "Fri 5:15 pm vs LAR",
-    null,
+    "Q1 12:55, 0-0 vs LAR",
+    10.0,
     7.0
    ]
   ]
  },
- "lineups_updated": "2026-12-26T01:10:14+00:00"
+ "lineups_updated": "2026-12-26T01:20:14+00:00"
 }
