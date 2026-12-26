@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:50:13+00:00",
+ "updated": "2026-12-26T23:00:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -25,9 +25,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 46.0,
-   "week_proj": 117.0,
-   "season_pts": 1519.0,
+   "week_pts": 47.0,
+   "week_proj": 118.0,
+   "season_pts": 1520.0,
    "week_rank": 3,
    "season_rank": 9
   },
@@ -104,7 +104,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q2 0:45, 20-13 @ Ind",
+    "Half, 20-16 @ Ind",
     7.0,
     23.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q2 0:45, 20-13 @ Ind",
+    "Half, 20-16 @ Ind",
     0.0,
     0.0
    ],
@@ -340,7 +340,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q2 0:45, 13-20 vs Cin",
+    "Half, 16-20 vs Cin",
     17.0,
     10.0
    ],
@@ -592,7 +592,7 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q2 0:45, 13-20 vs Cin",
+    "Half, 16-20 vs Cin",
     1.0,
     5.0
    ],
@@ -796,7 +796,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q2 0:45, 20-13 @ Ind",
+    "Half, 20-16 @ Ind",
     0.0,
     9.0
    ],
@@ -854,8 +854,8 @@
     "QB",
     "Anthony Richardson Sr.",
     "Ind - QB",
-    "Q2 0:45, 13-20 vs Cin",
-    10.0,
+    "Half, 16-20 vs Cin",
+    11.0,
     17.0
    ],
    [
@@ -992,7 +992,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q2 0:45, 20-13 @ Ind",
+    "Half, 20-16 @ Ind",
     0.0,
     13.0
    ],
@@ -1032,7 +1032,7 @@
     "W/R/T",
     "Samaje Perine",
     "Cin - RB",
-    "Q2 0:45, 20-13 @ Ind",
+    "Half, 20-16 @ Ind",
     16.0,
     10.0
    ],
@@ -1040,7 +1040,7 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q2 0:45, 20-13 @ Ind",
+    "Half, 20-16 @ Ind",
     10.0,
     10.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T22:50:13+00:00"
+ "lineups_updated": "2026-12-26T23:00:11+00:00"
 }
