@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:45:13+00:00",
+ "updated": "2026-12-26T03:55:07+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 65.0,
-   "week_proj": 107.0,
+   "week_proj": 106.0,
    "season_pts": 1953.0,
    "week_rank": 1,
    "season_rank": 7
@@ -25,9 +25,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 47.0,
-   "week_proj": 139.0,
-   "season_pts": 2013.0,
+   "week_pts": 49.0,
+   "week_proj": 140.0,
+   "season_pts": 2015.0,
    "week_rank": 3,
    "season_rank": 4
   },
@@ -35,7 +35,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 36.0,
-   "week_proj": 141.0,
+   "week_proj": 140.0,
    "season_pts": 1912.0,
    "week_rank": 4,
    "season_rank": 9
@@ -128,7 +128,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q4 10:48, 10-17 @ Sea",
+    "Q4 6:48, 10-17 @ Sea",
     4.0,
     6.0
    ],
@@ -144,7 +144,7 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 10:48, 17-10 vs LAR",
+    "Q4 6:48, 17-10 vs LAR",
     19.0,
     18.0
    ],
@@ -380,8 +380,8 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q4 10:09, 10-17 @ Sea",
-    6.0,
+    "Q4 6:48, 10-17 @ Sea",
+    8.0,
     8.0
    ],
    [
@@ -798,7 +798,7 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 9:33, 17-10 vs LAR",
+    "Q4 6:48, 17-10 vs LAR",
     8.0,
     13.0
    ],
@@ -814,7 +814,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q4 9:33, 10-17 @ Sea",
+    "Q4 6:48, 10-17 @ Sea",
     13.0,
     10.0
    ],
@@ -1010,7 +1010,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q4 9:33, 17-10 vs LAR",
+    "Q4 6:48, 17-10 vs LAR",
     7.0,
     8.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T03:45:13+00:00"
+ "lineups_updated": "2026-12-26T03:55:07+00:00"
 }
