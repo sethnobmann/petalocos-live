@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:35:17+00:00",
+ "updated": "2026-12-26T21:35:19+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -17,7 +17,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 59.0,
-   "week_proj": 130.0,
+   "week_proj": 128.0,
    "season_pts": 2177.0,
    "week_rank": 2,
    "season_rank": 2
@@ -44,7 +44,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 32.0,
-   "week_proj": 123.0,
+   "week_proj": 120.0,
    "season_pts": 2094.0,
    "week_rank": 5,
    "season_rank": 3
@@ -53,7 +53,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 31.0,
-   "week_proj": 149.0,
+   "week_proj": 150.0,
    "season_pts": 1913.0,
    "week_rank": 6,
    "season_rank": 9
@@ -106,7 +106,7 @@
     "Min - QB",
     "Sat 5:00 pm vs Was",
     null,
-    17.0
+    16.0
    ],
    [
     "QB",
@@ -152,8 +152,8 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Sat 1:30 pm @ Ind",
-    null,
+    "Q1 13:36, 0-0 @ Ind",
+    0.0,
     14.0
    ],
    [
@@ -186,7 +186,7 @@
     "LAC - WR",
     "Sun 10:00 am @ Mia",
     null,
-    7.0
+    8.0
    ],
    [
     "DEF",
@@ -236,7 +236,7 @@
     "Dal - RB",
     "Sun 5:20 pm vs Jax",
     null,
-    12.0
+    10.0
    ],
    [
     "WR",
@@ -284,7 +284,7 @@
     "Was - RB",
     "Sat 5:00 pm @ Min",
     null,
-    7.0
+    6.0
    ],
    [
     "DEF",
@@ -364,8 +364,8 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Sat 1:30 pm vs Cin",
-    null,
+    "Q1 13:36, 0-0 vs Cin",
+    0.0,
     10.0
    ],
    [
@@ -400,7 +400,7 @@
     "SF - QB",
     "Sun 1:25 pm @ KC",
     null,
-    18.0
+    17.0
    ],
    [
     "QB",
@@ -408,7 +408,7 @@
     "Car - QB",
     "Sun 10:00 am @ Pit",
     null,
-    15.0
+    16.0
    ],
    [
     "RB",
@@ -522,7 +522,7 @@
     "LV - RB",
     "Sun 1:05 pm vs Ten",
     null,
-    15.0
+    14.0
    ],
    [
     "RB",
@@ -536,8 +536,8 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Sat 1:30 pm @ Ind",
-    null,
+    "Q1 12:58, 0-0 @ Ind",
+    0.0,
     18.0
    ],
    [
@@ -570,7 +570,7 @@
     "Mia - WR",
     "Sun 10:00 am vs LAC",
     null,
-    9.0
+    10.0
    ],
    [
     "W/R/T",
@@ -594,8 +594,8 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Sat 1:30 pm @ Ind",
-    null,
+    "Q1 12:58, 0-0 @ Ind",
+    0.0,
     23.0
    ],
    [
@@ -610,8 +610,8 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Sat 1:30 pm vs Cin",
-    null,
+    "Q1 12:58, 0-0 vs Cin",
+    0.0,
     12.0
    ],
    [
@@ -636,7 +636,7 @@
     "Car - WR",
     "Sun 10:00 am @ Pit",
     null,
-    12.0
+    13.0
    ],
    [
     "WR",
@@ -658,8 +658,8 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Sat 1:30 pm @ Ind",
-    null,
+    "Q1 12:58, 0-0 @ Ind",
+    0.0,
     6.0
    ],
    [
@@ -668,7 +668,7 @@
     "Car - WR",
     "Sun 10:00 am @ Pit",
     null,
-    7.0
+    6.0
    ],
    [
     "W/R/T",
@@ -722,11 +722,11 @@
    ],
    [
     "RB",
-    "Chase Brown",
-    "Cin - RB",
-    "Sat 1:30 pm @ Ind",
+    "Rico Dowdle",
+    "Pit - RB",
+    "Sun 10:00 am vs Car",
     null,
-    10.0
+    7.0
    ],
    [
     "WR",
@@ -758,7 +758,7 @@
     "KC - TE",
     "Sun 1:25 pm vs SF",
     null,
-    9.0
+    10.0
    ],
    [
     "W/R/T",
@@ -1036,7 +1036,7 @@
     "Bal - WR",
     "Sun 10:00 am vs Cle",
     null,
-    12.0
+    13.0
    ],
    [
     "WR",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T04:35:17+00:00"
+ "lineups_updated": "2026-12-26T21:35:19+00:00"
 }
