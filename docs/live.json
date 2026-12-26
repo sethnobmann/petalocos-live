@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-26T00:40:14+00:00",
+ "updated": "2026-12-26T00:50:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
+  {
+   "team": "SHOW ME THE $$$$",
+   "manager": "CJ Nelson",
+   "week_pts": 43.0,
+   "week_proj": 123.0,
+   "season_pts": 1685.0,
+   "week_rank": 1,
+   "season_rank": 4
+  },
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 37.0,
    "week_proj": 108.0,
    "season_pts": 1685.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 4
   },
   {
@@ -19,44 +28,35 @@
    "week_pts": 36.0,
    "week_proj": 116.0,
    "season_pts": 1509.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 9
-  },
-  {
-   "team": "SHOW ME THE $$$$",
-   "manager": "CJ Nelson",
-   "week_pts": 36.0,
-   "week_proj": 116.0,
-   "season_pts": 1678.0,
-   "week_rank": 2,
-   "season_rank": 5
   },
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 24.0,
-   "week_proj": 113.0,
-   "season_pts": 1687.0,
+   "week_pts": 25.0,
+   "week_proj": 114.0,
+   "season_pts": 1688.0,
    "week_rank": 4,
    "season_rank": 3
   },
   {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 17.0,
-   "week_proj": 107.0,
-   "season_pts": 1662.0,
-   "week_rank": 5,
-   "season_rank": 6
-  },
-  {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 10.0,
-   "week_proj": 88.0,
-   "season_pts": 1461.0,
-   "week_rank": 6,
+   "week_pts": 21.0,
+   "week_proj": 99.0,
+   "season_pts": 1472.0,
+   "week_rank": 5,
    "season_rank": 10
+  },
+  {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 19.0,
+   "week_proj": 109.0,
+   "season_pts": 1664.0,
+   "week_rank": 6,
+   "season_rank": 6
   },
   {
    "team": "Maverick",
@@ -77,22 +77,22 @@
    "season_rank": 1
   },
   {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 3.0,
+   "week_proj": 85.0,
+   "season_pts": 1602.0,
+   "week_rank": 9,
+   "season_rank": 8
+  },
+  {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 2.0,
    "week_proj": 105.0,
    "season_pts": 1640.0,
-   "week_rank": 9,
-   "season_rank": 7
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 1.0,
-   "week_proj": 83.0,
-   "season_pts": 1600.0,
    "week_rank": 10,
-   "season_rank": 8
+   "season_rank": 7
   }
  ],
  "matchups": [],
@@ -120,7 +120,7 @@
     "RB",
     "James Cook III",
     "Buf - RB",
-    "Q4 1:30, 17-20 @ Den",
+    "Final W 24-20 @ Den",
     4.0,
     10.0
    ],
@@ -306,8 +306,8 @@
     "DEF",
     "Bills",
     "Buf - DEF",
-    "Q4 1:30, 17-20 @ Den",
-    0.0,
+    "Final W 24-20 @ Den",
+    2.0,
     6.0
    ]
   ],
@@ -372,7 +372,7 @@
     "WR",
     "Khalil Shakir",
     "Buf - WR",
-    "Q4 1:30, 17-20 @ Den",
+    "Final W 24-20 @ Den",
     15.0,
     4.0
    ],
@@ -422,8 +422,8 @@
     "QB",
     "Bo Nix",
     "Den - QB",
-    "Q4 1:30, 20-17 vs Buf",
-    13.0,
+    "Final L 20-24 vs Buf",
+    14.0,
     15.0
    ],
    [
@@ -454,8 +454,8 @@
     "RB",
     "RJ Harvey",
     "Den - RB",
-    "Q4 1:30, 20-17 vs Buf",
-    2.0,
+    "Final L 20-24 vs Buf",
+    3.0,
     5.0
    ],
    [
@@ -470,7 +470,7 @@
     "WR",
     "Jaylen Waddle",
     "Den - WR",
-    "Q4 1:30, 20-17 vs Buf",
+    "Final L 20-24 vs Buf",
     2.0,
     4.0
    ],
@@ -576,8 +576,8 @@
     "WR",
     "Pat Bryant",
     "Den - WR",
-    "Q4 1:30, 20-17 vs Buf",
-    15.0,
+    "Final L 20-24 vs Buf",
+    16.0,
     7.0
    ],
    [
@@ -650,7 +650,7 @@
     "RB",
     "Jonah Coleman",
     "Den - RB",
-    "Q4 1:30, 20-17 vs Buf",
+    "Final L 20-24 vs Buf",
     2.0,
     8.0
    ],
@@ -674,8 +674,8 @@
     "WR",
     "DJ Moore",
     "Buf - WR",
-    "Q4 1:30, 17-20 @ Den",
-    0.0,
+    "Final W 24-20 @ Den",
+    11.0,
     7.0
    ],
    [
@@ -730,7 +730,7 @@
     "DEF",
     "Broncos",
     "Den - DEF",
-    "Q4 1:30, 20-17 vs Buf",
+    "Final L 20-24 vs Buf",
     8.0,
     6.0
    ]
@@ -1058,8 +1058,8 @@
     "QB",
     "Josh Allen",
     "Buf - QB",
-    "Q4 1:30, 17-20 @ Den",
-    17.0,
+    "Final W 24-20 @ Den",
+    24.0,
     20.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T00:40:14+00:00"
+ "lineups_updated": "2026-12-26T00:50:11+00:00"
 }
