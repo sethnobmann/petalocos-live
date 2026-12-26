@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:20:12+00:00",
+ "updated": "2026-12-26T04:30:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 36.0,
-   "week_proj": 116.0,
+   "week_proj": 115.0,
    "season_pts": 1509.0,
    "week_rank": 3,
    "season_rank": 9
@@ -89,7 +89,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 2.0,
-   "week_proj": 105.0,
+   "week_proj": 108.0,
    "season_pts": 1640.0,
    "week_rank": 10,
    "season_rank": 7
@@ -896,7 +896,7 @@
     "LAC - WR",
     "Sun 10:00 am @ Mia",
     null,
-    7.0
+    6.0
    ],
    [
     "WR",
@@ -994,7 +994,7 @@
     "Cin - WR",
     "Sat 1:30 pm @ Ind",
     null,
-    10.0
+    13.0
    ],
    [
     "WR",
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T04:20:12+00:00"
+ "lineups_updated": "2026-12-26T04:30:09+00:00"
 }
