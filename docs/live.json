@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:20:19+00:00",
+ "updated": "2026-12-26T22:30:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -25,17 +25,17 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 38.0,
-   "week_proj": 110.0,
-   "season_pts": 1511.0,
-   "week_rank": 3,
+   "week_pts": 46.0,
+   "week_proj": 118.0,
+   "season_pts": 1519.0,
+   "week_rank": 2,
    "season_rank": 9
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 28.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1825.0,
    "week_rank": 4,
    "season_rank": 1
@@ -79,9 +79,9 @@
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 11.0,
+   "week_pts": 14.0,
    "week_proj": 113.0,
-   "season_pts": 1649.0,
+   "season_pts": 1652.0,
    "week_rank": 9,
    "season_rank": 7
   },
@@ -104,7 +104,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q2 7:53, 10-6 @ Ind",
+    "Q2 2:55, 10-13 @ Ind",
     7.0,
     23.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q2 7:53, 10-6 @ Ind",
+    "Q2 2:55, 10-13 @ Ind",
     0.0,
     0.0
    ],
@@ -340,7 +340,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q2 7:53, 6-10 vs Cin",
+    "Q2 2:38, 13-10 vs Cin",
     9.0,
     10.0
    ],
@@ -592,7 +592,7 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q2 7:53, 6-10 vs Cin",
+    "Q2 2:38, 13-10 vs Cin",
     1.0,
     5.0
    ],
@@ -796,7 +796,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q2 7:08, 10-6 @ Ind",
+    "Q2 2:38, 10-13 @ Ind",
     0.0,
     9.0
    ],
@@ -854,8 +854,8 @@
     "QB",
     "Anthony Richardson Sr.",
     "Ind - QB",
-    "Q2 7:08, 6-10 vs Cin",
-    2.0,
+    "Q2 2:38, 13-10 vs Cin",
+    10.0,
     17.0
    ],
    [
@@ -992,7 +992,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q2 7:08, 10-6 @ Ind",
+    "Q2 2:38, 10-13 @ Ind",
     0.0,
     13.0
    ],
@@ -1032,15 +1032,15 @@
     "W/R/T",
     "Samaje Perine",
     "Cin - RB",
-    "Q2 7:08, 10-6 @ Ind",
-    5.0,
+    "Q2 2:38, 10-13 @ Ind",
+    8.0,
     10.0
    ],
    [
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q2 7:08, 10-6 @ Ind",
+    "Q2 2:38, 10-13 @ Ind",
     4.0,
     10.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T22:20:19+00:00"
+ "lineups_updated": "2026-12-26T22:30:10+00:00"
 }
