@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:25:10+00:00",
+ "updated": "2026-12-26T23:35:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 67.0,
-   "week_proj": 154.0,
+   "week_proj": 153.0,
    "season_pts": 2048.0,
    "week_rank": 1,
    "season_rank": 4
@@ -44,7 +44,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 43.0,
-   "week_proj": 135.0,
+   "week_proj": 134.0,
    "season_pts": 1919.0,
    "week_rank": 5,
    "season_rank": 8
@@ -53,7 +53,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 36.0,
-   "week_proj": 125.0,
+   "week_proj": 124.0,
    "season_pts": 1695.0,
    "week_rank": 6,
    "season_rank": 10
@@ -152,7 +152,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q3 9:52, 27-16 @ Ind",
+    "Q3 6:04, 27-16 @ Ind",
     0.0,
     14.0
    ],
@@ -364,7 +364,7 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q3 9:52, 16-27 vs Cin",
+    "Q3 6:04, 16-27 vs Cin",
     5.0,
     10.0
    ],
@@ -536,7 +536,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q3 9:52, 27-16 @ Ind",
+    "Q3 6:04, 27-16 @ Ind",
     13.0,
     18.0
    ],
@@ -594,7 +594,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q3 9:52, 27-16 @ Ind",
+    "Q3 6:04, 27-16 @ Ind",
     13.0,
     23.0
    ],
@@ -610,8 +610,8 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q3 9:52, 16-27 vs Cin",
-    18.0,
+    "Q3 6:04, 16-27 vs Cin",
+    19.0,
     12.0
    ],
    [
@@ -658,7 +658,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q3 9:52, 27-16 @ Ind",
+    "Q3 6:04, 27-16 @ Ind",
     9.0,
     6.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T23:25:10+00:00"
+ "lineups_updated": "2026-12-26T23:35:09+00:00"
 }
