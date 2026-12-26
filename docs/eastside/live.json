@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:25:11+00:00",
+ "updated": "2026-12-26T04:35:17+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -53,7 +53,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 31.0,
-   "week_proj": 150.0,
+   "week_proj": 149.0,
    "season_pts": 1913.0,
    "week_rank": 6,
    "season_rank": 9
@@ -71,7 +71,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 23.0,
-   "week_proj": 122.0,
+   "week_proj": 123.0,
    "season_pts": 1682.0,
    "week_rank": 8,
    "season_rank": 10
@@ -538,7 +538,7 @@
     "Cin - WR",
     "Sat 1:30 pm @ Ind",
     null,
-    17.0
+    18.0
    ],
    [
     "WR",
@@ -1004,7 +1004,7 @@
     "SF - RB",
     "Sun 1:25 pm @ KC",
     null,
-    17.0
+    16.0
    ],
    [
     "RB",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T04:25:11+00:00"
+ "lineups_updated": "2026-12-26T04:35:17+00:00"
 }
