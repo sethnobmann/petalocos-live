@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:55:07+00:00",
+ "updated": "2026-12-26T04:05:06+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 65.0,
-   "week_proj": 106.0,
-   "season_pts": 1953.0,
+   "week_pts": 66.0,
+   "week_proj": 103.0,
+   "season_pts": 1954.0,
    "week_rank": 1,
    "season_rank": 7
   },
@@ -26,7 +26,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 49.0,
-   "week_proj": 140.0,
+   "week_proj": 139.0,
    "season_pts": 2015.0,
    "week_rank": 3,
    "season_rank": 4
@@ -34,17 +34,17 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 36.0,
-   "week_proj": 140.0,
-   "season_pts": 1912.0,
+   "week_pts": 40.0,
+   "week_proj": 142.0,
+   "season_pts": 1916.0,
    "week_rank": 4,
-   "season_rank": 9
+   "season_rank": 8
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 32.0,
-   "week_proj": 122.0,
+   "week_proj": 123.0,
    "season_pts": 2094.0,
    "week_rank": 5,
    "season_rank": 3
@@ -53,10 +53,10 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 31.0,
-   "week_proj": 152.0,
+   "week_proj": 150.0,
    "season_pts": 1913.0,
    "week_rank": 6,
-   "season_rank": 8
+   "season_rank": 9
   },
   {
    "team": "OneOmar",
@@ -71,7 +71,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 23.0,
-   "week_proj": 121.0,
+   "week_proj": 122.0,
    "season_pts": 1682.0,
    "week_rank": 8,
    "season_rank": 10
@@ -128,7 +128,7 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q4 6:48, 10-17 @ Sea",
+    "Q4 2:53, 10-20 @ Sea",
     4.0,
     6.0
    ],
@@ -144,8 +144,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q4 6:48, 17-10 vs LAR",
-    19.0,
+    "Q4 2:53, 20-10 vs LAR",
+    23.0,
     18.0
    ],
    [
@@ -284,7 +284,7 @@
     "Was - RB",
     "Sat 5:00 pm @ Min",
     null,
-    6.0
+    7.0
    ],
    [
     "DEF",
@@ -380,7 +380,7 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q4 6:48, 10-17 @ Sea",
+    "Q4 2:53, 10-20 @ Sea",
     8.0,
     8.0
    ],
@@ -538,7 +538,7 @@
     "Cin - WR",
     "Sat 1:30 pm @ Ind",
     null,
-    16.0
+    17.0
    ],
    [
     "WR",
@@ -798,8 +798,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q4 6:48, 17-10 vs LAR",
-    8.0,
+    "Q4 2:53, 20-10 vs LAR",
+    9.0,
     13.0
    ],
    [
@@ -814,7 +814,7 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q4 6:48, 10-17 @ Sea",
+    "Q4 2:53, 10-20 @ Sea",
     13.0,
     10.0
    ],
@@ -1010,7 +1010,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q4 6:48, 17-10 vs LAR",
+    "Q4 2:53, 20-10 vs LAR",
     7.0,
     8.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T03:55:07+00:00"
+ "lineups_updated": "2026-12-26T04:05:06+00:00"
 }
