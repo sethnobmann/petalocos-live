@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:50:11+00:00",
+ "updated": "2026-12-26T01:00:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 43.0,
-   "week_proj": 123.0,
+   "week_proj": 125.0,
    "season_pts": 1685.0,
    "week_rank": 1,
    "season_rank": 4
@@ -17,7 +17,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 37.0,
-   "week_proj": 108.0,
+   "week_proj": 107.0,
    "season_pts": 1685.0,
    "week_rank": 2,
    "season_rank": 4
@@ -44,7 +44,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 21.0,
-   "week_proj": 99.0,
+   "week_proj": 98.0,
    "season_pts": 1472.0,
    "week_rank": 5,
    "season_rank": 10
@@ -80,7 +80,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 3.0,
-   "week_proj": 85.0,
+   "week_proj": 84.0,
    "season_pts": 1602.0,
    "week_rank": 9,
    "season_rank": 8
@@ -228,7 +228,7 @@
     "Car - RB",
     "Sun 10:00 am @ Pit",
     null,
-    13.0
+    12.0
    ],
    [
     "RB",
@@ -398,7 +398,7 @@
     "Car - WR",
     "Sun 10:00 am @ Pit",
     null,
-    5.0
+    4.0
    ],
    [
     "K",
@@ -636,7 +636,7 @@
     "Car - QB",
     "Sun 10:00 am @ Pit",
     null,
-    16.0
+    15.0
    ],
    [
     "QB",
@@ -1084,7 +1084,7 @@
     "NE - RB",
     "Sun 10:00 am @ NYJ",
     null,
-    8.0
+    9.0
    ],
    [
     "RB",
@@ -1124,7 +1124,7 @@
     "SF - TE",
     "Sun 1:25 pm @ KC",
     null,
-    6.0
+    7.0
    ],
    [
     "W/R/T",
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T00:50:11+00:00"
+ "lineups_updated": "2026-12-26T01:00:10+00:00"
 }
