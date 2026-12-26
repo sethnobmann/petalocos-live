@@ -1,35 +1,44 @@
 {
- "updated": "2026-12-26T03:25:10+00:00",
+ "updated": "2026-12-26T03:35:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
+  {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 65.0,
+   "week_proj": 107.0,
+   "season_pts": 1953.0,
+   "week_rank": 1,
+   "season_rank": 7
+  },
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 59.0,
    "week_proj": 130.0,
    "season_pts": 2177.0,
-   "week_rank": 1,
-   "season_rank": 2
-  },
-  {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 57.0,
-   "week_proj": 101.0,
-   "season_pts": 1945.0,
    "week_rank": 2,
-   "season_rank": 7
+   "season_rank": 2
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 47.0,
-   "week_proj": 140.0,
+   "week_proj": 139.0,
    "season_pts": 2013.0,
    "week_rank": 3,
    "season_rank": 4
+  },
+  {
+   "team": "bertobulge",
+   "manager": "Rob Scerri",
+   "week_pts": 34.0,
+   "week_proj": 141.0,
+   "season_pts": 1910.0,
+   "week_rank": 4,
+   "season_rank": 9
   },
   {
    "team": "America's Team",
@@ -37,25 +46,25 @@
    "week_pts": 32.0,
    "week_proj": 122.0,
    "season_pts": 2094.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 3
   },
   {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 31.0,
-   "week_proj": 153.0,
+   "week_proj": 151.0,
    "season_pts": 1913.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 8
   },
   {
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 27.0,
-   "week_proj": 138.0,
+   "week_proj": 137.0,
    "season_pts": 2008.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 5
   },
   {
@@ -64,17 +73,8 @@
    "week_pts": 23.0,
    "week_proj": 121.0,
    "season_pts": 1682.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 10
-  },
-  {
-   "team": "bertobulge",
-   "manager": "Rob Scerri",
-   "week_pts": 23.0,
-   "week_proj": 129.0,
-   "season_pts": 1899.0,
-   "week_rank": 7,
-   "season_rank": 9
   },
   {
    "team": "El Jefe",
@@ -128,8 +128,8 @@
     "RB",
     "Kyren Williams",
     "LAR - RB",
-    "Q3 1:20, 10-10 @ Sea",
-    1.0,
+    "Q4 13:08, 10-17 @ Sea",
+    2.0,
     6.0
    ],
    [
@@ -144,8 +144,8 @@
     "WR",
     "Jaxon Smith-Njigba",
     "Sea - WR",
-    "Q3 1:20, 10-10 vs LAR",
-    9.0,
+    "Q4 13:08, 17-10 vs LAR",
+    19.0,
     18.0
    ],
    [
@@ -380,7 +380,7 @@
     "W/R/T",
     "Konata Mumpfield",
     "LAR - WR",
-    "Q3 1:20, 10-10 @ Sea",
+    "Q4 13:08, 10-17 @ Sea",
     6.0,
     8.0
    ],
@@ -612,7 +612,7 @@
     "Ind - RB",
     "Sat 1:30 pm vs Cin",
     null,
-    13.0
+    12.0
    ],
    [
     "RB",
@@ -798,8 +798,8 @@
     "QB",
     "Sam Darnold",
     "Sea - QB",
-    "Q3 1:20, 10-10 vs LAR",
-    2.0,
+    "Q4 13:08, 17-10 vs LAR",
+    8.0,
     13.0
    ],
    [
@@ -814,8 +814,8 @@
     "RB",
     "Blake Corum",
     "LAR - RB",
-    "Q3 1:20, 10-10 @ Sea",
-    12.0,
+    "Q4 13:08, 10-17 @ Sea",
+    13.0,
     10.0
    ],
    [
@@ -1010,7 +1010,7 @@
     "RB",
     "Emanuel Wilson",
     "Sea - RB",
-    "Q3 1:20, 10-10 vs LAR",
+    "Q4 13:08, 17-10 vs LAR",
     7.0,
     8.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T03:25:10+00:00"
+ "lineups_updated": "2026-12-26T03:35:10+00:00"
 }
