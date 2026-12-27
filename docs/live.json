@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:40:15+00:00",
+ "updated": "2026-12-27T00:50:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -20,16 +20,7 @@
    "week_proj": 124.0,
    "season_pts": 1699.0,
    "week_rank": 2,
-   "season_rank": 5
-  },
-  {
-   "team": "FANTASY KING",
-   "manager": "Chris King",
-   "week_pts": 56.0,
-   "week_proj": 114.0,
-   "season_pts": 1704.0,
-   "week_rank": 3,
-   "season_rank": 3
+   "season_rank": 4
   },
   {
    "team": "Mooseknuckle's",
@@ -37,8 +28,17 @@
    "week_pts": 49.0,
    "week_proj": 128.0,
    "season_pts": 1687.0,
-   "week_rank": 4,
+   "week_rank": 3,
    "season_rank": 6
+  },
+  {
+   "team": "FANTASY KING",
+   "manager": "Chris King",
+   "week_pts": 48.0,
+   "week_proj": 106.0,
+   "season_pts": 1696.0,
+   "week_rank": 4,
+   "season_rank": 5
   },
   {
    "team": "Umbertos",
@@ -56,7 +56,7 @@
    "week_proj": 119.0,
    "season_pts": 1700.0,
    "week_rank": 6,
-   "season_rank": 4
+   "season_rank": 3
   },
   {
    "team": "Maverick",
@@ -341,7 +341,7 @@
     "Jonathan Taylor",
     "Ind - RB",
     "Final L 23-41 vs Cin",
-    19.0,
+    11.0,
     10.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T00:40:15+00:00"
+ "lineups_updated": "2026-12-27T00:50:12+00:00"
 }
