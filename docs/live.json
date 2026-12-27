@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:50:12+00:00",
+ "updated": "2026-12-27T01:00:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -53,7 +53,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 37.0,
-   "week_proj": 119.0,
+   "week_proj": 120.0,
    "season_pts": 1700.0,
    "week_rank": 6,
    "season_rank": 3
@@ -626,7 +626,7 @@
     "Min - DEF",
     "Sat 5:00 pm vs Was",
     null,
-    7.0
+    8.0
    ]
   ],
   "Lincoln Hawk": [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T00:50:12+00:00"
+ "lineups_updated": "2026-12-27T01:00:12+00:00"
 }
