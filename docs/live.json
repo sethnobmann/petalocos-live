@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-27T00:20:19+00:00",
+ "updated": "2026-12-27T00:30:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
+  {
+   "team": "Miwok Indians",
+   "manager": "Brandon Selvitella",
+   "week_pts": 58.0,
+   "week_proj": 121.0,
+   "season_pts": 1531.0,
+   "week_rank": 1,
+   "season_rank": 9
+  },
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 57.0,
    "week_proj": 124.0,
    "season_pts": 1699.0,
-   "week_rank": 1,
-   "season_rank": 4
+   "week_rank": 2,
+   "season_rank": 5
   },
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 55.0,
-   "week_proj": 115.0,
-   "season_pts": 1703.0,
-   "week_rank": 2,
-   "season_rank": 3
-  },
-  {
-   "team": "Miwok Indians",
-   "manager": "Brandon Selvitella",
-   "week_pts": 50.0,
-   "week_proj": 113.0,
-   "season_pts": 1523.0,
+   "week_pts": 56.0,
+   "week_proj": 114.0,
+   "season_pts": 1704.0,
    "week_rank": 3,
-   "season_rank": 9
+   "season_rank": 3
   },
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 49.0,
-   "week_proj": 133.0,
+   "week_proj": 130.0,
    "season_pts": 1687.0,
    "week_rank": 4,
    "season_rank": 6
@@ -44,18 +44,27 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 47.0,
-   "week_proj": 123.0,
+   "week_proj": 121.0,
    "season_pts": 1844.0,
    "week_rank": 5,
    "season_rank": 1
   },
   {
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 37.0,
+   "week_proj": 119.0,
+   "season_pts": 1700.0,
+   "week_rank": 6,
+   "season_rank": 4
+  },
+  {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 29.0,
-   "week_proj": 113.0,
+   "week_proj": 112.0,
    "season_pts": 1745.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 2
   },
   {
@@ -64,17 +73,8 @@
    "week_pts": 28.0,
    "week_proj": 105.0,
    "season_pts": 1673.0,
-   "week_rank": 7,
-   "season_rank": 7
-  },
-  {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
-   "week_pts": 27.0,
-   "week_proj": 110.0,
-   "season_pts": 1690.0,
    "week_rank": 8,
-   "season_rank": 5
+   "season_rank": 7
   },
   {
    "team": "Lincoln Hawk",
@@ -104,7 +104,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q4 7:51, 41-16 @ Ind",
+    "Q4 3:37, 41-23 @ Ind",
     26.0,
     23.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q4 7:51, 41-16 @ Ind",
+    "Q4 3:37, 41-23 @ Ind",
     0.0,
     0.0
    ],
@@ -340,8 +340,8 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q4 7:51, 16-41 vs Cin",
-    18.0,
+    "Q4 3:37, 23-41 vs Cin",
+    19.0,
     10.0
    ],
    [
@@ -592,8 +592,8 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q4 7:51, 16-41 vs Cin",
-    2.0,
+    "Q4 2:50, 23-41 vs Cin",
+    12.0,
     5.0
    ],
    [
@@ -626,7 +626,7 @@
     "Min - DEF",
     "Sat 5:00 pm vs Was",
     null,
-    8.0
+    7.0
    ]
   ],
   "Lincoln Hawk": [
@@ -796,7 +796,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q4 7:51, 41-16 @ Ind",
+    "Q4 2:50, 41-23 @ Ind",
     8.0,
     9.0
    ],
@@ -854,8 +854,8 @@
     "QB",
     "Anthony Richardson Sr.",
     "Ind - QB",
-    "Q4 7:51, 16-41 vs Cin",
-    14.0,
+    "Q4 2:50, 23-41 vs Cin",
+    22.0,
     17.0
    ],
    [
@@ -992,7 +992,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q4 7:51, 41-16 @ Ind",
+    "Q4 2:50, 41-23 @ Ind",
     9.0,
     13.0
    ],
@@ -1032,7 +1032,7 @@
     "W/R/T",
     "Samaje Perine",
     "Cin - RB",
-    "Q4 7:51, 41-16 @ Ind",
+    "Q4 2:50, 41-23 @ Ind",
     25.0,
     10.0
    ],
@@ -1040,7 +1040,7 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q4 7:51, 41-16 @ Ind",
+    "Q4 2:50, 41-23 @ Ind",
     13.0,
     10.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T00:20:19+00:00"
+ "lineups_updated": "2026-12-27T00:30:13+00:00"
 }
