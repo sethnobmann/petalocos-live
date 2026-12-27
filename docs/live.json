@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:30:10+00:00",
+ "updated": "2026-12-27T19:40:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -144,7 +144,7 @@
     "WR",
     "Harrison Wallace III",
     "Ari - WR",
-    "Q2 0:12, 13-21 @ NO",
+    "Half, 16-21 @ NO",
     1.0,
     4.0
    ],
@@ -184,7 +184,7 @@
     "W/R/T",
     "Brian Robinson Jr.",
     "Atl - RB",
-    "Half, 6-20 vs TB",
+    "Q3 15:00, 6-20 vs TB",
     1.0,
     8.0
    ],
@@ -198,7 +198,7 @@
    ],
    [
     "DEF",
-    "Carolina",
+    "Panthers",
     "Car - DEF",
     "Half, 7-0 @ Pit",
     15.0,
@@ -332,7 +332,7 @@
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Q2 0:12, 21-13 vs Ari",
+    "Half, 21-16 vs Ari",
     1.0,
     6.0
    ],
@@ -348,7 +348,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q2 0:12, 13-21 @ NO",
+    "Half, 16-21 @ NO",
     9.0,
     5.0
    ],
@@ -380,7 +380,7 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Q2 0:12, 13-21 @ NO",
+    "Half, 16-21 @ NO",
     1.0,
     7.0
    ],
@@ -396,7 +396,7 @@
     "W/R/T",
     "Juwan Johnson",
     "NO - TE",
-    "Q2 0:12, 21-13 vs Ari",
+    "Half, 21-16 vs Ari",
     10.0,
     4.0
    ],
@@ -446,7 +446,7 @@
     "RB",
     "Sean Tucker",
     "TB - RB",
-    "Half, 20-6 @ Atl",
+    "Q3 15:00, 20-6 @ Atl",
     11.0,
     10.0
    ],
@@ -518,7 +518,7 @@
     "DEF",
     "Saints",
     "NO - DEF",
-    "Q2 0:12, 21-13 vs Ari",
+    "Half, 21-16 vs Ari",
     5.0,
     8.0
    ]
@@ -536,7 +536,7 @@
     "QB",
     "Spencer Rattler",
     "NO - QB",
-    "Q2 0:12, 21-13 vs Ari",
+    "Half, 21-16 vs Ari",
     15.0,
     17.0
    ],
@@ -600,7 +600,7 @@
     "W/R/T",
     "Ted Hurst III",
     "TB - WR",
-    "Half, 20-6 @ Atl",
+    "Q3 15:00, 20-6 @ Atl",
     1.0,
     5.0
    ],
@@ -608,7 +608,7 @@
     "W/R/T",
     "Kyle Pitts Sr.",
     "Atl - TE",
-    "Half, 6-20 vs TB",
+    "Q3 15:00, 6-20 vs TB",
     0.0,
     5.0
    ],
@@ -722,7 +722,7 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Half, 20-6 @ Atl",
+    "Q3 14:55, 20-6 @ Atl",
     9.0,
     9.0
    ],
@@ -748,7 +748,7 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Half, 20-6 @ Atl",
+    "Q3 14:55, 20-6 @ Atl",
     8.0,
     14.0
    ],
@@ -942,7 +942,7 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Half, 20-6 @ Atl",
+    "Q3 14:55, 20-6 @ Atl",
     6.0,
     7.0
    ]
@@ -1098,7 +1098,7 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Q2 0:12, 21-13 vs Ari",
+    "Half, 21-16 vs Ari",
     0.0,
     8.0
    ],
@@ -1130,7 +1130,7 @@
     "W/R/T",
     "Emeka Egbuka",
     "TB - WR",
-    "Half, 20-6 @ Atl",
+    "Q3 14:55, 20-6 @ Atl",
     9.0,
     5.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T19:30:10+00:00"
+ "lineups_updated": "2026-12-27T19:40:10+00:00"
 }
