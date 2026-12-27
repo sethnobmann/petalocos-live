@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:45:11+00:00",
+ "updated": "2026-12-27T22:55:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 123.0,
+   "week_pts": 124.0,
    "week_proj": 148.0,
-   "season_pts": 1782.0,
+   "season_pts": 1783.0,
    "week_rank": 1,
    "season_rank": 10
   },
@@ -17,7 +17,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 113.0,
-   "week_proj": 154.0,
+   "week_proj": 153.0,
    "season_pts": 2079.0,
    "week_rank": 2,
    "season_rank": 5
@@ -26,7 +26,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 111.0,
-   "week_proj": 128.0,
+   "week_proj": 127.0,
    "season_pts": 1987.0,
    "week_rank": 3,
    "season_rank": 7
@@ -71,7 +71,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 81.0,
-   "week_proj": 103.0,
+   "week_proj": 100.0,
    "season_pts": 2199.0,
    "week_rank": 8,
    "season_rank": 2
@@ -112,7 +112,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q3 11:35, 13-0 vs Ten",
+    "Q3 9:13, 16-0 vs Ten",
     3.0,
     19.0
    ],
@@ -218,7 +218,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Half, 6-6 vs SF",
+    "Q3 14:15, 6-6 vs SF",
     1.0,
     15.0
    ],
@@ -290,7 +290,7 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Half, 6-6 vs SF",
+    "Q3 14:15, 6-6 vs SF",
     7.0,
     5.0
    ]
@@ -340,7 +340,7 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Half, 6-6 vs SF",
+    "Q3 14:15, 6-6 vs SF",
     5.0,
     8.0
    ],
@@ -372,7 +372,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q3 11:35, 13-0 vs Ten",
+    "Q3 9:13, 16-0 vs Ten",
     1.0,
     8.0
    ],
@@ -398,7 +398,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Half, 6-6 @ KC",
+    "Q3 13:40, 6-6 @ KC",
     1.0,
     17.0
    ],
@@ -414,7 +414,7 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Q3 11:35, 0-13 @ LV",
+    "Q3 9:13, 0-16 @ LV",
     1.0,
     15.0
    ],
@@ -462,7 +462,7 @@
     "TE",
     "Brock Bowers",
     "LV - TE",
-    "Q3 11:35, 13-0 vs Ten",
+    "Q3 9:13, 16-0 vs Ten",
     5.0,
     16.0
    ],
@@ -470,7 +470,7 @@
     "W/R/T",
     "Elic Ayomanor",
     "Ten - WR",
-    "Q3 11:35, 0-13 @ LV",
+    "Q3 9:13, 0-16 @ LV",
     2.0,
     11.0
    ],
@@ -520,8 +520,8 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q3 11:35, 13-0 vs Ten",
-    16.0,
+    "Q3 9:13, 16-0 vs Ten",
+    17.0,
     14.0
    ],
    [
@@ -560,7 +560,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Half, 6-6 @ KC",
+    "Q3 13:40, 6-6 @ KC",
     1.0,
     12.0
    ],
@@ -650,7 +650,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Half, 6-6 @ KC",
+    "Q3 13:40, 6-6 @ KC",
     5.0,
     9.0
    ],
@@ -692,7 +692,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Q3 11:35, 0-13 @ LV",
+    "Q3 9:13, 0-16 @ LV",
     0.0,
     17.0
    ],
@@ -748,7 +748,7 @@
     "WR",
     "Xavier Restrepo",
     "Ten - WR",
-    "Q3 11:35, 0-13 @ LV",
+    "Q3 9:13, 0-16 @ LV",
     2.0,
     10.0
    ],
@@ -756,7 +756,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Half, 6-6 vs SF",
+    "Q3 13:40, 6-6 vs SF",
     7.0,
     11.0
    ],
@@ -772,7 +772,7 @@
     "W/R/T",
     "Gunnar Helm",
     "Ten - TE",
-    "Q3 11:35, 0-13 @ LV",
+    "Q3 9:13, 0-16 @ LV",
     0.0,
     7.0
    ],
@@ -1002,7 +1002,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Half, 6-6 @ KC",
+    "Q3 13:40, 6-6 @ KC",
     2.0,
     16.0
    ],
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Half, 6-6 @ KC",
+    "Q3 13:40, 6-6 @ KC",
     6.0,
     6.0
    ]
   ]
  },
- "lineups_updated": "2026-12-27T22:45:11+00:00"
+ "lineups_updated": "2026-12-27T22:55:11+00:00"
 }
