@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:40:13+00:00",
+ "updated": "2026-12-27T22:50:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -25,17 +25,17 @@
   {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 90.0,
-   "week_proj": 104.0,
-   "season_pts": 1732.0,
-   "week_rank": 3,
+   "week_pts": 91.0,
+   "week_proj": 101.0,
+   "season_pts": 1733.0,
+   "week_rank": 2,
    "season_rank": 5
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 89.0,
-   "week_proj": 112.0,
+   "week_proj": 110.0,
    "season_pts": 1562.0,
    "week_rank": 4,
    "season_rank": 9
@@ -53,7 +53,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 80.0,
-   "week_proj": 113.0,
+   "week_proj": 112.0,
    "season_pts": 1725.0,
    "week_rank": 6,
    "season_rank": 6
@@ -62,7 +62,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 76.0,
-   "week_proj": 120.0,
+   "week_proj": 119.0,
    "season_pts": 1873.0,
    "week_rank": 7,
    "season_rank": 1
@@ -176,7 +176,7 @@
     "W/R/T",
     "Brock Bowers",
     "LV - TE",
-    "Q3 13:31, 13-0 vs Ten",
+    "Q3 10:09, 13-0 vs Ten",
     1.0,
     9.0
    ],
@@ -266,7 +266,7 @@
     "WR",
     "Tre Tucker",
     "LV - WR",
-    "Q3 13:31, 13-0 vs Ten",
+    "Q3 10:08, 13-0 vs Ten",
     0.0,
     5.0
    ],
@@ -486,7 +486,7 @@
     "TE",
     "Gunnar Helm",
     "Ten - TE",
-    "Q3 13:31, 0-13 @ LV",
+    "Q3 10:09, 0-13 @ LV",
     0.0,
     3.0
    ],
@@ -510,7 +510,7 @@
     "K",
     "Matt Gay",
     "LV - K",
-    "Q3 13:31, 13-0 vs Ten",
+    "Q3 10:09, 13-0 vs Ten",
     8.0,
     10.0
    ],
@@ -552,7 +552,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q3 13:31, 13-0 vs Ten",
+    "Q3 10:09, 13-0 vs Ten",
     12.0,
     10.0
    ],
@@ -820,7 +820,7 @@
     "W/R/T",
     "Elic Ayomanor",
     "Ten - WR",
-    "Q3 13:31, 0-13 @ LV",
+    "Q3 10:09, 0-13 @ LV",
     0.0,
     7.0
    ],
@@ -846,7 +846,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Q3 13:31, 0-13 @ LV",
+    "Q3 10:09, 0-13 @ LV",
     0.0,
     17.0
    ],
@@ -968,7 +968,7 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Q3 13:31, 0-13 @ LV",
+    "Q3 10:09, 0-13 @ LV",
     1.0,
     12.0
    ],
@@ -1066,8 +1066,8 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q3 13:31, 13-0 vs Ten",
-    2.0,
+    "Q3 10:09, 13-0 vs Ten",
+    3.0,
     19.0
    ],
    [
@@ -1138,9 +1138,9 @@
     "W/R/T",
     "Mike Washington Jr.",
     "LV - RB",
-    "Q3 13:31, 13-0 vs Ten",
+    "Q3 10:09, 13-0 vs Ten",
     1.0,
-    4.0
+    0.0
    ],
    [
     "K",
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T22:40:13+00:00"
+ "lineups_updated": "2026-12-27T22:50:14+00:00"
 }
