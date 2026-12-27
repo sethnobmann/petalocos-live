@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:45:11+00:00",
+ "updated": "2026-12-27T23:55:14+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,18 +7,18 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 129.0,
+   "week_pts": 130.0,
    "week_proj": 144.0,
-   "season_pts": 1788.0,
+   "season_pts": 1789.0,
    "week_rank": 1,
    "season_rank": 10
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 124.0,
+   "week_pts": 125.0,
    "week_proj": 158.0,
-   "season_pts": 2090.0,
+   "season_pts": 2091.0,
    "week_rank": 2,
    "season_rank": 4
   },
@@ -26,7 +26,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 112.0,
-   "week_proj": 122.0,
+   "week_proj": 123.0,
    "season_pts": 1988.0,
    "week_rank": 3,
    "season_rank": 7
@@ -35,7 +35,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 105.0,
-   "week_proj": 150.0,
+   "week_proj": 149.0,
    "season_pts": 2086.0,
    "week_rank": 4,
    "season_rank": 5
@@ -50,12 +50,21 @@
    "season_rank": 8
   },
   {
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 94.0,
+   "week_proj": 134.0,
+   "season_pts": 2156.0,
+   "week_rank": 6,
+   "season_rank": 3
+  },
+  {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 91.0,
-   "week_proj": 94.0,
+   "week_proj": 92.0,
    "season_pts": 2209.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 2
   },
   {
@@ -64,24 +73,15 @@
    "week_pts": 90.0,
    "week_proj": 118.0,
    "season_pts": 1972.0,
-   "week_rank": 7,
-   "season_rank": 9
-  },
-  {
-   "team": "America's Team",
-   "manager": "Frank Ciarabellini",
-   "week_pts": 83.0,
-   "week_proj": 122.0,
-   "season_pts": 2145.0,
    "week_rank": 8,
-   "season_rank": 3
+   "season_rank": 9
   },
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 79.0,
-   "week_proj": 85.0,
-   "season_pts": 2047.0,
+   "week_pts": 89.0,
+   "week_proj": 93.0,
+   "season_pts": 2057.0,
    "week_rank": 9,
    "season_rank": 6
   },
@@ -112,7 +112,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q4 4:40, 16-3 vs Ten",
+    "Q4 2:44, 16-10 vs Ten",
     4.0,
     19.0
    ],
@@ -218,8 +218,8 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q4 7:56, 13-9 vs SF",
-    5.0,
+    "Q4 3:55, 20-9 vs SF",
+    14.0,
     15.0
    ],
    [
@@ -290,8 +290,8 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q4 7:56, 13-9 vs SF",
-    3.0,
+    "Q4 3:55, 20-9 vs SF",
+    5.0,
     5.0
    ]
   ],
@@ -340,8 +340,8 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Q4 7:56, 13-9 vs SF",
-    16.0,
+    "Q4 3:55, 20-9 vs SF",
+    17.0,
     8.0
    ],
    [
@@ -372,7 +372,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q4 4:40, 16-3 vs Ten",
+    "Q4 2:44, 16-10 vs Ten",
     1.0,
     8.0
    ],
@@ -398,7 +398,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q4 7:56, 9-13 @ KC",
+    "Q4 3:55, 9-20 @ KC",
     3.0,
     17.0
    ],
@@ -414,8 +414,8 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Q4 4:40, 3-16 @ LV",
-    9.0,
+    "Q4 2:44, 10-16 @ LV",
+    17.0,
     15.0
    ],
    [
@@ -462,15 +462,15 @@
     "TE",
     "Brock Bowers",
     "LV - TE",
-    "Q4 4:40, 16-3 vs Ten",
-    11.0,
+    "Q4 2:44, 16-10 vs Ten",
+    13.0,
     16.0
    ],
    [
     "W/R/T",
     "Elic Ayomanor",
     "Ten - WR",
-    "Q4 4:40, 3-16 @ LV",
+    "Q4 2:44, 10-16 @ LV",
     5.0,
     11.0
    ],
@@ -520,8 +520,8 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q4 4:40, 16-3 vs Ten",
-    20.0,
+    "Q4 2:00, 16-10 vs Ten",
+    21.0,
     14.0
    ],
    [
@@ -560,7 +560,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q4 7:56, 9-13 @ KC",
+    "Q4 3:55, 9-20 @ KC",
     3.0,
     12.0
    ],
@@ -650,7 +650,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q4 7:56, 9-13 @ KC",
+    "Q4 3:55, 9-20 @ KC",
     10.0,
     9.0
    ],
@@ -692,7 +692,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Q4 4:38, 9-16 @ LV",
+    "Q4 2:00, 10-16 @ LV",
     4.0,
     17.0
    ],
@@ -748,7 +748,7 @@
     "WR",
     "Xavier Restrepo",
     "Ten - WR",
-    "Q4 4:38, 9-16 @ LV",
+    "Q4 2:00, 10-16 @ LV",
     5.0,
     10.0
    ],
@@ -756,7 +756,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q4 7:21, 13-9 vs SF",
+    "Q4 3:50, 20-9 vs SF",
     9.0,
     11.0
    ],
@@ -772,7 +772,7 @@
     "W/R/T",
     "Gunnar Helm",
     "Ten - TE",
-    "Q4 4:38, 9-16 @ LV",
+    "Q4 2:00, 10-16 @ LV",
     1.0,
     7.0
    ],
@@ -1002,7 +1002,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q4 7:21, 9-13 @ KC",
+    "Q4 3:50, 9-20 @ KC",
     4.0,
     16.0
    ],
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q4 7:21, 9-13 @ KC",
+    "Q4 3:50, 9-20 @ KC",
     3.0,
     6.0
    ]
   ]
  },
- "lineups_updated": "2026-12-27T23:45:11+00:00"
+ "lineups_updated": "2026-12-27T23:55:14+00:00"
 }
