@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:30:25+00:00",
+ "updated": "2026-12-27T02:40:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -412,7 +412,7 @@
     "DEF",
     "Commanders",
     "Was - DEF",
-    "Half, 3-10 @ Min",
+    "Q3 15:00, 3-10 @ Min",
     0.0,
     5.0
    ]
@@ -462,7 +462,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Half, 10-3 vs Was",
+    "Q3 15:00, 10-3 vs Was",
     1.0,
     9.0
    ],
@@ -624,7 +624,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Half, 10-3 vs Was",
+    "Q3 14:55, 10-3 vs Was",
     9.0,
     8.0
    ]
@@ -804,7 +804,7 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Half, 10-3 vs Was",
+    "Q3 14:55, 10-3 vs Was",
     0.0,
     5.0
    ],
@@ -812,7 +812,7 @@
     "W/R/T",
     "Jordan Mason",
     "Min - RB",
-    "Half, 10-3 vs Was",
+    "Q3 14:55, 10-3 vs Was",
     1.0,
     5.0
    ],
@@ -862,7 +862,7 @@
     "RB",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Half, 3-10 @ Min",
+    "Q3 14:55, 3-10 @ Min",
     2.0,
     5.0
    ],
@@ -918,7 +918,7 @@
     "W/R/T",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Half, 10-3 vs Was",
+    "Q3 14:55, 10-3 vs Was",
     2.0,
     5.0
    ],
@@ -1008,7 +1008,7 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Half, 3-10 @ Min",
+    "Q3 14:55, 3-10 @ Min",
     0.0,
     5.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T02:30:25+00:00"
+ "lineups_updated": "2026-12-27T02:40:12+00:00"
 }
