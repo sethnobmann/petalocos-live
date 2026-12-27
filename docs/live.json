@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-27T20:00:11+00:00",
+ "updated": "2026-12-27T20:10:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
   {
+   "team": "FANTASY KING",
+   "manager": "Chris King",
+   "week_pts": 83.0,
+   "week_proj": 114.0,
+   "season_pts": 1731.0,
+   "week_rank": 1,
+   "season_rank": 3
+  },
+  {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 87.0,
-   "week_proj": 122.0,
-   "season_pts": 1560.0,
+   "week_pts": 83.0,
+   "week_proj": 118.0,
+   "season_pts": 1556.0,
    "week_rank": 1,
    "season_rank": 9
   },
   {
-   "team": "FANTASY KING",
-   "manager": "Chris King",
-   "week_pts": 83.0,
-   "week_proj": 116.0,
-   "season_pts": 1731.0,
-   "week_rank": 2,
-   "season_rank": 3
-  },
-  {
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
-   "week_pts": 74.0,
-   "week_proj": 118.0,
-   "season_pts": 1716.0,
-   "week_rank": 3,
+   "week_pts": 83.0,
+   "week_proj": 124.0,
+   "season_pts": 1725.0,
+   "week_rank": 1,
    "season_rank": 5
   },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
-   "week_pts": 67.0,
-   "week_proj": 116.0,
-   "season_pts": 1518.0,
+   "week_pts": 72.0,
+   "week_proj": 114.0,
+   "season_pts": 1523.0,
    "week_rank": 4,
    "season_rank": 10
+  },
+  {
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 66.0,
+   "week_proj": 123.0,
+   "season_pts": 1729.0,
+   "week_rank": 5,
+   "season_rank": 4
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 65.0,
-   "week_proj": 123.0,
+   "week_proj": 122.0,
    "season_pts": 1862.0,
-   "week_rank": 5,
-   "season_rank": 1
-  },
-  {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
-   "week_pts": 59.0,
-   "week_proj": 119.0,
-   "season_pts": 1722.0,
    "week_rank": 6,
-   "season_rank": 4
+   "season_rank": 1
   },
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 58.0,
-   "week_proj": 116.0,
-   "season_pts": 1696.0,
+   "week_pts": 59.0,
+   "week_proj": 118.0,
+   "season_pts": 1697.0,
    "week_rank": 7,
    "season_rank": 7
   },
@@ -71,16 +71,16 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 58.0,
-   "week_proj": 106.0,
+   "week_proj": 105.0,
    "season_pts": 1703.0,
-   "week_rank": 7,
+   "week_rank": 8,
    "season_rank": 6
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 51.0,
-   "week_proj": 99.0,
+   "week_proj": 96.0,
    "season_pts": 1767.0,
    "week_rank": 9,
    "season_rank": 2
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 18.0,
-   "week_proj": 73.0,
+   "week_proj": 71.0,
    "season_pts": 1617.0,
    "week_rank": 10,
    "season_rank": 8
@@ -144,7 +144,7 @@
     "WR",
     "Harrison Wallace III",
     "Ari - WR",
-    "Q3 10:35, 16-21 @ NO",
+    "Q3 5:31, 16-28 @ NO",
     1.0,
     4.0
    ],
@@ -168,7 +168,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q3 6:23, 6-20 @ Bal",
+    "Q3 3:26, 6-20 @ Bal",
     1.0,
     5.0
    ],
@@ -184,7 +184,7 @@
     "W/R/T",
     "Brian Robinson Jr.",
     "Atl - RB",
-    "Q3 7:45, 6-23 vs TB",
+    "Q3 2:01, 9-23 vs TB",
     1.0,
     8.0
    ],
@@ -200,7 +200,7 @@
     "DEF",
     "Panthers",
     "Car - DEF",
-    "Q3 7:57, 7-0 @ Pit",
+    "Q3 3:46, 10-0 @ Pit",
     15.0,
     7.0
    ]
@@ -226,7 +226,7 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q3 7:57, 7-0 @ Pit",
+    "Q3 3:46, 10-0 @ Pit",
     10.0,
     13.0
    ],
@@ -282,7 +282,7 @@
     "W/R/T",
     "DK Metcalf",
     "Pit - WR",
-    "Q3 7:57, 0-7 vs Car",
+    "Q3 3:46, 0-10 vs Car",
     1.0,
     4.0
    ],
@@ -332,7 +332,7 @@
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Q3 10:29, 21-16 vs Ari",
+    "Q3 5:31, 28-16 vs Ari",
     1.0,
     6.0
    ],
@@ -348,7 +348,7 @@
     "RB",
     "Tyler Allgeier",
     "Ari - RB",
-    "Q3 10:29, 16-21 @ NO",
+    "Q3 5:31, 16-28 @ NO",
     9.0,
     5.0
    ],
@@ -364,7 +364,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q3 6:23, 20-6 vs Cle",
+    "Q3 3:26, 20-6 vs Cle",
     2.0,
     7.0
    ],
@@ -380,7 +380,7 @@
     "TE",
     "Trey McBride",
     "Ari - TE",
-    "Q3 10:29, 16-21 @ NO",
+    "Q3 5:31, 16-28 @ NO",
     1.0,
     7.0
    ],
@@ -396,7 +396,7 @@
     "W/R/T",
     "Juwan Johnson",
     "NO - TE",
-    "Q3 10:29, 21-16 vs Ari",
+    "Q3 5:31, 28-16 vs Ari",
     10.0,
     4.0
    ],
@@ -404,7 +404,7 @@
     "K",
     "Jason Sanders",
     "NYJ - K",
-    "Q3 9:45, 24-0 vs NE",
+    "Q3 4:39, 24-0 vs NE",
     6.0,
     8.0
    ],
@@ -446,7 +446,7 @@
     "RB",
     "Sean Tucker",
     "TB - RB",
-    "Q3 7:45, 23-6 @ Atl",
+    "Q3 2:01, 23-9 @ Atl",
     12.0,
     10.0
    ],
@@ -494,7 +494,7 @@
     "W/R/T",
     "Jaylen Warren",
     "Pit - RB",
-    "Q3 7:57, 0-7 vs Car",
+    "Q3 3:46, 0-10 vs Car",
     0.0,
     8.0
    ],
@@ -502,7 +502,7 @@
     "W/R/T",
     "Justice Hill",
     "Bal - RB",
-    "Q3 6:23, 20-6 vs Cle",
+    "Q3 3:26, 20-6 vs Cle",
     11.0,
     3.0
    ],
@@ -518,7 +518,7 @@
     "DEF",
     "Saints",
     "NO - DEF",
-    "Q3 10:29, 21-16 vs Ari",
+    "Q3 5:31, 28-16 vs Ari",
     5.0,
     8.0
    ]
@@ -536,8 +536,8 @@
     "QB",
     "Spencer Rattler",
     "NO - QB",
-    "Q3 10:29, 21-16 vs Ari",
-    15.0,
+    "Q3 5:31, 28-16 vs Ari",
+    22.0,
     17.0
    ],
    [
@@ -600,7 +600,7 @@
     "W/R/T",
     "Ted Hurst III",
     "TB - WR",
-    "Q3 7:45, 23-6 @ Atl",
+    "Q3 2:01, 23-9 @ Atl",
     1.0,
     5.0
    ],
@@ -608,7 +608,7 @@
     "W/R/T",
     "Kyle Pitts Sr.",
     "Atl - TE",
-    "Q3 7:45, 6-23 vs TB",
+    "Q3 2:01, 9-23 vs TB",
     0.0,
     5.0
    ],
@@ -634,7 +634,7 @@
     "QB",
     "Bryce Young",
     "Car - QB",
-    "Q3 7:57, 7-0 @ Pit",
+    "Q3 3:46, 10-0 @ Pit",
     3.0,
     16.0
    ],
@@ -658,15 +658,15 @@
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q3 9:45, 24-0 vs NE",
-    10.0,
+    "Q3 4:39, 24-0 vs NE",
+    13.0,
     6.0
    ],
    [
     "RB",
     "Quinshon Judkins",
     "Cle - RB",
-    "Q3 6:23, 6-20 @ Bal",
+    "Q3 3:26, 6-20 @ Bal",
     1.0,
     4.0
    ],
@@ -682,7 +682,7 @@
     "WR",
     "Romeo Doubs",
     "NE - WR",
-    "Q3 9:45, 0-24 @ NYJ",
+    "Q3 4:39, 0-24 @ NYJ",
     0.0,
     3.0
    ],
@@ -690,8 +690,8 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q3 9:45, 24-0 vs NE",
-    10.0,
+    "Q3 4:39, 24-0 vs NE",
+    12.0,
     6.0
    ],
    [
@@ -706,7 +706,7 @@
     "W/R/T",
     "Dylan Sampson",
     "Cle - RB",
-    "Q3 6:23, 6-20 @ Bal",
+    "Q3 3:26, 6-20 @ Bal",
     1.0,
     3.0
    ],
@@ -714,7 +714,7 @@
     "W/R/T",
     "Ollie Gordon II",
     "Mia - RB",
-    "Q3 7:11, 10-12 vs LAC",
+    "Q3 2:36, 10-12 vs LAC",
     9.0,
     6.0
    ],
@@ -722,7 +722,7 @@
     "K",
     "Chase McLaughlin",
     "TB - K",
-    "Q3 7:45, 23-6 @ Atl",
+    "Q3 1:47, 23-9 @ Atl",
     12.0,
     9.0
    ],
@@ -740,7 +740,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q3 7:11, 12-10 @ Mia",
+    "Q3 2:30, 12-10 @ Mia",
     9.0,
     16.0
    ],
@@ -748,7 +748,7 @@
     "QB",
     "Baker Mayfield",
     "TB - QB",
-    "Q3 7:45, 23-6 @ Atl",
+    "Q3 2:01, 23-9 @ Atl",
     9.0,
     14.0
    ],
@@ -756,7 +756,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q3 6:23, 20-6 vs Cle",
+    "Q3 3:26, 20-6 vs Cle",
     0.0,
     10.0
    ],
@@ -886,23 +886,23 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q3 6:23, 6-20 @ Bal",
-    0.0,
+    "Q3 3:26, 6-20 @ Bal",
+    1.0,
     5.0
    ],
    [
     "WR",
     "Ladd McConkey",
     "LAC - WR",
-    "Q3 7:11, 12-10 @ Mia",
-    1.0,
+    "Q3 2:30, 12-10 @ Mia",
+    2.0,
     7.0
    ],
    [
     "WR",
     "Germie Bernard",
     "Pit - WR",
-    "Q3 7:54, 0-7 vs Car",
+    "Q3 3:42, 0-10 vs Car",
     2.0,
     3.0
    ],
@@ -942,8 +942,8 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q3 7:45, 23-6 @ Atl",
-    6.0,
+    "Q3 2:01, 23-9 @ Atl",
+    1.0,
     7.0
    ]
   ],
@@ -952,7 +952,7 @@
     "QB",
     "Geno Smith",
     "NYJ - QB",
-    "Q3 9:45, 24-0 vs NE",
+    "Q3 4:39, 24-0 vs NE",
     6.0,
     14.0
    ],
@@ -1000,8 +1000,8 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q3 7:54, 7-0 @ Pit",
-    3.0,
+    "Q3 3:42, 10-0 @ Pit",
+    4.0,
     6.0
    ],
    [
@@ -1016,7 +1016,7 @@
     "TE",
     "Tommy Tremble",
     "Car - TE",
-    "Q3 7:54, 7-0 @ Pit",
+    "Q3 3:42, 10-0 @ Pit",
     0.0,
     5.0
    ],
@@ -1074,15 +1074,15 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q3 7:11, 12-10 @ Mia",
-    2.0,
+    "Q3 2:30, 12-10 @ Mia",
+    3.0,
     8.0
    ],
    [
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q3 9:45, 0-24 @ NYJ",
+    "Q3 4:39, 0-24 @ NYJ",
     1.0,
     9.0
    ],
@@ -1090,7 +1090,7 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q3 9:45, 24-0 vs NE",
+    "Q3 4:39, 24-0 vs NE",
     2.0,
     7.0
    ],
@@ -1098,8 +1098,8 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Q3 10:29, 21-16 vs Ari",
-    0.0,
+    "Q3 5:31, 28-16 vs Ari",
+    8.0,
     8.0
    ],
    [
@@ -1130,7 +1130,7 @@
     "W/R/T",
     "Emeka Egbuka",
     "TB - WR",
-    "Q3 7:05, 23-6 @ Atl",
+    "Q3 1:21, 23-9 @ Atl",
     12.0,
     5.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T20:00:11+00:00"
+ "lineups_updated": "2026-12-27T20:10:10+00:00"
 }
