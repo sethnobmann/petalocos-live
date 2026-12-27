@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:00:12+00:00",
+ "updated": "2026-12-27T01:20:30+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 58.0,
-   "week_proj": 120.0,
-   "season_pts": 1531.0,
+   "week_pts": 59.0,
+   "week_proj": 122.0,
+   "season_pts": 1532.0,
    "week_rank": 1,
    "season_rank": 9
   },
@@ -20,6 +20,15 @@
    "week_proj": 124.0,
    "season_pts": 1699.0,
    "week_rank": 2,
+   "season_rank": 5
+  },
+  {
+   "team": "FANTASY KING",
+   "manager": "Chris King",
+   "week_pts": 53.0,
+   "week_proj": 102.0,
+   "season_pts": 1701.0,
+   "week_rank": 3,
    "season_rank": 4
   },
   {
@@ -28,17 +37,17 @@
    "week_pts": 49.0,
    "week_proj": 128.0,
    "season_pts": 1687.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 6
   },
   {
-   "team": "FANTASY KING",
-   "manager": "Chris King",
-   "week_pts": 48.0,
-   "week_proj": 106.0,
-   "season_pts": 1696.0,
-   "week_rank": 4,
-   "season_rank": 5
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 47.0,
+   "week_proj": 120.0,
+   "season_pts": 1710.0,
+   "week_rank": 5,
+   "season_rank": 3
   },
   {
    "team": "Umbertos",
@@ -48,15 +57,6 @@
    "season_pts": 1844.0,
    "week_rank": 5,
    "season_rank": 1
-  },
-  {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
-   "week_pts": 37.0,
-   "week_proj": 120.0,
-   "season_pts": 1700.0,
-   "week_rank": 6,
-   "season_rank": 3
   },
   {
    "team": "Maverick",
@@ -71,7 +71,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 28.0,
-   "week_proj": 105.0,
+   "week_proj": 104.0,
    "season_pts": 1673.0,
    "week_rank": 8,
    "season_rank": 7
@@ -412,8 +412,8 @@
     "DEF",
     "Commanders",
     "Was - DEF",
-    "Sat 5:00 pm @ Min",
-    null,
+    "Q1 7:33, 0-7 @ Min",
+    0.0,
     5.0
    ]
   ],
@@ -462,8 +462,8 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Sat 5:00 pm vs Was",
-    null,
+    "Q1 7:33, 7-0 vs Was",
+    0.0,
     9.0
    ],
    [
@@ -624,8 +624,8 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Sat 5:00 pm vs Was",
-    null,
+    "Q1 7:33, 7-0 vs Was",
+    10.0,
     8.0
    ]
   ],
@@ -804,16 +804,16 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Sat 5:00 pm vs Was",
-    null,
+    "Q1 7:33, 7-0 vs Was",
+    0.0,
     5.0
    ],
    [
     "W/R/T",
     "Jordan Mason",
     "Min - RB",
-    "Sat 5:00 pm vs Was",
-    null,
+    "Q1 7:33, 7-0 vs Was",
+    0.0,
     5.0
    ],
    [
@@ -862,8 +862,8 @@
     "RB",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Sat 5:00 pm @ Min",
-    null,
+    "Q1 7:33, 0-7 @ Min",
+    0.0,
     5.0
    ],
    [
@@ -918,8 +918,8 @@
     "W/R/T",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Sat 5:00 pm vs Was",
-    null,
+    "Q1 7:33, 7-0 vs Was",
+    1.0,
     5.0
    ],
    [
@@ -1008,8 +1008,8 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Sat 5:00 pm @ Min",
-    null,
+    "Q1 7:33, 0-7 @ Min",
+    0.0,
     5.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T01:00:12+00:00"
+ "lineups_updated": "2026-12-27T01:20:30+00:00"
 }
