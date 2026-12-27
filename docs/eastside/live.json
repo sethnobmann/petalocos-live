@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:55:14+00:00",
+ "updated": "2026-12-27T00:05:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 75.0,
-   "week_proj": 153.0,
+   "week_proj": 151.0,
    "season_pts": 2056.0,
    "week_rank": 1,
    "season_rank": 4
@@ -34,9 +34,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 55.0,
-   "week_proj": 138.0,
-   "season_pts": 2021.0,
+   "week_pts": 57.0,
+   "week_proj": 139.0,
+   "season_pts": 2023.0,
    "week_rank": 4,
    "season_rank": 5
   },
@@ -44,7 +44,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 52.0,
-   "week_proj": 142.0,
+   "week_proj": 143.0,
    "season_pts": 1928.0,
    "week_rank": 5,
    "season_rank": 8
@@ -71,7 +71,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 31.0,
-   "week_proj": 150.0,
+   "week_proj": 149.0,
    "season_pts": 1913.0,
    "week_rank": 8,
    "season_rank": 9
@@ -106,7 +106,7 @@
     "Min - QB",
     "Sat 5:00 pm vs Was",
     null,
-    16.0
+    17.0
    ],
    [
     "QB",
@@ -152,7 +152,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q3 0:08, 34-16 @ Ind",
+    "Q4 12:06, 34-16 @ Ind",
     9.0,
     14.0
    ],
@@ -364,8 +364,8 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q3 0:08, 16-34 vs Cin",
-    5.0,
+    "Q4 12:06, 16-34 vs Cin",
+    7.0,
     10.0
    ],
    [
@@ -536,7 +536,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q3 0:08, 34-16 @ Ind",
+    "Q4 11:22, 34-16 @ Ind",
     14.0,
     18.0
    ],
@@ -594,7 +594,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q3 0:04, 34-16 @ Ind",
+    "Q4 11:22, 34-16 @ Ind",
     20.0,
     23.0
    ],
@@ -610,7 +610,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q3 0:04, 16-34 vs Cin",
+    "Q4 11:22, 16-34 vs Cin",
     19.0,
     12.0
    ],
@@ -636,7 +636,7 @@
     "Car - WR",
     "Sun 10:00 am @ Pit",
     null,
-    13.0
+    12.0
    ],
    [
     "WR",
@@ -658,7 +658,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q3 0:04, 34-16 @ Ind",
+    "Q4 11:22, 34-16 @ Ind",
     9.0,
     6.0
    ],
@@ -1036,7 +1036,7 @@
     "Bal - WR",
     "Sun 10:00 am vs Cle",
     null,
-    13.0
+    12.0
    ],
    [
     "WR",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-26T23:55:14+00:00"
+ "lineups_updated": "2026-12-27T00:05:13+00:00"
 }
