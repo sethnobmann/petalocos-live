@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:50:14+00:00",
+ "updated": "2026-12-27T23:00:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -17,7 +17,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 91.0,
-   "week_proj": 100.0,
+   "week_proj": 99.0,
    "season_pts": 1739.0,
    "week_rank": 2,
    "season_rank": 4
@@ -41,28 +41,28 @@
    "season_rank": 9
   },
   {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 83.0,
+   "week_proj": 115.0,
+   "season_pts": 1728.0,
+   "week_rank": 5,
+   "season_rank": 6
+  },
+  {
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 81.0,
-   "week_proj": 117.0,
+   "week_proj": 116.0,
    "season_pts": 1744.0,
-   "week_rank": 5,
-   "season_rank": 3
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 80.0,
-   "week_proj": 112.0,
-   "season_pts": 1725.0,
    "week_rank": 6,
-   "season_rank": 6
+   "season_rank": 3
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 76.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1873.0,
    "week_rank": 7,
    "season_rank": 1
@@ -70,9 +70,9 @@
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 64.0,
-   "week_proj": 102.0,
-   "season_pts": 1702.0,
+   "week_pts": 65.0,
+   "week_proj": 100.0,
+   "season_pts": 1703.0,
    "week_rank": 8,
    "season_rank": 7
   },
@@ -80,7 +80,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 62.0,
-   "week_proj": 91.0,
+   "week_proj": 90.0,
    "season_pts": 1778.0,
    "week_rank": 9,
    "season_rank": 2
@@ -88,9 +88,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 29.0,
+   "week_pts": 30.0,
    "week_proj": 71.0,
-   "season_pts": 1628.0,
+   "season_pts": 1629.0,
    "week_rank": 10,
    "season_rank": 8
   }
@@ -176,7 +176,7 @@
     "W/R/T",
     "Brock Bowers",
     "LV - TE",
-    "Q3 10:09, 13-0 vs Ten",
+    "Q3 7:37, 16-0 vs Ten",
     1.0,
     9.0
    ],
@@ -192,7 +192,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Half, 6-6 vs SF",
+    "Q3 9:52, 6-6 vs SF",
     7.0,
     8.0
    ],
@@ -258,7 +258,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Half, 6-6 @ KC",
+    "Q3 9:52, 6-6 @ KC",
     2.0,
     4.0
    ],
@@ -266,7 +266,7 @@
     "WR",
     "Tre Tucker",
     "LV - WR",
-    "Q3 10:08, 13-0 vs Ten",
+    "Q3 7:37, 16-0 vs Ten",
     0.0,
     5.0
    ],
@@ -274,8 +274,8 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Half, 6-6 vs SF",
-    2.0,
+    "Q3 9:52, 6-6 vs SF",
+    3.0,
     6.0
    ],
    [
@@ -324,7 +324,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Half, 6-6 @ KC",
+    "Q3 9:52, 6-6 @ KC",
     1.0,
     17.0
    ],
@@ -486,7 +486,7 @@
     "TE",
     "Gunnar Helm",
     "Ten - TE",
-    "Q3 10:09, 0-13 @ LV",
+    "Q3 7:37, 0-16 @ LV",
     0.0,
     3.0
    ],
@@ -510,8 +510,8 @@
     "K",
     "Matt Gay",
     "LV - K",
-    "Q3 10:09, 13-0 vs Ten",
-    8.0,
+    "Q3 7:37, 16-0 vs Ten",
+    11.0,
     10.0
    ],
    [
@@ -544,7 +544,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Half, 6-6 @ KC",
+    "Q3 9:52, 6-6 @ KC",
     0.0,
     12.0
    ],
@@ -552,7 +552,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q3 10:09, 13-0 vs Ten",
+    "Q3 7:37, 16-0 vs Ten",
     12.0,
     10.0
    ],
@@ -820,7 +820,7 @@
     "W/R/T",
     "Elic Ayomanor",
     "Ten - WR",
-    "Q3 10:09, 0-13 @ LV",
+    "Q3 7:37, 0-16 @ LV",
     0.0,
     7.0
    ],
@@ -846,7 +846,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Q3 10:09, 0-13 @ LV",
+    "Q3 7:37, 0-16 @ LV",
     0.0,
     17.0
    ],
@@ -968,7 +968,7 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Q3 10:09, 0-13 @ LV",
+    "Q3 7:37, 0-16 @ LV",
     1.0,
     12.0
    ],
@@ -976,8 +976,8 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Half, 6-6 vs SF",
-    1.0,
+    "Q3 9:52, 6-6 vs SF",
+    2.0,
     11.0
    ],
    [
@@ -1066,7 +1066,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q3 10:09, 13-0 vs Ten",
+    "Q3 7:37, 16-0 vs Ten",
     3.0,
     19.0
    ],
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Half, 6-6 @ KC",
+    "Q3 9:17, 6-6 @ KC",
     0.0,
     7.0
    ],
@@ -1138,7 +1138,7 @@
     "W/R/T",
     "Mike Washington Jr.",
     "LV - RB",
-    "Q3 10:09, 13-0 vs Ten",
+    "Q3 7:37, 16-0 vs Ten",
     1.0,
     0.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T22:50:14+00:00"
+ "lineups_updated": "2026-12-27T23:00:10+00:00"
 }
