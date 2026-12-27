@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:55:11+00:00",
+ "updated": "2026-12-27T20:05:15+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,27 +7,27 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 102.0,
-   "week_proj": 140.0,
-   "season_pts": 1978.0,
+   "week_pts": 103.0,
+   "week_proj": 141.0,
+   "season_pts": 1979.0,
    "week_rank": 1,
    "season_rank": 7
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 99.0,
-   "week_proj": 162.0,
-   "season_pts": 2065.0,
+   "week_pts": 100.0,
+   "week_proj": 158.0,
+   "season_pts": 2066.0,
    "week_rank": 2,
    "season_rank": 5
   },
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 85.0,
-   "week_proj": 141.0,
-   "season_pts": 2066.0,
+   "week_pts": 90.0,
+   "week_proj": 146.0,
+   "season_pts": 2071.0,
    "week_rank": 3,
    "season_rank": 4
   },
@@ -35,7 +35,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 84.0,
-   "week_proj": 95.0,
+   "week_proj": 92.0,
    "season_pts": 1972.0,
    "week_rank": 4,
    "season_rank": 8
@@ -43,18 +43,18 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 73.0,
-   "week_proj": 129.0,
-   "season_pts": 1732.0,
+   "week_pts": 76.0,
+   "week_proj": 130.0,
+   "season_pts": 1735.0,
    "week_rank": 5,
    "season_rank": 10
   },
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 72.0,
+   "week_pts": 73.0,
    "week_proj": 135.0,
-   "season_pts": 2134.0,
+   "season_pts": 2135.0,
    "week_rank": 6,
    "season_rank": 3
   },
@@ -70,27 +70,27 @@
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 55.0,
-   "week_proj": 134.0,
-   "season_pts": 1937.0,
+   "week_pts": 57.0,
+   "week_proj": 131.0,
+   "season_pts": 1939.0,
    "week_rank": 8,
    "season_rank": 9
   },
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 46.0,
-   "week_proj": 159.0,
-   "season_pts": 2249.0,
+   "week_pts": 50.0,
+   "week_proj": 155.0,
+   "season_pts": 2253.0,
    "week_rank": 9,
    "season_rank": 1
   },
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 39.0,
-   "week_proj": 117.0,
-   "season_pts": 2007.0,
+   "week_pts": 42.0,
+   "week_proj": 116.0,
+   "season_pts": 2010.0,
    "week_rank": 10,
    "season_rank": 6
   }
@@ -136,7 +136,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q3 9:10, 13-6 vs Cle",
+    "Q3 4:52, 20-6 vs Cle",
     0.0,
     11.0
    ],
@@ -160,8 +160,8 @@
     "WR",
     "Harrison Wallace III",
     "Ari - WR",
-    "Q3 12:08, 16-21 @ NO",
-    3.0,
+    "Q3 7:20, 16-21 @ NO",
+    4.0,
     9.0
    ],
    [
@@ -184,7 +184,7 @@
     "W/R/T",
     "Quentin Johnston",
     "LAC - WR",
-    "Q3 9:20, 12-7 @ Mia",
+    "Q3 5:51, 12-10 @ Mia",
     13.0,
     8.0
    ],
@@ -192,7 +192,7 @@
     "DEF",
     "Jets",
     "NYJ - DEF",
-    "Q3 11:41, 24-0 vs NE",
+    "Q3 6:58, 24-0 vs NE",
     15.0,
     7.0
    ]
@@ -282,8 +282,8 @@
     "W/R/T",
     "Jordyn Tyson",
     "NO - WR",
-    "Q3 12:08, 21-16 vs Ari",
-    7.0,
+    "Q3 7:20, 21-16 vs Ari",
+    8.0,
     8.0
    ],
    [
@@ -316,15 +316,15 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q3 10:40, 7-0 @ Pit",
-    10.0,
+    "Q3 4:11, 10-0 @ Pit",
+    11.0,
     16.0
    ],
    [
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q3 10:40, 0-7 vs Car",
+    "Q3 4:11, 0-10 vs Car",
     1.0,
     10.0
    ],
@@ -348,7 +348,7 @@
     "WR",
     "Emeka Egbuka",
     "TB - WR",
-    "Q3 8:36, 20-6 @ Atl",
+    "Q3 2:54, 23-6 @ Atl",
     19.0,
     8.0
    ],
@@ -406,8 +406,8 @@
     "QB",
     "Bryce Young",
     "Car - QB",
-    "Q3 10:40, 7-0 @ Pit",
-    2.0,
+    "Q3 4:11, 10-0 @ Pit",
+    3.0,
     16.0
    ],
    [
@@ -422,7 +422,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q3 11:41, 0-24 @ NYJ",
+    "Q3 6:19, 0-24 @ NYJ",
     5.0,
     12.0
    ],
@@ -430,7 +430,7 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q3 11:41, 24-0 vs NE",
+    "Q3 6:19, 24-0 vs NE",
     3.0,
     9.0
    ],
@@ -478,8 +478,8 @@
     "W/R/T",
     "Hunter Henry",
     "NE - TE",
-    "Q3 11:41, 0-24 @ NYJ",
-    1.0,
+    "Q3 6:19, 0-24 @ NYJ",
+    2.0,
     6.0
    ],
    [
@@ -512,7 +512,7 @@
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Q3 12:08, 21-16 vs Ari",
+    "Q3 7:20, 21-16 vs Ari",
     2.0,
     9.0
    ],
@@ -528,7 +528,7 @@
     "RB",
     "Ollie Gordon II",
     "Mia - RB",
-    "Q3 9:20, 7-12 vs LAC",
+    "Q3 5:51, 10-12 vs LAC",
     11.0,
     8.0
    ],
@@ -552,7 +552,7 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q3 11:41, 24-0 vs NE",
+    "Q3 6:19, 24-0 vs NE",
     14.0,
     11.0
    ],
@@ -568,8 +568,8 @@
     "W/R/T",
     "Caleb Douglas",
     "Mia - WR",
-    "Q3 9:20, 7-12 vs LAC",
-    4.0,
+    "Q3 5:51, 10-12 vs LAC",
+    7.0,
     10.0
    ],
    [
@@ -584,7 +584,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q3 10:40, 0-7 vs Car",
+    "Q3 4:11, 0-10 vs Car",
     5.0,
     6.0
    ]
@@ -634,8 +634,8 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q3 10:40, 7-0 @ Pit",
-    5.0,
+    "Q3 4:11, 10-0 @ Pit",
+    10.0,
     12.0
    ],
    [
@@ -682,8 +682,8 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q3 8:36, 20-6 @ Atl",
-    6.0,
+    "Q3 2:50, 23-9 @ Atl",
+    1.0,
     7.0
    ]
   ],
@@ -716,7 +716,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q3 9:20, 12-7 @ Mia",
+    "Q3 5:51, 12-10 @ Mia",
     3.0,
     10.0
    ],
@@ -724,7 +724,7 @@
     "RB",
     "Rico Dowdle",
     "Pit - RB",
-    "Q3 10:40, 0-7 vs Car",
+    "Q3 4:11, 0-10 vs Car",
     1.0,
     7.0
    ],
@@ -846,7 +846,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q3 10:40, 0-7 vs Car",
+    "Q3 4:11, 0-10 vs Car",
     3.0,
     8.0
    ],
@@ -862,7 +862,7 @@
     "W/R/T",
     "Omar Cooper Jr.",
     "NYJ - WR",
-    "Q3 11:09, 24-0 vs NE",
+    "Q3 6:19, 24-0 vs NE",
     5.0,
     6.0
    ],
@@ -870,7 +870,7 @@
     "W/R/T",
     "Devaughn Vele",
     "NO - WR",
-    "Q3 12:08, 21-16 vs Ari",
+    "Q3 7:20, 21-16 vs Ari",
     2.0,
     7.0
    ],
@@ -896,8 +896,8 @@
     "QB",
     "Spencer Rattler",
     "NO - QB",
-    "Q3 12:08, 21-16 vs Ari",
-    15.0,
+    "Q3 7:20, 21-16 vs Ari",
+    16.0,
     17.0
    ],
    [
@@ -912,7 +912,7 @@
     "RB",
     "Sean Tucker",
     "TB - RB",
-    "Q3 8:32, 23-6 @ Atl",
+    "Q3 2:50, 23-9 @ Atl",
     14.0,
     12.0
    ],
@@ -920,15 +920,15 @@
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q3 11:09, 24-0 vs NE",
-    11.0,
+    "Q3 6:19, 24-0 vs NE",
+    14.0,
     8.0
    ],
    [
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Q3 12:08, 21-16 vs Ari",
+    "Q3 7:20, 21-16 vs Ari",
     1.0,
     13.0
    ],
@@ -936,7 +936,7 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q3 9:10, 6-13 @ Bal",
+    "Q3 4:52, 6-20 @ Bal",
     2.0,
     9.0
    ],
@@ -960,7 +960,7 @@
     "W/R/T",
     "Trey McBride",
     "Ari - TE",
-    "Q3 12:08, 16-21 @ NO",
+    "Q3 7:20, 16-21 @ NO",
     3.0,
     14.0
    ],
@@ -986,7 +986,7 @@
     "QB",
     "Shedeur Sanders",
     "Cle - QB",
-    "Q3 9:10, 6-13 @ Bal",
+    "Q3 4:52, 6-20 @ Bal",
     2.0,
     14.0
    ],
@@ -994,7 +994,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q3 9:20, 12-7 @ Mia",
+    "Q3 5:51, 12-10 @ Mia",
     9.0,
     16.0
    ],
@@ -1018,7 +1018,7 @@
     "RB",
     "Brian Robinson Jr.",
     "Atl - RB",
-    "Q3 8:32, 6-23 vs TB",
+    "Q3 2:50, 9-23 vs TB",
     2.0,
     9.0
    ],
@@ -1034,7 +1034,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q3 9:10, 13-6 vs Cle",
+    "Q3 4:52, 20-6 vs Cle",
     6.0,
     13.0
    ],
@@ -1050,7 +1050,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q3 9:10, 6-13 @ Bal",
+    "Q3 4:52, 6-20 @ Bal",
     3.0,
     10.0
    ],
@@ -1058,7 +1058,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q3 9:20, 12-7 @ Mia",
+    "Q3 5:51, 12-10 @ Mia",
     4.0,
     11.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T19:55:11+00:00"
+ "lineups_updated": "2026-12-27T20:05:15+00:00"
 }
