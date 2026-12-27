@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:15:13+00:00",
+ "updated": "2026-12-27T01:25:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -35,7 +35,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 67.0,
-   "week_proj": 103.0,
+   "week_proj": 102.0,
    "season_pts": 1955.0,
    "week_rank": 4,
    "season_rank": 7
@@ -43,9 +43,9 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 52.0,
-   "week_proj": 139.0,
-   "season_pts": 1928.0,
+   "week_pts": 62.0,
+   "week_proj": 148.0,
+   "season_pts": 1938.0,
    "week_rank": 5,
    "season_rank": 8
   },
@@ -62,7 +62,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 32.0,
-   "week_proj": 119.0,
+   "week_proj": 117.0,
    "season_pts": 2094.0,
    "week_rank": 7,
    "season_rank": 3
@@ -79,9 +79,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 22.0,
+   "week_pts": 23.0,
    "week_proj": 141.0,
-   "season_pts": 1990.0,
+   "season_pts": 1991.0,
    "week_rank": 9,
    "season_rank": 6
   },
@@ -104,8 +104,8 @@
     "QB",
     "Kirk Cousins",
     "Min - QB",
-    "Q1 11:26, 0-0 vs Was",
-    0.0,
+    "Q1 6:36, 7-0 vs Was",
+    8.0,
     16.0
    ],
    [
@@ -120,8 +120,8 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q1 11:26, 0-0 vs Was",
-    0.0,
+    "Q1 6:36, 7-0 vs Was",
+    2.0,
     8.0
    ],
    [
@@ -202,7 +202,7 @@
     "QB",
     "Jayden Daniels",
     "Was - QB",
-    "Q1 11:26, 0-0 @ Min",
+    "Q1 6:36, 0-7 @ Min",
     0.0,
     14.0
    ],
@@ -266,7 +266,7 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q1 11:26, 0-0 vs Was",
+    "Q1 6:36, 7-0 vs Was",
     0.0,
     10.0
    ],
@@ -282,7 +282,7 @@
     "W/R/T",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Q1 11:26, 0-0 @ Min",
+    "Q1 6:36, 0-7 @ Min",
     0.0,
     6.0
    ],
@@ -446,15 +446,15 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Q1 11:26, 0-0 @ Min",
-    0.0,
+    "Q1 6:36, 0-7 @ Min",
+    1.0,
     10.0
    ],
    [
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q1 11:26, 0-0 vs Was",
+    "Q1 6:36, 7-0 vs Was",
     0.0,
     8.0
    ],
@@ -780,7 +780,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q1 11:26, 0-0 vs Was",
+    "Q1 6:36, 7-0 vs Was",
     10.0,
     8.0
    ]
@@ -830,7 +830,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q1 11:26, 0-0 vs Was",
+    "Q1 6:36, 7-0 vs Was",
     1.0,
     16.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T01:15:13+00:00"
+ "lineups_updated": "2026-12-27T01:25:10+00:00"
 }
