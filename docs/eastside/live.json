@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:25:13+00:00",
+ "updated": "2026-12-27T00:35:19+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,10 +8,19 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 82.0,
-   "week_proj": 152.0,
+   "week_proj": 151.0,
    "season_pts": 2063.0,
    "week_rank": 1,
    "season_rank": 4
+  },
+  {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 69.0,
+   "week_proj": 149.0,
+   "season_pts": 2035.0,
+   "week_rank": 2,
+   "season_rank": 5
   },
   {
    "team": "Maverick",
@@ -19,32 +28,23 @@
    "week_pts": 66.0,
    "week_proj": 103.0,
    "season_pts": 1954.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 7
   },
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 59.0,
-   "week_proj": 128.0,
+   "week_proj": 127.0,
    "season_pts": 2177.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 2
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 59.0,
-   "week_proj": 140.0,
-   "season_pts": 2025.0,
-   "week_rank": 3,
-   "season_rank": 5
   },
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 52.0,
-   "week_proj": 141.0,
+   "week_proj": 139.0,
    "season_pts": 1928.0,
    "week_rank": 5,
    "season_rank": 8
@@ -53,7 +53,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 37.0,
-   "week_proj": 120.0,
+   "week_proj": 119.0,
    "season_pts": 1696.0,
    "week_rank": 6,
    "season_rank": 10
@@ -106,7 +106,7 @@
     "Min - QB",
     "Sat 5:00 pm vs Was",
     null,
-    17.0
+    16.0
    ],
    [
     "QB",
@@ -152,7 +152,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q4 4:30, 41-16 @ Ind",
+    "Q4 1:57, 41-23 @ Ind",
     9.0,
     14.0
    ],
@@ -364,8 +364,8 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q4 4:30, 16-41 vs Cin",
-    9.0,
+    "Q4 1:57, 23-41 vs Cin",
+    19.0,
     10.0
    ],
    [
@@ -536,7 +536,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q4 4:30, 41-16 @ Ind",
+    "Q4 1:15, 41-23 @ Ind",
     14.0,
     18.0
    ],
@@ -594,7 +594,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q4 4:30, 41-16 @ Ind",
+    "Q4 1:15, 41-23 @ Ind",
     26.0,
     23.0
    ],
@@ -610,7 +610,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q4 4:30, 16-41 vs Cin",
+    "Q4 1:15, 23-41 vs Cin",
     20.0,
     12.0
    ],
@@ -658,7 +658,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q4 4:30, 41-16 @ Ind",
+    "Q4 1:15, 41-23 @ Ind",
     9.0,
     6.0
    ],
@@ -782,7 +782,7 @@
     "Min - DEF",
     "Sat 5:00 pm vs Was",
     null,
-    8.0
+    7.0
    ]
   ],
   "Maverick": [
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T00:25:13+00:00"
+ "lineups_updated": "2026-12-27T00:35:19+00:00"
 }
