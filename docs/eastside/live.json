@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:55:12+00:00",
+ "updated": "2026-12-27T01:05:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -35,7 +35,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 59.0,
-   "week_proj": 127.0,
+   "week_proj": 128.0,
    "season_pts": 2177.0,
    "week_rank": 4,
    "season_rank": 2
@@ -782,7 +782,7 @@
     "Min - DEF",
     "Sat 5:00 pm vs Was",
     null,
-    7.0
+    8.0
    ]
   ],
   "Maverick": [
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T00:55:12+00:00"
+ "lineups_updated": "2026-12-27T01:05:13+00:00"
 }
