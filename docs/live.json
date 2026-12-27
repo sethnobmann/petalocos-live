@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:30:16+00:00",
+ "updated": "2026-12-27T22:40:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -43,9 +43,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 80.0,
-   "week_proj": 119.0,
-   "season_pts": 1743.0,
+   "week_pts": 81.0,
+   "week_proj": 117.0,
+   "season_pts": 1744.0,
    "week_rank": 5,
    "season_rank": 3
   },
@@ -55,14 +55,14 @@
    "week_pts": 80.0,
    "week_proj": 113.0,
    "season_pts": 1725.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 6
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 76.0,
-   "week_proj": 121.0,
+   "week_proj": 120.0,
    "season_pts": 1873.0,
    "week_rank": 7,
    "season_rank": 1
@@ -176,7 +176,7 @@
     "W/R/T",
     "Brock Bowers",
     "LV - TE",
-    "Half, 13-0 vs Ten",
+    "Q3 13:31, 13-0 vs Ten",
     1.0,
     9.0
    ],
@@ -192,7 +192,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Q2 1:57, 6-6 vs SF",
+    "Half, 6-6 vs SF",
     7.0,
     8.0
    ],
@@ -258,7 +258,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q2 1:57, 6-6 @ KC",
+    "Half, 6-6 @ KC",
     2.0,
     4.0
    ],
@@ -266,7 +266,7 @@
     "WR",
     "Tre Tucker",
     "LV - WR",
-    "Half, 13-0 vs Ten",
+    "Q3 13:31, 13-0 vs Ten",
     0.0,
     5.0
    ],
@@ -274,7 +274,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q2 1:57, 6-6 vs SF",
+    "Half, 6-6 vs SF",
     2.0,
     6.0
    ],
@@ -324,7 +324,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q2 1:57, 6-6 @ KC",
+    "Half, 6-6 @ KC",
     1.0,
     17.0
    ],
@@ -486,7 +486,7 @@
     "TE",
     "Gunnar Helm",
     "Ten - TE",
-    "Half, 0-13 @ LV",
+    "Q3 13:31, 0-13 @ LV",
     0.0,
     3.0
    ],
@@ -510,7 +510,7 @@
     "K",
     "Matt Gay",
     "LV - K",
-    "Half, 13-0 vs Ten",
+    "Q3 13:31, 13-0 vs Ten",
     8.0,
     10.0
    ],
@@ -544,7 +544,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q2 1:57, 6-6 @ KC",
+    "Half, 6-6 @ KC",
     0.0,
     12.0
    ],
@@ -552,8 +552,8 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Half, 13-0 vs Ten",
-    11.0,
+    "Q3 13:31, 13-0 vs Ten",
+    12.0,
     10.0
    ],
    [
@@ -820,7 +820,7 @@
     "W/R/T",
     "Elic Ayomanor",
     "Ten - WR",
-    "Half, 0-13 @ LV",
+    "Q3 13:31, 0-13 @ LV",
     0.0,
     7.0
    ],
@@ -846,7 +846,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Half, 0-13 @ LV",
+    "Q3 13:31, 0-13 @ LV",
     0.0,
     17.0
    ],
@@ -968,7 +968,7 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Half, 0-13 @ LV",
+    "Q3 13:31, 0-13 @ LV",
     1.0,
     12.0
    ],
@@ -976,7 +976,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q2 1:57, 6-6 vs SF",
+    "Half, 6-6 vs SF",
     1.0,
     11.0
    ],
@@ -1066,7 +1066,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Half, 13-0 vs Ten",
+    "Q3 13:31, 13-0 vs Ten",
     2.0,
     19.0
    ],
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q2 1:57, 6-6 @ KC",
+    "Half, 6-6 @ KC",
     0.0,
     7.0
    ],
@@ -1138,7 +1138,7 @@
     "W/R/T",
     "Mike Washington Jr.",
     "LV - RB",
-    "Half, 13-0 vs Ten",
+    "Q3 13:31, 13-0 vs Ten",
     1.0,
     4.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T22:30:16+00:00"
+ "lineups_updated": "2026-12-27T22:40:13+00:00"
 }
