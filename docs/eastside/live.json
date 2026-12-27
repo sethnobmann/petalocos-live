@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:25:10+00:00",
+ "updated": "2026-12-27T01:35:05+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,18 +7,18 @@
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 74.0,
-   "week_proj": 142.0,
-   "season_pts": 2055.0,
+   "week_pts": 82.0,
+   "week_proj": 150.0,
+   "season_pts": 2063.0,
    "week_rank": 1,
    "season_rank": 4
   },
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 69.0,
-   "week_proj": 128.0,
-   "season_pts": 2187.0,
+   "week_pts": 70.0,
+   "week_proj": 129.0,
+   "season_pts": 2188.0,
    "week_rank": 2,
    "season_rank": 2
   },
@@ -28,14 +28,14 @@
    "week_pts": 69.0,
    "week_proj": 149.0,
    "season_pts": 2035.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 5
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 67.0,
-   "week_proj": 102.0,
+   "week_proj": 101.0,
    "season_pts": 1955.0,
    "week_rank": 4,
    "season_rank": 7
@@ -44,7 +44,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 62.0,
-   "week_proj": 148.0,
+   "week_proj": 146.0,
    "season_pts": 1938.0,
    "week_rank": 5,
    "season_rank": 8
@@ -62,7 +62,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 32.0,
-   "week_proj": 117.0,
+   "week_proj": 113.0,
    "season_pts": 2094.0,
    "week_rank": 7,
    "season_rank": 3
@@ -80,7 +80,7 @@
    "team": "El Jefe",
    "manager": "Danny",
    "week_pts": 23.0,
-   "week_proj": 141.0,
+   "week_proj": 140.0,
    "season_pts": 1991.0,
    "week_rank": 9,
    "season_rank": 6
@@ -104,7 +104,7 @@
     "QB",
     "Kirk Cousins",
     "Min - QB",
-    "Q1 6:36, 7-0 vs Was",
+    "Q1 2:05, 7-0 vs Was",
     8.0,
     16.0
    ],
@@ -120,7 +120,7 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q1 6:36, 7-0 vs Was",
+    "Q1 2:05, 7-0 vs Was",
     2.0,
     8.0
    ],
@@ -202,7 +202,7 @@
     "QB",
     "Jayden Daniels",
     "Was - QB",
-    "Q1 6:36, 0-7 @ Min",
+    "Q1 2:05, 0-7 @ Min",
     0.0,
     14.0
    ],
@@ -266,7 +266,7 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q1 6:36, 7-0 vs Was",
+    "Q1 2:05, 7-0 vs Was",
     0.0,
     10.0
    ],
@@ -282,7 +282,7 @@
     "W/R/T",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Q1 6:36, 0-7 @ Min",
+    "Q1 2:05, 0-7 @ Min",
     0.0,
     6.0
    ],
@@ -446,7 +446,7 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Q1 6:36, 0-7 @ Min",
+    "Q1 2:05, 0-7 @ Min",
     1.0,
     10.0
    ],
@@ -454,7 +454,7 @@
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q1 6:36, 7-0 vs Was",
+    "Q1 2:05, 7-0 vs Was",
     0.0,
     8.0
    ],
@@ -611,7 +611,7 @@
     "Jonathan Taylor",
     "Ind - RB",
     "Final L 23-41 vs Cin",
-    12.0,
+    20.0,
     12.0
    ],
    [
@@ -780,8 +780,8 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q1 6:36, 7-0 vs Was",
-    10.0,
+    "Q1 2:05, 7-0 vs Was",
+    11.0,
     8.0
    ]
   ],
@@ -830,7 +830,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q1 6:36, 7-0 vs Was",
+    "Q1 2:05, 7-0 vs Was",
     1.0,
     16.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T01:25:10+00:00"
+ "lineups_updated": "2026-12-27T01:35:05+00:00"
 }
