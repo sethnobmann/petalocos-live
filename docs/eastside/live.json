@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:35:07+00:00",
+ "updated": "2026-12-27T18:45:14+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 85.0,
+   "week_pts": 87.0,
    "week_proj": 134.0,
-   "season_pts": 1961.0,
+   "season_pts": 1963.0,
    "week_rank": 1,
    "season_rank": 8
   },
@@ -17,7 +17,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 84.0,
-   "week_proj": 160.0,
+   "week_proj": 158.0,
    "season_pts": 2050.0,
    "week_rank": 2,
    "season_rank": 5
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 79.0,
-   "week_proj": 139.0,
+   "week_proj": 138.0,
    "season_pts": 2060.0,
    "week_rank": 3,
    "season_rank": 4
@@ -34,9 +34,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 75.0,
-   "week_proj": 93.0,
-   "season_pts": 1963.0,
+   "week_pts": 77.0,
+   "week_proj": 92.0,
+   "season_pts": 1965.0,
    "week_rank": 4,
    "season_rank": 7
   },
@@ -53,7 +53,7 @@
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 66.0,
-   "week_proj": 125.0,
+   "week_proj": 124.0,
    "season_pts": 2184.0,
    "week_rank": 6,
    "season_rank": 2
@@ -61,9 +61,9 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 53.0,
-   "week_proj": 119.0,
-   "season_pts": 1712.0,
+   "week_pts": 54.0,
+   "week_proj": 118.0,
+   "season_pts": 1713.0,
    "week_rank": 7,
    "season_rank": 10
   },
@@ -71,7 +71,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 37.0,
-   "week_proj": 144.0,
+   "week_proj": 143.0,
    "season_pts": 1919.0,
    "week_rank": 8,
    "season_rank": 9
@@ -79,18 +79,18 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 32.0,
-   "week_proj": 126.0,
-   "season_pts": 2000.0,
+   "week_pts": 33.0,
+   "week_proj": 123.0,
+   "season_pts": 2001.0,
    "week_rank": 9,
    "season_rank": 6
   },
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 3.0,
-   "week_proj": 144.0,
-   "season_pts": 2206.0,
+   "week_pts": 4.0,
+   "week_proj": 141.0,
+   "season_pts": 2207.0,
    "week_rank": 10,
    "season_rank": 1
   }
@@ -136,7 +136,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q1 3:30, 7-3 vs Cle",
+    "Q2 14:10, 7-6 vs Cle",
     0.0,
     11.0
    ],
@@ -160,8 +160,8 @@
     "WR",
     "Harrison Wallace III",
     "Ari - WR",
-    "Q1 4:29, 3-0 @ NO",
-    0.0,
+    "Q1 0:00, 3-7 @ NO",
+    1.0,
     9.0
    ],
    [
@@ -184,15 +184,15 @@
     "W/R/T",
     "Quentin Johnston",
     "LAC - WR",
-    "Q1 0:47, 3-0 @ Mia",
-    2.0,
+    "Q2 13:07, 6-0 @ Mia",
+    3.0,
     8.0
    ],
    [
     "DEF",
     "Jets",
     "NYJ - DEF",
-    "Q1 0:00, 7-0 vs NE",
+    "Q2 9:05, 7-0 vs NE",
     12.0,
     7.0
    ]
@@ -282,7 +282,7 @@
     "W/R/T",
     "Jordyn Tyson",
     "NO - WR",
-    "Q1 4:29, 0-3 vs Ari",
+    "Q1 0:00, 7-3 vs Ari",
     2.0,
     8.0
    ],
@@ -316,7 +316,7 @@
     "RB",
     "Chuba Hubbard",
     "Car - RB",
-    "Q1 3:19, 0-0 @ Pit",
+    "Q1 0:00, 0-0 @ Pit",
     0.0,
     16.0
    ],
@@ -324,7 +324,7 @@
     "RB",
     "Jaylen Warren",
     "Pit - RB",
-    "Q1 3:19, 0-0 vs Car",
+    "Q1 0:00, 0-0 vs Car",
     1.0,
     10.0
    ],
@@ -348,7 +348,7 @@
     "WR",
     "Emeka Egbuka",
     "TB - WR",
-    "Q2 12:28, 7-3 @ Atl",
+    "Q2 9:47, 10-3 @ Atl",
     14.0,
     8.0
    ],
@@ -406,7 +406,7 @@
     "QB",
     "Bryce Young",
     "Car - QB",
-    "Q1 3:19, 0-0 @ Pit",
+    "Q1 0:00, 0-0 @ Pit",
     0.0,
     16.0
    ],
@@ -422,7 +422,7 @@
     "RB",
     "Rhamondre Stevenson",
     "NE - RB",
-    "Q1 0:00, 0-7 @ NYJ",
+    "Q2 9:05, 0-7 @ NYJ",
     1.0,
     12.0
    ],
@@ -430,8 +430,8 @@
     "RB",
     "Breece Hall",
     "NYJ - RB",
-    "Q1 0:00, 7-0 vs NE",
-    1.0,
+    "Q2 9:05, 7-0 vs NE",
+    2.0,
     9.0
    ],
    [
@@ -478,7 +478,7 @@
     "W/R/T",
     "Hunter Henry",
     "NE - TE",
-    "Q1 0:00, 0-7 @ NYJ",
+    "Q2 9:05, 0-7 @ NYJ",
     1.0,
     6.0
    ],
@@ -512,7 +512,7 @@
     "RB",
     "Travis Etienne Jr.",
     "NO - RB",
-    "Q1 4:25, 6-3 vs Ari",
+    "Q1 0:00, 7-3 vs Ari",
     1.0,
     9.0
    ],
@@ -528,7 +528,7 @@
     "RB",
     "Ollie Gordon II",
     "Mia - RB",
-    "Q1 0:47, 0-3 vs LAC",
+    "Q2 13:07, 0-6 vs LAC",
     2.0,
     8.0
    ],
@@ -552,8 +552,8 @@
     "WR",
     "Garrett Wilson",
     "NYJ - WR",
-    "Q1 0:00, 7-0 vs NE",
-    0.0,
+    "Q2 9:05, 7-0 vs NE",
+    1.0,
     11.0
    ],
    [
@@ -568,7 +568,7 @@
     "W/R/T",
     "Caleb Douglas",
     "Mia - WR",
-    "Q1 0:47, 0-3 vs LAC",
+    "Q2 13:07, 0-6 vs LAC",
     0.0,
     10.0
    ],
@@ -584,7 +584,7 @@
     "DEF",
     "Steelers",
     "Pit - DEF",
-    "Q1 3:19, 0-0 vs Car",
+    "Q1 0:00, 0-0 vs Car",
     13.0,
     6.0
    ]
@@ -634,7 +634,7 @@
     "WR",
     "Tetairoa McMillan",
     "Car - WR",
-    "Q1 3:24, 0-0 @ Pit",
+    "Q2 15:00, 0-0 @ Pit",
     0.0,
     12.0
    ],
@@ -682,7 +682,7 @@
     "DEF",
     "Buccaneers",
     "TB - DEF",
-    "Q2 12:45, 7-3 @ Atl",
+    "Q2 9:44, 10-3 @ Atl",
     5.0,
     7.0
    ]
@@ -716,7 +716,7 @@
     "RB",
     "Omarion Hampton",
     "LAC - RB",
-    "Q1 0:47, 3-0 @ Mia",
+    "Q2 12:35, 6-0 @ Mia",
     1.0,
     10.0
    ],
@@ -724,7 +724,7 @@
     "RB",
     "Rico Dowdle",
     "Pit - RB",
-    "Q1 3:24, 0-0 vs Car",
+    "Q2 15:00, 0-0 vs Car",
     0.0,
     7.0
    ],
@@ -846,7 +846,7 @@
     "WR",
     "DK Metcalf",
     "Pit - WR",
-    "Q1 3:24, 0-0 vs Car",
+    "Q2 15:00, 0-0 vs Car",
     0.0,
     8.0
    ],
@@ -862,7 +862,7 @@
     "W/R/T",
     "Omar Cooper Jr.",
     "NYJ - WR",
-    "Q1 0:00, 7-0 vs NE",
+    "Q2 9:05, 7-0 vs NE",
     1.0,
     6.0
    ],
@@ -870,8 +870,8 @@
     "W/R/T",
     "Devaughn Vele",
     "NO - WR",
-    "Q1 4:25, 6-3 vs Ari",
-    0.0,
+    "Q1 0:00, 7-3 vs Ari",
+    2.0,
     7.0
    ],
    [
@@ -896,7 +896,7 @@
     "QB",
     "Spencer Rattler",
     "NO - QB",
-    "Q1 4:25, 6-3 vs Ari",
+    "Q1 0:00, 7-3 vs Ari",
     0.0,
     17.0
    ],
@@ -912,7 +912,7 @@
     "RB",
     "Sean Tucker",
     "TB - RB",
-    "Q2 12:45, 7-3 @ Atl",
+    "Q2 9:44, 10-3 @ Atl",
     2.0,
     12.0
    ],
@@ -920,7 +920,7 @@
     "RB",
     "Braelon Allen",
     "NYJ - RB",
-    "Q1 0:00, 7-0 vs NE",
+    "Q2 9:05, 7-0 vs NE",
     0.0,
     8.0
    ],
@@ -928,7 +928,7 @@
     "WR",
     "Chris Olave",
     "NO - WR",
-    "Q1 4:25, 6-3 vs Ari",
+    "Q1 0:00, 7-3 vs Ari",
     0.0,
     13.0
    ],
@@ -936,7 +936,7 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "Q1 2:30, 3-7 @ Bal",
+    "Q2 14:10, 6-7 @ Bal",
     1.0,
     9.0
    ],
@@ -960,7 +960,7 @@
     "W/R/T",
     "Trey McBride",
     "Ari - TE",
-    "Q1 4:25, 3-6 @ NO",
+    "Q1 0:00, 3-7 @ NO",
     1.0,
     14.0
    ],
@@ -986,7 +986,7 @@
     "QB",
     "Shedeur Sanders",
     "Cle - QB",
-    "Q1 2:49, 3-7 @ Bal",
+    "Q2 14:04, 6-7 @ Bal",
     1.0,
     14.0
    ],
@@ -994,7 +994,7 @@
     "QB",
     "Justin Herbert",
     "LAC - QB",
-    "Q1 0:47, 3-0 @ Mia",
+    "Q2 12:35, 6-0 @ Mia",
     1.0,
     16.0
    ],
@@ -1018,7 +1018,7 @@
     "RB",
     "Brian Robinson Jr.",
     "Atl - RB",
-    "Q2 12:45, 3-7 vs TB",
+    "Q2 9:44, 3-10 vs TB",
     1.0,
     9.0
    ],
@@ -1034,7 +1034,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q1 2:49, 7-3 vs Cle",
+    "Q2 14:04, 7-6 vs Cle",
     1.0,
     13.0
    ],
@@ -1050,7 +1050,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "Q1 2:49, 3-7 @ Bal",
+    "Q2 14:04, 6-7 @ Bal",
     1.0,
     10.0
    ],
@@ -1058,7 +1058,7 @@
     "W/R/T",
     "Ladd McConkey",
     "LAC - WR",
-    "Q1 0:47, 3-0 @ Mia",
+    "Q2 12:35, 6-0 @ Mia",
     1.0,
     11.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T18:35:07+00:00"
+ "lineups_updated": "2026-12-27T18:45:14+00:00"
 }
