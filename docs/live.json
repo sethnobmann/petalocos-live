@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:10:13+00:00",
+ "updated": "2026-12-27T00:20:19+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -25,29 +25,29 @@
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
-   "week_pts": 49.0,
-   "week_proj": 114.0,
-   "season_pts": 1522.0,
+   "week_pts": 50.0,
+   "week_proj": 113.0,
+   "season_pts": 1523.0,
    "week_rank": 3,
    "season_rank": 9
   },
   {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 41.0,
-   "week_proj": 118.0,
-   "season_pts": 1838.0,
-   "week_rank": 4,
-   "season_rank": 1
-  },
-  {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 40.0,
-   "week_proj": 125.0,
-   "season_pts": 1678.0,
-   "week_rank": 5,
+   "week_pts": 49.0,
+   "week_proj": 133.0,
+   "season_pts": 1687.0,
+   "week_rank": 4,
    "season_rank": 6
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 47.0,
+   "week_proj": 123.0,
+   "season_pts": 1844.0,
+   "week_rank": 5,
+   "season_rank": 1
   },
   {
    "team": "Maverick",
@@ -71,7 +71,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 27.0,
-   "week_proj": 111.0,
+   "week_proj": 110.0,
    "season_pts": 1690.0,
    "week_rank": 8,
    "season_rank": 5
@@ -104,8 +104,8 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q4 11:07, 34-16 @ Ind",
-    20.0,
+    "Q4 7:51, 41-16 @ Ind",
+    26.0,
     23.0
    ],
    [
@@ -234,7 +234,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q4 11:07, 34-16 @ Ind",
+    "Q4 7:51, 41-16 @ Ind",
     0.0,
     0.0
    ],
@@ -340,7 +340,7 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q4 11:00, 16-34 vs Cin",
+    "Q4 7:51, 16-41 vs Cin",
     18.0,
     10.0
    ],
@@ -592,7 +592,7 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q4 11:00, 16-34 vs Cin",
+    "Q4 7:51, 16-41 vs Cin",
     2.0,
     5.0
    ],
@@ -774,7 +774,7 @@
     "NYG - RB",
     "Mon 5:15 pm @ Det",
     null,
-    5.0
+    6.0
    ],
    [
     "WR",
@@ -796,7 +796,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q4 11:00, 34-16 @ Ind",
+    "Q4 7:51, 41-16 @ Ind",
     8.0,
     9.0
    ],
@@ -854,7 +854,7 @@
     "QB",
     "Anthony Richardson Sr.",
     "Ind - QB",
-    "Q4 11:00, 16-34 vs Cin",
+    "Q4 7:51, 16-41 vs Cin",
     14.0,
     17.0
    ],
@@ -992,7 +992,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q4 11:00, 34-16 @ Ind",
+    "Q4 7:51, 41-16 @ Ind",
     9.0,
     13.0
    ],
@@ -1032,16 +1032,16 @@
     "W/R/T",
     "Samaje Perine",
     "Cin - RB",
-    "Q4 11:00, 34-16 @ Ind",
-    17.0,
+    "Q4 7:51, 41-16 @ Ind",
+    25.0,
     10.0
    ],
    [
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q4 11:00, 34-16 @ Ind",
-    12.0,
+    "Q4 7:51, 41-16 @ Ind",
+    13.0,
     10.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T00:10:13+00:00"
+ "lineups_updated": "2026-12-27T00:20:19+00:00"
 }
