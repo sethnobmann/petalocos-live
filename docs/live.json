@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:30:09+00:00",
+ "updated": "2026-12-27T21:40:12+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -16,9 +16,9 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 90.0,
-   "week_proj": 108.0,
-   "season_pts": 1738.0,
+   "week_pts": 91.0,
+   "week_proj": 105.0,
+   "season_pts": 1739.0,
    "week_rank": 2,
    "season_rank": 3
   },
@@ -26,7 +26,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 89.0,
-   "week_proj": 117.0,
+   "week_proj": 116.0,
    "season_pts": 1562.0,
    "week_rank": 3,
    "season_rank": 9
@@ -35,7 +35,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 89.0,
-   "week_proj": 113.0,
+   "week_proj": 112.0,
    "season_pts": 1731.0,
    "week_rank": 3,
    "season_rank": 5
@@ -43,9 +43,9 @@
   {
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
-   "week_pts": 72.0,
-   "week_proj": 110.0,
-   "season_pts": 1717.0,
+   "week_pts": 75.0,
+   "week_proj": 112.0,
+   "season_pts": 1720.0,
    "week_rank": 5,
    "season_rank": 6
   },
@@ -53,7 +53,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 71.0,
-   "week_proj": 117.0,
+   "week_proj": 115.0,
    "season_pts": 1734.0,
    "week_rank": 6,
    "season_rank": 4
@@ -62,34 +62,34 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 68.0,
-   "week_proj": 119.0,
+   "week_proj": 118.0,
    "season_pts": 1865.0,
    "week_rank": 7,
    "season_rank": 1
   },
   {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 62.0,
+   "week_proj": 92.0,
+   "season_pts": 1778.0,
+   "week_rank": 8,
+   "season_rank": 2
+  },
+  {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 62.0,
-   "week_proj": 108.0,
+   "week_proj": 107.0,
    "season_pts": 1700.0,
    "week_rank": 8,
    "season_rank": 7
   },
   {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 61.0,
-   "week_proj": 92.0,
-   "season_pts": 1777.0,
-   "week_rank": 9,
-   "season_rank": 2
-  },
-  {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 25.0,
-   "week_proj": 73.0,
+   "week_proj": 72.0,
    "season_pts": 1624.0,
    "week_rank": 10,
    "season_rank": 8
@@ -168,7 +168,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "OT 0:58, 20-20 @ Bal",
+    "Final L 20-23 @ Bal",
     2.0,
     5.0
    ],
@@ -176,7 +176,7 @@
     "W/R/T",
     "Brock Bowers",
     "LV - TE",
-    "Q1 2:51, 0-0 vs Ten",
+    "Q1 0:55, 3-0 vs Ten",
     0.0,
     9.0
    ],
@@ -192,7 +192,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Q1 12:29, 0-0 vs SF",
+    "Q1 6:48, 0-3 vs SF",
     0.0,
     8.0
    ],
@@ -258,7 +258,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q1 11:42, 0-0 @ KC",
+    "Q1 6:48, 3-0 @ KC",
     0.0,
     4.0
    ],
@@ -266,7 +266,7 @@
     "WR",
     "Tre Tucker",
     "LV - WR",
-    "Q1 2:07, 0-0 vs Ten",
+    "Q1 0:55, 3-0 vs Ten",
     0.0,
     5.0
    ],
@@ -274,7 +274,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q1 11:42, 0-0 vs SF",
+    "Q1 6:48, 0-3 vs SF",
     0.0,
     6.0
    ],
@@ -324,8 +324,8 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q1 11:42, 0-0 @ KC",
-    0.0,
+    "Q1 6:48, 3-0 @ KC",
+    1.0,
     17.0
    ],
    [
@@ -364,7 +364,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "OT 0:58, 20-20 vs Cle",
+    "Final W 23-20 vs Cle",
     2.0,
     7.0
    ],
@@ -410,7 +410,7 @@
    ],
    [
     "DEF",
-    "Washington",
+    "Commanders",
     "Was - DEF",
     "Final W 17-10 @ Min",
     6.0,
@@ -486,7 +486,7 @@
     "TE",
     "Gunnar Helm",
     "Ten - TE",
-    "Q1 2:07, 0-0 @ LV",
+    "Q1 0:49, 0-3 @ LV",
     0.0,
     3.0
    ],
@@ -502,7 +502,7 @@
     "W/R/T",
     "Justice Hill",
     "Bal - RB",
-    "OT 0:58, 20-20 vs Cle",
+    "Final W 23-20 vs Cle",
     15.0,
     3.0
    ],
@@ -510,8 +510,8 @@
     "K",
     "Matt Gay",
     "LV - K",
-    "Q1 2:07, 0-0 vs Ten",
-    0.0,
+    "Q1 0:49, 3-0 vs Ten",
+    3.0,
     10.0
    ],
    [
@@ -544,7 +544,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q1 11:42, 0-0 @ KC",
+    "Q1 6:48, 3-0 @ KC",
     0.0,
     12.0
    ],
@@ -552,7 +552,7 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q1 2:07, 0-0 vs Ten",
+    "Q1 0:49, 3-0 vs Ten",
     2.0,
     10.0
    ],
@@ -666,7 +666,7 @@
     "RB",
     "Quinshon Judkins",
     "Cle - RB",
-    "OT 0:58, 20-20 @ Bal",
+    "Final L 20-23 @ Bal",
     1.0,
     4.0
    ],
@@ -706,7 +706,7 @@
     "W/R/T",
     "Dylan Sampson",
     "Cle - RB",
-    "OT 0:58, 20-20 @ Bal",
+    "Final L 20-23 @ Bal",
     1.0,
     3.0
    ],
@@ -756,8 +756,8 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "OT 0:58, 20-20 vs Cle",
-    0.0,
+    "Final W 23-20 vs Cle",
+    1.0,
     10.0
    ],
    [
@@ -820,7 +820,7 @@
     "W/R/T",
     "Elic Ayomanor",
     "Ten - WR",
-    "Q1 2:07, 0-0 @ LV",
+    "Q1 0:49, 0-3 @ LV",
     0.0,
     7.0
    ],
@@ -846,7 +846,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Q1 2:04, 0-0 @ LV",
+    "Q1 0:49, 0-3 @ LV",
     0.0,
     17.0
    ],
@@ -886,7 +886,7 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "OT 0:58, 20-20 @ Bal",
+    "Final L 20-23 @ Bal",
     1.0,
     5.0
    ],
@@ -968,7 +968,7 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Q1 2:04, 0-0 @ LV",
+    "Q1 0:49, 0-3 @ LV",
     0.0,
     12.0
    ],
@@ -976,7 +976,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q1 11:42, 0-0 vs SF",
+    "Q1 6:48, 0-3 vs SF",
     0.0,
     11.0
    ],
@@ -1046,7 +1046,7 @@
    ],
    [
     "DEF",
-    "Detroit",
+    "Lions",
     "Det - DEF",
     "Mon 5:15 pm vs NYG",
     null,
@@ -1066,7 +1066,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q1 2:07, 0-0 vs Ten",
+    "Q1 0:49, 3-0 vs Ten",
     1.0,
     19.0
    ],
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q1 11:42, 0-0 @ KC",
+    "Q1 6:48, 3-0 @ KC",
     0.0,
     7.0
    ],
@@ -1138,7 +1138,7 @@
     "W/R/T",
     "Mike Washington Jr.",
     "LV - RB",
-    "Q1 2:07, 0-0 vs Ten",
+    "Q1 0:49, 3-0 vs Ten",
     1.0,
     4.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T21:30:09+00:00"
+ "lineups_updated": "2026-12-27T21:40:12+00:00"
 }
