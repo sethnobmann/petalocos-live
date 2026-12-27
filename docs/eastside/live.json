@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-27T21:25:09+00:00",
+ "updated": "2026-12-27T21:35:14+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
   {
+   "team": "Fast1nE",
+   "manager": "Eddy",
+   "week_pts": 111.0,
+   "week_proj": 146.0,
+   "season_pts": 1770.0,
+   "week_rank": 1,
+   "season_rank": 10
+  },
+  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 109.0,
-   "week_proj": 133.0,
+   "week_proj": 132.0,
    "season_pts": 1985.0,
-   "week_rank": 1,
-   "season_rank": 7
-  },
-  {
-   "team": "Fast1nE",
-   "manager": "Eddy",
-   "week_pts": 108.0,
-   "week_proj": 147.0,
-   "season_pts": 1767.0,
    "week_rank": 2,
-   "season_rank": 10
+   "season_rank": 7
   },
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 107.0,
-   "week_proj": 155.0,
+   "week_proj": 154.0,
    "season_pts": 2073.0,
    "week_rank": 3,
    "season_rank": 5
@@ -44,7 +44,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 95.0,
-   "week_proj": 147.0,
+   "week_proj": 146.0,
    "season_pts": 2076.0,
    "week_rank": 5,
    "season_rank": 4
@@ -52,11 +52,20 @@
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 82.0,
-   "week_proj": 122.0,
-   "season_pts": 1964.0,
+   "week_pts": 94.0,
+   "week_proj": 132.0,
+   "season_pts": 1976.0,
    "week_rank": 6,
    "season_rank": 9
+  },
+  {
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 80.0,
+   "week_proj": 129.0,
+   "season_pts": 2142.0,
+   "week_rank": 7,
+   "season_rank": 3
   },
   {
    "team": "Mcnastyfasty",
@@ -64,23 +73,14 @@
    "week_pts": 76.0,
    "week_proj": 156.0,
    "season_pts": 2279.0,
-   "week_rank": 7,
-   "season_rank": 1
-  },
-  {
-   "team": "America's Team",
-   "manager": "Frank Ciarabellini",
-   "week_pts": 75.0,
-   "week_proj": 124.0,
-   "season_pts": 2137.0,
    "week_rank": 8,
-   "season_rank": 3
+   "season_rank": 1
   },
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
    "week_pts": 72.0,
-   "week_proj": 112.0,
+   "week_proj": 108.0,
    "season_pts": 2190.0,
    "week_rank": 9,
    "season_rank": 2
@@ -88,9 +88,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 54.0,
-   "week_proj": 105.0,
-   "season_pts": 2022.0,
+   "week_pts": 55.0,
+   "week_proj": 101.0,
+   "season_pts": 2023.0,
    "week_rank": 10,
    "season_rank": 6
   }
@@ -112,7 +112,7 @@
     "QB",
     "Fernando Mendoza",
     "LV - QB",
-    "Q1 5:03, 0-0 vs Ten",
+    "Q1 1:30, 3-0 vs Ten",
     1.0,
     19.0
    ],
@@ -136,7 +136,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "OT 2:00, 20-20 vs Cle",
+    "Final W 23-20 vs Cle",
     1.0,
     11.0
    ],
@@ -218,7 +218,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q1 15:00, 0-0 vs SF",
+    "Q1 8:13, 0-3 vs SF",
     0.0,
     15.0
    ],
@@ -288,10 +288,10 @@
    ],
    [
     "DEF",
-    "Kansas City",
+    "Chiefs",
     "KC - DEF",
-    "Q1 15:00, 0-0 vs SF",
-    0.0,
+    "Q1 8:13, 0-3 vs SF",
+    5.0,
     5.0
    ]
   ],
@@ -340,7 +340,7 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Q1 15:00, 0-0 vs SF",
+    "Q1 8:13, 0-3 vs SF",
     0.0,
     8.0
    ],
@@ -372,7 +372,7 @@
     "W/R/T",
     "Tre Tucker",
     "LV - WR",
-    "Q1 5:03, 0-0 vs Ten",
+    "Q1 1:30, 3-0 vs Ten",
     0.0,
     8.0
    ],
@@ -398,8 +398,8 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q1 15:00, 0-0 @ KC",
-    0.0,
+    "Q1 8:13, 3-0 @ KC",
+    1.0,
     17.0
    ],
    [
@@ -414,7 +414,7 @@
     "RB",
     "Tony Pollard",
     "Ten - RB",
-    "Q1 5:03, 0-0 @ LV",
+    "Q1 1:30, 0-3 @ LV",
     0.0,
     15.0
    ],
@@ -462,7 +462,7 @@
     "TE",
     "Brock Bowers",
     "LV - TE",
-    "Q1 5:03, 0-0 vs Ten",
+    "Q1 1:30, 3-0 vs Ten",
     2.0,
     16.0
    ],
@@ -470,7 +470,7 @@
     "W/R/T",
     "Elic Ayomanor",
     "Ten - WR",
-    "Q1 5:03, 0-0 @ LV",
+    "Q1 1:30, 0-3 @ LV",
     1.0,
     11.0
    ],
@@ -520,8 +520,8 @@
     "RB",
     "Ashton Jeanty",
     "LV - RB",
-    "Q1 5:03, 0-0 vs Ten",
-    2.0,
+    "Q1 1:30, 3-0 vs Ten",
+    4.0,
     14.0
    ],
    [
@@ -560,8 +560,8 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q1 15:00, 0-0 @ KC",
-    0.0,
+    "Q1 8:13, 3-0 @ KC",
+    1.0,
     12.0
    ],
    [
@@ -650,7 +650,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q1 15:00, 0-0 @ KC",
+    "Q1 8:13, 3-0 @ KC",
     0.0,
     9.0
    ],
@@ -692,7 +692,7 @@
     "QB",
     "Cam Ward",
     "Ten - QB",
-    "Q1 5:03, 0-0 @ LV",
+    "Q1 1:30, 0-3 @ LV",
     0.0,
     17.0
    ],
@@ -748,7 +748,7 @@
     "WR",
     "Xavier Restrepo",
     "Ten - WR",
-    "Q1 5:03, 0-0 @ LV",
+    "Q1 1:30, 0-3 @ LV",
     0.0,
     10.0
    ],
@@ -756,7 +756,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q1 15:00, 0-0 vs SF",
+    "Q1 8:13, 0-3 vs SF",
     0.0,
     11.0
    ],
@@ -772,13 +772,13 @@
     "W/R/T",
     "Gunnar Helm",
     "Ten - TE",
-    "Q1 5:03, 0-0 @ LV",
+    "Q1 1:30, 0-3 @ LV",
     0.0,
     7.0
    ],
    [
     "DEF",
-    "Minnesota",
+    "Vikings",
     "Min - DEF",
     "Final L 10-17 vs Was",
     6.0,
@@ -936,7 +936,7 @@
     "WR",
     "KC Concepcion Jr.",
     "Cle - WR",
-    "OT 2:00, 20-20 @ Bal",
+    "Final L 20-23 @ Bal",
     4.0,
     9.0
    ],
@@ -986,7 +986,7 @@
     "QB",
     "Shedeur Sanders",
     "Cle - QB",
-    "OT 2:00, 20-20 @ Bal",
+    "Final L 20-23 @ Bal",
     10.0,
     14.0
    ],
@@ -1002,8 +1002,8 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q1 15:00, 0-0 @ KC",
-    0.0,
+    "Q1 8:13, 3-0 @ KC",
+    1.0,
     16.0
    ],
    [
@@ -1034,8 +1034,8 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "OT 2:00, 20-20 vs Cle",
-    6.0,
+    "Final W 23-20 vs Cle",
+    7.0,
     13.0
    ],
    [
@@ -1050,7 +1050,7 @@
     "TE",
     "Harold Fannin Jr.",
     "Cle - TE",
-    "OT 2:00, 20-20 @ Bal",
+    "Final L 20-23 @ Bal",
     7.0,
     10.0
    ],
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q1 15:00, 0-0 @ KC",
+    "Q1 8:13, 3-0 @ KC",
     10.0,
     6.0
    ]
   ]
  },
- "lineups_updated": "2026-12-27T21:25:09+00:00"
+ "lineups_updated": "2026-12-27T21:35:14+00:00"
 }
