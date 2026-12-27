@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:35:19+00:00",
+ "updated": "2026-12-27T00:45:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 82.0,
-   "week_proj": 151.0,
-   "season_pts": 2063.0,
+   "week_pts": 74.0,
+   "week_proj": 142.0,
+   "season_pts": 2055.0,
    "week_rank": 1,
    "season_rank": 4
   },
@@ -152,7 +152,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q4 1:57, 41-23 @ Ind",
+    "Final W 41-23 @ Ind",
     9.0,
     14.0
    ],
@@ -364,7 +364,7 @@
     "TE",
     "Tyler Warren",
     "Ind - TE",
-    "Q4 1:57, 23-41 vs Cin",
+    "Final L 23-41 vs Cin",
     19.0,
     10.0
    ],
@@ -536,7 +536,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q4 1:15, 41-23 @ Ind",
+    "Final W 41-23 @ Ind",
     14.0,
     18.0
    ],
@@ -594,7 +594,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q4 1:15, 41-23 @ Ind",
+    "Final W 41-23 @ Ind",
     26.0,
     23.0
    ],
@@ -610,8 +610,8 @@
     "RB",
     "Jonathan Taylor",
     "Ind - RB",
-    "Q4 1:15, 23-41 vs Cin",
-    20.0,
+    "Final L 23-41 vs Cin",
+    12.0,
     12.0
    ],
    [
@@ -658,7 +658,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q4 1:15, 41-23 @ Ind",
+    "Final W 41-23 @ Ind",
     9.0,
     6.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T00:35:19+00:00"
+ "lineups_updated": "2026-12-27T00:45:10+00:00"
 }
