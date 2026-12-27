@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:55:17+00:00",
+ "updated": "2026-12-27T03:05:05+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 74.0,
-   "week_proj": 142.0,
+   "week_proj": 141.0,
    "season_pts": 2055.0,
    "week_rank": 1,
    "season_rank": 4
@@ -17,7 +17,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 69.0,
-   "week_proj": 97.0,
+   "week_proj": 95.0,
    "season_pts": 1957.0,
    "week_rank": 2,
    "season_rank": 7
@@ -34,9 +34,9 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 64.0,
+   "week_pts": 67.0,
    "week_proj": 138.0,
-   "season_pts": 1940.0,
+   "season_pts": 1943.0,
    "week_rank": 4,
    "season_rank": 8
   },
@@ -52,9 +52,9 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 48.0,
-   "week_proj": 120.0,
-   "season_pts": 2110.0,
+   "week_pts": 52.0,
+   "week_proj": 121.0,
+   "season_pts": 2114.0,
    "week_rank": 6,
    "season_rank": 3
   },
@@ -79,9 +79,9 @@
   {
    "team": "El Jefe",
    "manager": "Danny",
-   "week_pts": 25.0,
+   "week_pts": 26.0,
    "week_proj": 135.0,
-   "season_pts": 1993.0,
+   "season_pts": 1994.0,
    "week_rank": 9,
    "season_rank": 6
   },
@@ -104,8 +104,8 @@
     "QB",
     "Kirk Cousins",
     "Min - QB",
-    "Q3 10:46, 10-10 vs Was",
-    9.0,
+    "Q3 5:09, 10-10 vs Was",
+    10.0,
     16.0
    ],
    [
@@ -120,8 +120,8 @@
     "RB",
     "Aaron Jones Sr.",
     "Min - RB",
-    "Q3 10:46, 10-10 vs Was",
-    3.0,
+    "Q3 5:09, 10-10 vs Was",
+    5.0,
     8.0
    ],
    [
@@ -202,7 +202,7 @@
     "QB",
     "Jayden Daniels",
     "Was - QB",
-    "Q3 10:46, 10-10 @ Min",
+    "Q3 5:09, 10-10 @ Min",
     3.0,
     14.0
    ],
@@ -266,8 +266,8 @@
     "TE",
     "T.J. Hockenson",
     "Min - TE",
-    "Q3 10:46, 10-10 vs Was",
-    1.0,
+    "Q3 5:09, 10-10 vs Was",
+    5.0,
     10.0
    ],
    [
@@ -282,7 +282,7 @@
     "W/R/T",
     "Jacory Croskey-Merritt",
     "Was - RB",
-    "Q3 10:46, 10-10 @ Min",
+    "Q3 5:09, 10-10 @ Min",
     12.0,
     6.0
    ],
@@ -446,7 +446,7 @@
     "WR",
     "Stefon Diggs",
     "Was - WR",
-    "Q3 10:46, 10-10 @ Min",
+    "Q3 5:09, 10-10 @ Min",
     1.0,
     10.0
    ],
@@ -454,8 +454,8 @@
     "WR",
     "Jordan Addison",
     "Min - WR",
-    "Q3 10:46, 10-10 vs Was",
-    2.0,
+    "Q3 5:09, 10-10 vs Was",
+    3.0,
     8.0
    ],
    [
@@ -604,7 +604,7 @@
     "Jax - QB",
     "Sun 5:20 pm @ Dal",
     null,
-    19.0
+    18.0
    ],
    [
     "RB",
@@ -780,7 +780,7 @@
     "DEF",
     "Vikings",
     "Min - DEF",
-    "Q3 10:46, 10-10 vs Was",
+    "Q3 5:09, 10-10 vs Was",
     4.0,
     8.0
    ]
@@ -830,7 +830,7 @@
     "WR",
     "Justin Jefferson",
     "Min - WR",
-    "Q3 10:46, 10-10 vs Was",
+    "Q3 5:09, 10-10 vs Was",
     3.0,
     16.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-27T02:55:17+00:00"
+ "lineups_updated": "2026-12-27T03:05:05+00:00"
 }
