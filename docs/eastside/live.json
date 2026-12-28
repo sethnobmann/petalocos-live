@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:05:10+00:00",
+ "updated": "2026-12-28T03:15:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 164.0,
-   "week_proj": 181.0,
-   "season_pts": 2130.0,
+   "week_pts": 166.0,
+   "week_proj": 182.0,
+   "season_pts": 2132.0,
    "week_rank": 1,
    "season_rank": 4
   },
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 113.0,
-   "week_proj": 147.0,
+   "week_proj": 146.0,
    "season_pts": 2094.0,
    "week_rank": 3,
    "season_rank": 5
@@ -35,7 +35,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 113.0,
-   "week_proj": 126.0,
+   "week_proj": 125.0,
    "season_pts": 1995.0,
    "week_rank": 3,
    "season_rank": 7
@@ -226,7 +226,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Half, 20-17 @ Dal",
+    "Q3 14:17, 20-17 @ Dal",
     9.0,
     12.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Half, 17-20 vs Jax",
+    "Q3 14:17, 17-20 vs Jax",
     1.0,
     11.0
    ],
@@ -308,8 +308,8 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Half, 17-20 vs Jax",
-    14.0,
+    "Q3 13:44, 17-20 vs Jax",
+    15.0,
     19.0
    ],
    [
@@ -356,8 +356,8 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Half, 17-20 vs Jax",
-    24.0,
+    "Q3 13:44, 17-20 vs Jax",
+    25.0,
     14.0
    ],
    [
@@ -602,7 +602,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Half, 20-17 @ Dal",
+    "Q3 13:44, 20-17 @ Dal",
     8.0,
     19.0
    ],
@@ -944,7 +944,7 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Half, 20-17 @ Dal",
+    "Q3 13:22, 20-17 @ Dal",
     1.0,
     14.0
    ],
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Half, 17-20 vs Jax",
+    "Q3 13:06, 17-20 vs Jax",
     6.0,
     18.0
    ],
@@ -1066,7 +1066,7 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Half, 20-17 @ Dal",
+    "Q3 13:06, 20-17 @ Dal",
     14.0,
     9.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T03:05:10+00:00"
+ "lineups_updated": "2026-12-28T03:15:11+00:00"
 }
