@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:40:09+00:00",
+ "updated": "2026-12-28T02:50:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -14,22 +14,31 @@
    "season_rank": 10
   },
   {
+   "team": "FOTY*",
+   "manager": "Dave Abramson",
+   "week_pts": 95.0,
+   "week_proj": 109.0,
+   "season_pts": 1758.0,
+   "week_rank": 2,
+   "season_rank": 3
+  },
+  {
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 94.0,
    "week_proj": 94.0,
    "season_pts": 1742.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 4
   },
   {
-   "team": "FOTY*",
-   "manager": "Dave Abramson",
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
    "week_pts": 94.0,
-   "week_proj": 109.0,
-   "season_pts": 1757.0,
-   "week_rank": 2,
-   "season_rank": 3
+   "week_proj": 121.0,
+   "season_pts": 1891.0,
+   "week_rank": 3,
+   "season_rank": 1
   },
   {
    "team": "Miwok Indians",
@@ -37,7 +46,7 @@
    "week_pts": 93.0,
    "week_proj": 107.0,
    "season_pts": 1566.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 9
   },
   {
@@ -46,17 +55,8 @@
    "week_pts": 93.0,
    "week_proj": 93.0,
    "season_pts": 1735.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 6
-  },
-  {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 93.0,
-   "week_proj": 121.0,
-   "season_pts": 1890.0,
-   "week_rank": 4,
-   "season_rank": 1
   },
   {
    "team": "u got pzzzed",
@@ -79,9 +79,9 @@
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 75.0,
-   "week_proj": 91.0,
-   "season_pts": 1791.0,
+   "week_pts": 80.0,
+   "week_proj": 96.0,
+   "season_pts": 1796.0,
    "week_rank": 9,
    "season_rank": 2
   },
@@ -152,15 +152,15 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q2 2:00, 10-14 vs Jax",
-    2.0,
+    "Q2 0:33, 10-17 vs Jax",
+    3.0,
     13.0
    ],
    [
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q2 2:00, 14-10 @ Dal",
+    "Q2 0:33, 17-10 @ Dal",
     10.0,
     5.0
    ],
@@ -218,7 +218,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q2 2:00, 10-14 vs Jax",
+    "Q2 0:33, 10-17 vs Jax",
     8.0,
     19.0
    ],
@@ -478,7 +478,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q2 2:00, 10-14 vs Jax",
+    "Q2 0:33, 10-17 vs Jax",
     9.0,
     8.0
    ],
@@ -560,8 +560,8 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q2 2:00, 10-14 vs Jax",
-    0.0,
+    "Q2 0:27, 10-17 vs Jax",
+    1.0,
     8.0
    ],
    [
@@ -584,7 +584,7 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Q2 2:00, 14-10 @ Dal",
+    "Q2 0:27, 17-10 @ Dal",
     0.0,
     9.0
    ],
@@ -616,7 +616,7 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q2 2:00, 10-14 vs Jax",
+    "Q2 0:27, 10-17 vs Jax",
     6.0,
     9.0
    ],
@@ -642,7 +642,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q2 2:00, 14-10 @ Dal",
+    "Q2 0:27, 17-10 @ Dal",
     7.0,
     19.0
    ],
@@ -764,7 +764,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q2 2:00, 14-10 @ Dal",
+    "Q2 0:27, 17-10 @ Dal",
     9.0,
     10.0
    ],
@@ -828,8 +828,8 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Q2 2:00, 14-10 @ Dal",
-    2.0,
+    "Q2 0:27, 17-10 @ Dal",
+    7.0,
     10.0
    ],
    [
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T02:40:09+00:00"
+ "lineups_updated": "2026-12-28T02:50:14+00:00"
 }
