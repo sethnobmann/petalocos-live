@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:25:11+00:00",
+ "updated": "2026-12-28T02:35:07+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 132.0,
-   "week_proj": 152.0,
-   "season_pts": 2098.0,
+   "week_pts": 147.0,
+   "week_proj": 166.0,
+   "season_pts": 2113.0,
    "week_rank": 1,
    "season_rank": 4
   },
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 112.0,
-   "week_proj": 148.0,
+   "week_proj": 147.0,
    "season_pts": 2093.0,
    "week_rank": 3,
    "season_rank": 5
@@ -53,7 +53,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 107.0,
-   "week_proj": 138.0,
+   "week_proj": 137.0,
    "season_pts": 2169.0,
    "week_rank": 6,
    "season_rank": 3
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 77.0,
-   "week_proj": 152.0,
+   "week_proj": 151.0,
    "season_pts": 2280.0,
    "week_rank": 10,
    "season_rank": 1
@@ -226,7 +226,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q2 7:42, 14-3 @ Dal",
+    "Q2 4:38, 14-10 @ Dal",
     9.0,
     12.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q2 7:42, 3-14 vs Jax",
+    "Q2 4:38, 10-14 vs Jax",
     0.0,
     11.0
    ],
@@ -308,8 +308,8 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q2 7:42, 3-14 vs Jax",
-    2.0,
+    "Q2 4:38, 10-14 vs Jax",
+    8.0,
     19.0
    ],
    [
@@ -356,8 +356,8 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q2 7:42, 3-14 vs Jax",
-    4.0,
+    "Q2 4:38, 10-14 vs Jax",
+    13.0,
     14.0
    ],
    [
@@ -602,7 +602,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q2 7:42, 14-3 @ Dal",
+    "Q2 4:38, 14-10 @ Dal",
     7.0,
     19.0
    ],
@@ -944,7 +944,7 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Q2 7:42, 14-3 @ Dal",
+    "Q2 3:56, 14-10 @ Dal",
     1.0,
     14.0
    ],
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q2 7:42, 3-14 vs Jax",
+    "Q2 3:56, 10-14 vs Jax",
     4.0,
     18.0
    ],
@@ -1066,8 +1066,8 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q2 7:42, 14-3 @ Dal",
-    11.0,
+    "Q2 3:56, 14-10 @ Dal",
+    12.0,
     9.0
    ],
    [
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T02:25:11+00:00"
+ "lineups_updated": "2026-12-28T02:35:07+00:00"
 }
