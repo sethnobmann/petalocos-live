@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:15:17+00:00",
+ "updated": "2026-12-28T00:25:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -35,10 +35,19 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 105.0,
-   "week_proj": 149.0,
+   "week_proj": 148.0,
    "season_pts": 2086.0,
    "week_rank": 4,
    "season_rank": 5
+  },
+  {
+   "team": "America's Team",
+   "manager": "Frank Ciarabellini",
+   "week_pts": 98.0,
+   "week_proj": 137.0,
+   "season_pts": 2160.0,
+   "week_rank": 5,
+   "season_rank": 3
   },
   {
    "team": "Maverick",
@@ -46,17 +55,8 @@
    "week_pts": 97.0,
    "week_proj": 97.0,
    "season_pts": 1985.0,
-   "week_rank": 5,
-   "season_rank": 8
-  },
-  {
-   "team": "America's Team",
-   "manager": "Frank Ciarabellini",
-   "week_pts": 96.0,
-   "week_proj": 135.0,
-   "season_pts": 2158.0,
    "week_rank": 6,
-   "season_rank": 3
+   "season_rank": 8
   },
   {
    "team": "Spider707",
@@ -218,7 +218,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q4 1:56, 20-9 vs SF",
+    "Final W 20-9 vs SF",
     14.0,
     15.0
    ],
@@ -290,8 +290,8 @@
     "DEF",
     "Chiefs",
     "KC - DEF",
-    "Q4 1:56, 20-9 vs SF",
-    7.0,
+    "Final W 20-9 vs SF",
+    9.0,
     5.0
    ]
   ],
@@ -340,7 +340,7 @@
     "WR",
     "Rashee Rice",
     "KC - WR",
-    "Q4 1:56, 20-9 vs SF",
+    "Final W 20-9 vs SF",
     18.0,
     8.0
    ],
@@ -398,7 +398,7 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q4 1:56, 9-20 @ KC",
+    "Final L 9-20 @ KC",
     4.0,
     17.0
    ],
@@ -560,7 +560,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q4 1:56, 9-20 @ KC",
+    "Final L 9-20 @ KC",
     3.0,
     12.0
    ],
@@ -650,7 +650,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q4 1:56, 9-20 @ KC",
+    "Final L 9-20 @ KC",
     10.0,
     9.0
    ],
@@ -756,7 +756,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q4 1:56, 20-9 vs SF",
+    "Final W 20-9 vs SF",
     9.0,
     11.0
    ],
@@ -1002,7 +1002,7 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q4 1:56, 9-20 @ KC",
+    "Final L 9-20 @ KC",
     7.0,
     16.0
    ],
@@ -1074,11 +1074,11 @@
     "DEF",
     "49ers",
     "SF - DEF",
-    "Q4 1:56, 9-20 @ KC",
+    "Final L 9-20 @ KC",
     3.0,
     6.0
    ]
   ]
  },
- "lineups_updated": "2026-12-28T00:15:17+00:00"
+ "lineups_updated": "2026-12-28T00:25:13+00:00"
 }
