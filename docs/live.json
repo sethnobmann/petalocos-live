@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:00:15+00:00",
+ "updated": "2026-12-28T03:10:13+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -71,7 +71,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 85.0,
-   "week_proj": 101.0,
+   "week_proj": 100.0,
    "season_pts": 1801.0,
    "week_rank": 8,
    "season_rank": 2
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T03:00:15+00:00"
+ "lineups_updated": "2026-12-28T03:10:13+00:00"
 }
