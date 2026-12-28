@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:30:10+00:00",
+ "updated": "2026-12-28T03:40:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 102.0,
-   "week_proj": 124.0,
+   "week_proj": 123.0,
    "season_pts": 1747.0,
    "week_rank": 1,
    "season_rank": 4
@@ -17,7 +17,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 101.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1552.0,
    "week_rank": 2,
    "season_rank": 10
@@ -26,7 +26,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 97.0,
-   "week_proj": 107.0,
+   "week_proj": 106.0,
    "season_pts": 1760.0,
    "week_rank": 3,
    "season_rank": 3
@@ -44,7 +44,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 94.0,
-   "week_proj": 120.0,
+   "week_proj": 116.0,
    "season_pts": 1891.0,
    "week_rank": 4,
    "season_rank": 1
@@ -71,7 +71,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 86.0,
-   "week_proj": 98.0,
+   "week_proj": 97.0,
    "season_pts": 1802.0,
    "week_rank": 8,
    "season_rank": 2
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 52.0,
-   "week_proj": 76.0,
+   "week_proj": 74.0,
    "season_pts": 1651.0,
    "week_rank": 10,
    "season_rank": 8
@@ -152,7 +152,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q3 8:46, 24-20 vs Jax",
+    "Q3 4:30, 24-20 vs Jax",
     3.0,
     13.0
    ],
@@ -160,7 +160,7 @@
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q3 8:46, 20-24 @ Dal",
+    "Q3 4:30, 20-24 @ Dal",
     10.0,
     5.0
    ],
@@ -218,7 +218,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q3 8:03, 24-20 vs Jax",
+    "Q3 4:30, 24-20 vs Jax",
     21.0,
     19.0
    ],
@@ -478,7 +478,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q3 8:03, 24-20 vs Jax",
+    "Q3 4:30, 24-20 vs Jax",
     19.0,
     8.0
    ],
@@ -560,7 +560,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q3 8:03, 24-20 vs Jax",
+    "Q3 4:30, 24-20 vs Jax",
     1.0,
     8.0
    ],
@@ -584,7 +584,7 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Q3 8:03, 20-24 @ Dal",
+    "Q3 4:30, 20-24 @ Dal",
     0.0,
     9.0
    ],
@@ -616,7 +616,7 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q3 8:03, 24-20 vs Jax",
+    "Q3 4:30, 24-20 vs Jax",
     8.0,
     9.0
    ],
@@ -642,7 +642,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q3 8:03, 20-24 @ Dal",
+    "Q3 4:30, 20-24 @ Dal",
     9.0,
     19.0
    ],
@@ -764,7 +764,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q3 8:03, 20-24 @ Dal",
+    "Q3 4:30, 20-24 @ Dal",
     10.0,
     10.0
    ],
@@ -828,7 +828,7 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Q3 8:03, 20-24 @ Dal",
+    "Q3 4:30, 20-24 @ Dal",
     12.0,
     10.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T03:30:10+00:00"
+ "lineups_updated": "2026-12-28T03:40:14+00:00"
 }
