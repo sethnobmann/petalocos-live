@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:25:10+00:00",
+ "updated": "2026-12-28T04:35:30+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 175.0,
-   "week_proj": 178.0,
-   "season_pts": 2141.0,
+   "week_pts": 179.0,
+   "week_proj": 179.0,
+   "season_pts": 2145.0,
    "week_rank": 1,
    "season_rank": 4
   },
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 120.0,
-   "week_proj": 146.0,
+   "week_proj": 144.0,
    "season_pts": 2101.0,
    "week_rank": 3,
    "season_rank": 5
@@ -35,7 +35,7 @@
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 114.0,
-   "week_proj": 115.0,
+   "week_proj": 114.0,
    "season_pts": 1996.0,
    "week_rank": 4,
    "season_rank": 7
@@ -52,9 +52,9 @@
   {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 110.0,
-   "week_proj": 129.0,
-   "season_pts": 2172.0,
+   "week_pts": 111.0,
+   "week_proj": 127.0,
+   "season_pts": 2173.0,
    "week_rank": 6,
    "season_rank": 3
   },
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 77.0,
-   "week_proj": 144.0,
+   "week_proj": 143.0,
    "season_pts": 2280.0,
    "week_rank": 10,
    "season_rank": 1
@@ -226,7 +226,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q4 4:33, 30-24 @ Dal",
+    "Q4 0:32, 30-24 @ Dal",
     10.0,
     12.0
    ],
@@ -234,8 +234,8 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q4 4:33, 24-30 vs Jax",
-    2.0,
+    "Q4 0:32, 24-30 vs Jax",
+    3.0,
     11.0
    ],
    [
@@ -308,8 +308,8 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q4 4:33, 24-30 vs Jax",
-    22.0,
+    "Q4 0:32, 24-30 vs Jax",
+    23.0,
     19.0
    ],
    [
@@ -356,8 +356,8 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q4 4:33, 24-30 vs Jax",
-    27.0,
+    "Q4 0:32, 24-30 vs Jax",
+    30.0,
     14.0
    ],
    [
@@ -602,7 +602,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q4 4:33, 30-24 @ Dal",
+    "Final W 30-24 @ Dal",
     15.0,
     19.0
    ],
@@ -944,7 +944,7 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Q4 4:33, 30-24 @ Dal",
+    "Final W 30-24 @ Dal",
     1.0,
     14.0
    ],
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q4 4:33, 24-30 vs Jax",
+    "Final L 24-30 vs Jax",
     7.0,
     18.0
    ],
@@ -1066,7 +1066,7 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q4 4:33, 30-24 @ Dal",
+    "Final W 30-24 @ Dal",
     14.0,
     9.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T04:25:10+00:00"
+ "lineups_updated": "2026-12-28T04:35:30+00:00"
 }
