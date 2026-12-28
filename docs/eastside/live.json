@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:55:10+00:00",
+ "updated": "2026-12-28T03:05:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -23,6 +23,15 @@
    "season_rank": 10
   },
   {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 113.0,
+   "week_proj": 147.0,
+   "season_pts": 2094.0,
+   "week_rank": 3,
+   "season_rank": 5
+  },
+  {
    "team": "Spider707",
    "manager": "Speedy",
    "week_pts": 113.0,
@@ -32,21 +41,12 @@
    "season_rank": 7
   },
   {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 112.0,
-   "week_proj": 146.0,
-   "season_pts": 2093.0,
-   "week_rank": 4,
-   "season_rank": 5
-  },
-  {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 112.0,
    "week_proj": 121.0,
    "season_pts": 1988.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 8
   },
   {
@@ -226,7 +226,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q2 0:23, 17-17 @ Dal",
+    "Half, 20-17 @ Dal",
     9.0,
     12.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q2 0:23, 17-17 vs Jax",
+    "Half, 17-20 vs Jax",
     1.0,
     11.0
    ],
@@ -308,7 +308,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q2 0:23, 17-17 vs Jax",
+    "Half, 17-20 vs Jax",
     14.0,
     19.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q2 0:23, 17-17 vs Jax",
+    "Half, 17-20 vs Jax",
     24.0,
     14.0
    ],
@@ -602,8 +602,8 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q2 0:23, 17-17 @ Dal",
-    7.0,
+    "Half, 20-17 @ Dal",
+    8.0,
     19.0
    ],
    [
@@ -944,7 +944,7 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Q2 0:23, 17-17 @ Dal",
+    "Half, 20-17 @ Dal",
     1.0,
     14.0
    ],
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q2 0:17, 17-17 vs Jax",
+    "Half, 17-20 vs Jax",
     6.0,
     18.0
    ],
@@ -1066,7 +1066,7 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q2 0:17, 17-17 @ Dal",
+    "Half, 20-17 @ Dal",
     14.0,
     9.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T02:55:10+00:00"
+ "lineups_updated": "2026-12-28T03:05:10+00:00"
 }
