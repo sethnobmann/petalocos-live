@@ -549,6 +549,64 @@ a.yrow:active, button.yrow:active { background: rgba(255, 255, 255, 0.035); }
 .slot i { font: 600 13px var(--mono); font-style: normal; color: var(--text, #fff); }
 .slot.lost { opacity: 0.45; }
 .lproj { font: 10px var(--mono); letter-spacing: 0.06em; color: var(--muted); text-align: right; margin-top: 2px; text-transform: uppercase; }
+/* ---------- season over: champions tile ---------- */
+.crown { border: 1px solid var(--orange-edge); border-radius: 16px; overflow: hidden; background: linear-gradient(180deg, var(--card), var(--card-2)); }
+.crown-h { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 14px 16px 12px; white-space: nowrap; }
+.crown-h b { font: 700 22px/1 var(--display); letter-spacing: 0.03em; text-transform: uppercase; }
+.crown-h span { font: 11px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.crown-g { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 0 10px 10px; }
+.cw { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 14px 8px 13px; text-align: center; text-decoration: none; border: 1px solid; border-radius: 12px; }
+.cw.au { border-color: rgba(255, 180, 84, 0.5); background: radial-gradient(110% 80% at 50% 0%, rgba(255, 180, 84, 0.18), transparent 65%), var(--led); }
+.cw.ag { border-color: rgba(201, 210, 222, 0.42); background: radial-gradient(110% 80% at 50% 0%, rgba(201, 210, 222, 0.13), transparent 65%), var(--led); }
+.cw svg { width: 40px; height: 40px; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.cw svg.c, .cw.au > svg { stroke: var(--amber); filter: drop-shadow(0 0 7px var(--glow)); }
+.cw svg.m, .cw.ag > svg { stroke: var(--silver); filter: drop-shadow(0 0 6px var(--silver-glow)); }
+.cw .k { margin-top: 7px; font: 11px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--amber); }
+.cw.ag .k { color: var(--silver); }
+.cw .n { margin-top: 5px; font: 700 23px/1.08 var(--display); text-transform: uppercase; letter-spacing: 0.01em; overflow-wrap: anywhere; text-wrap: balance; }
+.cw .t { margin-top: 3px; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+.cw .d { margin-top: auto; padding-top: 10px; font: 20px/1.1 var(--mono); color: var(--amber); font-variant-numeric: tabular-nums; }
+.cw.ag .d { color: var(--silver); }
+.cw .d small { display: block; margin-top: 4px; font: 11px var(--mono); letter-spacing: 0.04em; color: var(--muted); }
+.cw .duo { display: flex; gap: 14px; }
+.cw.both .n { font-size: 32px; }
+.cw .split { width: 100%; margin-top: 13px; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px dashed var(--line); padding-top: 3px; }
+.cw .split .d.s { color: var(--silver); border-left: 1px dashed var(--line); }
+.crown-l { display: flex; justify-content: space-between; align-items: center; padding: 13px 16px; border-top: 1px solid var(--line); text-decoration: none; font-weight: 600; font-size: 15px; }
+.crown-l i { font-style: normal; color: var(--orange); font-size: 20px; line-height: 1; }
+.you.done { padding-bottom: 16px; } .you.done .yrows { display: none; }
+.out-tag { display: inline-block; margin-top: 5px; font: 11px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.out-tag.ch { color: var(--silver); } .out-tag.ch svg { width: 13px; height: 13px; vertical-align: -2px; fill: none; stroke: currentColor; stroke-width: 1.9; }
+.cw.au .n { color: var(--amber); text-shadow: 0 0 16px var(--glow); }
+.cw.ag .n { color: var(--silver); text-shadow: 0 0 14px var(--silver-glow); }
+.past .bracket { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 12px; }
+.past .r1 .bg::after { width: 12px; } .past .r2 .bg::after, .past .r3 .bg::before { width: 6px; } .past .r2::after { right: -6px; }
+.past .slot.ps { grid-template-columns: 16px minmax(0, 1fr) auto; gap: 4px; padding: 7px 5px; }
+.past .slot.ps b { width: 16px; }
+.past .slot.ps i { font-size: 12px; }
+.pager .none { visibility: hidden; }
+.bg.fin .slot.won { background: rgba(201, 210, 222, 0.1); }
+.fin-h { white-space: nowrap; overflow: hidden; }
+.crown-g.hero .cw.au, .cw.both { border: 2px solid var(--amber); background: radial-gradient(120% 95% at 50% 0%, rgba(255, 180, 84, 0.34), rgba(255, 180, 84, 0.06) 70%), var(--led); box-shadow: 0 0 22px rgba(255, 180, 84, 0.16); }
+.crown-g.hero .cw.au { padding: 20px 12px 18px; }
+.crown-g.hero .cw.au > svg { width: 74px; height: 74px; }
+.crown-g.hero .cw.au .k { font-size: 13px; }
+.crown-g.hero .cw.au .n { font-size: 42px; line-height: 1; }
+.crown-g.hero .cw.au .t { font-size: 15px; }
+.crown-g.hero .cw.au .d { font-size: 30px; padding-top: 12px; }
+.crown-g.hero .cw.ag { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; column-gap: 11px; align-items: center; text-align: left; padding: 10px 12px; background: var(--led); }
+.crown-g.hero .cw.ag > svg { width: 24px; height: 24px; }
+.crown-g.hero .cw.ag .k { display: block; margin: 0; font-size: 10px; }
+.crown-g.hero .cw.ag .n { display: block; margin-top: 3px; font-size: 17px; text-shadow: none; }
+.crown-g.hero .cw.ag .d { margin: 0; padding: 0; text-align: right; font-size: 16px; }
+.crown-g.hero .cw.ag .d small { margin-top: 2px; font-size: 10px; }
+.cw.both .n { font-size: 42px; line-height: 1; } .cw.both .duo { align-items: flex-end; } .cw.both svg.c { width: 74px; height: 74px; } .cw.both svg.m { width: 34px; height: 34px; }
+.cw.both .split { grid-template-columns: 1.3fr 1fr; } .cw.both .split .d { font-size: 28px; } .cw.both .split .d.s { font-size: 18px; align-self: end; }
+/* week 18: the H2H champ is in, the points race isn't */
+.crown-g.solo .cw { padding: 18px 12px 16px; }
+.crown-g.solo .cw > svg { width: 58px; height: 58px; }
+.crown-g.solo .cw .n { font-size: 34px; line-height: 1; }
+.crown-g.solo .cw .d { font-size: 26px; }
 </style>
 
 </head>
@@ -656,7 +714,8 @@ function band({ back, eyebrow, title, sub, avatar }) {
 /* ---------- Home: 2026 season ---------- */
 function homeBody() {
   const L = D.live, wk = state.week;
-  let h = youCard() + (poOn() ? poTile() : "") + `<div class="stepper">
+  const P = poOn() && !DONE ? poState() : null;
+  let h = (DONE ? crown(DONE) : P && P.champ ? h2hCrown(P) : "") + youCard() + (P && !P.champ ? poTile() : "") + `<div class="stepper">
       <button data-act="prev" aria-label="Previous week" ${wk === 1 ? "disabled" : ""}>‹</button>
       <span>${wk ? `WEEK ${wk}` : "SEASON"}</span>
       <button data-act="next" aria-label="Next week" ${wk === null ? "disabled" : ""}>›</button>
@@ -789,10 +848,10 @@ function youCard() {
       <span class="ym">${away ? "at" : "vs"} ${esc(opp)}<small>${esc(o.short)} · H2H ${recTxt(o)}</small></span>
       <span class="yv">up next</span><span class="chev">›</span></a>`;
   }
-  return `<section class="you" aria-label="Your season">
-    <div class="you-top"><div class="mid"><div class="eyebrow">${first} · your season</div><div class="name">${esc(r.team)}</div><div class="lede">${back}</div></div>
+  return `<section class="you${DONE ? " done" : ""}" aria-label="Your season">
+    <div class="you-top"><div class="mid"><div class="eyebrow">${first} · ${DONE ? "your 2026 finish" : "your season"}</div><div class="name">${esc(r.team)}</div><div class="lede">${back}${DONE ? ` · ${myEnd(r)}` : ""}</div></div>
       <div class="badge ybadge${P === 1 ? " gold" : ""}"><b>${P}<sup>${ord(P).slice(String(P).length)}</sup></b>${lv ? "<i>live</i>" : ""}</div></div>
-    <div class="leds${lv ? "" : " two"}">${lv ? led(lv.wk, `Week ${L.cur.week}`) : ""}${led(pts, lv ? "Total" : "Points")}${poOn() ? led(poSeed(r.team) <= 6 ? `#${poSeed(r.team)}` : "Out", "H2H seed", poSeed(r.team) <= 6 ? "w" : "l") : led(`${recTxt(r)}`, lv ? `H2H ${ord(r.hp)}` : `H2H · ${ord(r.hp)}`, rec === "e" ? "" : rec)}</div>
+    <div class="leds${lv ? "" : " two"}">${lv ? led(lv.wk, `Week ${L.cur.week}`) : ""}${led(pts, lv ? "Total" : "Points")}${poOn() && !DONE ? led(poSeed(r.team) <= 6 ? `#${poSeed(r.team)}` : "Out", "H2H seed", poSeed(r.team) <= 6 ? "w" : "l") : led(`${recTxt(r)}`, lv ? `H2H ${ord(r.hp)}` : `H2H · ${ord(r.hp)}`, rec === "e" ? "" : rec)}</div>
     <div class="yrows">${rows}</div>
   </section>`;
 }
@@ -814,7 +873,7 @@ function seasonStandings() {
   }
   const rows = D.live.standings.slice().sort((a, b) => a.place - b.place);
   const lead = rows[0].pts;
-  return `<div class="list">${rows.map(r => {
+  return `${DONE ? '<div class="h">Final standings</div>' : ""}<div class="list">${rows.map(r => {
     const href = mlink(r.mgr);
     return `${rowTag(href, r.mgr)}${placeCol(r.place, lead - r.pts)}
       <div class="mid"><div class="team">${esc(r.team)}</div><div class="mgr">${esc(r.mgr)}</div></div>
@@ -865,7 +924,7 @@ function weekScores(wk) {
   return `<div class="list">${rows.map(([team, mgr, pts, rank, opp, oppPts, res, seasonPts, place]) => {
     const href = mlink(mgr);
     return `${rowTag(href, mgr)}${badge(rank, rank === 1)}
-      <div class="mid"><div class="team">${esc(team)}</div><div class="mgr">${esc(mgr)}</div><div class="note"><span class="${res === "W" ? "w" : "l"}">${res}</span> vs ${esc(opp)} ${oppPts}</div></div>
+      <div class="mid"><div class="team">${esc(team)}</div><div class="mgr">${esc(mgr)}</div><div class="note">${opp ? `<span class="${res === "W" ? "w" : "l"}">${res}</span> vs ${esc(opp)} ${oppPts}` : ""}</div></div>
       <div class="right"><div class="pts">${pts}<small>PTS</small></div><div class="rec e">${ord(place)} · ${seasonPts}</div></div>${rowEnd(href)}`;
   }).join("")}</div>`;
 }
@@ -921,7 +980,7 @@ function upNext() {
   })).join("")}</div>`;
 }
 function renderHome() {
-  return { tab: "home", band: band({ eyebrow: `2026 season · week ${D.live.cur ? D.live.cur.week : D.live.through}`, title: "Petalocos", sub: "25th season" }), body: homeBody() };
+  return { tab: "home", band: band({ eyebrow: DONE ? "2026 season · final" : `2026 season · week ${D.live.cur ? D.live.cur.week : D.live.through}`, title: "Petalocos", sub: "25th season" }), body: homeBody() };
 }
 
 /* ---------- H2H tab: this week's matchups, H2H standings, your schedule; stepper for past weeks ---------- */
@@ -1038,7 +1097,7 @@ function h2hBody() {
 }
 function renderH2H() {
   const L = D.live, weeks = Math.max(L.through, ...Object.keys(L.sched || {}).map(Number));
-  if (poOn()) return { tab: "h2h", band: band({ eyebrow: `2026 season · week ${poState().wk}`, title: "Head to head", sub: "Playoffs · weeks 15–17" }), body: h2hBody() };
+  if (poOn()) return { tab: "h2h", band: band({ eyebrow: DONE ? "2026 season · final" : `2026 season · week ${L.cur ? L.cur.week : poState().wk}`, title: "Head to head", sub: "Playoffs · weeks 15–17" }), body: h2hBody() };
   return { tab: "h2h", band: band({ eyebrow: `2026 season · week ${L.cur ? L.cur.week : L.through}`, title: "Head to head", sub: `${weeks}-week schedule` }), body: h2hBody() };
 }
 
@@ -1047,10 +1106,10 @@ function renderH2H() {
    Seeds are frozen after week 14 (top 6 by record, ties to points). Week 15: 3v6, 4v5, seeds 1-2 sit.
    Week 16 re-seeds: #1 plays the lowest seed left. Week 17 is the final. A tied game goes to the higher seed. */
 const poOn = () => !!(D.live.po && D.live.through >= D.live.po.reg);
-function poState() {
-  const L = D.live, C = L.cur, PO = L.po, byTeam = {};
+function poState(X) {
+  const L = D.live, C = X ? null : L.cur, PO = X || L.po, byTeam = {};
   L.standings.forEach(s => { byTeam[s.team] = s; });
-  const seeds = PO.seeds.map((t, i) => ({ ...byTeam[t], seed: i + 1 })), S = n => seeds[n - 1];
+  const seeds = (X ? X.rows : PO.seeds.map(t => byTeam[t])).map((r, i) => ({ ...r, seed: i + 1 })), S = n => seeds[n - 1];
   const liveWk = C && C.teams && C.week > PO.reg && C.week === L.through + 1 ? C.week : null;
   const score = (team, wk) => {
     const f = PO.wpts[team] && PO.wpts[team][wk];
@@ -1076,7 +1135,7 @@ const poSeed = team => (poOn() ? D.live.po.seeds.indexOf(team) + 1 : 0);
 function pslot(g, side, alt) {
   const r = g[side], s = side === "a" ? g.sa : g.sb;
   if (!r) return `<div class="slot tbd"><b></b><span><em>${alt}</em></span></div>`;
-  const cls = `slot${s ? " ps" : ""}${r.mgr === state.me ? " me" : ""}${g.win && g.win !== r ? " lost" : ""}`;
+  const cls = `slot${s ? " ps" : ""}${r.mgr === state.me ? " me" : ""}${g.win && g.win !== r ? " lost" : g.win && g.wk === 17 ? " won" : ""}`;
   return `<div class="${cls}"><b${r.seed <= 2 ? ' class="gold"' : ""}>${r.seed}</b>
     <span><strong>${esc(r.short)}</strong><small>${esc(r.team)}</small></span>${s ? `<i>${s.pts}</i>` : ""}</div>`;
 }
@@ -1086,18 +1145,17 @@ function poBracket(P) {
     <div class="rh">Wk 15</div><div class="rh">Wk 16 · Semis</div><div class="rh">Wk 17 · Final</div>
     <div class="rnd r1">${bg(P.r1[0])}${bg(P.r1[1])}</div>
     <div class="rnd r2">${bg(P.r2[0], "", "Low seed left")}${bg(P.r2[1], "", "Other winner")}</div>
-    <div class="rnd r3"><div class="bg fin"><div class="fin-h">${MEDAL}H2H champ${P.champ ? ` · ${esc(P.champ.short)}` : ""}</div>${pslot(P.fin, "a", "Semi winner")}${pslot(P.fin, "b", "Semi winner")}</div></div>
+    <div class="rnd r3"><div class="bg fin"><div class="fin-h">${MEDAL}H2H champ</div>${pslot(P.fin, "a", "Semi winner")}${pslot(P.fin, "b", "Semi winner")}</div></div>
   </div>`;
 }
 function poTile() {
   const P = poState(), round = { 15: "Rd 1", 16: "Semis", 17: "Final" }[P.wk];
   const games = (P.wk === 15 ? P.r1 : P.wk === 16 ? P.r2 : [P.fin]).filter(g => g.a && g.b);
-  const tag = P.champ ? "Final" : P.live ? '<b class="livetag">Live</b>' : "Up next";
-  let h = `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">${P.champ ? `Week 17 · Final` : `${round} · Wk ${P.wk} · ${tag}`}</span></div>
+  if (P.champ) return `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">Week 17 · Final</span></div>${finalBracket(P)}`;
+  const tag = P.live ? '<b class="livetag">Live</b>' : "Up next";
+  let h = `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">${round} · Wk ${P.wk} · ${tag}</span></div>
     <div class="pobox">${poBracket(P)}`;
-  if (P.champ) {
-    h += `<div class="posub">2026 H2H champion</div><p class="hnote" style="margin:4px 4px 2px"><b>${esc(P.champ.mgr)}</b> (${esc(P.champ.team)}) wins the H2H side pot.</p>`;
-  } else if (games.length) {
+  if (games.length) {
     h += `<div class="posub">${P.live ? "This week's games" : `Up next · Week ${P.wk}`}</div><div class="list">${games.map(g => mu(g.a.team, g.b.team, (team, right) => {
       const isA = team === g.a.team, r = isA ? g.a : g.b, s = isA ? g.sa : g.sb, o = isA ? g.sb : g.sa;
       if (!s) return muSide(team, right, "", `<div class="mu-score ${wlc(r.w, r.l)}">${recTxt(r)}</div><div class="mu-res">#${r.seed} seed</div>`, lineupHref(team));
@@ -1105,7 +1163,7 @@ function poTile() {
       return muSide(team, right, o && s.pts > o.pts ? "win" : "", `<div class="mu-score">${s.pts}</div><div class="mu-res">#${r.seed} seed · ${note}</div>`, lineupHref(team));
     })).join("")}</div>`;
   }
-  if (P.wk === 15 && !P.champ) h += `<p class="hnote" style="margin:10px 4px 2px">Byes: #1 ${esc(P.seeds[0].short)} and #2 ${esc(P.seeds[1].short)}. They play the week 15 winners in week 16.</p>`;
+  if (P.wk === 15) h += `<p class="hnote" style="margin:10px 4px 2px">Byes: #1 ${esc(P.seeds[0].short)} and #2 ${esc(P.seeds[1].short)}. They play the week 15 winners in week 16.</p>`;
   return h + `</div>`;
 }
 
@@ -1143,12 +1201,12 @@ function seasonsH2H() {
   const rows = D.seasons.filter(s => s.y >= 2004).map(s => {
     if (!s.h2h) return { s };
     n[s.h2h] = (n[s.h2h] || 0) + 1;
-    return { s, nth: n[s.h2h], row: s.rows.find(r => r[2] === s.h2h) };
+    return { s, nth: n[s.h2h], x: s.x && xState(s).fin, row: s.rows.find(r => r[2] === s.h2h) };
   }).reverse();
-  return `<div class="list">${rows.map(({ s, nth, row }) => s.h2h
-    ? `<a class="row ticket" href="#season-${s.y}"><div class="yr">${s.y}</div>
+  return `<div class="list">${rows.map(({ s, nth, row, x }) => s.h2h
+    ? `<a class="row ticket" href="#season-${s.y}${x ? "-po" : ""}"><div class="yr">${s.y}</div>
         <div class="mid"><div class="team">${esc(s.h2h)}</div>${row ? `<div class="mgr">${esc(row[1])}</div>` : ""}<div class="mgr">${ord(nth)} H2H title${s.double ? '<span class="tag">+CHAMP</span>' : ""}</div></div>
-        <div class="right"><div class="pts">${row ? ord(row[0]) : ""}</div><div class="note">in points</div></div></a>`
+        <div class="right">${x ? `<div class="pts">${Math.max(x.sa.pts, x.sb.pts)}-${Math.min(x.sa.pts, x.sb.pts)}</div><div class="note">beat ${esc((x.win === x.a ? x.b : x.a).short)}</div>` : `<div class="pts">${row ? ord(row[0]) : ""}</div><div class="note">in points</div>`}</div></a>`
     : `<a class="row ticket miss" href="#season-${s.y}"><div class="yr">${s.y}</div><div class="mid"><div class="team">Not on file yet</div></div><div class="right"></div></a>`
   ).join("")}</div>`;
 }
@@ -1171,19 +1229,67 @@ function renderChampions() {
   return { tab: "champions", band: band({ eyebrow: `Championships + H2H · ${D.seasons.length} seasons`, title: "Champions", sub: "League championships and head-to-head titles" }), body };
 }
 
+/* ---------- season over ----------
+   s.x is the frozen H2H side of a finished season: regular-season records in seed order plus weeks 15-17 points. */
+const DONE = D.live.over ? D.seasons[D.seasons.length - 1] : null;
+const xState = s => poState({ reg: s.x.reg, wpts: s.x.wpts, rows: s.x.rows });
+function finalScore(f) {
+  const a = f.win === f.a;
+  return { champ: f.win, lost: a ? f.b : f.a, txt: a ? `${f.sa.pts}-${f.sb.pts}` : `${f.sb.pts}-${f.sa.pts}` };
+}
+function crown(s, link = true) {
+  const { champ: w, lost, txt } = finalScore(xState(s).fin);
+  const pd = `${fmt(s.champ.pts)}<small>pts · won by ${s.margin}</small>`, hd = `${txt}<small>beat ${esc(lost.short)} in final</small>`;
+  const g = s.double
+    ? `<div class="crown-g"><a class="cw au both" href="${mlink(w.mgr)}"><span class="duo">${CUP.replace("<svg", '<svg class="c"')}${MEDAL.replace("<svg", '<svg class="m"')}</span><span class="k">Won both</span><span class="n">${esc(w.mgr)}</span><span class="t">${esc(w.team)}</span>
+        <span class="split"><span class="d"><small>League champ</small>${pd}</span><span class="d s"><small>H2H champ</small>${hd}</span></span></a></div>`
+    : `<div class="crown-g hero"><a class="cw au" href="${mlink(s.champ.mgr)}">${CUP}<span class="k">League champ</span><span class="n">${esc(s.champ.mgr)}</span><span class="t">${esc(s.champ.team)}</span><span class="d">${pd}</span></a>
+        <a class="cw ag" href="${mlink(w.mgr)}">${MEDAL}<span><span class="k">H2H champ</span><span class="n">${esc(w.mgr)}</span></span><span class="d">${hd}</span></a></div>`;
+  return `<section class="crown"><div class="crown-h"><b>${s.y} champions</b><span>${s.n} teams · Final</span></div>${g}${link ? `<a class="crown-l" href="#season-${s.y}-po">Bracket, records and final standings<i>›</i></a>` : ""}</section>`;
+}
+/* the H2H final is week 17 but points run through week 18: for that week Home shows the H2H champ alone */
+function h2hCrown(P) {
+  const { champ, lost, txt } = finalScore(P.fin);
+  return `<section class="crown"><div class="crown-h"><b>2026 H2H champion</b><span>Week 17 · Final</span></div>
+    <div class="crown-g solo"><a class="cw ag" href="${mlink(champ.mgr)}">${MEDAL}<span class="n">${esc(champ.mgr)}</span><span class="t">${esc(champ.team)}</span><span class="d">${txt}<small>beat ${esc(lost.short)} in final</small></span></a></div>
+    <a class="crown-l" href="#h2h">See the bracket<i>›</i></a></section>`;
+}
+const S_TABS = [["po", "H2H bracket"], ["rec", "H2H records"], ["pts", "Points"]];
+function finalBracket(P) {
+  /* names come from the season's own record, so they hold up after a team is renamed */
+  const f = P.fin, side = (r, sc, right) => { const won = f.win === r;
+    return `<a class="mu-side${right ? " r" : ""} ${won ? "win" : "lose"}" href="${mlink(r.mgr)}"><div class="team">${esc(r.team)}</div><div class="mgr">${esc(r.short)}</div><div class="mu-score">${sc.pts}</div><div class="mu-res">#${r.seed} seed · ${won ? "champ" : "runner-up"}</div></a>`; };
+  return `<div class="pobox past">${poBracket(P)}<div class="posub">The final · Week 17</div><div class="list"><div class="mu${[f.a.mgr, f.b.mgr].includes(state.me) ? " me" : ""}">${side(f.a, f.sa, false)}<div class="mu-vs"><span>vs</span></div>${side(f.b, f.sb, true)}</div></div></div>`;
+}
+const myEnd = r => { const P = xState(DONE), i = P.seeds.findIndex(x => x.team === r.team);
+  if (i > 5) return "missed the H2H playoffs";
+  if (P.champ === P.seeds[i]) return "H2H champ";
+  const out = (g, t) => ([g.a, g.b].includes(P.seeds[i]) && g.win !== P.seeds[i] ? t : "");
+  return "H2H: " + (P.r1.map(g => out(g, "lost in round 1")).join("") || P.r2.map(g => out(g, "lost in semis")).join("") || "lost in final"); };
+function seasonRecords(s) {
+  const P = xState(s), lost = {}, tag = (g, t) => { if (g.win) lost[(g.win === g.a ? g.b : g.a).team] = t; };
+  P.r1.forEach(g => tag(g, "Lost in round 1")); P.r2.forEach(g => tag(g, "Lost in semis")); tag(P.fin, "Lost in final");
+  const row = r => { const href = mlink(r.mgr), ch = r === P.champ;
+    return `${rowTag(href, r.mgr)}${badge(r.seed, r.seed === 1)}
+      <div class="mid"><div class="team">${esc(r.team)}</div><div class="mgr">${esc(r.mgr)}</div>${r.seed <= 6 ? `<div class="out-tag${ch ? " ch" : ""}">${ch ? `${MEDAL} H2H champ` : lost[r.team]}</div>` : ""}</div>
+      <div class="right"><div class="wl ${wlc(r.w, r.l)}">${recTxt(r)}</div><div class="rec e">PF ${fmt(r.pf)}</div><div class="rec e">PA ${fmt(r.pa)}</div></div>${rowEnd(href)}`; };
+  return `<div class="h">Playoff seeds · weeks 1–14</div><div class="list">${P.seeds.slice(0, 6).map(row).join("")}</div>
+    <div class="h">Missed the playoffs</div><div class="list">${P.seeds.slice(6).map(row).join("")}</div>`;
+}
 function renderSeason(y) {
   const i = D.seasons.findIndex(s => s.y === y);
   if (i < 0) return null;
   const s = D.seasons[i], prev = D.seasons[i - 1], next = D.seasons[i + 1];
   const champHref = mlink(s.champ.mgr);
   const who = p => `${esc(p.mgr)} · ${fmt(p.pts)}`;
-  const body = `<div class="champ">
+  const top = s.x ? crown(s, false) : `<div class="champ">
       <div class="eyebrow">${y} champion</div>
       <div><a class="name" href="${champHref}">${esc(s.champ.mgr)}</a><div class="mgr">${esc(s.champ.team)} · ${ord(s.nth)} championship${s.double ? '<span class="tag">+H2H</span>' : ""}</div></div>
       <div class="leds">${led(fmt(s.champ.pts), "Points")}${led(s.margin, "Margin")}${led(fmt(Math.round(s.avg)), "League avg")}</div>
-    </div>
-    <div class="h">Season stats</div>
-    <dl class="list">${kv("Runner-up", who(s.run))}${kv("Last place", who(s.last))}${kv("H2H champ", s.h2h ? esc(s.h2h) : '<span class="e">Not on file yet</span>')}${kv("Teams", s.n)}</dl>
+    </div>`;
+  const tab = s.x ? state.seasonTab || "po" : "pts";
+  const segs = s.x ? `<div class="seg" role="group" aria-label="Season results">${S_TABS.map(([v, l]) => `<button class="chip" data-act="stab" data-v="${v}" aria-pressed="${tab === v}">${l}</button>`).join("")}</div>` : "";
+  const pts = `${s.x ? "" : '<div class="h">Season stats</div>'}${s.x ? "" : `<dl class="list">${kv("Runner-up", who(s.run))}${kv("Last place", who(s.last))}${kv("H2H champ", s.h2h ? esc(s.h2h) : '<span class="e">Not on file yet</span>')}${kv("Teams", s.n)}</dl>`}
     <div class="h">Final standings</div>
     <div class="list">${s.rows.map(([f, team, mgr, pts]) => {
       const href = mlink(mgr);
@@ -1191,8 +1297,10 @@ function renderSeason(y) {
         <div class="mid"><div class="team">${esc(team)}</div><div class="mgr">${mgr === "Unknown" ? "Owner unknown" : esc(mgr)}</div></div>
         <div class="right"><div class="pts">${fmt(pts)}<small>PTS</small></div><div class="note">${f === 1 ? "champion" : s.champ.pts - pts + " back"}</div></div>${rowEnd(href)}`;
     }).join("")}</div>
-    <div class="pager">${prev ? `<a href="#season-${prev.y}">‹ ${prev.y}</a>` : "<span>‹ 2002 was year one</span>"}${next ? `<a class="nx" href="#season-${next.y}">${next.y} ›</a>` : `<a class="nx" href="#home">2026 ›</a>`}</div>`;
-  return { tab: "champions", band: band({ back: { href: "champions", label: "Champions" }, eyebrow: "Champion · Stats · Standings", title: `${y} season`, sub: `${esc(s.champ.team)} on top` }), body };
+    ${s.x ? `<div class="h">Season stats</div><dl class="list">${kv("Runner-up", who(s.run))}${kv("Last place", who(s.last))}${kv("League avg", fmt(Math.round(s.avg)))}</dl>` : ""}`;
+  const body = `${top}${segs}${tab === "po" ? finalBracket(xState(s)) : tab === "rec" ? seasonRecords(s) : pts}
+    <div class="pager">${prev ? `<a href="#season-${prev.y}">‹ ${prev.y}</a>` : "<span>‹ 2002 was year one</span>"}${next ? `<a class="nx" href="#season-${next.y}">${next.y} ›</a>` : s.y === 2026 ? '<span class="none"></span>' : `<a class="nx" href="#home">2026 ›</a>`}</div>`;
+  return { tab: "champions", band: band({ back: { href: "champions", label: "Champions" }, eyebrow: s.x ? "Final · On the record" : "Champion · Stats · Standings", title: `${y} season`, sub: s.x ? "Bracket, records and final points" : `${esc(s.champ.team)} on top` }), body };
 }
 
 /* ---------- Members ---------- */
@@ -1207,12 +1315,12 @@ function renderMembers() {
   const former = D.members.filter(m => !m.active).sort(sort);
   const body = `<div class="h">Active · ${active.length}</div><div class="list">${active.map(memberRow).join("")}</div>
     <div class="h">Former</div><div class="list">${former.map(memberRow).join("")}</div>`;
-  return { tab: "members", band: band({ eyebrow: "All-time · 2002–2025", title: "Members" }), body };
+  return { tab: "members", band: band({ eyebrow: `All-time · 2002–${D.seasons[D.seasons.length - 1].y}`, title: "Members" }), body };
 }
 
 function finishChart(m) {
   const W = 336, H = 150, pl = 28, pr = 4, pt = 8, pb = 20;
-  const years = []; for (let y = 2002; y <= 2025; y++) years.push(y);
+  const yn = D.seasons[D.seasons.length - 1].y, years = []; for (let y = 2002; y <= yn; y++) years.push(y);
   const cw = (W - pl - pr) / years.length, ih = H - pt - pb, base = pt + ih;
   const byY = Object.fromEntries(m.fin.map(f => [f[0], f]));
   let g = "";
@@ -1229,7 +1337,7 @@ function finishChart(m) {
     } else {
       g += `<rect class="c-none" x="${x.toFixed(1)}" y="${base - 1.5}" width="${w.toFixed(1)}" height="1.5"/>`;
     }
-    if ([2002, 2006, 2010, 2014, 2018, 2022, 2025].includes(y))
+    if (((y - 2002) % 4 === 0 && yn - y !== 1) || y === yn)
       g += `<text x="${(x + w / 2).toFixed(1)}" y="${H - 6}" text-anchor="middle">'${String(y).slice(2)}</text>`;
   });
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Finish by year, ${m.name}">${g}</svg>`;
@@ -1260,7 +1368,7 @@ function renderMember(slug) {
   const team = m.now ? m.now.team : last[3];
   const avatar = `<div class="av big gold">${m.ini}</div>`;
   let body = "";
-  if (m.now) body += `<dl class="list">${kv("2026 so far", `<b>${ord(m.now.place)}</b> · ${m.now.pts} pts · H2H <span class="${wlc(m.now.w, m.now.l)}">${recTxt(m.now)}</span>`)}</dl>`;
+  if (m.now && !DONE) body += `<dl class="list">${kv("2026 so far", `<b>${ord(m.now.place)}</b> · ${m.now.pts} pts · H2H <span class="${wlc(m.now.w, m.now.l)}">${recTxt(m.now)}</span>`)}</dl>`;
   const tt = (ys, label, kind) => `<div class="tt ${kind}">${kind === "h2h" ? MEDAL : CUP}<b>${ys.length}</b><span>${label}</span>
       <i>${ys.length ? ys.map(y => `’${String(y).slice(2)}`).join(" ") : "–"}</i></div>`;
   body += `<div class="tts">${tt(m.titles, "Championships", "pts")}${tt(m.h2h, "H2H titles", "h2h")}</div>
@@ -1284,7 +1392,7 @@ function renderMember(slug) {
 const REC_STAMP = {
   "Best season": ["Still stands"], "Worst season": ["Yikes", 1], "Biggest championship margin": ["Blowout"],
   "Closest championship race": ["Photo finish"], "Highest week": ["Still stands"], "Lowest week": ["Ouch", 1],
-  "2026 high so far": ["This year"], "2026 low so far": ["This year", 1], "Most championships": ["Dynasty"],
+  "2026 high so far": ["This year"], "2026 low so far": ["This year", 1], "2026 high": ["This year"], "2026 low": ["This year", 1], "Most championships": ["Dynasty"],
   "Most runner-ups": ["Bridesmaid"], "Most top-3 finishes": ["Contender"], "Most last places": ["Repeat offender", 1],
 };
 function recCards(list) {
@@ -1343,7 +1451,7 @@ let lastTab = "home"; /* a team page goes back to the tab you opened it from */
 function route() {
   const h = location.hash.slice(1) || "home";
   let v = null;
-  if (h.startsWith("season-")) v = renderSeason(Number(h.slice(7)));
+  if (h.startsWith("season-")) { const [y, t] = h.slice(7).split("-"); if (lastHash !== h) state.seasonTab = t || "pts"; v = renderSeason(Number(y)); }
   else if (h.startsWith("member-")) v = renderMember(h.slice(7));
   else if (h.startsWith("team-")) v = renderLineup(h.slice(5), lastTab);
   else if (h === "h2h") v = renderH2H();
@@ -1375,6 +1483,7 @@ document.addEventListener("click", e => {
     document.getElementById("main").innerHTML = renderChampions().body;
     return;
   }
+  if (a === "stab") { state.seasonTab = b.dataset.v; document.getElementById("main").innerHTML = renderSeason(Number(location.hash.slice(8).split("-")[0])).body; return; }
   if (a === "htab") {
     state.h2hTab = b.dataset.v; state.h2hWeek = null;
     document.getElementById("main").innerHTML = h2hBody();

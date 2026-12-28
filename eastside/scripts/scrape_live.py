@@ -41,6 +41,7 @@ LEAGUE = "https://football.fantasysports.yahoo.com/f1/340717"
 LIVE = os.path.normpath(os.path.join(ROOT, "..", "docs", "eastside", "live.json"))
 STATE = os.path.join(TMP, "state.json")
 SCORES = os.path.join(ROOT, "data", "weekly_scores_2026.csv")
+LAST_WEEK = 18  # Yahoo's season ends here (league end_week), so it never moves on to a next week
 
 
 def log(msg):
@@ -87,7 +88,9 @@ def should_run(now, state, games=None):
     commits if Yahoo's numbers moved (a stat correction, or the new week)."""
     yahoo_week = (state.get("sig") or [None])[0]
     got = nfl_games() if games is None else (yahoo_week, games)
-    if got is not None:
+    if yahoo_week == LAST_WEEK == state.get("final_week"):  # season over: only the Tuesday look, for stat corrections
+        state["week_over"] = False
+    elif got is not None:
         nfl_week, games = got
         state["nfl_week"] = nfl_week
         on = sum(1 for _, st in games if st == "in")
@@ -289,7 +292,6 @@ def finalize(week, live):
 def reconcile(week, live, totals, change):
     """Yahoo just moved to `week` and week-1 was finalized early: compare it with Yahoo's own final
     (season total - this week's points - the weeks before) and fix any team a stat change moved."""
-    path = os.path.join(ROOT, "data", "weekly_scores_2026.csv")
     rows = load_csv("weekly_scores_2026.csv")
     before = {}
     for r in rows:
@@ -305,8 +307,22 @@ def reconcile(week, live, totals, change):
             return None  # Yahoo's numbers don't agree with each other yet; try again next run
         if abs(f - mine[team]) > 0.01:
             fixes[team] = f
-    if not fixes:
+    return apply_fixes(week - 1, mine, fixes) if fixes else None
+
+
+def correct_last(live):
+    """The season's last week has no next week to reconcile() from: compare the finals on file with
+    the week's points Yahoo shows now, and fix any team a stat correction moved."""
+    mine = {r["Team Name"]: int(r["Points"]) for r in load_csv("weekly_scores_2026.csv") if int(r["Week"]) == LAST_WEEK}
+    if set(mine) != set(live) or any(not p or p <= 0 or p > 400 for p, _ in live.values()):
         return None
+    fixes = {t: p for t, (p, _) in live.items() if round(p) != mine[t]}
+    return apply_fixes(LAST_WEEK, mine, fixes) if fixes else None
+
+
+def apply_fixes(week, mine, fixes):
+    """Rewrite one week in weekly_scores_2026.csv with the corrected points, and rerun H2H."""
+    path = os.path.join(ROOT, "data", "weekly_scores_2026.csv")
     pts = {**mine, **fixes}
     order = sorted(pts.items(), key=lambda kv: -kv[1])
     rank, prev = {}, None
@@ -321,7 +337,7 @@ def reconcile(week, live, totals, change):
         body = [r for r in rdr if r]
     wi, ti, pi, ri = head.index("Week"), head.index("Team Name"), head.index("Points"), head.index("Week Rank")
     for r in body:
-        if int(r[wi]) == week - 1:
+        if int(r[wi]) == week:
             r[pi], r[ri] = str(round(pts[r[ti]])), str(rank[r[ti]])
     with open(path, "w", newline="", encoding="utf-8-sig" if raw.startswith(b"\xef\xbb\xbf") else "utf-8") as f:
         csv.writer(f, lineterminator=nl).writerows([head] + body)
@@ -480,6 +496,12 @@ def main():
             log(f"finalized week {week} after the last game")
         else:
             log(f"finalize skipped: {note}")
+    elif last == week == LAST_WEEK and why in ("hourly probe", "forced"):
+        fixed = correct_last(live)
+        if fixed:
+            rolled = True
+            paths.append("data")
+            log(f"week {week} stat corrections: {fixed}")
     if season_before(week + 1)[1] >= week:  # this week is already in the file, by hand or above
         state["final_week"] = week
 

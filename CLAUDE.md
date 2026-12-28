@@ -39,3 +39,13 @@ the artifact comment tools.
   `data/h2h_schedule.csv`.
 - H2H playoffs: top 6 by record, ties broken by total points. Seeds 1-2 get a week 15 bye, 3v6 and 4v5.
   Week 16 re-seeds: #1 plays the lowest seed left. Week 17 is the final.
+- Yahoo counts points through week 18 (league end_week), so the league champ isn't in until then.
+  After week 17 Home shows the H2H champ alone; after week 18 it shows both champions, all off-season.
+
+## End of the season
+
+When week 18 is in, `build_app.py` writes `data/history/final_<year>.json` (final points, H2H table, playoff
+points) and the season joins Champions, Members and Records on its own. Keep that file: once the tables move
+to the next season it's the only copy, and the build reads it for the season page's bracket, records and points tabs.
+Don't also add that year to `standings.csv` or `meta.json`. For a new season, bump `SEASON` in `build_app.py`
+and the `2026` file names and labels in the scripts and template.

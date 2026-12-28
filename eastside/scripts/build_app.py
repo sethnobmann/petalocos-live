@@ -6,6 +6,7 @@ computes everything, and embeds it as JSON in one page. Run after h2h.py:
     python3 scripts/h2h.py && python3 scripts/build_app.py
 """
 import csv
+import glob
 import json
 import re
 from collections import defaultdict
@@ -21,6 +22,11 @@ import os
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HIST = os.path.join(REPO, "data", "history")
 OUT = os.path.join(REPO, "..", "docs", "eastside", "app")
+
+SEASON = 2026
+REG = 14    # last H2H regular-season week
+FINAL = 17  # H2H final
+LAST = 18   # Yahoo counts points through this week, so the league champ isn't in until it's over
 
 
 def rd(path):
@@ -51,6 +57,53 @@ s26 = {r["Manager"]: r for r in rd(f"{REPO}/data/season_2026.csv")}
 short = {m: r["Short"] for m, r in s26.items()}
 short.update({"Tony Oliverez": "Tony", "Brandon Martinez": "Brandon"})
 
+through = max(int(t["Through Week"]) for t in s26.values())
+over = through >= LAST
+
+
+def close_season():
+    """The finished season as one record: final points standings, the H2H table through week 14 in
+    seed order, and each team's points in the H2H playoff weeks."""
+    scores = defaultdict(dict)
+    for r in rd(f"{REPO}/data/weekly_scores_{SEASON}.csv"):
+        scores[r["Team Name"]][int(r["Week"])] = int(r["Points"])
+    table = [{
+        "team": t["Team Name"], "mgr": m, "short": t["Short"],
+        "w": int(t["H2H W"]), "l": int(t["H2H L"]), "t": int(t.get("H2H T") or 0),
+        "pf": sum(p for w, p in scores[t["Team Name"]].items() if w <= REG), "pa": int(t["PA"]),
+    } for m, t in s26.items()]
+    table.sort(key=lambda r: (-(r["w"] + r["t"] / 2), -r["pf"]))
+
+    def winner(a, b, week):  # seeds from 0; a tied game goes to the higher seed
+        pa, pb = scores[table[a]["team"]][week], scores[table[b]["team"]][week]
+        return a if pa > pb or (pa == pb and a < b) else b
+
+    r1 = sorted((winner(2, 5, REG + 1), winner(3, 4, REG + 1)))
+    r2 = sorted((winner(0, r1[1], REG + 2), winner(1, r1[0], REG + 2)))
+    return {
+        "season": SEASON, "h2h_champ": table[winner(*r2, FINAL)]["mgr"],
+        "standings": [[int(t["Place"]), t["Team Name"], m, int(t["Points"])] for m, t in s26.items()],
+        "h2h": {"reg": REG, "rows": table,
+                "wpts": {r["team"]: {str(w): scores[r["team"]][w] for w in range(REG + 1, FINAL + 1)} for r in table}},
+    }
+
+
+# A finished season is kept in data/history/final_<year>.json, so the bracket, records and
+# standings outlive this season's tables. Rewritten on each build until next season's data replaces them.
+if over:
+    with open(f"{HIST}/final_{SEASON}.json", "w", encoding="utf-8") as f:
+        json.dump(close_season(), f, ensure_ascii=False, indent=1)
+finals = {}
+for path in sorted(glob.glob(f"{HIST}/final_*.json")):
+    fin = json.load(open(path, encoding="utf-8"))
+    y = fin["season"]
+    if y == SEASON and not over:
+        continue
+    finals[y] = fin["h2h"]
+    meta["h2h"][str(y)] = fin["h2h_champ"]
+    rows = [r for r in rows if r["y"] != y]
+    rows += [{"y": y, "f": f, "team": team, "mgr": mgr, "pts": pts} for f, team, mgr, pts in fin["standings"]]
+
 by_year = defaultdict(list)
 for r in rows:
     by_year[r["y"]].append(r)
@@ -74,6 +127,7 @@ for y in sorted(by_year):
         "h2h": h2h,
         "double": h2h == champ["mgr"],
         "rows": [[r["f"], r["team"], r["mgr"], r["pts"]] for r in rs],
+        **({"x": finals[y]} if y in finals else {}),
     })
 
 # ---- members -------------------------------------------------------------
@@ -130,19 +184,28 @@ for m, t in s26.items():
         "pf": int(t["PF"]), "pa": int(t["PA"]),
         "hp": int(t["H2H place"]), "hpp": int(t["H2H prev place"]), "form": t["Form"],
     })
-through = max(int(t["Through Week"]) for t in s26.values())
-
 weeks = defaultdict(list)
 for r in rd(f"{REPO}/data/weeks_2026.csv"):
     weeks[int(r["Week"])].append([r["Team Name"], r["Manager"], int(r["Points"]), int(r["Week Rank"]),
                                   r["Opp"], int(r["Opp pts"]), r["Result"], int(r["Season pts"]), int(r["Place"])])
+# the H2H playoff weeks have no schedule, so h2h.py leaves them out: points and places only
+_cum = defaultdict(int)
+_scores = sorted(rd(f"{REPO}/data/weekly_scores_{SEASON}.csv"), key=lambda r: int(r["Week"]))
+for _w in range(1, through + 1):
+    _rs = [r for r in _scores if int(r["Week"]) == _w]
+    for r in _rs:
+        _cum[r["Team Name"]] += int(r["Points"])
+    if _w not in weeks:
+        for r in _rs:
+            weeks[_w].append([r["Team Name"], r["Manager"], int(r["Points"]), int(r["Week Rank"]), "", 0, "",
+                              _cum[r["Team Name"]], 1 + sum(v > _cum[r["Team Name"]] for v in _cum.values())])
 games = defaultdict(list)
 for r in rd(f"{REPO}/data/games_2026.csv"):
     games[int(r["Week"])].append([r["Away"], int(r["Away pts"]), r["Home"], int(r["Home pts"]),
                                   r["Winner"], int(r["Margin"])])
 nxt = [r for r in rd(f"{REPO}/data/schedule_2026.csv") if r["Is next"] == "true"]
 live = {
-    "through": through, "standings": standings,
+    "over": over, "through": through, "standings": standings,
     "weeks": {str(k): v for k, v in weeks.items()},
     "games": {str(k): v for k, v in games.items()},
     "next": {"week": int(nxt[0]["Week"]), "games": [[r["Away"], r["Home"]] for r in nxt]} if nxt else None,
@@ -154,8 +217,10 @@ except FileNotFoundError:
     live["cur"] = None
 # After a weekly roll live_week.json is a week behind: start the new week from the scraper's
 # docs/live.json (team totals only, no lineups); the app keeps pulling that file on its own.
-# In the H2H playoffs (weeks 15-17) there's no schedule, but the scraper still tracks the live week.
-nweek = live["next"]["week"] if live["next"] else (through + 1 if through < 17 else None)
+# In the H2H playoffs (weeks 15-17) and week 18 there's no schedule, but the scraper still tracks the live week.
+nweek = live["next"]["week"] if live["next"] else (through + 1 if through < LAST else None)
+if over:
+    live["cur"] = None
 if nweek and (not live["cur"] or live["cur"]["week"] != nweek):
     live["cur"] = None
     try:
@@ -170,7 +235,6 @@ if nweek and (not live["cur"] or live["cur"]["week"] != nweek):
         pass
 # ---- H2H playoffs: seeds frozen after the regular season (week 14), weekly points after that.
 # Top 6 by record, ties go to points through week 14. The app works out the bracket from these.
-REG = 14
 if through >= REG:
     _wk = list(rd(f"{REPO}/data/weekly_scores_2026.csv"))
     _reg = defaultdict(int)
@@ -219,8 +283,8 @@ records = {
     "week": [
         {"k": "Highest week", "v": str(hi["value"]), "who": hi["who"], "ctx": f"{hi['team']} · Wk {hi['week']}, {hi['season']}", "href": f"season-{hi['season']}"},
         {"k": "Lowest week", "v": str(lo["value"]), "who": lo["who"], "ctx": f"{lo['team']} · Wk {lo['week']}, {lo['season']}", "href": f"season-{lo['season']}"},
-        {"k": "2026 high so far", "v": hi26["Points"], "who": hi26["Manager"], "ctx": f"{hi26['Team Name']} · Wk {hi26['Week']}", "href": None},
-        {"k": "2026 low so far", "v": lo26["Points"], "who": lo26["Manager"], "ctx": f"{lo26['Team Name']} · Wk {lo26['Week']}", "href": None},
+        {"k": "2026 high" if over else "2026 high so far", "v": hi26["Points"], "who": hi26["Manager"], "ctx": f"{hi26['Team Name']} · Wk {hi26['Week']}", "href": None},
+        {"k": "2026 low" if over else "2026 low so far", "v": lo26["Points"], "who": lo26["Manager"], "ctx": f"{lo26['Team Name']} · Wk {lo26['Week']}", "href": None},
     ],
     "career": [
         most(lambda m: len(m["titles"]), "Most championships"),
