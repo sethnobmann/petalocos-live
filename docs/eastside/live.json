@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:55:10+00:00",
+ "updated": "2026-12-28T05:05:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -89,7 +89,7 @@
    "team": "Mcnastyfasty",
    "manager": "Billy",
    "week_pts": 77.0,
-   "week_proj": 143.0,
+   "week_proj": 142.0,
    "season_pts": 2280.0,
    "week_rank": 10,
    "season_rank": 1
@@ -906,7 +906,7 @@
     "Det - RB",
     "Mon 5:15 pm vs NYG",
     null,
-    22.0
+    21.0
    ],
    [
     "RB",
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T04:55:10+00:00"
+ "lineups_updated": "2026-12-28T05:05:10+00:00"
 }
