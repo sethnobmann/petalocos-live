@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:35:30+00:00",
+ "updated": "2026-12-28T04:45:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -226,7 +226,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q4 0:32, 30-24 @ Dal",
+    "Final W 30-24 @ Dal",
     10.0,
     12.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q4 0:32, 24-30 vs Jax",
+    "Final L 24-30 vs Jax",
     3.0,
     11.0
    ],
@@ -308,7 +308,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q4 0:32, 24-30 vs Jax",
+    "Final L 24-30 vs Jax",
     23.0,
     19.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q4 0:32, 24-30 vs Jax",
+    "Final L 24-30 vs Jax",
     30.0,
     14.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T04:35:30+00:00"
+ "lineups_updated": "2026-12-28T04:45:10+00:00"
 }
