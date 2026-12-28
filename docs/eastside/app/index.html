@@ -701,7 +701,7 @@ function toast(msg) {
 }
 /* refresh: if a newer app is on the server, reload into it; otherwise pull the latest scores right now.
    Either way say what happened, so a tap never looks like nothing. */
-const BUILD_ID = "20261228162650";
+const BUILD_ID = "20261228163316";
 async function hardRefresh(btn) {
   if (btn.classList.contains("spin")) return;
   btn.classList.add("spin");
@@ -1134,7 +1134,8 @@ function renderH2H() {
 
 /* ---------- H2H playoffs (weeks 15-17) ----------
    Seeds are frozen after week 14 (top 6 by record, ties to points). Week 15: 3v6, 4v5, seeds 1-2 sit.
-   Week 16 re-seeds: #1 plays the lowest seed left. Week 17 is the final. A tied game goes to the higher seed. */
+   Week 16 re-seeds: #1 plays the lowest seed left. Week 17 is the final. A tied game goes to the higher seed.
+   When the feed marks the live week final, its winners move on right here, without waiting for a new build. */
 const poOn = () => !!(D.live.po && D.live.through >= D.live.po.reg);
 function poState(X) {
   const L = D.live, C = X ? null : L.cur, PO = X || L.po, byTeam = {};
@@ -1144,7 +1145,7 @@ function poState(X) {
   const score = (team, wk) => {
     const f = PO.wpts[team] && PO.wpts[team][wk];
     if (f !== undefined) return { pts: f, final: true };
-    if (liveWk === wk && C.teams[team]) return { pts: C.teams[team][0], proj: C.teams[team][1], final: false };
+    if (liveWk === wk && C.teams[team]) return { pts: C.teams[team][0], proj: C.teams[team][1], final: !!C.final };
     return null;
   };
   const game = (a, b, wk) => {
@@ -1159,7 +1160,7 @@ function poState(X) {
   if (r1.every(g => g.win)) { const w = r1.map(g => g.win).sort(bySeed); r2 = [game(S(1), w[1], 16), game(S(2), w[0], 16)]; }
   let fin = game(null, null, 17);
   if (r2.every(g => g.win)) { const w = r2.map(g => g.win).sort(bySeed); fin = game(w[0], w[1], 17); }
-  return { seeds, r1, r2, fin, wk: liveWk || Math.min(17, L.through + 1), live: !!liveWk, champ: fin.win || null };
+  return { seeds, r1, r2, fin, wk: liveWk && !C.final ? liveWk : Math.min(17, L.through + (liveWk ? 2 : 1)), live: !!liveWk && !C.final, champ: fin.win || null };
 }
 const poSeed = team => (poOn() ? D.live.po.seeds.indexOf(team) + 1 : 0);
 function pslot(g, side, alt) {
@@ -1561,12 +1562,12 @@ async function pullLive(force) {
   if (pulling || !C || !C.teams || (document.hidden && !force)) return false;
   pulling = true;
   try {
-    // Straight from the repo, so a live update shows up without waiting on a GitHub Pages deploy.
-    // Falls back to the Pages copy if GitHub's raw file server is unreachable.
-    let r = await fetch(`https://raw.githubusercontent.com/sethnobmann/petalocos-live/main/docs/eastside/live.json?t=${Date.now()}`, { cache: "no-store" }).catch(() => null);
-    if (!r || !r.ok) r = await fetch(`../live.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!r.ok) return;
-    const j = await r.json();
+    // GitHub's raw server can hold an old copy for 5 minutes. The Pages copy is only as new as the last
+    // deploy, but locking a week in triggers one. So read both and use the newer.
+    const got = await Promise.all([`https://raw.githubusercontent.com/sethnobmann/petalocos-live/main/docs/eastside/live.json`, "../live.json"].map(u =>
+      fetch(`${u}?t=${Date.now()}`, { cache: "no-store" }).then(r => (r.ok ? r.json() : null)).catch(() => null)));
+    const j = got.filter(Boolean).sort((a, b) => new Date(b.updated) - new Date(a.updated))[0];
+    if (!j) return;
     if (j.week !== C.week || !Array.isArray(j.teams) || !(new Date(j.updated) > new Date(C.asOf))) return false;
     for (const t of j.teams) {
       if (!C.teams[t.team] || typeof t.week_pts !== "number") continue;
@@ -1577,7 +1578,7 @@ async function pullLive(force) {
       C.lineups = j.lineups; /* the Mac mini also sends each team's starters, so the team page stays live */
       LINEUP_AS_OF = j.updated;
     }
-    C.asOf = j.updated;
+    C.asOf = j.updated; C.final = !!j.final; C.closing = !!j.closing;
     if (state.me) route();
     return true;
   } catch (e) {
@@ -1585,7 +1586,9 @@ async function pullLive(force) {
     pulling = false;
   }
 }
-setInterval(pullLive, 120000);
+/* every 2 minutes, or every 30 seconds while the week's last game finishes */
+let ticks = 0;
+setInterval(() => { const C = D.live.cur; if (++ticks % 4 === 0 || (C && C.closing && !C.final)) pullLive(); }, 30000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) pullLive(); });
 
 (function boot() {

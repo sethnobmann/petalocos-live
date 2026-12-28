@@ -13,8 +13,10 @@ tmp/state.json keeps the last ESPN check ("nfl") so you can see why it ran or di
 While games are on (and once after the day's last game) it also loads the 10 team pages and adds each team's starters
 (points, projections, game status) to docs/live.json as "lineups", so the app's team
 page shows players live (scripts/lineups.py does the parsing; --no-lineups skips it).
-When the last NFL game of the week ends (ESPN shows every game final) it locks the week's
-points in as finals and reruns H2H right away; when Yahoo then moves to the new week it fixes
+During the week's last game the run stays up between launchd ticks and checks ESPN every 20 seconds.
+When that game ends (ESPN shows every game final) and Yahoo has settled the scores, it locks the week's
+points in as finals, reruns H2H right away and marks docs/live.json "final", which moves the bracket on
+in apps that are already open. Stat changes in the next half hour are picked up too; when Yahoo then moves to the new week it fixes
 any team a late stat change moved, and rebuilds the app for the new week.
 If Yahoo moves on before that happened, it rolls last week's finals into
 data/weekly_scores_2026.csv and rebuilds the Glide tables with h2h.py. The Glide import
@@ -26,11 +28,13 @@ itself is still a manual step.
   python3 scripts/lineups.py tmp/team_1.html   # check what a saved team page parses to
 """
 import csv
+import fcntl
 import json
 import os
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 
@@ -96,13 +100,13 @@ def should_run(now, state, games=None):
         on = sum(1 for _, st in games if st == "in")
         todays = [st for ko, st in games if ko.astimezone().date() == now.date()]
         state["day_done"] = bool(todays) and all(st == "post" for st in todays)
-        state["nfl"] = f"{now:%m-%d %H:%M} {on} on, {sum(1 for _, st in games if st == 'pre')} to come"
+        to_come = sum(1 for _, st in games if st == "pre")
+        state["nfl"] = f"{now:%m-%d %H:%M} {on} on, {to_come} to come"
+        state["closing"] = bool(on) and not to_come and nfl_week == yahoo_week  # the week's last game(s)
         if on:
             state["game_on"] = now.timestamp()
             state["week_over"] = False
             return "game on"
-        if state.get("game_on") and now.timestamp() - state["game_on"] < 30 * 60:
-            return "wrap-up"
         # every game of the NFL week has been played (Monday night is done): finalize once
         # ESPN keeps showing last week's finished games into Tuesday, after Yahoo has moved on:
         # only call it over when ESPN's week is the week Yahoo is on
@@ -110,6 +114,8 @@ def should_run(now, state, games=None):
                               and nfl_week is not None and nfl_week == yahoo_week)
         if state["week_over"] and state.get("sig") and state.get("final_week") != state["sig"][0]:
             return "week over"
+        if state.get("game_on") and now.timestamp() - state["game_on"] < 30 * 60:
+            return "wrap-up"
     elif in_window(now):  # ESPN unreachable: fall back to the usual kickoff windows
         state["nfl"] = f"{now:%m-%d %H:%M} ESPN unreachable, using fixed windows"
         return "window"
@@ -274,6 +280,12 @@ def try_roll(week, live, totals, change):
     return None
 
 
+def settled(live):
+    """Nobody has points left to come: projection = points for every team. This can already be true
+    in the last minutes of a game, so it only counts together with yahoo_final()."""
+    return len(live) == 10 and all(proj is not None and abs(proj - p) < 0.01 for p, proj in live.values())
+
+
 def finalize(week, live):
     """Every NFL game of the week has been played: lock this week's points in as finals and rerun
     H2H, without waiting for Yahoo to move to the next week. Stat changes Yahoo makes later are
@@ -310,14 +322,15 @@ def reconcile(week, live, totals, change):
     return apply_fixes(week - 1, mine, fixes) if fixes else None
 
 
-def correct_last(live):
-    """The season's last week has no next week to reconcile() from: compare the finals on file with
-    the week's points Yahoo shows now, and fix any team a stat correction moved."""
-    mine = {r["Team Name"]: int(r["Points"]) for r in load_csv("weekly_scores_2026.csv") if int(r["Week"]) == LAST_WEEK}
+def correct(week, live):
+    """Yahoo is still on a week that's already locked in (the half hour after the last game, or the
+    season's last week): compare the finals on file with the points Yahoo shows now, and fix any
+    team a stat correction moved."""
+    mine = {r["Team Name"]: int(r["Points"]) for r in load_csv("weekly_scores_2026.csv") if int(r["Week"]) == week}
     if set(mine) != set(live) or any(not p or p <= 0 or p > 400 for p, _ in live.values()):
         return None
     fixes = {t: p for t, (p, _) in live.items() if round(p) != mine[t]}
-    return apply_fixes(LAST_WEEK, mine, fixes) if fixes else None
+    return apply_fixes(week, mine, fixes) if fixes else None
 
 
 def apply_fixes(week, mine, fixes):
@@ -392,8 +405,10 @@ def fetch_page(url=LEAGUE, name="league.html"):
     out = os.path.join(TMP, name)
     if os.path.exists(out):
         os.remove(out)
-    r = subprocess.run(["/usr/bin/osascript", os.path.join(ROOT, "scripts", "chrome_save.applescript"), url, out],
-                       capture_output=True, text=True, timeout=90)
+    with open("/tmp/petalocos-chrome.lock", "w") as lock:  # both leagues share this Chrome: one page at a time
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        r = subprocess.run(["/usr/bin/osascript", os.path.join(ROOT, "scripts", "chrome_save.applescript"), url, out],
+                           capture_output=True, text=True, timeout=90)
     final = r.stdout.strip()
     if r.returncode != 0:
         raise RuntimeError(f"Chrome: {r.stderr.strip()[:300]}")
@@ -422,6 +437,25 @@ def fetch_lineups(week, league_html, names):
     return out
 
 
+def playing(status):
+    """A player whose game hasn't gone final on Yahoo: "Q4 0:08, 20-23 vs NE", "Mon 5:15 pm @ Det"."""
+    return bool(re.match(r"(Q\d|OT|Half|End)", status or "") or re.search(r"\d:\d\d ?[ap]m", status or "", re.I))
+
+
+def yahoo_final(week):
+    """ESPN says the last game is over; does Yahoo? Looks at one team that had a starter in it."""
+    import lineups as L
+    with open(LIVE) as f:
+        old = json.load(f)
+    team = next((t for t, rows in (old.get("lineups") or {}).items() if any(playing(r[3]) for r in rows)), None)
+    if old.get("week") != week or team is None:
+        return True  # nobody had a starter in it, or the players are already final
+    with open(os.path.join(TMP, "league.html"), encoding="utf-8", errors="ignore") as f:
+        tid = L.team_ids(f.read(), {t["team"] for t in old["teams"]})[team]
+    rows = L.parse_team(fetch_page(f"{LEAGUE}/{tid}?week={week}", f"team_{tid}.html"))
+    return bool(rows) and not any(playing(r[3]) for r in rows)
+
+
 def git(*args):
     return subprocess.run(["/usr/bin/git", "-C", ROOT, *args], capture_output=True, text=True)
 
@@ -434,7 +468,9 @@ def push(paths, msg):
     if c.returncode:
         return f"commit failed: {c.stderr.strip()[:200]}"
     p = git("push", "-q")
-    if p.returncode:
+    for _ in range(3):  # the other league's scraper may push at the same moment
+        if p.returncode == 0:
+            break
         git("pull", "-q", "--rebase")
         p = git("push", "-q")
     return "pushed" if p.returncode == 0 else f"push failed: {p.stderr.strip()[:200]}"
@@ -455,11 +491,14 @@ def main():
     if not why:
         with open(STATE, "w") as f:  # keeps the last ESPN check visible in tmp/state.json
             json.dump(state, f)
-        return
+        return None
     # start from GitHub's latest, so a rebuild here never uses an older copy of the app
     if not git("status", "--porcelain", "--untracked-files=no").stdout.strip():
         git("pull", "-q", "--rebase")
+    fresh = now.timestamp() - state.get("game_on", 0) < 30 * 60  # the last game ended within half an hour
     try:
+        # asked before the league page is read, so the points on it include the last play
+        done = yahoo_final(state["sig"][0]) if why == "week over" and fresh else True
         league_html = fetch_page()
         week, live, totals, change = parse_league(league_html)
     except Exception as e:  # leave the board as it was; the log says why
@@ -488,7 +527,10 @@ def main():
             log(f"week {week - 1} stat changes: {fixed}")
     elif (last == week - 1 and state.get("week_over") and state.get("nfl_week") == week
           and state.get("final_week") != week):
-        note = finalize(week, live)  # Monday night is over: lock the week in and update H2H now
+        # Monday night is over: lock the week in and update H2H now. Yahoo can trail the final whistle
+        # by a minute, so wait for it to settle, but no longer than half an hour.
+        waiting = fresh and not (done and settled(live))
+        note = "Yahoo is still scoring the last game" if waiting else finalize(week, live)
         if note is None:
             rolled = True
             paths.append("data")
@@ -496,8 +538,8 @@ def main():
             log(f"finalized week {week} after the last game")
         else:
             log(f"finalize skipped: {note}")
-    elif last == week == LAST_WEEK and why in ("hourly probe", "forced"):
-        fixed = correct_last(live)
+    elif last == week and (why == "wrap-up" or (week == LAST_WEEK and why in ("hourly probe", "forced"))):
+        fixed = correct(week, live)
         if fixed:
             rolled = True
             paths.append("data")
@@ -506,6 +548,8 @@ def main():
         state["final_week"] = week
 
     out = build(week, live, note)
+    out["final"] = state.get("final_week") == week  # the apps move the bracket on when they see this
+    out["closing"] = bool(state.get("closing") or state.get("week_over"))  # the apps check more often
     today = f"{now:%Y-%m-%d}"
     # every run while games are on (player points stay live), and
     # also every wrap-up run (the half hour after the last game ends), so the board ends on final
@@ -535,7 +579,7 @@ def main():
     state.pop("last_error", None)
     state["last_ok"] = f"{now:%Y-%m-%d %H:%M}"
     # A quiet hourly probe doesn't need a commit; a window run does, so the board's clock moves.
-    write = moved or rolled or why != "hourly probe"
+    write = moved or rolled or why not in ("hourly probe", "week over")
     if write:
         with open(LIVE, "w") as f:
             json.dump(out, f, indent=1)
@@ -550,7 +594,30 @@ def main():
     res = "not written" if not write else "not pushed" if no_push else push(paths, f"live: week {week} {now:%m-%d %H:%M}")
     top = out["teams"][0]
     log(f"ok ({why}) week {week}, leader {top['team']} {top['week_pts']:g}, moved={moved}, {res}")
+    return why
+
+
+def linger(started, minutes=8):
+    """The week's last game is on (or just ended and isn't locked in yet): rather than wait for the
+    next launchd tick, watch ESPN and lock the week in as soon as the game is over. Stops in time
+    for the next regular run, which keeps the live scores moving."""
+    while time.time() - started < minutes * 60:
+        time.sleep(20)
+        with open(STATE) as f:
+            state = json.load(f)
+        if not state.get("sig") or state.get("final_week") == state["sig"][0]:
+            return
+        if not (state.get("closing") or state.get("week_over")):
+            return
+        got = nfl_games()
+        if got and got[0] == state["sig"][0] and got[1] and all(st == "post" for _, st in got[1]):
+            try:
+                main()
+            except SystemExit:  # Chrome or Yahoo hiccup, already logged: try again
+                pass
 
 
 if __name__ == "__main__":
-    main()
+    t0 = time.time()
+    if main() in ("game on", "week over") and "--no-push" not in sys.argv:
+        linger(t0)

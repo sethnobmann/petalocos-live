@@ -29,6 +29,9 @@ the artifact comment tools.
   While NFL games are on (per ESPN's scoreboard) the scraper also loads the 10 team pages and adds `lineups` (each team's starters
   with points, projections and game status; parsed by `scripts/lineups.py`), so the app's team page is live too.
   Check a saved page with `python3 scripts/lineups.py tmp/team_1.html`.
+- End of the week: during the last game the scraper stays up and checks ESPN every 20 seconds. Once the game is over
+  on ESPN and Yahoo it locks the week in, marks `live.json` `"final": true` and pushes (about a minute after the
+  whistle). An open app moves the bracket on from that flag; `closing` makes it check every 30 seconds instead of 2 minutes.
 - `data/live_week.json`: a live week snapshot with starting lineups, made by hand from Yahoo team pages.
 - `data/history/`: all-time standings and `meta.json` (H2H champions, managers, weekly records).
   H2H champions not on file yet: 2005, 2015-2018, 2020-2023.
