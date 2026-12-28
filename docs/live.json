@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:20:13+00:00",
+ "updated": "2026-12-28T02:30:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -8,7 +8,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 99.0,
-   "week_proj": 119.0,
+   "week_proj": 117.0,
    "season_pts": 1550.0,
    "week_rank": 1,
    "season_rank": 10
@@ -25,10 +25,10 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 93.0,
-   "week_proj": 112.0,
-   "season_pts": 1756.0,
-   "week_rank": 3,
+   "week_pts": 94.0,
+   "week_proj": 111.0,
+   "season_pts": 1757.0,
+   "week_rank": 2,
    "season_rank": 3
   },
   {
@@ -37,7 +37,7 @@
    "week_pts": 93.0,
    "week_proj": 107.0,
    "season_pts": 1566.0,
-   "week_rank": 3,
+   "week_rank": 4,
    "season_rank": 9
   },
   {
@@ -46,17 +46,26 @@
    "week_pts": 93.0,
    "week_proj": 93.0,
    "season_pts": 1735.0,
-   "week_rank": 3,
-   "season_rank": 5
+   "week_rank": 4,
+   "season_rank": 6
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 92.0,
-   "week_proj": 124.0,
+   "week_proj": 121.0,
    "season_pts": 1889.0,
    "week_rank": 6,
    "season_rank": 1
+  },
+  {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 92.0,
+   "week_proj": 115.0,
+   "season_pts": 1737.0,
+   "week_rank": 6,
+   "season_rank": 5
   },
   {
    "team": "Mooseknuckle's",
@@ -64,23 +73,14 @@
    "week_pts": 85.0,
    "week_proj": 112.0,
    "season_pts": 1723.0,
-   "week_rank": 7,
-   "season_rank": 7
-  },
-  {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 83.0,
-   "week_proj": 108.0,
-   "season_pts": 1728.0,
    "week_rank": 8,
-   "season_rank": 6
+   "season_rank": 7
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 75.0,
-   "week_proj": 94.0,
+   "week_proj": 93.0,
    "season_pts": 1791.0,
    "week_rank": 9,
    "season_rank": 2
@@ -88,9 +88,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 32.0,
-   "week_proj": 61.0,
-   "season_pts": 1631.0,
+   "week_pts": 39.0,
+   "week_proj": 66.0,
+   "season_pts": 1638.0,
    "week_rank": 10,
    "season_rank": 8
   }
@@ -152,7 +152,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q2 11:01, 3-14 vs Jax",
+    "Q2 6:50, 10-14 vs Jax",
     2.0,
     13.0
    ],
@@ -160,7 +160,7 @@
     "WR",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q2 11:01, 14-3 @ Dal",
+    "Q2 6:50, 14-10 @ Dal",
     9.0,
     5.0
    ],
@@ -218,8 +218,8 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q2 11:01, 3-14 vs Jax",
-    1.0,
+    "Q2 6:50, 10-14 vs Jax",
+    8.0,
     19.0
    ],
    [
@@ -478,8 +478,8 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q2 11:01, 3-14 vs Jax",
-    0.0,
+    "Q2 6:50, 10-14 vs Jax",
+    9.0,
     8.0
    ],
    [
@@ -560,7 +560,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q2 11:01, 3-14 vs Jax",
+    "Q2 6:50, 10-14 vs Jax",
     0.0,
     8.0
    ],
@@ -584,7 +584,7 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Q2 11:01, 14-3 @ Dal",
+    "Q2 6:50, 14-10 @ Dal",
     0.0,
     9.0
    ],
@@ -616,8 +616,8 @@
     "K",
     "Brandon Aubrey",
     "Dal - K",
-    "Q2 11:01, 3-14 vs Jax",
-    5.0,
+    "Q2 6:50, 10-14 vs Jax",
+    6.0,
     9.0
    ],
    [
@@ -642,7 +642,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q2 11:01, 14-3 @ Dal",
+    "Q2 6:50, 14-10 @ Dal",
     7.0,
     19.0
    ],
@@ -764,7 +764,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q2 11:01, 14-3 @ Dal",
+    "Q2 6:50, 14-10 @ Dal",
     9.0,
     10.0
    ],
@@ -828,7 +828,7 @@
     "K",
     "Cam Little",
     "Jax - K",
-    "Q2 11:01, 14-3 @ Dal",
+    "Q2 6:50, 14-10 @ Dal",
     2.0,
     10.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T02:20:13+00:00"
+ "lineups_updated": "2026-12-28T02:30:11+00:00"
 }
