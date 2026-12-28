@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:00:10+00:00",
+ "updated": "2026-12-28T00:10:11+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -7,9 +7,9 @@
   {
    "team": "FANTASY KING",
    "manager": "Chris King",
-   "week_pts": 93.0,
-   "week_proj": 95.0,
-   "season_pts": 1741.0,
+   "week_pts": 94.0,
+   "week_proj": 94.0,
+   "season_pts": 1742.0,
    "week_rank": 1,
    "season_rank": 4
   },
@@ -19,7 +19,7 @@
    "week_pts": 93.0,
    "week_proj": 107.0,
    "season_pts": 1566.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 9
   },
   {
@@ -28,7 +28,7 @@
    "week_pts": 93.0,
    "week_proj": 93.0,
    "season_pts": 1735.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 5
   },
   {
@@ -43,9 +43,9 @@
   {
    "team": "FOTY*",
    "manager": "Dave Abramson",
-   "week_pts": 87.0,
-   "week_proj": 113.0,
-   "season_pts": 1750.0,
+   "week_pts": 88.0,
+   "week_proj": 114.0,
+   "season_pts": 1751.0,
    "week_rank": 5,
    "season_rank": 3
   },
@@ -192,7 +192,7 @@
     "K",
     "Justin Tucker",
     "KC - K",
-    "Q4 3:32, 20-9 vs SF",
+    "Q4 2:35, 20-9 vs SF",
     9.0,
     8.0
    ],
@@ -258,7 +258,7 @@
     "WR",
     "Keenan Allen",
     "SF - WR",
-    "Q4 3:32, 9-20 @ KC",
+    "Q4 2:35, 9-20 @ KC",
     3.0,
     4.0
    ],
@@ -274,7 +274,7 @@
     "TE",
     "Travis Kelce",
     "KC - TE",
-    "Q4 3:32, 20-9 vs SF",
+    "Q4 2:35, 20-9 vs SF",
     3.0,
     6.0
    ],
@@ -324,8 +324,8 @@
     "QB",
     "Brock Purdy",
     "SF - QB",
-    "Q4 3:32, 9-20 @ KC",
-    3.0,
+    "Q4 2:35, 9-20 @ KC",
+    4.0,
     17.0
    ],
    [
@@ -544,8 +544,8 @@
     "RB",
     "Christian McCaffrey",
     "SF - RB",
-    "Q4 3:32, 9-20 @ KC",
-    1.0,
+    "Q4 2:35, 9-20 @ KC",
+    2.0,
     12.0
    ],
    [
@@ -976,7 +976,7 @@
     "RB",
     "Kenneth Walker III",
     "KC - RB",
-    "Q4 3:32, 20-9 vs SF",
+    "Q4 2:06, 20-9 vs SF",
     11.0,
     11.0
    ],
@@ -1122,7 +1122,7 @@
     "TE",
     "George Kittle",
     "SF - TE",
-    "Q4 3:32, 9-20 @ KC",
+    "Q4 2:06, 9-20 @ KC",
     1.0,
     7.0
    ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T00:00:10+00:00"
+ "lineups_updated": "2026-12-28T00:10:11+00:00"
 }
