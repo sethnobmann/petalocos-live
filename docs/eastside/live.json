@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:05:13+00:00",
+ "updated": "2026-12-28T02:15:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 112.0,
-   "week_proj": 151.0,
+   "week_proj": 150.0,
    "season_pts": 2093.0,
    "week_rank": 3,
    "season_rank": 5
@@ -88,9 +88,9 @@
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 76.0,
-   "week_proj": 153.0,
-   "season_pts": 2279.0,
+   "week_pts": 77.0,
+   "week_proj": 154.0,
+   "season_pts": 2280.0,
    "week_rank": 10,
    "season_rank": 1
   }
@@ -226,7 +226,7 @@
     "RB",
     "Bhayshul Tuten",
     "Jax - RB",
-    "Q1 0:44, 14-3 @ Dal",
+    "Q2 14:48, 14-3 @ Dal",
     9.0,
     12.0
    ],
@@ -234,7 +234,7 @@
     "RB",
     "Javonte Williams",
     "Dal - RB",
-    "Q1 0:44, 3-14 vs Jax",
+    "Q2 14:48, 3-14 vs Jax",
     0.0,
     11.0
    ],
@@ -308,7 +308,7 @@
     "QB",
     "Dak Prescott",
     "Dal - QB",
-    "Q1 0:44, 3-14 vs Jax",
+    "Q2 14:31, 3-14 vs Jax",
     0.0,
     19.0
    ],
@@ -356,7 +356,7 @@
     "WR",
     "George Pickens",
     "Dal - WR",
-    "Q1 0:44, 3-14 vs Jax",
+    "Q2 14:31, 3-14 vs Jax",
     2.0,
     14.0
    ],
@@ -602,7 +602,7 @@
     "QB",
     "Trevor Lawrence",
     "Jax - QB",
-    "Q1 0:44, 14-3 @ Dal",
+    "Q2 14:48, 14-3 @ Dal",
     7.0,
     19.0
    ],
@@ -944,8 +944,8 @@
     "WR",
     "Parker Washington",
     "Jax - WR",
-    "Q1 0:44, 14-3 @ Dal",
-    0.0,
+    "Q2 14:48, 14-3 @ Dal",
+    1.0,
     14.0
    ],
    [
@@ -1042,7 +1042,7 @@
     "WR",
     "CeeDee Lamb",
     "Dal - WR",
-    "Q1 0:44, 3-14 vs Jax",
+    "Q2 14:48, 3-14 vs Jax",
     1.0,
     18.0
    ],
@@ -1066,7 +1066,7 @@
     "W/R/T",
     "Jakobi Meyers",
     "Jax - WR",
-    "Q1 0:44, 14-3 @ Dal",
+    "Q2 14:48, 14-3 @ Dal",
     11.0,
     9.0
    ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T02:05:13+00:00"
+ "lineups_updated": "2026-12-28T02:15:13+00:00"
 }
