@@ -549,6 +549,25 @@ a.yrow:active, button.yrow:active { background: rgba(255, 255, 255, 0.035); }
 .slot i { font: 600 13px var(--mono); font-style: normal; color: var(--text, #fff); }
 .slot.lost { opacity: 0.45; }
 .lproj { font: 10px var(--mono); letter-spacing: 0.06em; color: var(--muted); text-align: right; margin-top: 2px; text-transform: uppercase; }
+/* the H2H final (week 17): one big matchup card above the bracket. Silver, like everything H2H. */
+.fcard { margin-bottom: 14px; border: 2px solid var(--silver); border-radius: 16px; overflow: hidden; background: radial-gradient(120% 75% at 50% 0%, rgba(201, 210, 222, 0.24), rgba(201, 210, 222, 0.03) 70%), var(--led); box-shadow: 0 0 24px rgba(201, 210, 222, 0.16); }
+.fc-h { display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 15px 12px 0; }
+.fc-h svg { width: 34px; height: 34px; fill: none; stroke: var(--silver); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 6px var(--silver-glow)); }
+.fc-h b { font: 700 25px/1 var(--display); letter-spacing: 0.05em; text-transform: uppercase; color: var(--silver); text-shadow: 0 0 14px var(--silver-glow); }
+.fc-h span { font: 11px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.fc-g { display: grid; grid-template-columns: minmax(0, 1fr) 34px minmax(0, 1fr); column-gap: 8px; padding: 14px 12px 16px; }
+.fc-s { display: flex; flex-direction: column; align-items: center; min-width: 0; text-align: center; text-decoration: none; }
+.fc-s .n { font: 700 32px/1.05 var(--display); text-transform: uppercase; letter-spacing: 0.01em; white-space: nowrap; }
+.fc-s .t { margin-top: 3px; font-size: 13px; line-height: 1.25; color: var(--muted); overflow-wrap: anywhere; text-wrap: balance; }
+.fc-s .p { margin-top: auto; padding-top: 10px; font: 54px/1 var(--mono); letter-spacing: -0.02em; color: var(--text); font-variant-numeric: tabular-nums; }
+.fc-s .p.rec { font-size: 38px; }
+.fc-s.up .p { color: var(--amber); text-shadow: 0 0 18px var(--glow); }
+.fc-s.lost { opacity: 0.5; }
+.fc-s .r { margin-top: 6px; font: 11px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.fc-s.took .n { color: var(--silver); } .fc-s.took .r { color: var(--silver); }
+.fc-w { padding: 11px 14px 13px; border-top: 1px dashed var(--line); }
+.fc-w .wp-bar { display: flex; gap: 2px; background: none; }
+.fc-w .wp-bar i { border-radius: 4px 0 0 4px; } .fc-w .wp-bar u { flex: 1; border-radius: 0 4px 4px 0; background: var(--chart); }
 /* ---------- season over: champions tile ---------- */
 .crown { border: 1px solid var(--orange-edge); border-radius: 16px; overflow: hidden; background: linear-gradient(180deg, var(--card), var(--card-2)); }
 .crown-h { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 14px 16px 12px; white-space: nowrap; }
@@ -1148,14 +1167,31 @@ function poBracket(P) {
     <div class="rnd r3"><div class="bg fin"><div class="fin-h">${MEDAL}H2H champ</div>${pslot(P.fin, "a", "Semi winner")}${pslot(P.fin, "b", "Semi winner")}</div></div>
   </div>`;
 }
+/* week 17: the final, big, above the bracket. Before kickoff: H2H records. Live: score, projection, players
+   left and win chance. After: the champ's side stays lit. */
+function finalCard(P) {
+  const g = P.fin, C = D.live.cur, on = g.sa && g.sb && (g.win || g.sa.pts || g.sb.pts);
+  const side = (r, s, o) => {
+    const lu = C && C.week === 17 && C.lineups && C.lineups[r.team], left = lu ? lu.filter(x => x[4] === null).length : 0;
+    const cls = `fc-s${on && s.pts > o.pts ? " up" : ""}${g.win ? (g.win === r ? " up took" : " lost") : ""}`, href = teamHref(r.team, r.mgr);
+    const line = g.win ? (g.win === r ? "H2H champ" : `#${r.seed} seed`) : on ? `proj ${s.proj}${lu ? ` · ${left} left` : ""}` : s && s.proj ? `#${r.seed} seed · proj ${s.proj}` : `#${r.seed} seed`;
+    return `${href ? `<a class="${cls}" href="${href}">` : `<div class="${cls}">`}<div class="n">${esc(r.short)}</div><div class="t">${esc(r.team)}</div>
+      <div class="p${on ? "" : " rec"}">${on ? s.pts : recTxt(r)}</div><div class="r">${line}</div>${href ? "</a>" : "</div>"}`;
+  };
+  const p = on && !g.win ? winChance(g.sa.pts, g.sa.proj, g.sb.pts, g.sb.proj) : null;
+  return `<section class="fcard" aria-label="The H2H final"><div class="fc-h">${MEDAL}<b>The H2H final</b><span>Week 17 · ${g.win ? "Final" : on ? '<i class="livetag" style="font-style:normal">Live</i>' : "Up next"}</span></div>
+    <div class="fc-g">${side(g.a, g.sa, g.sb)}<div class="mu-vs"><span>vs</span></div>${side(g.b, g.sb, g.sa)}</div>
+    ${p === null ? "" : `<div class="fc-w"><div class="wp-bar" role="img" aria-label="${esc(g.a.short)} win chance ${pct(p)}"><i style="width:${(p * 100).toFixed(1)}%"></i><u></u></div>
+      <div class="wp-l"><span>${esc(g.a.short)} <b>${pct(p)}</b></span><span>${esc(g.b.short)} <b>${pct(1 - p)}</b></span></div></div>`}</section>`;
+}
 function poTile() {
   const P = poState(), round = { 15: "Rd 1", 16: "Semis", 17: "Final" }[P.wk];
   const games = (P.wk === 15 ? P.r1 : P.wk === 16 ? P.r2 : [P.fin]).filter(g => g.a && g.b);
-  if (P.champ) return `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">Week 17 · Final</span></div>${finalBracket(P)}`;
+  if (P.champ) return `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">Weeks 15–17</span></div>${finalCard(P)}<div class="pobox past">${poBracket(P)}</div>`;
   const tag = P.live ? '<b class="livetag">Live</b>' : "Up next";
-  let h = `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">${round} · Wk ${P.wk} · ${tag}</span></div>
-    <div class="pobox">${poBracket(P)}`;
-  if (games.length) {
+  let h = `<div class="pohead"><span class="pot">H2H Playoffs</span><span class="pos">${P.fin.a && P.fin.b ? "Weeks 15–17" : `${round} · Wk ${P.wk} · ${tag}`}</span></div>
+    ${P.fin.a && P.fin.b ? finalCard(P) : ""}<div class="pobox">${poBracket(P)}`;
+  if (games.length && P.wk < 17) {
     h += `<div class="posub">${P.live ? "This week's games" : `Up next · Week ${P.wk}`}</div><div class="list">${games.map(g => mu(g.a.team, g.b.team, (team, right) => {
       const isA = team === g.a.team, r = isA ? g.a : g.b, s = isA ? g.sa : g.sb, o = isA ? g.sb : g.sa;
       if (!s) return muSide(team, right, "", `<div class="mu-score ${wlc(r.w, r.l)}">${recTxt(r)}</div><div class="mu-res">#${r.seed} seed</div>`, lineupHref(team));
