@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:25:12+00:00",
+ "updated": "2026-12-29T02:35:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -16,28 +16,37 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 130.0,
+   "week_pts": 131.0,
    "week_proj": 138.0,
-   "season_pts": 1789.0,
+   "season_pts": 1790.0,
    "week_rank": 2,
    "season_rank": 10
   },
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 126.0,
-   "week_proj": 140.0,
-   "season_pts": 2107.0,
+   "week_pts": 128.0,
+   "week_proj": 141.0,
+   "season_pts": 2109.0,
    "week_rank": 3,
    "season_rank": 5
   },
   {
+   "team": "Mcnastyfasty",
+   "manager": "Billy",
+   "week_pts": 122.0,
+   "week_proj": 153.0,
+   "season_pts": 2325.0,
+   "week_rank": 4,
+   "season_rank": 1
+  },
+  {
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
-   "week_pts": 115.0,
-   "week_proj": 124.0,
-   "season_pts": 2177.0,
-   "week_rank": 4,
+   "week_pts": 117.0,
+   "week_proj": 125.0,
+   "season_pts": 2179.0,
+   "week_rank": 5,
    "season_rank": 3
   },
   {
@@ -46,26 +55,17 @@
    "week_pts": 114.0,
    "week_proj": 114.0,
    "season_pts": 1996.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 7
   },
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 114.0,
-   "week_proj": 120.0,
+   "week_proj": 119.0,
    "season_pts": 1990.0,
-   "week_rank": 5,
+   "week_rank": 6,
    "season_rank": 8
-  },
-  {
-   "team": "Mcnastyfasty",
-   "manager": "Billy",
-   "week_pts": 112.0,
-   "week_proj": 144.0,
-   "season_pts": 2315.0,
-   "week_rank": 7,
-   "season_rank": 1
   },
   {
    "team": "Maverick",
@@ -170,7 +170,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q2 3:17, 7-0 vs NYG",
+    "Q2 0:33, 14-0 vs NYG",
     2.0,
     9.0
    ],
@@ -260,8 +260,8 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q2 3:17, 7-0 vs NYG",
-    4.0,
+    "Q2 0:33, 14-0 vs NYG",
+    6.0,
     16.0
    ],
    [
@@ -498,8 +498,8 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q2 3:17, 0-7 @ Det",
-    0.0,
+    "Q2 0:28, 0-14 @ Det",
+    1.0,
     13.0
    ],
    [
@@ -644,8 +644,8 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q2 3:11, 7-0 vs NYG",
-    5.0,
+    "Q2 0:28, 14-0 vs NYG",
+    7.0,
     11.0
    ],
    [
@@ -668,7 +668,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q2 3:11, 0-7 @ Det",
+    "Q2 0:28, 0-14 @ Det",
     1.0,
     13.0
    ],
@@ -890,8 +890,8 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q2 3:11, 7-0 vs NYG",
-    8.0,
+    "Q2 0:28, 14-0 vs NYG",
+    9.0,
     18.0
    ],
    [
@@ -906,8 +906,8 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q2 3:11, 7-0 vs NYG",
-    12.0,
+    "Q2 0:28, 14-0 vs NYG",
+    21.0,
     22.0
    ],
    [
@@ -954,7 +954,7 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q2 3:11, 0-7 @ Det",
+    "Q2 0:28, 0-14 @ Det",
     4.0,
     11.0
    ],
@@ -970,7 +970,7 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q2 3:11, 0-7 @ Det",
+    "Q2 0:28, 0-14 @ Det",
     1.0,
     7.0
    ],
@@ -978,7 +978,7 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q2 3:11, 7-0 vs NYG",
+    "Q2 0:28, 14-0 vs NYG",
     10.0,
     8.0
    ]
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T02:25:12+00:00"
+ "lineups_updated": "2026-12-29T02:35:09+00:00"
 }
