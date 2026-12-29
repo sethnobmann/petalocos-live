@@ -1,26 +1,35 @@
 {
- "updated": "2026-12-29T02:00:10+00:00",
+ "updated": "2026-12-29T02:10:10+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
  "teams": [
+  {
+   "team": "u got pzzzed",
+   "manager": "Tony Oliverez",
+   "week_pts": 112.0,
+   "week_proj": 123.0,
+   "season_pts": 1757.0,
+   "week_rank": 1,
+   "season_rank": 4
+  },
   {
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 107.0,
    "week_proj": 112.0,
    "season_pts": 1558.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 10
   },
   {
-   "team": "u got pzzzed",
-   "manager": "Tony Oliverez",
-   "week_pts": 104.0,
-   "week_proj": 118.0,
-   "season_pts": 1749.0,
-   "week_rank": 2,
-   "season_rank": 4
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 102.0,
+   "week_proj": 114.0,
+   "season_pts": 1899.0,
+   "week_rank": 3,
+   "season_rank": 1
   },
   {
    "team": "FOTY*",
@@ -28,17 +37,8 @@
    "week_pts": 98.0,
    "week_proj": 98.0,
    "season_pts": 1761.0,
-   "week_rank": 3,
-   "season_rank": 3
-  },
-  {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 96.0,
-   "week_proj": 109.0,
-   "season_pts": 1893.0,
    "week_rank": 4,
-   "season_rank": 1
+   "season_rank": 3
   },
   {
    "team": "Miwok Indians",
@@ -88,9 +88,9 @@
   {
    "team": "dontmindme",
    "manager": "Seth Nobmann",
-   "week_pts": 56.0,
-   "week_proj": 71.0,
-   "season_pts": 1655.0,
+   "week_pts": 57.0,
+   "week_proj": 68.0,
+   "season_pts": 1656.0,
    "week_rank": 10,
    "season_rank": 8
   }
@@ -114,8 +114,8 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q2 12:27, 0-0 vs NYG",
-    2.0,
+    "Q2 9:42, 7-0 vs NYG",
+    8.0,
     18.0
    ],
    [
@@ -252,7 +252,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q2 12:27, 0-0 vs NYG",
+    "Q2 9:42, 7-0 vs NYG",
     2.0,
     7.0
    ],
@@ -300,8 +300,8 @@
     "K",
     "Jake Bates",
     "Det - K",
-    "Q2 12:27, 0-0 vs NYG",
-    0.0,
+    "Q2 9:42, 7-0 vs NYG",
+    1.0,
     9.0
    ],
    [
@@ -440,8 +440,8 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q2 11:48, 0-0 vs NYG",
-    1.0,
+    "Q2 9:31, 7-0 vs NYG",
+    9.0,
     19.0
    ],
    [
@@ -700,7 +700,7 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q2 11:48, 0-0 @ Det",
+    "Q2 9:31, 0-7 @ Det",
     0.0,
     6.0
    ],
@@ -774,7 +774,7 @@
     "RB",
     "Cam Skattebo",
     "NYG - RB",
-    "Q2 11:48, 0-0 @ Det",
+    "Q2 9:31, 0-7 @ Det",
     0.0,
     6.0
    ],
@@ -912,7 +912,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q2 11:48, 0-0 vs NYG",
+    "Q2 9:31, 7-0 vs NYG",
     0.0,
     5.0
    ],
@@ -928,7 +928,7 @@
     "W/R/T",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q2 11:48, 0-0 vs NYG",
+    "Q2 9:31, 7-0 vs NYG",
     2.0,
     9.0
    ],
@@ -962,7 +962,7 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q2 11:48, 0-0 @ Det",
+    "Q2 9:31, 0-7 @ Det",
     0.0,
     13.0
    ],
@@ -1026,7 +1026,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q2 11:48, 0-0 @ Det",
+    "Q2 9:31, 0-7 @ Det",
     0.0,
     6.0
    ],
@@ -1050,7 +1050,7 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q2 11:48, 0-0 vs NYG",
+    "Q2 9:31, 7-0 vs NYG",
     10.0,
     8.0
    ]
@@ -1162,5 +1162,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T02:00:10+00:00"
+ "lineups_updated": "2026-12-29T02:10:10+00:00"
 }
