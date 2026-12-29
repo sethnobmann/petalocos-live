@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:05:10+00:00",
+ "updated": "2026-12-29T01:25:11+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -25,9 +25,9 @@
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 120.0,
+   "week_pts": 121.0,
    "week_proj": 144.0,
-   "season_pts": 2101.0,
+   "season_pts": 2102.0,
    "week_rank": 3,
    "season_rank": 5
   },
@@ -53,7 +53,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 111.0,
-   "week_proj": 127.0,
+   "week_proj": 125.0,
    "season_pts": 2173.0,
    "week_rank": 6,
    "season_rank": 3
@@ -88,9 +88,9 @@
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 77.0,
+   "week_pts": 87.0,
    "week_proj": 142.0,
-   "season_pts": 2280.0,
+   "season_pts": 2290.0,
    "week_rank": 10,
    "season_rank": 1
   }
@@ -168,8 +168,8 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:11, 0-0 vs NYG",
+    0.0,
     9.0
    ],
    [
@@ -258,8 +258,8 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 11:39, 0-0 vs NYG",
+    0.0,
     16.0
    ],
    [
@@ -496,8 +496,8 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 11:34, 0-0 @ Det",
+    0.0,
     13.0
    ],
    [
@@ -642,8 +642,8 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 11:39, 0-0 vs NYG",
+    1.0,
     11.0
    ],
    [
@@ -666,8 +666,8 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 11:39, 0-0 @ Det",
+    0.0,
     13.0
    ],
    [
@@ -816,7 +816,7 @@
     "LAR - RB",
     "Final L 13-20 @ Sea",
     13.0,
-    11.0
+    10.0
    ],
    [
     "RB",
@@ -888,8 +888,8 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 11:33, 0-0 vs NYG",
+    0.0,
     18.0
    ],
    [
@@ -904,9 +904,9 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Mon 5:15 pm vs NYG",
-    null,
-    21.0
+    "Q1 11:33, 0-0 vs NYG",
+    0.0,
+    22.0
    ],
    [
     "RB",
@@ -946,14 +946,14 @@
     "Jax - WR",
     "Final W 30-24 @ Dal",
     1.0,
-    14.0
+    15.0
    ],
    [
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 11:33, 0-0 @ Det",
+    0.0,
     11.0
    ],
    [
@@ -968,16 +968,16 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 11:33, 0-0 @ Det",
+    0.0,
     7.0
    ],
    [
     "DEF",
     "Lions",
     "Det - DEF",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 11:33, 0-0 vs NYG",
+    10.0,
     8.0
    ]
   ],
@@ -1080,5 +1080,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T05:05:10+00:00"
+ "lineups_updated": "2026-12-29T01:25:11+00:00"
 }
