@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:25:10+00:00",
+ "updated": "2026-12-29T04:35:13+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -290,7 +290,7 @@
    ],
    [
     "DEF",
-    "Chiefs",
+    "Kansas City",
     "KC - DEF",
     "Final W 20-9 vs SF",
     9.0,
@@ -486,7 +486,7 @@
    ],
    [
     "DEF",
-    "Broncos",
+    "Denver",
     "Den - DEF",
     "Final L 20-24 vs Buf",
     8.0,
@@ -584,7 +584,7 @@
    ],
    [
     "DEF",
-    "Steelers",
+    "Pittsburgh",
     "Pit - DEF",
     "Final L 6-16 vs Car",
     9.0,
@@ -878,7 +878,7 @@
    ],
    [
     "DEF",
-    "Texans",
+    "Houston",
     "Hou - DEF",
     "Final W 17-13 @ Phi",
     5.0,
@@ -976,7 +976,7 @@
    ],
    [
     "DEF",
-    "Lions",
+    "Detroit",
     "Det - DEF",
     "Final W 17-10 vs NYG",
     2.0,
@@ -1074,7 +1074,7 @@
    ],
    [
     "DEF",
-    "San Francisco",
+    "49ers",
     "SF - DEF",
     "Final L 9-20 @ KC",
     3.0,
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T04:25:10+00:00"
+ "lineups_updated": "2026-12-29T04:35:13+00:00"
 }
