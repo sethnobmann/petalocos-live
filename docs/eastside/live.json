@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:05:12+00:00",
+ "updated": "2026-12-29T04:15:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -34,9 +34,9 @@
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 130.0,
-   "week_proj": 130.0,
-   "season_pts": 2333.0,
+   "week_pts": 132.0,
+   "week_proj": 132.0,
+   "season_pts": 2335.0,
    "week_rank": 4,
    "season_rank": 1
   },
@@ -170,7 +170,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q4 2:00, 17-10 vs NYG",
+    "Q4 0:35, 17-10 vs NYG",
     4.0,
     9.0
    ],
@@ -260,7 +260,7 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q4 2:00, 17-10 vs NYG",
+    "Q4 0:35, 17-10 vs NYG",
     10.0,
     16.0
    ],
@@ -290,7 +290,7 @@
    ],
    [
     "DEF",
-    "Kansas City",
+    "Chiefs",
     "KC - DEF",
     "Final W 20-9 vs SF",
     9.0,
@@ -486,7 +486,7 @@
    ],
    [
     "DEF",
-    "Broncos",
+    "Denver",
     "Den - DEF",
     "Final L 20-24 vs Buf",
     8.0,
@@ -498,7 +498,7 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q4 2:00, 10-17 @ Det",
+    "Q4 0:27, 10-17 @ Det",
     9.0,
     13.0
    ],
@@ -644,7 +644,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q4 2:00, 17-10 vs NYG",
+    "Q4 0:27, 17-10 vs NYG",
     10.0,
     11.0
    ],
@@ -668,7 +668,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q4 2:00, 10-17 @ Det",
+    "Q4 0:27, 10-17 @ Det",
     4.0,
     13.0
    ],
@@ -890,7 +890,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q4 2:00, 17-10 vs NYG",
+    "Q4 0:28, 17-10 vs NYG",
     11.0,
     18.0
    ],
@@ -906,7 +906,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q4 2:00, 17-10 vs NYG",
+    "Q4 0:28, 17-10 vs NYG",
     24.0,
     22.0
    ],
@@ -954,8 +954,8 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q4 2:00, 10-17 @ Det",
-    15.0,
+    "Q4 0:28, 10-17 @ Det",
+    16.0,
     11.0
    ],
    [
@@ -970,7 +970,7 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q4 2:00, 10-17 @ Det",
+    "Q4 0:28, 10-17 @ Det",
     2.0,
     7.0
    ],
@@ -978,8 +978,8 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q4 2:00, 17-10 vs NYG",
-    1.0,
+    "Q4 0:28, 17-10 vs NYG",
+    2.0,
     8.0
    ]
   ],
@@ -1074,7 +1074,7 @@
    ],
    [
     "DEF",
-    "San Francisco",
+    "49ers",
     "SF - DEF",
     "Final L 9-20 @ KC",
     3.0,
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T04:05:12+00:00"
+ "lineups_updated": "2026-12-29T04:15:09+00:00"
 }
