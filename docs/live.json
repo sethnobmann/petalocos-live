@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:40:14+00:00",
+ "updated": "2026-12-29T02:50:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -114,7 +114,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q2 0:02, 14-0 vs NYG",
+    "Half, 14-0 vs NYG",
     9.0,
     18.0
    ],
@@ -252,7 +252,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q2 0:02, 14-0 vs NYG",
+    "Half, 14-0 vs NYG",
     3.0,
     7.0
    ],
@@ -300,7 +300,7 @@
     "K",
     "Jake Bates",
     "Det - K",
-    "Q2 0:02, 14-0 vs NYG",
+    "Half, 14-0 vs NYG",
     2.0,
     9.0
    ],
@@ -440,7 +440,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q2 0:02, 14-0 vs NYG",
+    "Half, 14-0 vs NYG",
     18.0,
     19.0
    ],
@@ -774,7 +774,7 @@
     "RB",
     "Cam Skattebo",
     "NYG - RB",
-    "Q2 0:02, 0-14 @ Det",
+    "Half, 0-14 @ Det",
     0.0,
     6.0
    ],
@@ -912,7 +912,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q2 0:02, 14-0 vs NYG",
+    "Half, 14-0 vs NYG",
     0.0,
     5.0
    ],
@@ -928,7 +928,7 @@
     "W/R/T",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q2 0:02, 14-0 vs NYG",
+    "Half, 14-0 vs NYG",
     3.0,
     9.0
    ],
@@ -962,7 +962,7 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q2 0:02, 0-14 @ Det",
+    "Half, 0-14 @ Det",
     2.0,
     13.0
    ],
@@ -1026,7 +1026,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q2 0:02, 0-14 @ Det",
+    "Half, 0-14 @ Det",
     1.0,
     6.0
    ],
@@ -1050,7 +1050,7 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q2 0:02, 14-0 vs NYG",
+    "Half, 14-0 vs NYG",
     10.0,
     8.0
    ]
@@ -1162,5 +1162,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T02:40:14+00:00"
+ "lineups_updated": "2026-12-29T02:50:09+00:00"
 }
