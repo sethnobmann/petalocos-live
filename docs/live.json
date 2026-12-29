@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:30:10+00:00",
+ "updated": "2026-12-29T04:40:14+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -412,7 +412,7 @@
    ],
    [
     "DEF",
-    "Washington",
+    "Commanders",
     "Was - DEF",
     "Final W 17-10 @ Min",
     6.0,
@@ -730,7 +730,7 @@
    ],
    [
     "DEF",
-    "Denver",
+    "Broncos",
     "Den - DEF",
     "Final L 20-24 vs Buf",
     8.0,
@@ -1048,7 +1048,7 @@
    ],
    [
     "DEF",
-    "Detroit",
+    "Lions",
     "Det - DEF",
     "Final W 17-10 vs NYG",
     2.0,
@@ -1154,7 +1154,7 @@
    ],
    [
     "DEF",
-    "Seattle",
+    "Seahawks",
     "Sea - DEF",
     "Final W 20-13 vs LAR",
     4.0,
@@ -1162,5 +1162,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T04:30:10+00:00"
+ "lineups_updated": "2026-12-29T04:40:14+00:00"
 }
