@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:35:09+00:00",
+ "updated": "2026-12-29T03:45:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -16,27 +16,27 @@
   {
    "team": "Fast1nE",
    "manager": "Eddy",
-   "week_pts": 132.0,
-   "week_proj": 135.0,
-   "season_pts": 1791.0,
+   "week_pts": 139.0,
+   "week_proj": 142.0,
+   "season_pts": 1798.0,
    "week_rank": 2,
    "season_rank": 10
   },
   {
    "team": "OneOmar",
    "manager": "Omar",
-   "week_pts": 131.0,
-   "week_proj": 137.0,
-   "season_pts": 2112.0,
+   "week_pts": 133.0,
+   "week_proj": 138.0,
+   "season_pts": 2114.0,
    "week_rank": 3,
    "season_rank": 5
   },
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 126.0,
-   "week_proj": 139.0,
-   "season_pts": 2329.0,
+   "week_pts": 128.0,
+   "week_proj": 140.0,
+   "season_pts": 2331.0,
    "week_rank": 4,
    "season_rank": 1
   },
@@ -44,7 +44,7 @@
    "team": "America's Team",
    "manager": "Frank Ciarabellini",
    "week_pts": 117.0,
-   "week_proj": 121.0,
+   "week_proj": 120.0,
    "season_pts": 2179.0,
    "week_rank": 5,
    "season_rank": 3
@@ -62,7 +62,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 114.0,
-   "week_proj": 117.0,
+   "week_proj": 116.0,
    "season_pts": 1990.0,
    "week_rank": 6,
    "season_rank": 8
@@ -170,7 +170,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q4 15:00, 14-0 vs NYG",
+    "Q4 11:45, 14-7 vs NYG",
     2.0,
     9.0
    ],
@@ -192,7 +192,7 @@
    ],
    [
     "DEF",
-    "Jets",
+    "New York",
     "NYJ - DEF",
     "Final W 34-0 vs NE",
     15.0,
@@ -260,7 +260,7 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q4 15:00, 14-0 vs NYG",
+    "Q4 11:45, 14-7 vs NYG",
     6.0,
     16.0
    ],
@@ -498,8 +498,8 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q4 15:00, 0-14 @ Det",
-    2.0,
+    "Q4 11:45, 7-14 @ Det",
+    9.0,
     13.0
    ],
    [
@@ -644,8 +644,8 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q4 15:00, 14-0 vs NYG",
-    7.0,
+    "Q4 11:45, 14-7 vs NYG",
+    9.0,
     11.0
    ],
    [
@@ -668,7 +668,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q4 15:00, 0-14 @ Det",
+    "Q4 11:45, 7-14 @ Det",
     4.0,
     13.0
    ],
@@ -890,7 +890,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q4 15:00, 14-0 vs NYG",
+    "Q4 11:02, 14-7 vs NYG",
     10.0,
     18.0
    ],
@@ -906,8 +906,8 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q4 15:00, 14-0 vs NYG",
-    23.0,
+    "Q4 11:02, 14-7 vs NYG",
+    24.0,
     22.0
    ],
    [
@@ -954,8 +954,8 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q4 15:00, 0-14 @ Det",
-    4.0,
+    "Q4 11:02, 7-14 @ Det",
+    15.0,
     11.0
    ],
    [
@@ -970,7 +970,7 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q4 15:00, 0-14 @ Det",
+    "Q4 11:02, 7-14 @ Det",
     2.0,
     7.0
    ],
@@ -978,8 +978,8 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q4 15:00, 14-0 vs NYG",
-    10.0,
+    "Q4 11:02, 14-7 vs NYG",
+    0.0,
     8.0
    ]
   ],
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T03:35:09+00:00"
+ "lineups_updated": "2026-12-29T03:45:10+00:00"
 }
