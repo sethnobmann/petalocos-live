@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:23:35+00:00",
+ "updated": "2026-12-29T04:25:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -170,7 +170,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q4 0:35, 17-10 vs NYG",
+    "Final W 17-10 vs NYG",
     4.0,
     9.0
    ],
@@ -260,7 +260,7 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q4 0:35, 17-10 vs NYG",
+    "Final W 17-10 vs NYG",
     10.0,
     16.0
    ],
@@ -486,7 +486,7 @@
    ],
    [
     "DEF",
-    "Denver",
+    "Broncos",
     "Den - DEF",
     "Final L 20-24 vs Buf",
     8.0,
@@ -498,7 +498,7 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q4 0:27, 10-17 @ Det",
+    "Final L 10-17 @ Det",
     9.0,
     13.0
    ],
@@ -644,7 +644,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q4 0:27, 17-10 vs NYG",
+    "Final W 17-10 vs NYG",
     10.0,
     11.0
    ],
@@ -668,7 +668,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q4 0:27, 10-17 @ Det",
+    "Final L 10-17 @ Det",
     4.0,
     13.0
    ],
@@ -890,7 +890,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q4 0:28, 17-10 vs NYG",
+    "Final W 17-10 vs NYG",
     11.0,
     18.0
    ],
@@ -906,7 +906,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q4 0:28, 17-10 vs NYG",
+    "Final W 17-10 vs NYG",
     24.0,
     22.0
    ],
@@ -954,8 +954,8 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q4 0:28, 10-17 @ Det",
-    16.0,
+    "Final L 10-17 @ Det",
+    19.0,
     11.0
    ],
    [
@@ -970,7 +970,7 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q4 0:28, 10-17 @ Det",
+    "Final L 10-17 @ Det",
     2.0,
     7.0
    ],
@@ -978,7 +978,7 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q4 0:28, 17-10 vs NYG",
+    "Final W 17-10 vs NYG",
     2.0,
     8.0
    ]
@@ -1074,7 +1074,7 @@
    ],
    [
     "DEF",
-    "49ers",
+    "San Francisco",
     "SF - DEF",
     "Final L 9-20 @ KC",
     3.0,
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T04:15:09+00:00"
+ "lineups_updated": "2026-12-29T04:25:10+00:00"
 }
