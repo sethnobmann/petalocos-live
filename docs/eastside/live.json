@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:15:13+00:00",
+ "updated": "2026-12-29T03:25:10+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -17,7 +17,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 132.0,
-   "week_proj": 137.0,
+   "week_proj": 136.0,
    "season_pts": 1791.0,
    "week_rank": 2,
    "season_rank": 10
@@ -26,7 +26,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 131.0,
-   "week_proj": 140.0,
+   "week_proj": 139.0,
    "season_pts": 2112.0,
    "week_rank": 3,
    "season_rank": 5
@@ -34,9 +34,9 @@
   {
    "team": "Mcnastyfasty",
    "manager": "Billy",
-   "week_pts": 123.0,
-   "week_proj": 144.0,
-   "season_pts": 2326.0,
+   "week_pts": 125.0,
+   "week_proj": 142.0,
+   "season_pts": 2328.0,
    "week_rank": 4,
    "season_rank": 1
   },
@@ -62,7 +62,7 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 114.0,
-   "week_proj": 118.0,
+   "week_proj": 117.0,
    "season_pts": 1990.0,
    "week_rank": 6,
    "season_rank": 8
@@ -170,7 +170,7 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Q3 6:19, 14-0 vs NYG",
+    "Q3 2:52, 14-0 vs NYG",
     2.0,
     9.0
    ],
@@ -260,7 +260,7 @@
     "WR",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Q3 6:19, 14-0 vs NYG",
+    "Q3 2:52, 14-0 vs NYG",
     6.0,
     16.0
    ],
@@ -498,7 +498,7 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Q3 6:05, 0-14 @ Det",
+    "Q3 2:52, 0-14 @ Det",
     2.0,
     13.0
    ],
@@ -644,7 +644,7 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Q3 6:19, 14-0 vs NYG",
+    "Q3 2:52, 14-0 vs NYG",
     7.0,
     11.0
    ],
@@ -668,7 +668,7 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Q3 6:19, 0-14 @ Det",
+    "Q3 2:52, 0-14 @ Det",
     4.0,
     13.0
    ],
@@ -890,7 +890,7 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Q3 5:34, 14-0 vs NYG",
+    "Q3 2:52, 14-0 vs NYG",
     9.0,
     18.0
    ],
@@ -906,7 +906,7 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Q3 5:34, 14-0 vs NYG",
+    "Q3 2:52, 14-0 vs NYG",
     23.0,
     22.0
    ],
@@ -954,7 +954,7 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Q3 5:34, 0-14 @ Det",
+    "Q3 2:52, 0-14 @ Det",
     4.0,
     11.0
    ],
@@ -970,15 +970,15 @@
     "W/R/T",
     "Cam Skattebo",
     "NYG - RB",
-    "Q3 5:34, 0-14 @ Det",
-    1.0,
+    "Q3 2:52, 0-14 @ Det",
+    2.0,
     7.0
    ],
    [
     "DEF",
     "Lions",
     "Det - DEF",
-    "Q3 5:34, 14-0 vs NYG",
+    "Q3 2:52, 14-0 vs NYG",
     10.0,
     8.0
    ]
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-29T03:15:13+00:00"
+ "lineups_updated": "2026-12-29T03:25:10+00:00"
 }
