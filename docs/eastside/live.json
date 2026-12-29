@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:15:09+00:00",
+ "updated": "2026-12-29T04:23:35+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 16,
@@ -23,22 +23,22 @@
    "season_rank": 10
   },
   {
+   "team": "Mcnastyfasty",
+   "manager": "Billy",
+   "week_pts": 135.0,
+   "week_proj": 135.0,
+   "season_pts": 2338.0,
+   "week_rank": 3,
+   "season_rank": 1
+  },
+  {
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 134.0,
    "week_proj": 134.0,
    "season_pts": 2115.0,
-   "week_rank": 3,
-   "season_rank": 5
-  },
-  {
-   "team": "Mcnastyfasty",
-   "manager": "Billy",
-   "week_pts": 132.0,
-   "week_proj": 132.0,
-   "season_pts": 2335.0,
    "week_rank": 4,
-   "season_rank": 1
+   "season_rank": 5
   },
   {
    "team": "America's Team",
@@ -98,7 +98,7 @@
  "matchups": [],
  "unmapped_teams": [],
  "source": "yahoo site",
- "final": false,
+ "final": true,
  "closing": true,
  "lineups": {
   "bertobulge": [
