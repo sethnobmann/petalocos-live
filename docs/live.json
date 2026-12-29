@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:00:11+00:00",
+ "updated": "2026-12-29T01:20:26+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 16,
@@ -32,12 +32,21 @@
    "season_rank": 3
   },
   {
+   "team": "Mooseknuckle's",
+   "manager": "Brian Lovrin",
+   "week_pts": 95.0,
+   "week_proj": 112.0,
+   "season_pts": 1733.0,
+   "week_rank": 4,
+   "season_rank": 7
+  },
+  {
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 94.0,
    "week_proj": 94.0,
    "season_pts": 1742.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 5
   },
   {
@@ -46,16 +55,16 @@
    "week_pts": 94.0,
    "week_proj": 112.0,
    "season_pts": 1891.0,
-   "week_rank": 4,
+   "week_rank": 5,
    "season_rank": 1
   },
   {
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 93.0,
-   "week_proj": 107.0,
+   "week_proj": 106.0,
    "season_pts": 1566.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 9
   },
   {
@@ -64,26 +73,17 @@
    "week_pts": 93.0,
    "week_proj": 93.0,
    "season_pts": 1735.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 6
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 92.0,
-   "week_proj": 98.0,
+   "week_proj": 97.0,
    "season_pts": 1808.0,
-   "week_rank": 8,
-   "season_rank": 2
-  },
-  {
-   "team": "Mooseknuckle's",
-   "manager": "Brian Lovrin",
-   "week_pts": 85.0,
-   "week_proj": 112.0,
-   "season_pts": 1723.0,
    "week_rank": 9,
-   "season_rank": 7
+   "season_rank": 2
   },
   {
    "team": "dontmindme",
@@ -112,8 +112,8 @@
     "QB",
     "Jared Goff",
     "Det - QB",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:44, 0-0 vs NYG",
+    0.0,
     18.0
    ],
    [
@@ -146,7 +146,7 @@
     "Ari - WR",
     "Final L 16-41 @ NO",
     2.0,
-    4.0
+    5.0
    ],
    [
     "WR",
@@ -154,7 +154,7 @@
     "Dal - WR",
     "Final L 24-30 vs Jax",
     3.0,
-    13.0
+    12.0
    ],
    [
     "WR",
@@ -250,8 +250,8 @@
     "WR",
     "Jameson Williams",
     "Det - WR",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:44, 0-0 vs NYG",
+    0.0,
     7.0
    ],
    [
@@ -298,8 +298,8 @@
     "K",
     "Jake Bates",
     "Det - K",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:44, 0-0 vs NYG",
+    0.0,
     9.0
    ],
    [
@@ -438,8 +438,8 @@
     "RB",
     "Jahmyr Gibbs",
     "Det - RB",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:34, 0-0 vs NYG",
+    0.0,
     19.0
    ],
    [
@@ -698,8 +698,8 @@
     "TE",
     "Isaiah Likely",
     "NYG - TE",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 12:34, 0-0 @ Det",
+    0.0,
     6.0
    ],
    [
@@ -772,8 +772,8 @@
     "RB",
     "Cam Skattebo",
     "NYG - RB",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 12:34, 0-0 @ Det",
+    0.0,
     6.0
    ],
    [
@@ -910,8 +910,8 @@
     "TE",
     "Sam LaPorta",
     "Det - TE",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:34, 0-0 vs NYG",
+    0.0,
     5.0
    ],
    [
@@ -926,8 +926,8 @@
     "W/R/T",
     "Amon-Ra St. Brown",
     "Det - WR",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:34, 0-0 vs NYG",
+    0.0,
     9.0
    ],
    [
@@ -960,8 +960,8 @@
     "QB",
     "J.J. McCarthy",
     "NYG - QB",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 12:34, 0-0 @ Det",
+    0.0,
     13.0
    ],
    [
@@ -1024,8 +1024,8 @@
     "W/R/T",
     "Malik Nabers",
     "NYG - WR",
-    "Mon 5:15 pm @ Det",
-    null,
+    "Q1 12:34, 0-0 @ Det",
+    0.0,
     6.0
    ],
    [
@@ -1048,8 +1048,8 @@
     "DEF",
     "Lions",
     "Det - DEF",
-    "Mon 5:15 pm vs NYG",
-    null,
+    "Q1 12:34, 0-0 vs NYG",
+    10.0,
     8.0
    ]
   ],
@@ -1160,5 +1160,5 @@
    ]
   ]
  },
- "lineups_updated": "2026-12-28T05:00:11+00:00"
+ "lineups_updated": "2026-12-29T01:20:26+00:00"
 }
