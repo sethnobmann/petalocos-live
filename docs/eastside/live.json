@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:35:07+00:00",
+ "updated": "2027-01-01T03:45:09+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 17,
@@ -8,28 +8,28 @@
    "team": "bertobulge",
    "manager": "Rob Scerri",
    "week_pts": 32.0,
-   "week_proj": 145.0,
+   "week_proj": 143.0,
    "season_pts": 2024.0,
    "week_rank": 1,
    "season_rank": 7
   },
   {
+   "team": "OneOmar",
+   "manager": "Omar",
+   "week_pts": 28.0,
+   "week_proj": 129.0,
+   "season_pts": 2143.0,
+   "week_rank": 2,
+   "season_rank": 5
+  },
+  {
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 24.0,
-   "week_proj": 145.0,
+   "week_proj": 144.0,
    "season_pts": 1822.0,
-   "week_rank": 2,
-   "season_rank": 10
-  },
-  {
-   "team": "OneOmar",
-   "manager": "Omar",
-   "week_pts": 23.0,
-   "week_proj": 126.0,
-   "season_pts": 2138.0,
    "week_rank": 3,
-   "season_rank": 5
+   "season_rank": 10
   },
   {
    "team": "Spider707",
@@ -43,9 +43,9 @@
   {
    "team": "King Ding-A-Ling",
    "manager": "Jerre Hernandez",
-   "week_pts": 5.0,
-   "week_proj": 135.0,
-   "season_pts": 2214.0,
+   "week_pts": 6.0,
+   "week_proj": 134.0,
+   "season_pts": 2215.0,
    "week_rank": 5,
    "season_rank": 2
   },
@@ -138,7 +138,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q3 0:00, 24-23 @ Cin",
+    "Q4 10:56, 27-23 @ Cin",
     20.0,
     9.0
    ],
@@ -154,7 +154,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q3 0:00, 23-24 vs Bal",
+    "Q4 10:56, 23-27 vs Bal",
     12.0,
     14.0
    ],
@@ -334,7 +334,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q3 0:00, 23-24 vs Bal",
+    "Q4 10:56, 23-27 vs Bal",
     3.0,
     7.0
    ],
@@ -538,7 +538,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q3 0:00, 23-24 vs Bal",
+    "Q4 10:56, 23-27 vs Bal",
     24.0,
     17.0
    ],
@@ -596,8 +596,8 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q3 0:00, 23-24 vs Bal",
-    16.0,
+    "Q4 10:56, 23-27 vs Bal",
+    17.0,
     22.0
    ],
    [
@@ -628,8 +628,8 @@
     "RB",
     "Justice Hill",
     "Bal - RB",
-    "Q3 0:00, 24-23 @ Cin",
-    5.0,
+    "Q4 10:56, 27-23 @ Cin",
+    9.0,
     7.0
    ],
    [
@@ -660,7 +660,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q3 0:00, 23-24 vs Bal",
+    "Q4 10:56, 23-27 vs Bal",
     2.0,
     5.0
    ],
@@ -726,8 +726,8 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q3 0:00, 23-24 vs Bal",
-    5.0,
+    "Q4 10:56, 23-27 vs Bal",
+    6.0,
     11.0
    ],
    [
@@ -1036,7 +1036,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q3 0:00, 24-23 @ Cin",
+    "Q4 10:50, 27-23 @ Cin",
     10.0,
     13.0
    ],
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T03:35:07+00:00"
+ "lineups_updated": "2027-01-01T03:45:09+00:00"
 }
