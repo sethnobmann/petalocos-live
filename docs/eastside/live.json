@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:45:29+00:00",
+ "updated": "2027-01-01T04:55:05+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 17,
@@ -584,7 +584,7 @@
    ],
    [
     "DEF",
-    "Pittsburgh",
+    "Steelers",
     "Pit - DEF",
     "Sun 10:00 am @ Ten",
     null,
@@ -976,7 +976,7 @@
    ],
    [
     "DEF",
-    "Detroit",
+    "Lions",
     "Det - DEF",
     "Sun 1:25 pm @ Chi",
     null,
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T04:45:29+00:00"
+ "lineups_updated": "2027-01-01T04:55:05+00:00"
 }
