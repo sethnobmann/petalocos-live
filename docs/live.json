@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:20:06+00:00",
+ "updated": "2027-01-01T03:30:05+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 17,
@@ -7,18 +7,18 @@
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 31.0,
-   "week_proj": 126.0,
-   "season_pts": 1766.0,
+   "week_pts": 36.0,
+   "week_proj": 127.0,
+   "season_pts": 1771.0,
    "week_rank": 1,
-   "season_rank": 4
+   "season_rank": 3
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
-   "week_pts": 23.0,
-   "week_proj": 120.0,
-   "season_pts": 1831.0,
+   "week_pts": 26.0,
+   "week_proj": 118.0,
+   "season_pts": 1834.0,
    "week_rank": 2,
    "season_rank": 2
   },
@@ -26,7 +26,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 16.0,
-   "week_proj": 112.0,
+   "week_proj": 111.0,
    "season_pts": 1918.0,
    "week_rank": 3,
    "season_rank": 1
@@ -35,10 +35,19 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 5.0,
-   "week_proj": 108.0,
+   "week_proj": 107.0,
    "season_pts": 1747.0,
    "week_rank": 4,
    "season_rank": 6
+  },
+  {
+   "team": "dontmindme",
+   "manager": "Seth Nobmann",
+   "week_pts": 1.0,
+   "week_proj": 102.0,
+   "season_pts": 1663.0,
+   "week_rank": 5,
+   "season_rank": 8
   },
   {
    "team": "u got pzzzed",
@@ -47,7 +56,7 @@
    "week_proj": 110.0,
    "season_pts": 1769.0,
    "week_rank": 5,
-   "season_rank": 3
+   "season_rank": 4
   },
   {
    "team": "FOTY*",
@@ -55,7 +64,7 @@
    "week_pts": 0.0,
    "week_proj": 109.0,
    "season_pts": 1761.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 5
   },
   {
@@ -64,7 +73,7 @@
    "week_pts": 0.0,
    "week_proj": 105.0,
    "season_pts": 1570.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 10
   },
   {
@@ -73,7 +82,7 @@
    "week_pts": 0.0,
    "week_proj": 97.0,
    "season_pts": 1574.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 9
   },
   {
@@ -82,17 +91,8 @@
    "week_pts": 0.0,
    "week_proj": 111.0,
    "season_pts": 1735.0,
-   "week_rank": 6,
+   "week_rank": 7,
    "season_rank": 7
-  },
-  {
-   "team": "dontmindme",
-   "manager": "Seth Nobmann",
-   "week_pts": 0.0,
-   "week_proj": 102.0,
-   "season_pts": 1662.0,
-   "week_rank": 6,
-   "season_rank": 8
   }
  ],
  "matchups": [],
@@ -106,7 +106,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q3 5:07, 20-24 vs Bal",
+    "Q3 1:20, 23-24 vs Bal",
     16.0,
     22.0
    ],
@@ -236,8 +236,8 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q3 5:07, 20-24 vs Bal",
-    0.0,
+    "Q3 1:20, 23-24 vs Bal",
+    1.0,
     7.0
    ],
    [
@@ -366,7 +366,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q3 5:07, 24-20 @ Cin",
+    "Q3 1:20, 24-23 @ Cin",
     5.0,
     7.0
    ],
@@ -456,7 +456,7 @@
     "RB",
     "Justice Hill",
     "Bal - RB",
-    "Q3 5:07, 24-20 @ Cin",
+    "Q3 1:20, 24-23 @ Cin",
     1.0,
     5.0
    ],
@@ -758,7 +758,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q3 4:50, 24-20 @ Cin",
+    "Q3 1:20, 24-23 @ Cin",
     19.0,
     7.0
    ],
@@ -798,8 +798,8 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q3 4:50, 20-24 vs Bal",
-    4.0,
+    "Q3 1:20, 23-24 vs Bal",
+    7.0,
     9.0
    ],
    [
@@ -986,7 +986,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q3 5:07, 20-24 vs Bal",
+    "Q3 1:20, 23-24 vs Bal",
     1.0,
     5.0
    ],
@@ -994,7 +994,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q3 5:07, 20-24 vs Bal",
+    "Q3 1:20, 23-24 vs Bal",
     19.0,
     12.0
    ],
@@ -1042,8 +1042,8 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q3 5:07, 20-24 vs Bal",
-    11.0,
+    "Q3 1:20, 23-24 vs Bal",
+    16.0,
     10.0
    ],
    [
@@ -1162,5 +1162,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T03:20:06+00:00"
+ "lineups_updated": "2027-01-01T03:30:05+00:00"
 }
