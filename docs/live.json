@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:20:07+00:00",
+ "updated": "2027-01-01T04:30:04+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 17,
@@ -7,29 +7,29 @@
   {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 50.0,
-   "week_proj": 135.0,
-   "season_pts": 1785.0,
+   "week_pts": 56.0,
+   "week_proj": 144.0,
+   "season_pts": 1791.0,
    "week_rank": 1,
    "season_rank": 3
+  },
+  {
+   "team": "Umbertos",
+   "manager": "Rob Scerri",
+   "week_pts": 31.0,
+   "week_proj": 122.0,
+   "season_pts": 1933.0,
+   "week_rank": 2,
+   "season_rank": 1
   },
   {
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 30.0,
-   "week_proj": 118.0,
+   "week_proj": 120.0,
    "season_pts": 1838.0,
-   "week_rank": 2,
-   "season_rank": 2
-  },
-  {
-   "team": "Umbertos",
-   "manager": "Rob Scerri",
-   "week_pts": 24.0,
-   "week_proj": 113.0,
-   "season_pts": 1926.0,
    "week_rank": 3,
-   "season_rank": 1
+   "season_rank": 2
   },
   {
    "team": "FANTASY KING",
@@ -44,7 +44,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 3.0,
-   "week_proj": 110.0,
+   "week_proj": 111.0,
    "season_pts": 1771.0,
    "week_rank": 5,
    "season_rank": 4
@@ -53,7 +53,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 1.0,
-   "week_proj": 100.0,
+   "week_proj": 101.0,
    "season_pts": 1663.0,
    "week_rank": 6,
    "season_rank": 8
@@ -106,8 +106,8 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q4 0:00, 30-30 vs Bal",
-    24.0,
+    "OT 8:35, 30-30 vs Bal",
+    31.0,
     22.0
    ],
    [
@@ -200,7 +200,7 @@
    ],
    [
     "DEF",
-    "Cleveland",
+    "Browns",
     "Cle - DEF",
     "Sun 10:00 am vs Ind",
     null,
@@ -236,7 +236,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q4 0:00, 30-30 vs Bal",
+    "OT 8:35, 30-30 vs Bal",
     1.0,
     7.0
    ],
@@ -366,7 +366,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q4 0:00, 30-30 @ Cin",
+    "OT 7:47, 30-30 @ Cin",
     8.0,
     7.0
    ],
@@ -412,7 +412,7 @@
    ],
    [
     "DEF",
-    "Kansas City",
+    "Chiefs",
     "KC - DEF",
     "Sat 5:00 pm @ LAC",
     null,
@@ -456,7 +456,7 @@
     "RB",
     "Justice Hill",
     "Bal - RB",
-    "Q4 0:00, 30-30 @ Cin",
+    "OT 7:47, 30-30 @ Cin",
     3.0,
     5.0
    ],
@@ -758,7 +758,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q4 0:00, 30-30 @ Cin",
+    "OT 7:47, 30-30 @ Cin",
     23.0,
     7.0
    ],
@@ -798,7 +798,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q4 0:00, 30-30 vs Bal",
+    "OT 7:47, 30-30 vs Bal",
     7.0,
     9.0
    ],
@@ -986,7 +986,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q4 0:00, 30-30 vs Bal",
+    "OT 7:47, 30-30 vs Bal",
     1.0,
     5.0
    ],
@@ -994,8 +994,8 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q4 0:00, 30-30 vs Bal",
-    32.0,
+    "OT 7:47, 30-30 vs Bal",
+    38.0,
     12.0
    ],
    [
@@ -1042,7 +1042,7 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q4 0:00, 30-30 vs Bal",
+    "OT 7:47, 30-30 vs Bal",
     17.0,
     10.0
    ],
@@ -1162,5 +1162,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T04:20:07+00:00"
+ "lineups_updated": "2027-01-01T04:30:04+00:00"
 }
