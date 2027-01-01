@@ -1,16 +1,25 @@
 {
- "updated": "2027-01-01T01:45:11+00:00",
+ "updated": "2027-01-01T01:55:12+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 17,
  "teams": [
   {
+   "team": "bertobulge",
+   "manager": "Rob Scerri",
+   "week_pts": 13.0,
+   "week_proj": 137.0,
+   "season_pts": 2005.0,
+   "week_rank": 1,
+   "season_rank": 7
+  },
+  {
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 9.0,
-   "week_proj": 139.0,
+   "week_proj": 138.0,
    "season_pts": 1807.0,
-   "week_rank": 1,
+   "week_rank": 2,
    "season_rank": 10
   },
   {
@@ -19,16 +28,16 @@
    "week_pts": 8.0,
    "week_proj": 127.0,
    "season_pts": 2123.0,
-   "week_rank": 2,
+   "week_rank": 3,
    "season_rank": 5
   },
   {
-   "team": "bertobulge",
-   "manager": "Rob Scerri",
-   "week_pts": 4.0,
-   "week_proj": 129.0,
-   "season_pts": 1996.0,
-   "week_rank": 3,
+   "team": "Spider707",
+   "manager": "Speedy",
+   "week_pts": 3.0,
+   "week_proj": 112.0,
+   "season_pts": 1999.0,
+   "week_rank": 4,
    "season_rank": 8
   },
   {
@@ -37,17 +46,8 @@
    "week_pts": 2.0,
    "week_proj": 138.0,
    "season_pts": 2211.0,
-   "week_rank": 4,
-   "season_rank": 2
-  },
-  {
-   "team": "Spider707",
-   "manager": "Speedy",
-   "week_pts": 1.0,
-   "week_proj": 110.0,
-   "season_pts": 1997.0,
    "week_rank": 5,
-   "season_rank": 7
+   "season_rank": 2
   },
   {
    "team": "America's Team",
@@ -89,7 +89,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 0.0,
-   "week_proj": 134.0,
+   "week_proj": 133.0,
    "season_pts": 2145.0,
    "week_rank": 6,
    "season_rank": 4
@@ -138,8 +138,8 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q1 2:38, 0-7 @ Cin",
-    0.0,
+    "Q2 14:57, 6-7 @ Cin",
+    9.0,
     9.0
    ],
    [
@@ -154,7 +154,7 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q1 2:38, 7-0 vs Bal",
+    "Q2 14:57, 7-6 vs Bal",
     4.0,
     14.0
    ],
@@ -334,7 +334,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q1 2:38, 7-0 vs Bal",
+    "Q2 14:57, 7-6 vs Bal",
     0.0,
     7.0
    ],
@@ -538,7 +538,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q1 2:38, 7-0 vs Bal",
+    "Q2 14:57, 7-6 vs Bal",
     9.0,
     17.0
    ],
@@ -596,7 +596,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q1 2:38, 7-0 vs Bal",
+    "Q2 14:57, 7-6 vs Bal",
     7.0,
     22.0
    ],
@@ -628,7 +628,7 @@
     "RB",
     "Justice Hill",
     "Bal - RB",
-    "Q1 2:38, 0-7 @ Cin",
+    "Q2 14:57, 6-7 @ Cin",
     0.0,
     7.0
    ],
@@ -660,7 +660,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q1 2:38, 7-0 vs Bal",
+    "Q2 14:57, 7-6 vs Bal",
     1.0,
     5.0
    ],
@@ -726,7 +726,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q1 2:38, 7-0 vs Bal",
+    "Q2 14:57, 7-6 vs Bal",
     2.0,
     11.0
    ],
@@ -1036,8 +1036,8 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q1 2:38, 0-7 @ Cin",
-    1.0,
+    "Q2 14:57, 6-7 @ Cin",
+    3.0,
     13.0
    ],
    [
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T01:45:11+00:00"
+ "lineups_updated": "2027-01-01T01:55:12+00:00"
 }
