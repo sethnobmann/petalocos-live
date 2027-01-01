@@ -1,33 +1,33 @@
 {
- "updated": "2027-01-01T02:30:09+00:00",
+ "updated": "2027-01-01T02:40:09+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 17,
  "teams": [
   {
-   "team": "Maverick",
-   "manager": "Chris Scerri",
-   "week_pts": 20.0,
-   "week_proj": 117.0,
-   "season_pts": 1828.0,
-   "week_rank": 1,
-   "season_rank": 2
-  },
-  {
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
-   "week_pts": 15.0,
-   "week_proj": 113.0,
-   "season_pts": 1750.0,
-   "week_rank": 2,
+   "week_pts": 24.0,
+   "week_proj": 122.0,
+   "season_pts": 1759.0,
+   "week_rank": 1,
    "season_rank": 5
+  },
+  {
+   "team": "Maverick",
+   "manager": "Chris Scerri",
+   "week_pts": 22.0,
+   "week_proj": 121.0,
+   "season_pts": 1830.0,
+   "week_rank": 2,
+   "season_rank": 2
   },
   {
    "team": "Umbertos",
    "manager": "Rob Scerri",
-   "week_pts": 7.0,
-   "week_proj": 108.0,
-   "season_pts": 1909.0,
+   "week_pts": 15.0,
+   "week_proj": 115.0,
+   "season_pts": 1917.0,
    "week_rank": 3,
    "season_rank": 1
   },
@@ -35,7 +35,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 3.0,
-   "week_proj": 109.0,
+   "week_proj": 106.0,
    "season_pts": 1745.0,
    "week_rank": 4,
    "season_rank": 6
@@ -62,7 +62,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 0.0,
-   "week_proj": 94.0,
+   "week_proj": 97.0,
    "season_pts": 1574.0,
    "week_rank": 5,
    "season_rank": 9
@@ -106,8 +106,8 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q2 1:48, 10-17 vs Bal",
-    7.0,
+    "Q2 0:20, 17-17 vs Bal",
+    15.0,
     22.0
    ],
    [
@@ -236,7 +236,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q2 1:48, 10-17 vs Bal",
+    "Q2 0:20, 17-17 vs Bal",
     0.0,
     7.0
    ],
@@ -366,7 +366,7 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q2 1:48, 17-10 @ Cin",
+    "Q2 0:13, 17-17 @ Cin",
     3.0,
     7.0
    ],
@@ -456,7 +456,7 @@
     "RB",
     "Justice Hill",
     "Bal - RB",
-    "Q2 1:48, 17-10 @ Cin",
+    "Q2 0:13, 17-17 @ Cin",
     0.0,
     5.0
    ],
@@ -758,7 +758,7 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q2 1:48, 17-10 @ Cin",
+    "Q2 0:13, 17-17 @ Cin",
     18.0,
     7.0
    ],
@@ -798,8 +798,8 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q2 1:48, 10-17 vs Bal",
-    2.0,
+    "Q2 0:13, 17-17 vs Bal",
+    4.0,
     9.0
    ],
    [
@@ -926,11 +926,11 @@
    ],
    [
     "W/R/T",
-    "Deebo Samuel Sr.",
-    "SF - WR",
-    "Sun 1:25 pm vs Phi",
+    "Germie Bernard",
+    "Pit - WR",
+    "Sun 10:00 am @ Ten",
     null,
-    0.0
+    3.0
    ],
    [
     "K",
@@ -986,7 +986,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q2 1:48, 10-17 vs Bal",
+    "Q2 0:13, 17-17 vs Bal",
     0.0,
     5.0
    ],
@@ -994,8 +994,8 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q2 1:48, 10-17 vs Bal",
-    9.0,
+    "Q2 0:13, 17-17 vs Bal",
+    17.0,
     12.0
    ],
    [
@@ -1042,8 +1042,8 @@
     "K",
     "Evan McPherson",
     "Cin - K",
-    "Q2 1:48, 10-17 vs Bal",
-    6.0,
+    "Q2 0:13, 17-17 vs Bal",
+    7.0,
     10.0
    ],
    [
@@ -1162,5 +1162,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T02:30:09+00:00"
+ "lineups_updated": "2027-01-01T02:40:09+00:00"
 }
