@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:40:08+00:00",
+ "updated": "2027-01-01T04:50:24+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 17,
@@ -200,7 +200,7 @@
    ],
    [
     "DEF",
-    "Browns",
+    "Cleveland",
     "Cle - DEF",
     "Sun 10:00 am vs Ind",
     null,
@@ -624,7 +624,7 @@
    ],
    [
     "DEF",
-    "Minnesota",
+    "Vikings",
     "Min - DEF",
     "Sun 10:00 am @ NYJ",
     null,
@@ -730,7 +730,7 @@
    ],
    [
     "DEF",
-    "Denver",
+    "Broncos",
     "Den - DEF",
     "Sun 5:20 pm @ NE",
     null,
@@ -1048,7 +1048,7 @@
    ],
    [
     "DEF",
-    "Lions",
+    "Detroit",
     "Det - DEF",
     "Sun 1:25 pm @ Chi",
     null,
@@ -1154,7 +1154,7 @@
    ],
    [
     "DEF",
-    "Seahawks",
+    "Seattle",
     "Sea - DEF",
     "Sun 10:00 am @ Car",
     null,
@@ -1162,5 +1162,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T04:40:08+00:00"
+ "lineups_updated": "2027-01-01T04:50:24+00:00"
 }
