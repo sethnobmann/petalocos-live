@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:00:06+00:00",
+ "updated": "2027-01-01T01:20:29+00:00",
  "league": "Petalocos",
  "season": "2026",
  "week": 17,
@@ -8,7 +8,7 @@
    "team": "FANTASY KING",
    "manager": "Chris King",
    "week_pts": 0.0,
-   "week_proj": 106.0,
+   "week_proj": 105.0,
    "season_pts": 1742.0,
    "week_rank": 1,
    "season_rank": 5
@@ -17,7 +17,7 @@
    "team": "FOTY*",
    "manager": "Dave Abramson",
    "week_pts": 0.0,
-   "week_proj": 116.0,
+   "week_proj": 109.0,
    "season_pts": 1761.0,
    "week_rank": 1,
    "season_rank": 4
@@ -26,7 +26,7 @@
    "team": "Lincoln Hawk",
    "manager": "Brandon Martinez",
    "week_pts": 0.0,
-   "week_proj": 97.0,
+   "week_proj": 105.0,
    "season_pts": 1570.0,
    "week_rank": 1,
    "season_rank": 10
@@ -35,7 +35,7 @@
    "team": "Maverick",
    "manager": "Chris Scerri",
    "week_pts": 0.0,
-   "week_proj": 102.0,
+   "week_proj": 104.0,
    "season_pts": 1808.0,
    "week_rank": 1,
    "season_rank": 2
@@ -44,7 +44,7 @@
    "team": "Miwok Indians",
    "manager": "Brandon Selvitella",
    "week_pts": 0.0,
-   "week_proj": 99.0,
+   "week_proj": 95.0,
    "season_pts": 1574.0,
    "week_rank": 1,
    "season_rank": 9
@@ -53,7 +53,7 @@
    "team": "Mooseknuckle's",
    "manager": "Brian Lovrin",
    "week_pts": 0.0,
-   "week_proj": 79.0,
+   "week_proj": 108.0,
    "season_pts": 1735.0,
    "week_rank": 1,
    "season_rank": 6
@@ -62,7 +62,7 @@
    "team": "SHOW ME THE $$$$",
    "manager": "CJ Nelson",
    "week_pts": 0.0,
-   "week_proj": 112.0,
+   "week_proj": 110.0,
    "season_pts": 1735.0,
    "week_rank": 1,
    "season_rank": 6
@@ -71,7 +71,7 @@
    "team": "Umbertos",
    "manager": "Rob Scerri",
    "week_pts": 0.0,
-   "week_proj": 112.0,
+   "week_proj": 110.0,
    "season_pts": 1902.0,
    "week_rank": 1,
    "season_rank": 1
@@ -80,7 +80,7 @@
    "team": "dontmindme",
    "manager": "Seth Nobmann",
    "week_pts": 0.0,
-   "week_proj": 106.0,
+   "week_proj": 105.0,
    "season_pts": 1662.0,
    "week_rank": 1,
    "season_rank": 8
@@ -89,7 +89,7 @@
    "team": "u got pzzzed",
    "manager": "Tony Oliverez",
    "week_pts": 0.0,
-   "week_proj": 110.0,
+   "week_proj": 112.0,
    "season_pts": 1768.0,
    "week_rank": 1,
    "season_rank": 3
@@ -99,5 +99,1068 @@
  "unmapped_teams": [],
  "source": "yahoo site",
  "final": false,
- "closing": true
+ "closing": false,
+ "lineups": {
+  "Umbertos": [
+   [
+    "QB",
+    "Joe Burrow",
+    "Cin - QB",
+    "Q1 11:34, 0-0 vs Bal",
+    0.0,
+    22.0
+   ],
+   [
+    "QB",
+    "Jared Goff",
+    "Det - QB",
+    "Sun 1:25 pm @ Chi",
+    null,
+    16.0
+   ],
+   [
+    "RB",
+    "James Cook III",
+    "Buf - RB",
+    "Sun 10:00 am @ Mia",
+    null,
+    10.0
+   ],
+   [
+    "RB",
+    "Blake Corum",
+    "LAR - RB",
+    "Sun 10:00 am @ TB",
+    null,
+    10.0
+   ],
+   [
+    "RB",
+    "Audric Estime",
+    "NO - RB",
+    "Sun 10:00 am @ Atl",
+    null,
+    4.0
+   ],
+   [
+    "WR",
+    "Harrison Wallace III",
+    "Ari - WR",
+    "Sun 1:05 pm vs LV",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "CeeDee Lamb",
+    "Dal - WR",
+    "Sun 10:00 am vs NYG",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "Jakobi Meyers",
+    "Jax - WR",
+    "Sat 1:30 pm vs Was",
+    null,
+    4.0
+   ],
+   [
+    "TE",
+    "Harold Fannin Jr.",
+    "Cle - TE",
+    "Sun 10:00 am vs Ind",
+    null,
+    5.0
+   ],
+   [
+    "W/R/T",
+    "Brock Bowers",
+    "LV - TE",
+    "Sun 1:05 pm @ Ari",
+    null,
+    10.0
+   ],
+   [
+    "W/R/T",
+    "Antonio Williams",
+    "Was - WR",
+    "Sat 1:30 pm @ Jax",
+    null,
+    4.0
+   ],
+   [
+    "K",
+    "Justin Tucker",
+    "KC - K",
+    "Sat 5:00 pm @ LAC",
+    null,
+    9.0
+   ],
+   [
+    "DEF",
+    "Browns",
+    "Cle - DEF",
+    "Sun 10:00 am vs Ind",
+    null,
+    7.0
+   ]
+  ],
+  "dontmindme": [
+   [
+    "QB",
+    "Matthew Stafford",
+    "LAR - QB",
+    "Sun 10:00 am @ TB",
+    null,
+    13.0
+   ],
+   [
+    "QB",
+    "Dak Prescott",
+    "Dal - QB",
+    "Sun 10:00 am vs NYG",
+    null,
+    20.0
+   ],
+   [
+    "RB",
+    "Chuba Hubbard",
+    "Car - RB",
+    "Sun 10:00 am vs Sea",
+    null,
+    10.0
+   ],
+   [
+    "RB",
+    "Chase Brown",
+    "Cin - RB",
+    "Q1 11:34, 0-0 vs Bal",
+    0.0,
+    7.0
+   ],
+   [
+    "RB",
+    "Kyren Williams",
+    "LAR - RB",
+    "Sun 10:00 am @ TB",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "Jameson Williams",
+    "Det - WR",
+    "Sun 1:25 pm @ Chi",
+    null,
+    6.0
+   ],
+   [
+    "WR",
+    "Keenan Allen",
+    "SF - WR",
+    "Sun 1:25 pm vs Phi",
+    null,
+    4.0
+   ],
+   [
+    "WR",
+    "Tre Tucker",
+    "LV - WR",
+    "Sun 1:05 pm @ Ari",
+    null,
+    5.0
+   ],
+   [
+    "TE",
+    "Travis Kelce",
+    "KC - TE",
+    "Sat 5:00 pm @ LAC",
+    null,
+    6.0
+   ],
+   [
+    "W/R/T",
+    "DK Metcalf",
+    "Pit - WR",
+    "Sun 10:00 am @ Ten",
+    null,
+    4.0
+   ],
+   [
+    "W/R/T",
+    "Josh Jacobs",
+    "GB - RB",
+    "Mon 5:15 pm vs Hou",
+    null,
+    10.0
+   ],
+   [
+    "K",
+    "Jake Bates",
+    "Det - K",
+    "Sun 1:25 pm @ Chi",
+    null,
+    7.0
+   ],
+   [
+    "DEF",
+    "Bills",
+    "Buf - DEF",
+    "Sun 10:00 am @ Mia",
+    null,
+    8.0
+   ]
+  ],
+  "FANTASY KING": [
+   [
+    "QB",
+    "Jordan Love",
+    "GB - QB",
+    "Mon 5:15 pm vs Hou",
+    null,
+    16.0
+   ],
+   [
+    "QB",
+    "Brock Purdy",
+    "SF - QB",
+    "Sun 1:25 pm vs Phi",
+    null,
+    20.0
+   ],
+   [
+    "RB",
+    "Travis Etienne Jr.",
+    "NO - RB",
+    "Sun 10:00 am @ Atl",
+    null,
+    6.0
+   ],
+   [
+    "RB",
+    "Jonathan Taylor",
+    "Ind - RB",
+    "Sun 10:00 am @ Cle",
+    null,
+    6.0
+   ],
+   [
+    "RB",
+    "Tyler Allgeier",
+    "Ari - RB",
+    "Sun 1:05 pm vs LV",
+    null,
+    4.0
+   ],
+   [
+    "WR",
+    "Christian Watson",
+    "GB - WR",
+    "Mon 5:15 pm vs Hou",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "Zay Flowers",
+    "Bal - WR",
+    "Q1 11:34, 0-0 @ Cin",
+    0.0,
+    7.0
+   ],
+   [
+    "WR",
+    "Khalil Shakir",
+    "Buf - WR",
+    "Sun 10:00 am @ Mia",
+    null,
+    6.0
+   ],
+   [
+    "TE",
+    "Trey McBride",
+    "Ari - TE",
+    "Sun 1:05 pm vs LV",
+    null,
+    7.0
+   ],
+   [
+    "W/R/T",
+    "Woody Marks",
+    "Hou - RB",
+    "Mon 5:15 pm @ GB",
+    null,
+    5.0
+   ],
+   [
+    "W/R/T",
+    "Jalen Coker",
+    "Car - WR",
+    "Sun 10:00 am vs Sea",
+    null,
+    5.0
+   ],
+   [
+    "K",
+    "Trey Smack",
+    "GB - K",
+    "Mon 5:15 pm vs Hou",
+    null,
+    8.0
+   ],
+   [
+    "DEF",
+    "Chiefs",
+    "KC - DEF",
+    "Sat 5:00 pm @ LAC",
+    null,
+    8.0
+   ]
+  ],
+  "u got pzzzed": [
+   [
+    "QB",
+    "Bo Nix",
+    "Den - QB",
+    "Sun 5:20 pm @ NE",
+    null,
+    13.0
+   ],
+   [
+    "QB",
+    "Sam Darnold",
+    "Sea - QB",
+    "Sun 10:00 am @ Car",
+    null,
+    14.0
+   ],
+   [
+    "RB",
+    "Jahmyr Gibbs",
+    "Det - RB",
+    "Sun 1:25 pm @ Chi",
+    null,
+    16.0
+   ],
+   [
+    "RB",
+    "Sean Tucker",
+    "TB - RB",
+    "Sun 10:00 am vs LAR",
+    null,
+    10.0
+   ],
+   [
+    "RB",
+    "Justice Hill",
+    "Bal - RB",
+    "Q1 11:34, 0-0 @ Cin",
+    0.0,
+    5.0
+   ],
+   [
+    "WR",
+    "Justin Jefferson",
+    "Min - WR",
+    "Sun 10:00 am @ NYJ",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "George Pickens",
+    "Dal - WR",
+    "Sun 10:00 am vs NYG",
+    null,
+    12.0
+   ],
+   [
+    "WR",
+    "Denzel Boston",
+    "Cle - WR",
+    "Sun 10:00 am vs Ind",
+    null,
+    6.0
+   ],
+   [
+    "TE",
+    "AJ Barner",
+    "Sea - TE",
+    "Sun 10:00 am @ Car",
+    null,
+    3.0
+   ],
+   [
+    "W/R/T",
+    "RJ Harvey",
+    "Den - RB",
+    "Sun 5:20 pm @ NE",
+    null,
+    5.0
+   ],
+   [
+    "W/R/T",
+    "Jaylen Warren",
+    "Pit - RB",
+    "Sun 10:00 am @ Ten",
+    null,
+    6.0
+   ],
+   [
+    "K",
+    "Matt Gay",
+    "LV - K",
+    "Sun 1:05 pm @ Ari",
+    null,
+    9.0
+   ],
+   [
+    "DEF",
+    "Saints",
+    "NO - DEF",
+    "Sun 10:00 am @ Atl",
+    null,
+    6.0
+   ]
+  ],
+  "FOTY*": [
+   [
+    "QB",
+    "Caleb Williams",
+    "Chi - QB",
+    "Sun 1:25 pm vs Det",
+    null,
+    17.0
+   ],
+   [
+    "QB",
+    "Spencer Rattler",
+    "NO - QB",
+    "Sun 10:00 am @ Atl",
+    null,
+    15.0
+   ],
+   [
+    "RB",
+    "Ashton Jeanty",
+    "LV - RB",
+    "Sun 1:05 pm @ Ari",
+    null,
+    11.0
+   ],
+   [
+    "RB",
+    "Javonte Williams",
+    "Dal - RB",
+    "Sun 10:00 am vs NYG",
+    null,
+    9.0
+   ],
+   [
+    "RB",
+    "Jeremiyah Love",
+    "Ari - RB",
+    "Sun 1:05 pm vs LV",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "Luther Burden III",
+    "Chi - WR",
+    "Sun 1:25 pm vs Det",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "Parker Washington",
+    "Jax - WR",
+    "Sat 1:30 pm vs Was",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "Rashee Rice",
+    "KC - WR",
+    "Sat 5:00 pm @ LAC",
+    null,
+    5.0
+   ],
+   [
+    "TE",
+    "Tyler Warren",
+    "Ind - TE",
+    "Sun 10:00 am @ Cle",
+    null,
+    4.0
+   ],
+   [
+    "W/R/T",
+    "Pat Bryant",
+    "Den - WR",
+    "Sun 5:20 pm @ NE",
+    null,
+    6.0
+   ],
+   [
+    "W/R/T",
+    "Drake London",
+    "Atl - WR",
+    "Sun 10:00 am vs NO",
+    null,
+    7.0
+   ],
+   [
+    "K",
+    "Brandon Aubrey",
+    "Dal - K",
+    "Sun 10:00 am vs NYG",
+    null,
+    9.0
+   ],
+   [
+    "DEF",
+    "Vikings",
+    "Min - DEF",
+    "Sun 10:00 am @ NYJ",
+    null,
+    7.0
+   ]
+  ],
+  "Lincoln Hawk": [
+   [
+    "QB",
+    "Bryce Young",
+    "Car - QB",
+    "Sun 10:00 am vs Sea",
+    null,
+    13.0
+   ],
+   [
+    "QB",
+    "Trevor Lawrence",
+    "Jax - QB",
+    "Sat 1:30 pm vs Was",
+    null,
+    17.0
+   ],
+   [
+    "RB",
+    "Jonah Coleman",
+    "Den - RB",
+    "Sun 5:20 pm @ NE",
+    null,
+    6.0
+   ],
+   [
+    "RB",
+    "Braelon Allen",
+    "NYJ - RB",
+    "Sun 10:00 am vs Min",
+    null,
+    6.0
+   ],
+   [
+    "RB",
+    "Quinshon Judkins",
+    "Cle - RB",
+    "Sun 10:00 am vs Ind",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "DJ Moore",
+    "Buf - WR",
+    "Sun 10:00 am @ Mia",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "Romeo Doubs",
+    "NE - WR",
+    "Sun 5:20 pm vs Den",
+    null,
+    3.0
+   ],
+   [
+    "WR",
+    "Garrett Wilson",
+    "NYJ - WR",
+    "Sun 10:00 am vs Min",
+    null,
+    6.0
+   ],
+   [
+    "TE",
+    "Isaiah Likely",
+    "NYG - TE",
+    "Sun 10:00 am @ Dal",
+    null,
+    8.0
+   ],
+   [
+    "W/R/T",
+    "Ollie Gordon II",
+    "Mia - RB",
+    "Sun 10:00 am vs Buf",
+    null,
+    6.0
+   ],
+   [
+    "W/R/T",
+    "Bijan Robinson",
+    "Atl - RB",
+    "Sun 10:00 am vs NO",
+    null,
+    11.0
+   ],
+   [
+    "K",
+    "Chase McLaughlin",
+    "TB - K",
+    "Sun 10:00 am vs LAR",
+    null,
+    8.0
+   ],
+   [
+    "DEF",
+    "Broncos",
+    "Den - DEF",
+    "Sun 5:20 pm @ NE",
+    null,
+    7.0
+   ]
+  ],
+  "Maverick": [
+   [
+    "QB",
+    "Justin Herbert",
+    "LAC - QB",
+    "Sat 5:00 pm vs KC",
+    null,
+    13.0
+   ],
+   [
+    "QB",
+    "Baker Mayfield",
+    "TB - QB",
+    "Sun 10:00 am vs LAR",
+    null,
+    12.0
+   ],
+   [
+    "RB",
+    "Derrick Henry",
+    "Bal - RB",
+    "Q1 11:29, 0-0 @ Cin",
+    0.0,
+    7.0
+   ],
+   [
+    "RB",
+    "Bhayshul Tuten",
+    "Jax - RB",
+    "Sat 1:30 pm vs Was",
+    null,
+    7.0
+   ],
+   [
+    "RB",
+    "Jordan Mason",
+    "Min - RB",
+    "Sun 10:00 am @ NYJ",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "Nico Collins",
+    "Hou - WR",
+    "Mon 5:15 pm @ GB",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "Jaxon Smith-Njigba",
+    "Sea - WR",
+    "Sun 10:00 am @ Car",
+    null,
+    13.0
+   ],
+   [
+    "WR",
+    "Tee Higgins",
+    "Cin - WR",
+    "Q1 11:29, 0-0 vs Bal",
+    0.0,
+    9.0
+   ],
+   [
+    "TE",
+    "T.J. Hockenson",
+    "Min - TE",
+    "Sun 10:00 am @ NYJ",
+    null,
+    5.0
+   ],
+   [
+    "W/R/T",
+    "Cam Skattebo",
+    "NYG - RB",
+    "Sun 10:00 am @ Dal",
+    null,
+    6.0
+   ],
+   [
+    "W/R/T",
+    "Konata Mumpfield",
+    "LAR - WR",
+    "Sun 10:00 am @ TB",
+    null,
+    6.0
+   ],
+   [
+    "K",
+    "Cam Little",
+    "Jax - K",
+    "Sat 1:30 pm vs Was",
+    null,
+    9.0
+   ],
+   [
+    "DEF",
+    "Jaguars",
+    "Jax - DEF",
+    "Sat 1:30 pm vs Was",
+    null,
+    7.0
+   ]
+  ],
+  "Miwok Indians": [
+   [
+    "QB",
+    "Cam Ward",
+    "Ten - QB",
+    "Sun 10:00 am vs Pit",
+    null,
+    14.0
+   ],
+   [
+    "QB",
+    "Shedeur Sanders",
+    "Cle - QB",
+    "Sun 10:00 am vs Ind",
+    null,
+    16.0
+   ],
+   [
+    "RB",
+    "Jacory Croskey-Merritt",
+    "Was - RB",
+    "Sat 1:30 pm @ Jax",
+    null,
+    6.0
+   ],
+   [
+    "RB",
+    "D'Andre Swift",
+    "Chi - RB",
+    "Sun 1:25 pm vs Det",
+    null,
+    11.0
+   ],
+   [
+    "RB",
+    "Tank Bigsby",
+    "Phi - RB",
+    "Sun 1:25 pm @ SF",
+    null,
+    3.0
+   ],
+   [
+    "WR",
+    "KC Concepcion Jr.",
+    "Cle - WR",
+    "Sun 10:00 am vs Ind",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "Ladd McConkey",
+    "LAC - WR",
+    "Sat 5:00 pm vs KC",
+    null,
+    5.0
+   ],
+   [
+    "WR",
+    "Amon-Ra St. Brown",
+    "Det - WR",
+    "Sun 1:25 pm @ Chi",
+    null,
+    9.0
+   ],
+   [
+    "TE",
+    "Sam LaPorta",
+    "Det - TE",
+    "Sun 1:25 pm @ Chi",
+    null,
+    4.0
+   ],
+   [
+    "W/R/T",
+    "Aaron Jones Sr.",
+    "Min - RB",
+    "Sun 10:00 am @ NYJ",
+    null,
+    5.0
+   ],
+   [
+    "W/R/T",
+    "Deebo Samuel Sr.",
+    "SF - WR",
+    "Sun 1:25 pm vs Phi",
+    null,
+    1.0
+   ],
+   [
+    "K",
+    "Ka'imi Fairbairn",
+    "Hou - K",
+    "Mon 5:15 pm @ GB",
+    null,
+    8.0
+   ],
+   [
+    "DEF",
+    "49ers",
+    "SF - DEF",
+    "Sun 1:25 pm vs Phi",
+    null,
+    8.0
+   ]
+  ],
+  "Mooseknuckle's": [
+   [
+    "QB",
+    "Geno Smith",
+    "NYJ - QB",
+    "Sun 10:00 am vs Min",
+    null,
+    13.0
+   ],
+   [
+    "QB",
+    "Jameis Winston",
+    "NYG - QB",
+    "Sun 10:00 am @ Dal",
+    null,
+    16.0
+   ],
+   [
+    "RB",
+    "Tony Pollard",
+    "Ten - RB",
+    "Sun 10:00 am vs Pit",
+    null,
+    8.0
+   ],
+   [
+    "RB",
+    "Kenneth Walker III",
+    "KC - RB",
+    "Sat 5:00 pm @ LAC",
+    null,
+    14.0
+   ],
+   [
+    "RB",
+    "Samaje Perine",
+    "Cin - RB",
+    "Q1 11:29, 0-0 vs Bal",
+    0.0,
+    5.0
+   ],
+   [
+    "WR",
+    "Ja'Marr Chase",
+    "Cin - WR",
+    "Q1 11:29, 0-0 vs Bal",
+    0.0,
+    12.0
+   ],
+   [
+    "WR",
+    "Tetairoa McMillan",
+    "Car - WR",
+    "Sun 10:00 am vs Sea",
+    null,
+    6.0
+   ],
+   [
+    "WR",
+    "Stefon Diggs",
+    "Was - WR",
+    "Sat 1:30 pm @ Jax",
+    null,
+    5.0
+   ],
+   [
+    "TE",
+    "Colston Loveland",
+    "Chi - TE",
+    "Sun 1:25 pm vs Det",
+    null,
+    5.0
+   ],
+   [
+    "W/R/T",
+    "Malik Nabers",
+    "NYG - WR",
+    "Sun 10:00 am @ Dal",
+    null,
+    7.0
+   ],
+   [
+    "W/R/T",
+    "Ryan Flournoy",
+    "Dal - WR",
+    "Sun 10:00 am vs NYG",
+    null,
+    5.0
+   ],
+   [
+    "K",
+    "Evan McPherson",
+    "Cin - K",
+    "Q1 11:29, 0-0 vs Bal",
+    0.0,
+    10.0
+   ],
+   [
+    "DEF",
+    "Lions",
+    "Det - DEF",
+    "Sun 1:25 pm @ Chi",
+    null,
+    6.0
+   ]
+  ],
+  "SHOW ME THE $$$$": [
+   [
+    "QB",
+    "Josh Allen",
+    "Buf - QB",
+    "Sun 10:00 am @ Mia",
+    null,
+    22.0
+   ],
+   [
+    "QB",
+    "Fernando Mendoza",
+    "LV - QB",
+    "Sun 1:05 pm @ Ari",
+    null,
+    19.0
+   ],
+   [
+    "RB",
+    "Omarion Hampton",
+    "LAC - RB",
+    "Sat 5:00 pm vs KC",
+    null,
+    7.0
+   ],
+   [
+    "RB",
+    "Rhamondre Stevenson",
+    "NE - RB",
+    "Sun 5:20 pm vs Den",
+    null,
+    8.0
+   ],
+   [
+    "RB",
+    "Breece Hall",
+    "NYJ - RB",
+    "Sun 10:00 am vs Min",
+    null,
+    6.0
+   ],
+   [
+    "WR",
+    "Chris Olave",
+    "NO - WR",
+    "Sun 10:00 am @ Atl",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "Matthew Golden",
+    "GB - WR",
+    "Mon 5:15 pm vs Hou",
+    null,
+    7.0
+   ],
+   [
+    "WR",
+    "Rome Odunze",
+    "Chi - WR",
+    "Sun 1:25 pm vs Det",
+    null,
+    6.0
+   ],
+   [
+    "TE",
+    "George Kittle",
+    "SF - TE",
+    "Sun 1:25 pm vs Phi",
+    null,
+    6.0
+   ],
+   [
+    "W/R/T",
+    "Emeka Egbuka",
+    "TB - WR",
+    "Sun 10:00 am vs LAR",
+    null,
+    4.0
+   ],
+   [
+    "W/R/T",
+    "Mike Washington Jr.",
+    "LV - RB",
+    "Sun 1:05 pm @ Ari",
+    null,
+    2.0
+   ],
+   [
+    "K",
+    "Jason Myers",
+    "Sea - K",
+    "Sun 10:00 am @ Car",
+    null,
+    9.0
+   ],
+   [
+    "DEF",
+    "Seahawks",
+    "Sea - DEF",
+    "Sun 10:00 am @ Car",
+    null,
+    7.0
+   ]
+  ]
+ },
+ "lineups_updated": "2027-01-01T01:20:29+00:00"
 }
