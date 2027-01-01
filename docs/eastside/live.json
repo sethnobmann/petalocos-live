@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:05:09+00:00",
+ "updated": "2027-01-01T04:15:06+00:00",
  "league": "Eastside Petalocos",
  "season": "2026",
  "week": 17,
@@ -8,7 +8,7 @@
    "team": "Fast1nE",
    "manager": "Eddy",
    "week_pts": 38.0,
-   "week_proj": 156.0,
+   "week_proj": 155.0,
    "season_pts": 1836.0,
    "week_rank": 1,
    "season_rank": 10
@@ -17,7 +17,7 @@
    "team": "OneOmar",
    "manager": "Omar",
    "week_pts": 35.0,
-   "week_proj": 130.0,
+   "week_proj": 129.0,
    "season_pts": 2150.0,
    "week_rank": 2,
    "season_rank": 4
@@ -25,18 +25,18 @@
   {
    "team": "bertobulge",
    "manager": "Rob Scerri",
-   "week_pts": 33.0,
-   "week_proj": 140.0,
-   "season_pts": 2025.0,
-   "week_rank": 3,
+   "week_pts": 35.0,
+   "week_proj": 142.0,
+   "season_pts": 2027.0,
+   "week_rank": 2,
    "season_rank": 7
   },
   {
    "team": "Spider707",
    "manager": "Speedy",
-   "week_pts": 10.0,
-   "week_proj": 109.0,
-   "season_pts": 2006.0,
+   "week_pts": 12.0,
+   "week_proj": 111.0,
+   "season_pts": 2008.0,
    "week_rank": 4,
    "season_rank": 8
   },
@@ -138,8 +138,8 @@
     "RB",
     "Derrick Henry",
     "Bal - RB",
-    "Q4 3:00, 30-30 @ Cin",
-    21.0,
+    "Q4 0:56, 30-30 @ Cin",
+    22.0,
     9.0
    ],
    [
@@ -154,8 +154,8 @@
     "WR",
     "Tee Higgins",
     "Cin - WR",
-    "Q4 3:00, 30-30 vs Bal",
-    12.0,
+    "Q4 0:56, 30-30 vs Bal",
+    13.0,
     14.0
    ],
    [
@@ -334,7 +334,7 @@
     "RB",
     "Samaje Perine",
     "Cin - RB",
-    "Q4 3:00, 30-30 vs Bal",
+    "Q4 0:50, 30-30 vs Bal",
     4.0,
     7.0
    ],
@@ -538,7 +538,7 @@
     "WR",
     "Ja'Marr Chase",
     "Cin - WR",
-    "Q4 3:00, 30-30 vs Bal",
+    "Q4 0:50, 30-30 vs Bal",
     38.0,
     17.0
    ],
@@ -596,7 +596,7 @@
     "QB",
     "Joe Burrow",
     "Cin - QB",
-    "Q4 3:00, 30-30 vs Bal",
+    "Q4 0:50, 30-30 vs Bal",
     24.0,
     22.0
    ],
@@ -628,7 +628,7 @@
     "RB",
     "Justice Hill",
     "Bal - RB",
-    "Q4 3:00, 30-30 @ Cin",
+    "Q4 0:50, 30-30 @ Cin",
     9.0,
     7.0
    ],
@@ -660,7 +660,7 @@
     "TE",
     "Mike Gesicki",
     "Cin - TE",
-    "Q4 3:00, 30-30 vs Bal",
+    "Q4 0:50, 30-30 vs Bal",
     2.0,
     5.0
    ],
@@ -726,7 +726,7 @@
     "RB",
     "Chase Brown",
     "Cin - RB",
-    "Q4 3:00, 30-30 vs Bal",
+    "Q4 0:50, 30-30 vs Bal",
     6.0,
     11.0
    ],
@@ -1036,8 +1036,8 @@
     "WR",
     "Zay Flowers",
     "Bal - WR",
-    "Q4 3:00, 30-30 @ Cin",
-    10.0,
+    "Q4 0:50, 30-30 @ Cin",
+    12.0,
     13.0
    ],
    [
@@ -1082,5 +1082,5 @@
    ]
   ]
  },
- "lineups_updated": "2027-01-01T04:05:09+00:00"
+ "lineups_updated": "2027-01-01T04:15:06+00:00"
 }
